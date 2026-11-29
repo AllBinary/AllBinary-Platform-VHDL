@@ -1,0 +1,150 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.layer.unit
+-- jclass UnitWaypointStrings extends Object
+-- jfield UnitWaypointStrings PATHING WANDERING THINKING THINKING_ABOUT_TARGET TARGET KILL STOP WAYPOINT_DESTROYED_SHORT WAYPOINT_DESTROYED ALL_VISITED_SHORT ALL_VISITED ALREADY_THERE_SHORT ALREADY_THERE NEXT_PATH_NODE _ALL_VISITED_SHORT _ALREADY_THERE_SHORT VISITED_MOST_OF_THE_PATH RETURNING_AS_WAYPOINT_PATH_LIST
+variable \UnitWaypointStrings__sinit\ : jl := 0;
+variable \UnitWaypointStrings__sv_instance\ : jl := 0;
+impure function \UnitWaypointStrings__sget_instance\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \UnitWaypointStrings__clinit\;
+    return \UnitWaypointStrings__sv_instance\;
+end function;
+impure function \UnitWaypointStrings__sset_instance\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \UnitWaypointStrings__clinit\;
+    \UnitWaypointStrings__sv_instance\ := v;
+    return v;
+end function;
+impure function \UnitWaypointStrings__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\UnitWaypointStrings__sinit\ /= 0) then
+        return 0;
+    end if;
+    \UnitWaypointStrings__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    \UnitWaypointStrings__sv_instance\ := \UnitWaypointStrings__new_0\;
+    return 0;
+end function;
+impure function \UnitWaypointStrings__initFields\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \UnitWaypointStrings__uset_PATHING\(this, jr_str("Pathing"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_WANDERING\(this, jr_str("Order?"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_THINKING\(this, jr_str("Thinking"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_THINKING_ABOUT_TARGET\(this, jr_str("Hmmm"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_TARGET\(this, jr_str("Target"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_KILL\(this, jr_str("Kill!"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_STOP\(this, jr_str("Stop"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_WAYPOINT_DESTROYED_SHORT\(this, jr_str("Uh Oh"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_WAYPOINT_DESTROYED\(this, jr_str("Waypoint Destroyed"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_ALL_VISITED_SHORT\(this, jr_str("Arrived"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_ALL_VISITED\(this, jr_str("All Visited"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_ALREADY_THERE_SHORT\(this, jr_str("Again?"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_ALREADY_THERE\(this, jr_str("Already There"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_NEXT_PATH_NODE\(this, jr_concat(jgetf_NEXT(\CommonLabels__s_getInstance_0\), jr_str(" Path Node")));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset__ALL_VISITED_SHORT\(this, jr_str(" Arrived"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset__ALREADY_THERE_SHORT\(this, jr_str(" Again?"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_VISITED_MOST_OF_THE_PATH\(this, jr_str(" visited most of the path"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UnitWaypointStrings__uset_RETURNING_AS_WAYPOINT_PATH_LIST\(this, jr_str(" returning as waypointPathsList was runningWaypointPathList"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \UnitWaypointStrings__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return \UnitWaypointStrings__initFields\(this);
+end function;
+impure function \UnitWaypointStrings__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \UnitWaypointStrings__clinit\;
+    this := jnew(jcid_UnitWaypointStrings, jsize_UnitWaypointStrings);
+    jdisc := \UnitWaypointStrings__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \UnitWaypointStrings__s_getInstance_0\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \UnitWaypointStrings__clinit\;
+    return \UnitWaypointStrings__sget_instance\;
+    return 0;
+end function;
+

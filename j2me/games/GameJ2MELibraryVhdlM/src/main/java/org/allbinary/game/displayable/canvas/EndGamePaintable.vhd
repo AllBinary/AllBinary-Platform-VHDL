@@ -1,0 +1,70 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.displayable.canvas
+-- jclass EndGamePaintable extends Paintable
+-- jfield EndGamePaintable gameCanvas
+variable \EndGamePaintable__sinit\ : jl := 0;
+impure function \EndGamePaintable__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\EndGamePaintable__sinit\ /= 0) then
+        return 0;
+    end if;
+    \EndGamePaintable__sinit\ := 1;
+    jdisc := \Paintable__clinit\;
+    return 0;
+end function;
+impure function \EndGamePaintable__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \EndGamePaintable__init_1\(this : jl; p_gameCanvas : jl) return jl is
+    variable l_gameCanvas : jl;
+    variable jdisc : jl;
+begin
+    l_gameCanvas := p_gameCanvas;
+    jdisc := \Paintable__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \EndGamePaintable__initFields\(this);
+    jdisc := \EndGamePaintable__uset_gameCanvas\(this, l_gameCanvas);
+    return 0;
+end function;
+impure function \EndGamePaintable__new_1\(p_gameCanvas : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \EndGamePaintable__clinit\;
+    this := jnew(jcid_EndGamePaintable, jsize_EndGamePaintable);
+    jdisc := \EndGamePaintable__init_1\(this, p_gameCanvas);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \EndGamePaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+    variable jdisc : jl;
+begin
+    l_graphics := p_graphics;
+    jdisc := \jm_paintGameOver_1__hO\(\EndGamePaintable__uget_gameCanvas\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+

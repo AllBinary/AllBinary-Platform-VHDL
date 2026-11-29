@@ -1,0 +1,28 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.util.cache
+-- jinterface PoolInterface extends CacheInterface
+-- jabstract PoolInterface remove_1
+variable \PoolInterface__sinit\ : jl := 0;
+impure function \PoolInterface__clinit\ return jl is
+begin
+    if (\PoolInterface__sinit\ /= 0) then
+        return 0;
+    end if;
+    \PoolInterface__sinit\ := 1;
+    return 0;
+end function;
+

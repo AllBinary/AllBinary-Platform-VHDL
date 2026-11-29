@@ -1,0 +1,171 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage admin.taghelpers
+-- jclass OrderItemsRequestHelper extends TagHelper
+-- jfield OrderItemsRequestHelper logUtil request id groupId status
+variable \OrderItemsRequestHelper__sinit\ : jl := 0;
+impure function \OrderItemsRequestHelper__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\OrderItemsRequestHelper__sinit\ /= 0) then
+        return 0;
+    end if;
+    \OrderItemsRequestHelper__sinit\ := 1;
+    jdisc := \TagHelper__clinit\;
+    return 0;
+end function;
+impure function \OrderItemsRequestHelper__initFields\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \OrderItemsRequestHelper__uset_logUtil\(this, \LogUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \OrderItemsRequestHelper__init_2\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
+    variable l_hashMap : jl;
+    variable l_pageContext : jl;
+    variable jdisc : jl;
+begin
+    l_hashMap := p_hashMap;
+    l_pageContext := p_pageContext;
+    jdisc := \TagHelper__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \OrderItemsRequestHelper__initFields\(this);
+    jdisc := \OrderItemsRequestHelper__uset_request\(this, jm_getRequest_0(l_pageContext));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_getFormData_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \OrderItemsRequestHelper__new_2\(p_hashMap : jl; p_pageContext : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \OrderItemsRequestHelper__clinit\;
+    this := jnew(jcid_OrderItemsRequestHelper, jsize_OrderItemsRequestHelper);
+    jdisc := \OrderItemsRequestHelper__init_2\(this, p_hashMap, p_pageContext);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \OrderItemsRequestHelper__m_getFormData_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \OrderItemsRequestHelper__uset_id\(this, \jm_getParameter_1__hS\(\OrderItemsRequestHelper__uget_request\(this), \OrderData__sget_ID\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \OrderItemsRequestHelper__uset_groupId\(this, \jm_getParameter_1__hS\(\OrderItemsRequestHelper__uget_request\(this), \ShippingMethodData__sget_GROUP\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \OrderItemsRequestHelper__uset_status\(this, \jm_getParameter_1__hS\(\OrderItemsRequestHelper__uget_request\(this), \OrderHistoryData__sget_STATUS\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \OrderItemsRequestHelper__m_setOrderStatus_1__pS\(this : jl; p_newStatus : jl) return jl is
+    variable l_newStatus : jl;
+    variable l_success : jl;
+    variable jdisc : jl;
+    variable l_e : jl;
+    variable l_error : jl;
+begin
+    l_newStatus := p_newStatus;
+    loop
+        if (l_newStatus = 0) then
+            l_newStatus := \OrderItemsRequestHelper__uget_status\(this);
+        end if;
+        l_success := jr_concat(jr_str("Status successfully set to: "), l_newStatus);
+        jdisc := \jm_setStatus_3__hSSS\(\OrderItemsEntityFactory__s_getInstance_0\, \OrderItemsRequestHelper__uget_id\(this), \OrderItemsRequestHelper__uget_groupId\(this), l_newStatus);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_SQLTAGS(\LogConfigTypeFactory__s_getInstance_0\))) then
+            jdisc := \jm_putF_3__hSOS\(\OrderItemsRequestHelper__uget_logUtil\(this), l_success, this, jr_str("setOrderStatus(newStatus)"));
+            if (jexc /= 0) then
+                exit;
+            end if;
+        end if;
+        return l_success;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        l_error := jr_str("Failed to view order table");
+        if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_SQLTAGSERROR(\LogConfigTypeFactory__s_getInstance_0\))) then
+            jdisc := \jm_put_4__hSOSU\(\OrderItemsRequestHelper__uget_logUtil\(this), jgetf_EXCEPTION(\OrderItemsRequestHelper__uget_commonStrings\(this)), this, jr_str("setOrderStatus(newStatus)"), l_e);
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+        return l_error;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \OrderItemsRequestHelper__m_setOrderStatus_0\(this : jl) return jl is
+    variable l_success : jl;
+    variable jdisc : jl;
+    variable l_e : jl;
+    variable l_error : jl;
+begin
+    loop
+        l_success := jr_concat(jr_str("Status successfully set to: "), \OrderItemsRequestHelper__uget_status\(this));
+        jdisc := \jm_setStatus_3__hSSS\(\OrderItemsEntityFactory__s_getInstance_0\, \OrderItemsRequestHelper__uget_id\(this), \OrderItemsRequestHelper__uget_groupId\(this), \OrderItemsRequestHelper__uget_status\(this));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_SQLTAGS(\LogConfigTypeFactory__s_getInstance_0\))) then
+            jdisc := \jm_putF_3__hSOS\(\OrderItemsRequestHelper__uget_logUtil\(this), l_success, this, jr_str("setOrderStatus(newStatus)"));
+            if (jexc /= 0) then
+                exit;
+            end if;
+        end if;
+        return l_success;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        l_error := jr_str("Failed to view order table");
+        if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_SQLTAGSERROR(\LogConfigTypeFactory__s_getInstance_0\))) then
+            jdisc := \jm_put_4__hSOSU\(\OrderItemsRequestHelper__uget_logUtil\(this), jgetf_EXCEPTION(\OrderItemsRequestHelper__uget_commonStrings\(this)), this, jr_str("setOrderStatus(newStatus)"), l_e);
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+        return l_error;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+

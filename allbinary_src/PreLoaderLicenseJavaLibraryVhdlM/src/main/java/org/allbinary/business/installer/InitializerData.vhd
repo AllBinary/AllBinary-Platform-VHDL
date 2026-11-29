@@ -1,0 +1,289 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.business.installer
+-- jclass InitializerData extends Object
+-- jfield InitializerData DBUSER DBPASSWORD ADMINJDBCDRIVER ADMINSCHEMA ADMINSERVER ADMINPORT CUSTOMERJDBCDRIVER CUSTOMERNAME CUSTOMERUSERNAME CUSTOMERPASSWORD CUSTOMERSCHEMA CUSTOMERSERVER CUSTOMERPORT HISTORYJDBCDRIVER HISTORYNAME HISTORYUSERNAME HISTORYPASSWORD HISTORYSCHEMA HISTORYSERVER HISTORYPORT LOGJDBCDRIVER LOGNAME LOGUSERNAME LOGPASSWORD LOGSCHEMA LOGSERVER LOGPORT INVENTORYJDBCDRIVER INVENTORYNAME INVENTORYUSERNAME INVENTORYPASSWORD INVENTORYSCHEMA INVENTORYSERVER INVENTORYPORT STATICPAGESJDBCDRIVER STATICPAGESNAME STATICPAGESUSERNAME STATICPAGESPASSWORD STATICPAGESSCHEMA STATICPAGESSERVER STATICPAGESPORT
+variable \InitializerData__sinit\ : jl := 0;
+variable \InitializerData__sv_instance\ : jl := 0;
+impure function \InitializerData__sget_instance\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InitializerData__clinit\;
+    return \InitializerData__sv_instance\;
+end function;
+impure function \InitializerData__sset_instance\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InitializerData__clinit\;
+    \InitializerData__sv_instance\ := v;
+    return v;
+end function;
+impure function \InitializerData__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\InitializerData__sinit\ /= 0) then
+        return 0;
+    end if;
+    \InitializerData__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    \InitializerData__sv_instance\ := \InitializerData__new_0\;
+    return 0;
+end function;
+impure function \InitializerData__initFields\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InitializerData__uset_DBUSER\(this, jr_str("DBUSER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_DBPASSWORD\(this, jr_str("DBPASSWORD"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_ADMINJDBCDRIVER\(this, jr_str("ADMIN_JDBCDRIVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_ADMINSCHEMA\(this, jr_str("ADMINSCHEMA"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_ADMINSERVER\(this, jr_str("ADMINSERVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_ADMINPORT\(this, jr_str("ADMINPORT"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_CUSTOMERJDBCDRIVER\(this, jr_str("CUSTOMER_JDBCDRIVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_CUSTOMERNAME\(this, jr_str("CUSTOMERNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_CUSTOMERUSERNAME\(this, jr_str("CUSTOMERUSERNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_CUSTOMERPASSWORD\(this, jr_str("CUSTOMERPASSWORD"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_CUSTOMERSCHEMA\(this, jr_str("CUSTOMERSCHEMA"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_CUSTOMERSERVER\(this, jr_str("CUSTOMERSERVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_CUSTOMERPORT\(this, jr_str("CUSTOMERPORT"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_HISTORYJDBCDRIVER\(this, jr_str("HISTORY_JDBCDRIVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_HISTORYNAME\(this, jr_str("HISTORYNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_HISTORYUSERNAME\(this, jr_str("HISTORYUSERNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_HISTORYPASSWORD\(this, jr_str("HISTORYPASSWORD"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_HISTORYSCHEMA\(this, jr_str("HISTORYSCHEMA"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_HISTORYSERVER\(this, jr_str("HISTORYSERVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_HISTORYPORT\(this, jr_str("HISTORYPORT"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_LOGJDBCDRIVER\(this, jr_str("LOG_JDBCDRIVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_LOGNAME\(this, jr_str("LOGNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_LOGUSERNAME\(this, jr_str("LOGUSERNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_LOGPASSWORD\(this, jr_str("LOGPASSWORD"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_LOGSCHEMA\(this, jr_str("LOGSCHEMA"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_LOGSERVER\(this, jr_str("LOGSERVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_LOGPORT\(this, jr_str("LOGPORT"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_INVENTORYJDBCDRIVER\(this, jr_str("INVENTORY_JDBCDRIVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_INVENTORYNAME\(this, jr_str("INVENTORYNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_INVENTORYUSERNAME\(this, jr_str("INVENTORYUSERNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_INVENTORYPASSWORD\(this, jr_str("INVENTORYPASSWORD"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_INVENTORYSCHEMA\(this, jr_str("INVENTORYSCHEMA"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_INVENTORYSERVER\(this, jr_str("INVENTORYSERVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_INVENTORYPORT\(this, jr_str("INVENTORYPORT"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_STATICPAGESJDBCDRIVER\(this, jr_str("STATICPAGES_JDBCDRIVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_STATICPAGESNAME\(this, jr_str("STATICPAGESNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_STATICPAGESUSERNAME\(this, jr_str("STATICPAGESUSERNAME"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_STATICPAGESPASSWORD\(this, jr_str("STATICPAGESPASSWORD"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_STATICPAGESSCHEMA\(this, jr_str("STATICPAGESSCHEMA"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_STATICPAGESSERVER\(this, jr_str("STATICPAGESSERVER"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InitializerData__uset_STATICPAGESPORT\(this, jr_str("STATICPAGESPORT"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \InitializerData__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return \InitializerData__initFields\(this);
+end function;
+impure function \InitializerData__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \InitializerData__clinit\;
+    this := jnew(jcid_InitializerData, jsize_InitializerData);
+    jdisc := \InitializerData__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \InitializerData__s_getInstance_0\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InitializerData__clinit\;
+    return \InitializerData__sget_instance\;
+    return 0;
+end function;
+impure function \InitializerData__m_getJdbcDriverSolutionInfo_0\(this : jl) return jl is
+    variable l_stringBuffer : jl;
+    variable jdisc : jl;
+begin
+    l_stringBuffer := \StringMaker__new_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("The following describes the possible problems and solutions regarding the Jdbc Driver error(s):<p/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("1. A JDBC driver you specified is not in your classpath.<br/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("Solution 1: Move the JDBC driver into any directory specified in the existing classpath. <br/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("Solution 2: Add the directory that contains the JDBC driver to the classpath.<br/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("Solution 3: Add the JDBC driver to the WEB-INF/lib directory where you installed this webapp.<br/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("2. The JDBC driver you specified does not exit.<br/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("Solution: Get a JDBC driver. <br/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("3. The JDBC driver you specified is not valid.<br/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("Solution: Use a valid JDBC driver.<p/>"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+end function;
+

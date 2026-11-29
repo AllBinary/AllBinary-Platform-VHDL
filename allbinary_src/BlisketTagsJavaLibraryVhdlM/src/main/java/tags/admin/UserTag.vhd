@@ -1,0 +1,176 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage tags.admin
+-- jclass UserTag extends StoreValidationTransformTag
+-- jfield UserTag role
+variable \UserTag__sinit\ : jl := 0;
+impure function \UserTag__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\UserTag__sinit\ /= 0) then
+        return 0;
+    end if;
+    \UserTag__sinit\ := 1;
+    jdisc := \StoreValidationTransformTag__clinit\;
+    return 0;
+end function;
+impure function \UserTag__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \UserTag__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \StoreValidationTransformTag__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UserTag__initFields\(this);
+    return 0;
+end function;
+impure function \UserTag__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \UserTag__clinit\;
+    this := jnew(jcid_UserTag, jsize_UserTag);
+    jdisc := \UserTag__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \UserTag__m_setRole_1__pS\(this : jl; p_value : jl) return jl is
+    variable l_value : jl;
+    variable jdisc : jl;
+begin
+    l_value := p_value;
+    jdisc := \UserTag__uset_role\(this, l_value);
+    jdisc := \jm_put_2__hSS\(jm_getPropertiesHashMap_0(this), \UserRoleData__sget_NAME\, \UserTag__uget_role\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \UserTag__m_doStartTag_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_e : jl;
+begin
+    loop
+        if (jm_getCommand_0(this) /= 0) then
+            if (\jm_compareTo_1__hS\(jm_getCommand_0(this), \GLOBALS2__sget_NEW\) = 0) then
+                jdisc := \jm_setName_1__hS\(this, jr_str("New User View"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+                jdisc := \jm_setObjectFile_1__hS\(this, jr_str("views.admin.user.NewUserView"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif ((\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_INSERT(\UserTag__uget_commonStrings\(this))) = 0) or (\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_INSERT_INTO(\SqlStrings__s_getInstance_0\)) = 0)) then
+                jdisc := \jm_setName_1__hS\(this, jr_str("Add Validation User View"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+                jdisc := \jm_setObjectFile_1__hS\(this, jr_str("views.admin.user.AddValidationUserView"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif (\jm_compareTo_1__hS\(jm_getCommand_0(this), \GLOBALS2__sget_VIEW\) = 0) then
+                jdisc := \jm_setName_1__hS\(this, jr_str("Validation User View"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+                jdisc := \jm_setObjectFile_1__hS\(this, jr_str("views.admin.user.ViewValidationUserView"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif (\jm_compareTo_1__hS\(jm_getCommand_0(this), \GLOBALS2__sget_EDIT\) = 0) then
+                jdisc := \jm_setName_1__hS\(this, jr_str("Validation User View"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+                jdisc := \jm_setObjectFile_1__hS\(this, jr_str("views.admin.user.EditValidationUserView"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif ((\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_UPDATE(\UserTag__uget_commonStrings\(this))) = 0) or (\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_UPDATE(\SqlStrings__s_getInstance_0\)) = 0)) then
+                jdisc := \jm_setName_1__hS\(this, jr_str("Update Validation User View"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+                jdisc := \jm_setObjectFile_1__hS\(this, jr_str("views.admin.user.UpdateValidationUserView"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif (\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_DELETE(\UserTag__uget_commonStrings\(this))) = 0) then
+                jdisc := \jm_setName_1__hS\(this, jr_str("Delete Validation User View"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+                jdisc := \jm_setObjectFile_1__hS\(this, jr_str("views.admin.user.DeleteValidationUserView"));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif (\jm_compareTo_1__hS\(jm_getCommand_0(this), \GLOBALS2__sget_BACKUP\) = 0) then
+                jdisc := jthrow(\Exception__new_1\(jr_str("View not implemented")));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif (\jm_compareTo_1__hS\(jm_getCommand_0(this), \GLOBALS2__sget_RESTORE\) = 0) then
+                jdisc := jthrow(\Exception__new_1\(jr_str("View not implemented")));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif (\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_DROP(\UserTag__uget_commonStrings\(this))) = 0) then
+                jdisc := jthrow(\Exception__new_1\(jr_str("View not implemented")));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            elsif (\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_CREATE(\UserTag__uget_commonStrings\(this))) = 0) then
+                jdisc := jthrow(\Exception__new_1\(jr_str("View not implemented")));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            else
+                jdisc := jthrow(\Exception__new_1\(jr_concat(jr_str("No Such View Command: "), jr_strOf(jm_getCommand_0(this)))));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            end if;
+            return \StoreValidationTransformTag__m_doStartTag_0\(this);
+        end if;
+        jdisc := jthrow(\Exception__new_1\(jr_str("Command Null")));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        jdisc := \AbResponseHandler__s_sendJspTagRedirect_2__hUU\(\UserTag__uget_pageContext\(this), l_e);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        return \UserTag__uget_SKIP_BODY\(this);
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+

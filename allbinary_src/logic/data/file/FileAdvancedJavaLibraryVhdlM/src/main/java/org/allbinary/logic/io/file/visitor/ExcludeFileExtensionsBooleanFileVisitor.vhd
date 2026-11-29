@@ -1,0 +1,96 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.io.file.visitor
+-- jclass ExcludeFileExtensionsBooleanFileVisitor extends BooleanFileVisitor
+variable \ExcludeFileExtensionsBooleanFileVisitor__sinit\ : jl := 0;
+impure function \ExcludeFileExtensionsBooleanFileVisitor__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\ExcludeFileExtensionsBooleanFileVisitor__sinit\ /= 0) then
+        return 0;
+    end if;
+    \ExcludeFileExtensionsBooleanFileVisitor__sinit\ := 1;
+    jdisc := \BooleanFileVisitor__clinit\;
+    return 0;
+end function;
+impure function \ExcludeFileExtensionsBooleanFileVisitor__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \ExcludeFileExtensionsBooleanFileVisitor__init_1\(this : jl; p_filterStringBasicArrayList : jl) return jl is
+    variable l_filterStringBasicArrayList : jl;
+    variable jdisc : jl;
+begin
+    l_filterStringBasicArrayList := p_filterStringBasicArrayList;
+    jdisc := \BooleanFileVisitor__init_1\(this, l_filterStringBasicArrayList);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \ExcludeFileExtensionsBooleanFileVisitor__initFields\(this);
+    return 0;
+end function;
+impure function \ExcludeFileExtensionsBooleanFileVisitor__new_1\(p_filterStringBasicArrayList : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \ExcludeFileExtensionsBooleanFileVisitor__clinit\;
+    this := jnew(jcid_ExcludeFileExtensionsBooleanFileVisitor, jsize_ExcludeFileExtensionsBooleanFileVisitor);
+    jdisc := \ExcludeFileExtensionsBooleanFileVisitor__init_1\(this, p_filterStringBasicArrayList);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO\(this : jl; p_file : jl) return jl is
+    variable l_file : jl;
+begin
+    l_file := p_file;
+    if (jm_size_0(jm_getFilterStringBasicArrayList_0(this)) = 0) then
+        return 1;
+    end if;
+    return \BooleanFileVisitor__m_visit_1__hO\(this, l_file);
+    return 0;
+end function;
+impure function \ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS\(this : jl; p_file : jl; p_fileNameString : jl) return jl is
+    variable l_file : jl;
+    variable l_fileNameString : jl;
+    variable l_fileNameAndExtension : jl;
+    variable l_startIndex : jl;
+    variable l_fileName : jl;
+begin
+    l_file := p_file;
+    l_fileNameString := p_fileNameString;
+    l_fileNameAndExtension := jm_getPath_0(l_file);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if (jm_length_0(l_fileNameAndExtension) > jm_length_0(l_fileNameString)) then
+        l_startIndex := ji((jm_length_0(l_fileNameAndExtension) - jm_length_0(l_fileNameString)));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        l_fileName := \jm_substring_1__hI\(l_fileNameAndExtension, l_startIndex);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        if (\jm_compareTo_1__hS\(l_fileName, l_fileNameString) = 0) then
+            return 0;
+        end if;
+    end if;
+    return 1;
+    return 0;
+end function;
+

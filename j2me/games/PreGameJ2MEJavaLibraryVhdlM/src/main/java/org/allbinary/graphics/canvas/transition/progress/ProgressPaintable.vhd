@@ -1,0 +1,70 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- *
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- *
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- *
+-- * Created By: Travis Berthelot
+-- * 
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.canvas.transition.progress
+-- jclass ProgressPaintable extends Paintable
+-- jfield ProgressPaintable progressCanvas
+variable \ProgressPaintable__sinit\ : jl := 0;
+impure function \ProgressPaintable__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\ProgressPaintable__sinit\ /= 0) then
+        return 0;
+    end if;
+    \ProgressPaintable__sinit\ := 1;
+    jdisc := \Paintable__clinit\;
+    return 0;
+end function;
+impure function \ProgressPaintable__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \ProgressPaintable__init_1\(this : jl; p_progressCanvas : jl) return jl is
+    variable l_progressCanvas : jl;
+    variable jdisc : jl;
+begin
+    l_progressCanvas := p_progressCanvas;
+    jdisc := \Paintable__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \ProgressPaintable__initFields\(this);
+    jdisc := \ProgressPaintable__uset_progressCanvas\(this, l_progressCanvas);
+    return 0;
+end function;
+impure function \ProgressPaintable__new_1\(p_progressCanvas : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \ProgressPaintable__clinit\;
+    this := jnew(jcid_ProgressPaintable, jsize_ProgressPaintable);
+    jdisc := \ProgressPaintable__init_1\(this, p_progressCanvas);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \ProgressPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+    variable jdisc : jl;
+begin
+    l_graphics := p_graphics;
+    jdisc := \jm_paint2_1__hO\(\ProgressPaintable__uget_progressCanvas\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+

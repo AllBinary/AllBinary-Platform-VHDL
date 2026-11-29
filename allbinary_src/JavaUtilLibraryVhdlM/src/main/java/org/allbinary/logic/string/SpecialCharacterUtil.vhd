@@ -1,0 +1,177 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.string
+-- jclass SpecialCharacterUtil extends Object
+variable \SpecialCharacterUtil__sinit\ : jl := 0;
+impure function \SpecialCharacterUtil__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\SpecialCharacterUtil__sinit\ /= 0) then
+        return 0;
+    end if;
+    \SpecialCharacterUtil__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    return 0;
+end function;
+impure function \SpecialCharacterUtil__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \SpecialCharacterUtil__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return \SpecialCharacterUtil__initFields\(this);
+end function;
+impure function \SpecialCharacterUtil__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \SpecialCharacterUtil__clinit\;
+    this := jnew(jcid_SpecialCharacterUtil, jsize_SpecialCharacterUtil);
+    jdisc := \SpecialCharacterUtil__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \SpecialCharacterUtil__s_getHashMap_0\ return jl is
+    variable jdisc : jl;
+    variable l_commonSeps : jl;
+    variable l_commonPhoneStrings : jl;
+    variable l_stringUtil : jl;
+    variable l_hashMap : jl;
+begin
+    jdisc := \SpecialCharacterUtil__clinit\;
+    l_commonSeps := \CommonSeps__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_commonPhoneStrings := \CommonPhoneStrings__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_stringUtil := \StringUtil__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_hashMap := jm_createHashMap_0(\StdUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("!"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("@"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_POUND(l_commonPhoneStrings), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("$"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("%"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("^"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_AMPERSAND(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_STAR(l_commonPhoneStrings), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_PARENTHESIS_OPEN(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_PARENTHESIS_CLOSE(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_DASH(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_UNDERSCORE(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_PLUS(\MathData__s_getInstance_0\), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_EQUALS(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("\"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("|"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_EXTENSION_SEP(\AbPathData__s_getInstance_0\), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str(","), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("<"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str(">"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("?"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jgetf_SEPARATOR(\AbPathData__s_getInstance_0\), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("~"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashMap, jr_str("`"), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return l_hashMap;
+    return 0;
+end function;
+

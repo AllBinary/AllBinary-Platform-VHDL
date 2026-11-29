@@ -1,0 +1,82 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.communication.log
+-- jclass LogFactory extends Object
+variable \LogFactory__sinit\ : jl := 0;
+impure function \LogFactory__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\LogFactory__sinit\ /= 0) then
+        return 0;
+    end if;
+    \LogFactory__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    return 0;
+end function;
+impure function \LogFactory__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \LogFactory__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return \LogFactory__initFields\(this);
+end function;
+impure function \LogFactory__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \LogFactory__clinit\;
+    this := jnew(jcid_LogFactory, jsize_LogFactory);
+    jdisc := \LogFactory__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \LogFactory__s_getInstance_4__pSOSO\(p_specialMessage : jl; p_anyType : jl; p_functionName : jl; p_exception : jl) return jl is
+    variable jdisc : jl;
+    variable l_specialMessage : jl;
+    variable l_anyType : jl;
+    variable l_functionName : jl;
+    variable l_exception : jl;
+begin
+    jdisc := \LogFactory__clinit\;
+    l_specialMessage := p_specialMessage;
+    l_anyType := p_anyType;
+    l_functionName := p_functionName;
+    l_exception := p_exception;
+    return \Log__new_4\(l_specialMessage, l_anyType, l_functionName, l_exception);
+    return 0;
+end function;
+impure function \LogFactory__s_getInstanceF_3__pSOS\(p_specialMessage : jl; p_anyType : jl; p_functionName : jl) return jl is
+    variable jdisc : jl;
+    variable l_specialMessage : jl;
+    variable l_anyType : jl;
+    variable l_functionName : jl;
+begin
+    jdisc := \LogFactory__clinit\;
+    l_specialMessage := p_specialMessage;
+    l_anyType := p_anyType;
+    l_functionName := p_functionName;
+    return \Log__new_4\(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(\NullUtil__s_getInstance_0\));
+    return 0;
+end function;
+

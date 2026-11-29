@@ -1,0 +1,94 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage admin.taghelpers
+-- jclass InventoryRequestHelperFactory extends Object implements TagHelperFactoryInterface
+variable \InventoryRequestHelperFactory__sinit\ : jl := 0;
+variable \InventoryRequestHelperFactory__sv_CLASSNAME\ : jl := 0;
+impure function \InventoryRequestHelperFactory__sget_CLASSNAME\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InventoryRequestHelperFactory__clinit\;
+    return \InventoryRequestHelperFactory__sv_CLASSNAME\;
+end function;
+impure function \InventoryRequestHelperFactory__sset_CLASSNAME\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InventoryRequestHelperFactory__clinit\;
+    \InventoryRequestHelperFactory__sv_CLASSNAME\ := v;
+    return v;
+end function;
+variable \InventoryRequestHelperFactory__sv_FACTORYNAME\ : jl := 0;
+impure function \InventoryRequestHelperFactory__sget_FACTORYNAME\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InventoryRequestHelperFactory__clinit\;
+    return \InventoryRequestHelperFactory__sv_FACTORYNAME\;
+end function;
+impure function \InventoryRequestHelperFactory__sset_FACTORYNAME\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InventoryRequestHelperFactory__clinit\;
+    \InventoryRequestHelperFactory__sv_FACTORYNAME\ := v;
+    return v;
+end function;
+impure function \InventoryRequestHelperFactory__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\InventoryRequestHelperFactory__sinit\ /= 0) then
+        return 0;
+    end if;
+    \InventoryRequestHelperFactory__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    \InventoryRequestHelperFactory__sv_CLASSNAME\ := jr_str("admin.taghelpers.InventoryRequestHelper");
+    \InventoryRequestHelperFactory__sv_FACTORYNAME\ := jr_str("InventoryRequestHelperFactory");
+    return 0;
+end function;
+impure function \InventoryRequestHelperFactory__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \InventoryRequestHelperFactory__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InventoryRequestHelperFactory__initFields\(this);
+    return 0;
+end function;
+impure function \InventoryRequestHelperFactory__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \InventoryRequestHelperFactory__clinit\;
+    this := jnew(jcid_InventoryRequestHelperFactory, jsize_InventoryRequestHelperFactory);
+    jdisc := \InventoryRequestHelperFactory__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \InventoryRequestHelperFactory__m_getInstance_2__pOO\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
+    variable l_hashMap : jl;
+    variable l_pageContext : jl;
+begin
+    l_hashMap := p_hashMap;
+    l_pageContext := p_pageContext;
+    return \HelperFactory__s_getInstance_4__hSSOO\(\InventoryRequestHelperFactory__uget_FACTORYNAME\(this), \InventoryRequestHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_pageContext);
+    return 0;
+end function;
+

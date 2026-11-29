@@ -1,0 +1,57 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.media.audio
+-- jclass NullJ2SEControl extends Control
+variable \NullJ2SEControl__sinit\ : jl := 0;
+impure function \NullJ2SEControl__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\NullJ2SEControl__sinit\ /= 0) then
+        return 0;
+    end if;
+    \NullJ2SEControl__sinit\ := 1;
+    jdisc := \Control__clinit\;
+    return 0;
+end function;
+impure function \NullJ2SEControl__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \NullJ2SEControl__init_1\(this : jl; p_type : jl) return jl is
+    variable l_type : jl;
+    variable jdisc : jl;
+begin
+    l_type := p_type;
+    jdisc := \Control__init_1\(this, l_type);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \NullJ2SEControl__initFields\(this);
+    return 0;
+end function;
+impure function \NullJ2SEControl__new_1\(p_type : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \NullJ2SEControl__clinit\;
+    this := jnew(jcid_NullJ2SEControl, jsize_NullJ2SEControl);
+    jdisc := \NullJ2SEControl__init_1\(this, p_type);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+

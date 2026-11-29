@@ -1,0 +1,125 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.communication.log
+-- jclass LogUtil extends Object
+variable \LogUtil__sinit\ : jl := 0;
+variable \LogUtil__sv_instance\ : jl := 0;
+impure function \LogUtil__sget_instance\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \LogUtil__clinit\;
+    return \LogUtil__sv_instance\;
+end function;
+impure function \LogUtil__sset_instance\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \LogUtil__clinit\;
+    \LogUtil__sv_instance\ := v;
+    return v;
+end function;
+impure function \LogUtil__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\LogUtil__sinit\ /= 0) then
+        return 0;
+    end if;
+    \LogUtil__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    \LogUtil__sv_instance\ := \LogUtil__new_0\;
+    return 0;
+end function;
+impure function \LogUtil__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \LogUtil__s_getInstance_0\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \LogUtil__clinit\;
+    return \LogUtil__sget_instance\;
+    return 0;
+end function;
+impure function \LogUtil__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \LogUtil__initFields\(this);
+    return 0;
+end function;
+impure function \LogUtil__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \LogUtil__clinit\;
+    this := jnew(jcid_LogUtil, jsize_LogUtil);
+    jdisc := \LogUtil__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \LogUtil__m_putL_1__pO\(this : jl; p_log : jl) return jl is
+    variable l_log : jl;
+    variable jdisc : jl;
+begin
+    l_log := p_log;
+    jdisc := jthrow(\RuntimeException__new_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \LogUtil__m_putF_3__pSOS\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl) return jl is
+    variable l_specialMessage : jl;
+    variable l_anyType : jl;
+    variable l_functionName : jl;
+begin
+    l_specialMessage := p_specialMessage;
+    l_anyType := p_anyType;
+    l_functionName := p_functionName;
+    return 0;
+end function;
+impure function \LogUtil__m_putFS_3__pSSS\(this : jl; p_specialMessage : jl; p_className : jl; p_functionName : jl) return jl is
+    variable l_specialMessage : jl;
+    variable l_className : jl;
+    variable l_functionName : jl;
+begin
+    l_specialMessage := p_specialMessage;
+    l_className := p_className;
+    l_functionName := p_functionName;
+    return 0;
+end function;
+impure function \LogUtil__m_put_4__pSOSO\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl; p_exception : jl) return jl is
+    variable l_specialMessage : jl;
+    variable l_anyType : jl;
+    variable l_functionName : jl;
+    variable l_exception : jl;
+    variable jdisc : jl;
+begin
+    l_specialMessage := p_specialMessage;
+    l_anyType := p_anyType;
+    l_functionName := p_functionName;
+    l_exception := p_exception;
+    jdisc := jthrow(\RuntimeException__new_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+

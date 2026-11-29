@@ -1,0 +1,58 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.input.gyro
+-- jclass GyroSensorUpdateProcessor extends Processor
+variable \GyroSensorUpdateProcessor__sinit\ : jl := 0;
+impure function \GyroSensorUpdateProcessor__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\GyroSensorUpdateProcessor__sinit\ /= 0) then
+        return 0;
+    end if;
+    \GyroSensorUpdateProcessor__sinit\ := 1;
+    jdisc := \Processor__clinit\;
+    return 0;
+end function;
+impure function \GyroSensorUpdateProcessor__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \GyroSensorUpdateProcessor__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Processor__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return \GyroSensorUpdateProcessor__initFields\(this);
+end function;
+impure function \GyroSensorUpdateProcessor__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \GyroSensorUpdateProcessor__clinit\;
+    this := jnew(jcid_GyroSensorUpdateProcessor, jsize_GyroSensorUpdateProcessor);
+    jdisc := \GyroSensorUpdateProcessor__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \GyroSensorUpdateProcessor__m_process_0\(this : jl) return jl is
+begin
+    return 0;
+end function;
+

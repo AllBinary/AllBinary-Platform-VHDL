@@ -1,0 +1,30 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.physics.movement
+-- jinterface MovementInterface
+-- jabstract MovementInterface init_3
+-- jabstract MovementInterface process_1
+-- jabstract MovementInterface stop_0
+variable \MovementInterface__sinit\ : jl := 0;
+impure function \MovementInterface__clinit\ return jl is
+begin
+    if (\MovementInterface__sinit\ /= 0) then
+        return 0;
+    end if;
+    \MovementInterface__sinit\ := 1;
+    return 0;
+end function;
+

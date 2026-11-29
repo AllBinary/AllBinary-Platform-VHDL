@@ -1,0 +1,123 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.configuration.feature
+-- jclass InGameFeatureChoiceGroups extends Object
+-- jfield InGameFeatureChoiceGroups hashtable
+variable \InGameFeatureChoiceGroups__sinit\ : jl := 0;
+variable \InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive\ : jl := 0;
+impure function \InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InGameFeatureChoiceGroups__clinit\;
+    return \InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive\;
+end function;
+impure function \InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InGameFeatureChoiceGroups__clinit\;
+    \InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive\ := v;
+    return v;
+end function;
+variable \InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple\ : jl := 0;
+impure function \InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InGameFeatureChoiceGroups__clinit\;
+    return \InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple\;
+end function;
+impure function \InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InGameFeatureChoiceGroups__clinit\;
+    \InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple\ := v;
+    return v;
+end function;
+impure function \InGameFeatureChoiceGroups__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\InGameFeatureChoiceGroups__sinit\ /= 0) then
+        return 0;
+    end if;
+    \InGameFeatureChoiceGroups__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    \InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive\ := \InGameFeatureChoiceGroups__new_0\;
+    \InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple\ := \InGameFeatureChoiceGroups__new_0\;
+    return 0;
+end function;
+impure function \InGameFeatureChoiceGroups__initFields\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InGameFeatureChoiceGroups__uset_hashtable\(this, jm_createHashtable_0(\StdUtil__s_getInstance_0\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \InGameFeatureChoiceGroups__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \InGameFeatureChoiceGroups__initFields\(this);
+    return 0;
+end function;
+impure function \InGameFeatureChoiceGroups__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \InGameFeatureChoiceGroups__clinit\;
+    this := jnew(jcid_InGameFeatureChoiceGroups, jsize_InGameFeatureChoiceGroups);
+    jdisc := \InGameFeatureChoiceGroups__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \InGameFeatureChoiceGroups__s_getExclusiveInstance_0\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InGameFeatureChoiceGroups__clinit\;
+    return \InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive\;
+    return 0;
+end function;
+impure function \InGameFeatureChoiceGroups__s_getMultipleInstance_0\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \InGameFeatureChoiceGroups__clinit\;
+    return \InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple\;
+    return 0;
+end function;
+impure function \InGameFeatureChoiceGroups__m_get_0\(this : jl) return jl is
+begin
+    return \InGameFeatureChoiceGroups__uget_hashtable\(this);
+    return 0;
+end function;
+impure function \InGameFeatureChoiceGroups__m_add_2__pSO\(this : jl; p_name : jl; p_list : jl) return jl is
+    variable l_name : jl;
+    variable l_list : jl;
+    variable jdisc : jl;
+begin
+    l_name := p_name;
+    l_list := p_list;
+    jdisc := \jm_put_2__hSO\(\InGameFeatureChoiceGroups__uget_hashtable\(this), l_name, l_list);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+

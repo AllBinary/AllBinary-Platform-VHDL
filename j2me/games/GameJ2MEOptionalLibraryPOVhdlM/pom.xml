@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMVhdl</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMVhdl</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryVhdlM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryVhdlM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryVhdlM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryVhdlM</module>
+                <module>../../games/GameScoresLocalLibraryVhdlM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryVhdlM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryVhdlM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryVhdlM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryVhdlM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryVhdlM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryVhdlM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryVhdlM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryVhdlM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryVhdlM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workvhdl/j2me/media/graphics/FormJMEJavaLibraryVhdlM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workvhdl/j2me/media/graphics/FormJSEJavaLibraryVhdlM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryVhdlM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryVhdlM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryVhdlM</module>-->
+
+        <!--
+                <module>../../../../workvhdl/j2me/ScreenCaptureAndroidJavaLibraryVhdlM</module>
+        -->
+    </modules>
+
+</project>
+

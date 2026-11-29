@@ -1,0 +1,90 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.physics.movement
+-- jclass CustomGravityConstantVelocityMovement extends BasicConstantVelocityMovement
+-- jfield CustomGravityConstantVelocityMovement customGravity gravityUtil
+variable \CustomGravityConstantVelocityMovement__sinit\ : jl := 0;
+impure function \CustomGravityConstantVelocityMovement__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\CustomGravityConstantVelocityMovement__sinit\ /= 0) then
+        return 0;
+    end if;
+    \CustomGravityConstantVelocityMovement__sinit\ := 1;
+    jdisc := \BasicConstantVelocityMovement__clinit\;
+    return 0;
+end function;
+impure function \CustomGravityConstantVelocityMovement__initFields\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \CustomGravityConstantVelocityMovement__uset_gravityUtil\(this, \GravityUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \CustomGravityConstantVelocityMovement__init_2\(this : jl; p_speedBasicDecimal : jl; p_customGravity : jl) return jl is
+    variable l_speedBasicDecimal : jl;
+    variable l_customGravity : jl;
+    variable jdisc : jl;
+begin
+    l_speedBasicDecimal := p_speedBasicDecimal;
+    l_customGravity := p_customGravity;
+    jdisc := \BasicConstantVelocityMovement__init_2\(this, l_speedBasicDecimal, \VelocityProperties__new_2\(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \CustomGravityConstantVelocityMovement__initFields\(this);
+    jdisc := \CustomGravityConstantVelocityMovement__uset_customGravity\(this, l_customGravity);
+    return 0;
+end function;
+impure function \CustomGravityConstantVelocityMovement__new_2\(p_speedBasicDecimal : jl; p_customGravity : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \CustomGravityConstantVelocityMovement__clinit\;
+    this := jnew(jcid_CustomGravityConstantVelocityMovement, jsize_CustomGravityConstantVelocityMovement);
+    jdisc := \CustomGravityConstantVelocityMovement__init_2\(this, p_speedBasicDecimal, p_customGravity);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \CustomGravityConstantVelocityMovement__m_process_1__pO\(this : jl; p_layer : jl) return jl is
+    variable l_layer : jl;
+    variable jdisc : jl;
+    variable l_velocityProperties : jl;
+begin
+    l_layer := p_layer;
+    jdisc := \BasicConstantVelocityMovement__m_process_1__hO\(this, l_layer);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_process_2__hUI\(\CustomGravityConstantVelocityMovement__uget_gravityUtil\(this), jm_getVelocityProperties_0(this), \CustomGravityConstantVelocityMovement__uget_customGravity\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_velocityProperties := jm_getVelocityProperties_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_limitMaxYForwardVelocity_0(l_velocityProperties);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+

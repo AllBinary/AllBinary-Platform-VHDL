@@ -1,0 +1,69 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.opengles.shader
+-- jclass PlatformShaderComposite extends ShaderComposite
+variable \PlatformShaderComposite__sinit\ : jl := 0;
+impure function \PlatformShaderComposite__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\PlatformShaderComposite__sinit\ /= 0) then
+        return 0;
+    end if;
+    \PlatformShaderComposite__sinit\ := 1;
+    jdisc := \ShaderComposite__clinit\;
+    return 0;
+end function;
+impure function \PlatformShaderComposite__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \PlatformShaderComposite__init_7\(this : jl; p_requiresOpenGLVersion : jl; p_shaderArray : jl; p_compositeShaderUpdater : jl; p_shaderInitializer : jl; p_modelViewProjection : jl; p_colorOpenGLProcessor : jl; p_vertexOpenGLProcessor : jl) return jl is
+    variable l_requiresOpenGLVersion : jl;
+    variable l_shaderArray : jl;
+    variable l_compositeShaderUpdater : jl;
+    variable l_shaderInitializer : jl;
+    variable l_modelViewProjection : jl;
+    variable l_colorOpenGLProcessor : jl;
+    variable l_vertexOpenGLProcessor : jl;
+    variable jdisc : jl;
+begin
+    l_requiresOpenGLVersion := p_requiresOpenGLVersion;
+    l_shaderArray := p_shaderArray;
+    l_compositeShaderUpdater := p_compositeShaderUpdater;
+    l_shaderInitializer := p_shaderInitializer;
+    l_modelViewProjection := p_modelViewProjection;
+    l_colorOpenGLProcessor := p_colorOpenGLProcessor;
+    l_vertexOpenGLProcessor := p_vertexOpenGLProcessor;
+    jdisc := \ShaderComposite__init_8\(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, \NullOpenGLProcessorFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \PlatformShaderComposite__initFields\(this);
+    return 0;
+end function;
+impure function \PlatformShaderComposite__new_7\(p_requiresOpenGLVersion : jl; p_shaderArray : jl; p_compositeShaderUpdater : jl; p_shaderInitializer : jl; p_modelViewProjection : jl; p_colorOpenGLProcessor : jl; p_vertexOpenGLProcessor : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \PlatformShaderComposite__clinit\;
+    this := jnew(jcid_PlatformShaderComposite, jsize_PlatformShaderComposite);
+    jdisc := \PlatformShaderComposite__init_7\(this, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+

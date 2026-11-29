@@ -1,0 +1,70 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.business.user
+-- jclass UsersData extends Object
+variable \UsersData__sinit\ : jl := 0;
+variable \UsersData__sv_NAME\ : jl := 0;
+impure function \UsersData__sget_NAME\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \UsersData__clinit\;
+    return \UsersData__sv_NAME\;
+end function;
+impure function \UsersData__sset_NAME\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \UsersData__clinit\;
+    \UsersData__sv_NAME\ := v;
+    return v;
+end function;
+impure function \UsersData__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\UsersData__sinit\ /= 0) then
+        return 0;
+    end if;
+    \UsersData__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    \UsersData__sv_NAME\ := jr_str("USERS_NAME");
+    return 0;
+end function;
+impure function \UsersData__initFields\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \UsersData__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \UsersData__initFields\(this);
+    return 0;
+end function;
+impure function \UsersData__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \UsersData__clinit\;
+    this := jnew(jcid_UsersData, jsize_UsersData);
+    jdisc := \UsersData__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+

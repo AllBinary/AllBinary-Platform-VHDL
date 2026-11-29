@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsVhdl</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsVhdl</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryVhdlM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryVhdlM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryVhdlM</module>
+
+        <module>../../graphics/ColorJavaLibraryVhdlM</module>
+        <module>../../graphics/ImageJavaLibraryVhdlM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryVhdlM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryVhdlM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryVhdlM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryVhdlM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryVhdlM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryVhdlM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryVhdlM</module>
+        <module>../InputAutomationJavaLibraryVhdlM</module>
+
+        <module>../InputAutomationJavaApplicationVhdlM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryVhdlM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryVhdlM</module>
+    </modules>
+
+</project>
+

@@ -1,0 +1,3223 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- *
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- *
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- *
+-- * Created By: Travis Berthelot
+-- * 
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.displayable.canvas
+-- jclass AllBinaryGameCanvas extends RunnableCanvas implements AllBinaryGameCanvasInterface GameCanvasRunnableInterface MenuListener IntermissionCompositeInterface IntermissionEnableListenerInterface PopupMenuInterface DisplayChangeEventListener UpdateMyFontInterface
+-- jfield AllBinaryGameCanvas basicColorFactory basicSetColorUtil touchFeatureFactory openGLFeatureFactory touchButtonFactory gameAdStateFactory gameStrings gameInputStrings gameStateFactory gameTickTimeDelayHelper gameTickDisplayInfoSingleton gameRunnable gamePauseRunnable formUtil myFormUtil updateMyFontProcessor myFontProcessor gameSpecificPaintable sensorGameUpdateProcessor endGameInfo startIntermissionInterface endLevelIntermissionInterface gameLayerManager gameState gameOver initialized gameStateTimeHelper highScoresHelper highScoreSubmitted realHighScoresPaintable highScoresPaintable localPlayerGameInputList isCheating hashtable isSingleKeyRepeatableProcessing gameInitializationInterfaceFactoryInterface touchButtonsPaintable touchPaintable cheatProcessor gameInputProcessor endGameProcessor realEndGameProcessor startIntermissionProcessor realStartIntermissionProcessor endGamePaintable endGameStatePaintable nonBotPaintable intermissionPaintable startIntermissionPaintable mainStateProcessor processGameProcessor highScoresFactoryInterface startLevel mainMenuInputProcessor popupMenuInputProcessor menuInputProcessor menuForm formPaintable openMenuPaintable menuPaintable currentTouchInputFactory colorFillPaintable baseGameStatistics primaryPlayerQueue secondaryPlayerQueue BUILD_GAME gameTypeFactory screenCapture basicMotionGesturesHandler gameKeyEventHandler gameBehavior menuBehavior progressPaintable fontHeightP gameCanvasStartListener rawGameInputProcessor rawInputProcessor inputProcessor YIELD_SLEEP
+variable \AllBinaryGameCanvas__sinit\ : jl := 0;
+variable \AllBinaryGameCanvas__sv_id\ : jl := 0;
+impure function \AllBinaryGameCanvas__sget_id\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \AllBinaryGameCanvas__clinit\;
+    return \AllBinaryGameCanvas__sv_id\;
+end function;
+impure function \AllBinaryGameCanvas__sset_id\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \AllBinaryGameCanvas__clinit\;
+    \AllBinaryGameCanvas__sv_id\ := v;
+    return v;
+end function;
+variable \AllBinaryGameCanvas__sv_TYPE\ : jl := 0;
+impure function \AllBinaryGameCanvas__sget_TYPE\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \AllBinaryGameCanvas__clinit\;
+    return \AllBinaryGameCanvas__sv_TYPE\;
+end function;
+impure function \AllBinaryGameCanvas__sset_TYPE\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \AllBinaryGameCanvas__clinit\;
+    \AllBinaryGameCanvas__sv_TYPE\ := v;
+    return v;
+end function;
+impure function \AllBinaryGameCanvas__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\AllBinaryGameCanvas__sinit\ /= 0) then
+        return 0;
+    end if;
+    \AllBinaryGameCanvas__sinit\ := 1;
+    jdisc := \RunnableCanvas__clinit\;
+    \AllBinaryGameCanvas__sv_id\ := 0;
+    \AllBinaryGameCanvas__sv_TYPE\ := 2;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__initFields\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \AllBinaryGameCanvas__uset_basicColorFactory\(this, \BasicColorFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_basicSetColorUtil\(this, \BasicColorSetUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_touchFeatureFactory\(this, \TouchFeatureFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_openGLFeatureFactory\(this, \OpenGLFeatureFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_touchButtonFactory\(this, \TouchButtonFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameAdStateFactory\(this, \GameAdStateFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameStrings\(this, \GameStrings__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameInputStrings\(this, \GameInputStrings__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameStateFactory\(this, \GameStateFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameTickTimeDelayHelper\(this, \GameTickTimeDelayHelperFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameTickDisplayInfoSingleton\(this, \GameTickDisplayInfoSingleton__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameRunnable\(this, \GameCanvasRunnable__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gamePauseRunnable\(this, \GameCanvasPauseRunnable__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_formUtil\(this, \FormUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_myFormUtil\(this, \MyFormUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_updateMyFontProcessor\(this, \UpdateMyFontProcessor__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_myFontProcessor\(this, \AllBinaryGameCanvas__uget_updateMyFontProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameSpecificPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_sensorGameUpdateProcessor\(this, \SingleSensorGameUpdateProcessor__new_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_endGameInfo\(this, \EndGameInfo__new_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_startIntermissionInterface\(this, \Intermission__new_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_endLevelIntermissionInterface\(this, \Intermission__new_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameLayerManager\(this, \AllBinaryGameLayerManager__s_getNullInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameState\(this, jgetf_NO_GAME_STATE(\AllBinaryGameCanvas__uget_gameStateFactory\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameStateTimeHelper\(this, \TimeDelayHelper__new_1\(0));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_realHighScoresPaintable\(this, \HighScoresPaintable__new_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_highScoresPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_localPlayerGameInputList\(this, \BasicArrayListD__new_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_hashtable\(this, jgetf_NULL_TABLE(\AllBinaryGameCanvas__uget_stdUtil\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface\(this, \BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_touchButtonsPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_touchPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_cheatProcessor\(this, \NoPlayerGameInput__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameInputProcessor\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_endGameProcessor\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_realEndGameProcessor\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_startIntermissionProcessor\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_realStartIntermissionProcessor\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_endGamePaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_endGameStatePaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_nonBotPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_intermissionPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_startIntermissionPaintable\(this, \NullInitUpdatePaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_mainStateProcessor\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_processGameProcessor\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_mainMenuInputProcessor\(this, \NoMenuInputProcessor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_popupMenuInputProcessor\(this, \NoMenuInputProcessor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_menuInputProcessor\(this, \NoMenuInputProcessor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_menuForm\(this, \ScrollSelectionForm__s_getNullScrollSelectionForm_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_formPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_openMenuPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_menuPaintable\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_currentTouchInputFactory\(this, \NoButtonsTouchInputFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_colorFillPaintable\(this, \jm_getInstance_2__hUZ\(\ColorFillPaintableFactory__s_getInstance_0\, jgetf_BLACK(\AllBinaryGameCanvas__uget_basicColorFactory\(this)), 1));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_baseGameStatistics\(this, \GameStatisticsFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_primaryPlayerQueue\(this, \PrimaryPlayerQueueFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_secondaryPlayerQueue\(this, \SecondaryPlayerQueueFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_BUILD_GAME\(this, jr_str("buildGame"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameTypeFactory\(this, \GameTypeFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_screenCapture\(this, \ScreenCaptureFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_basicMotionGesturesHandler\(this, \BasicMotionGesturesHandler__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameKeyEventHandler\(this, \GameKeyEventHandler__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_progressPaintable\(this, \ProgressCanvasFactory__s_getLazyInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameCanvasStartListener\(this, \NullDemoPaintable__sget_NULL_DEMO_PAINTABLE\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_rawGameInputProcessor\(this, \GameCanvasInputProcessor__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_rawInputProcessor\(this, \FormInputProcessor__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_inputProcessor\(this, jm_getRawGameInputProcessor_0(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_YIELD_SLEEP\(this, 100);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__init_5\(this : jl; p_commandListener : jl; p_gameLayerManager : jl; p_highScoresFactoryInterface : jl; p_gameInitializationInterfaceFactoryInterface : jl; p_buffered : jl) return jl is
+    variable l_commandListener : jl;
+    variable l_gameLayerManager : jl;
+    variable l_highScoresFactoryInterface : jl;
+    variable l_gameInitializationInterfaceFactoryInterface : jl;
+    variable l_buffered : jl;
+    variable jdisc : jl;
+begin
+    l_commandListener := p_commandListener;
+    l_gameLayerManager := p_gameLayerManager;
+    l_highScoresFactoryInterface := p_highScoresFactoryInterface;
+    l_gameInitializationInterfaceFactoryInterface := p_gameInitializationInterfaceFactoryInterface;
+    l_buffered := p_buffered;
+    jdisc := \RunnableCanvas__init_3\(this, l_commandListener, jgetf_EMPTY_CHILD_NAME_LIST(\CanvasStrings__s_getInstance_0\), 1);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__initFields\(this);
+    jdisc := \AllBinaryGameCanvas__uset_highScoresHelper\(this, jm_createHighScoresHelper_0(l_highScoresFactoryInterface));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface\(this, l_gameInitializationInterfaceFactoryInterface);
+    jdisc := \jm_init_2__hOZ\(this, l_gameLayerManager, l_buffered);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_highScoresFactoryInterface\(this, l_highScoresFactoryInterface);
+    if ((jm_getGameType_0(jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))) = jgetf_BOT(\AllBinaryGameCanvas__uget_gameTypeFactory\(this))) or (jm_getGameType_0(jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))) = jgetf_NONE(\AllBinaryGameCanvas__uget_gameTypeFactory\(this)))) then
+        jdisc := \AllBinaryGameCanvas__uset_gameBehavior\(this, \DemoGameBehavior__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \AllBinaryGameCanvas__uset_menuBehavior\(this, \BaseMenuBehavior__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := \AllBinaryGameCanvas__uset_gameBehavior\(this, \BaseGameBehavior__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \AllBinaryGameCanvas__uset_menuBehavior\(this, jm_getInGameMenuBehavior_0(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    jdisc := jm_initPopupMenu_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_initMenu_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_initSpecialPaint_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addListenerInterface_1__hO\(\DisplayChangeEventHandler__s_getInstance_0\, this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__new_5\(p_commandListener : jl; p_gameLayerManager : jl; p_highScoresFactoryInterface : jl; p_gameInitializationInterfaceFactoryInterface : jl; p_buffered : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \AllBinaryGameCanvas__clinit\;
+    this := jnew(jcid_AllBinaryGameCanvas, jsize_AllBinaryGameCanvas);
+    jdisc := \AllBinaryGameCanvas__init_5\(this, p_commandListener, p_gameLayerManager, p_highScoresFactoryInterface, p_gameInitializationInterfaceFactoryInterface, p_buffered);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \AllBinaryGameCanvas__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+    variable l_font : jl;
+    variable jdisc : jl;
+    variable l_popupMenuRectangle : jl;
+    variable l_basicPopupMenuPaintable : jl;
+    variable l_popupMenuInputProcessor : jl;
+    variable l_e : jl;
+begin
+    l_graphics := p_graphics;
+    loop
+        l_font := jm_getFont_0(l_graphics);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START(\AllBinaryGameCanvas__uget_commonStrings\(this))), jgetf_FD_WIDTH(\AllBinaryGameCanvas__uget_canvasStrings\(this))), \MyFontProcessor__s_defaultCharWidth_1__hO\(l_font)), jgetf_FD_HEIGHT(\AllBinaryGameCanvas__uget_canvasStrings\(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(\AllBinaryGameCanvas__uget_canvasStrings\(this)));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \AllBinaryGameCanvas__uset_fontHeightP\(this, jm_getHeight_0(l_font));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_updateMeasurement_1__hO\(\AllBinaryGameCanvas__uget_myFormUtil\(this), l_graphics);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        l_popupMenuRectangle := jm_getPopupMenuRectangle_0(\AllBinaryGameCanvas__uget_myFormUtil\(this));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        l_basicPopupMenuPaintable := (jm_getOpenMenuPaintable_0(this));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_init_1__hO\(l_basicPopupMenuPaintable, l_popupMenuRectangle);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        if (jm_getPopupMenuInputProcessor_0(this) /= \NoMenuInputProcessor__s_getInstance_0\) then
+            l_popupMenuInputProcessor := (jm_getPopupMenuInputProcessor_0(this));
+            if (jexc /= 0) then
+                exit;
+            end if;
+            jdisc := \jm_init_1__hO\(l_popupMenuInputProcessor, l_popupMenuRectangle);
+            if (jexc /= 0) then
+                exit;
+            end if;
+        end if;
+        jdisc := \AllBinaryGameCanvas__uset_myFontProcessor\(this, \MyFontProcessor__s_getInstance_0\);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        jdisc := \jm_put_4__hSOSU\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_EXCEPTION(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(\AllBinaryGameCanvas__uget_canvasStrings\(this)), l_e);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getInGameMenuBehavior_0\(this : jl) return jl is
+begin
+    return \InGameMenuBehavior__s_getInstance_0\;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setCurrentThread_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    if jt(\J2MEUtil__s_isHTML_0\) then
+        jdisc := \RunnableCanvas__m_setCurrentThreadFake_0\(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := \RunnableCanvas__m_setCurrentThread_0\(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+    variable l_eventObject : jl;
+    variable jdisc : jl;
+begin
+    l_eventObject := p_eventObject;
+    jdisc := \ForcedLogUtil__s_log_2__hSO\(jgetf_PERFORMANCE_MESSAGE(\EventStrings__s_getInstance_0\), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO\(this : jl; p_displayChangeEvent : jl) return jl is
+    variable l_displayChangeEvent : jl;
+    variable jdisc : jl;
+    variable l_e : jl;
+begin
+    l_displayChangeEvent := p_displayChangeEvent;
+    loop
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START(\AllBinaryGameCanvas__uget_commonStrings\(this))), jm_toString_0(\DisplayInfoSingleton__s_getInstance_0\))), this, jgetf_UPDATE_MEASUREMENT(\AllBinaryGameCanvas__uget_canvasStrings\(this)));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \AllBinaryGameCanvas__uset_myFontProcessor\(this, \AllBinaryGameCanvas__uget_updateMyFontProcessor\(this));
+        jdisc := \jm_onDisplayChangeEvent_2__hOO\(\AllBinaryGameCanvas__uget_menuBehavior\(this), this, l_displayChangeEvent);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        jdisc := \jm_put_4__hSOSU\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_EXCEPTION(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(\AllBinaryGameCanvas__uget_canvasStrings\(this)), l_e);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO\(this : jl; p_displayChangeEvent : jl) return jl is
+    variable l_displayChangeEvent : jl;
+    variable l_formType : jl;
+    variable l_rectangle : jl;
+    variable jdisc : jl;
+begin
+    l_displayChangeEvent := p_displayChangeEvent;
+    l_formType := jm_getFormType_0(\FormTypeFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_rectangle := jm_createFormRectangle_0(\AllBinaryGameCanvas__uget_formUtil\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_init_2__hOO\(\AllBinaryGameCanvas__uget_menuForm\(this), l_rectangle, l_formType);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if (\AllBinaryGameCanvas__uget_currentTouchInputFactory\(this) /= \NoButtonsTouchInputFactory__s_getInstance_0\) then
+        jdisc := \jm_toggle_2__hZU\(\AllBinaryGameCanvas__uget_touchButtonFactory\(this), jm_isPaused_0(this), jm_getList_0(\AllBinaryGameCanvas__uget_currentTouchInputFactory\(this)));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_myFontProcessor\(this, \AllBinaryGameCanvas__uget_updateMyFontProcessor\(this));
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_processSleep_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \RunnableCanvas__m_processSleep_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\AllBinaryMediaManager__s_update_0\) then
+        if jt(jnot(jm_process_0(\AllBinaryGameCanvas__uget_primaryPlayerQueue\(this)))) then
+            jdisc := jm_process_0(\AllBinaryGameCanvas__uget_secondaryPlayerQueue\(this));
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+    end if;
+    if (jm_processInputList_0(\AllBinaryGameCanvas__uget_menuInputProcessor\(this)) /= ((-1))) then
+        jdisc := jm_process_0(\AllBinaryGameCanvas__uget_runnableCanvasRefreshHelper\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_initPopupMenu_0\(this : jl) return jl is
+    variable l_features : jl;
+    variable l_popupMenuRectangle : jl;
+    variable jdisc : jl;
+begin
+    if (\AllBinaryGameCanvas__uget_popupMenuInputProcessor\(this) = \NoMenuInputProcessor__s_getInstance_0\) then
+        l_features := \Features__s_getInstance_0\;
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        l_popupMenuRectangle := jm_getPopupMenuRectangle_0(\AllBinaryGameCanvas__uget_myFormUtil\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        if jt(\jm_isFeature_1__hU\(l_features, jgetf_TOUCH_ENABLED(\AllBinaryGameCanvas__uget_touchFeatureFactory\(this)))) then
+            jdisc := \jm_setOpenMenuPaintable_1__hO\(this, \BasicPopupMenuPaintable__new_3\(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)), jm_getForegroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))));
+            if (jexc /= 0) then
+                return 0;
+            end if;
+            jdisc := \jm_setPopupMenuInputProcessor_1__hO\(this, \PopupMenuInputProcessor__new_4\(\BasicArrayListD__new_0\, ((-1)), this, l_popupMenuRectangle));
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+    else
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_initMenu_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_e : jl;
+begin
+    loop
+        jdisc := \jm_initMenu_1__hO\(\AllBinaryGameCanvas__uget_menuBehavior\(this), this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        jdisc := \jm_put_4__hSOSU\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_EXCEPTION(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jr_str("initMenu"), l_e);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_initMenu2_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_formType : jl;
+    variable l_gameLimitedCommandTextItemArrayFactory : jl;
+    variable l_commandTextItemArrayFactory : jl;
+    variable l_items : jl;
+    variable l_rectangle : jl;
+    variable l_scrollSelectionForm : jl;
+    variable l_features : jl;
+begin
+    jdisc := jm_closeMenu_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_formType := jm_getFormType_0(\FormTypeFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_gameLimitedCommandTextItemArrayFactory := \GameLimitedCommandTextItemArrayFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_commandTextItemArrayFactory := jm_getCommandTextItemArrayFactory_0(l_gameLimitedCommandTextItemArrayFactory);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_items := \jm_getInstance_3__hUUU\(l_commandTextItemArrayFactory, jm_getCommandStack_0(this), jm_getBackgroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)), jm_getForegroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_rectangle := jm_createFormRectangle_0(\AllBinaryGameCanvas__uget_formUtil\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setMenuForm_1__hU\(this, \CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)), jm_getForegroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_scrollSelectionForm := jm_getMenuForm_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_features := \Features__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\jm_isFeature_1__hU\(l_features, jgetf_TOUCH_ENABLED(\AllBinaryGameCanvas__uget_touchFeatureFactory\(this)))) then
+        jdisc := \AllBinaryGameCanvas__uset_mainMenuInputProcessor\(this, \PopupCommandFormInputProcessor__new_5\(\BasicArrayListD__new_0\, ((-1)), this, l_scrollSelectionForm, jm_getPopupMenuInputProcessor_0(this)));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+    end if;
+    jdisc := \jm_setMenuInputProcessor_1__hO\(this, jm_getPopupMenuInputProcessor_0(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if (l_scrollSelectionForm /= \ScrollSelectionFormNoneFactory__s_getInstance_0\) then
+        jdisc := \jm_setFormPaintable_1__hO\(this, \FormPaintable__new_1\(l_scrollSelectionForm));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+    end if;
+    jdisc := jm_closeMenu_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateMenu_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_e : jl;
+begin
+    loop
+        jdisc := \jm_updateMenu_1__hO\(\AllBinaryGameCanvas__uget_menuBehavior\(this), this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        jdisc := \jm_put_4__hSOSU\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_EXCEPTION(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jr_str("initMenu"), l_e);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateMenu2_0\(this : jl) return jl is
+    variable l_scrollSelectionForm : jl;
+    variable jdisc : jl;
+    variable l_gameLimitedCommandTextItemArrayFactory : jl;
+    variable l_commandTextItemArrayFactory : jl;
+    variable l_items : jl;
+    variable l_size : jl;
+    variable l_index : jl;
+    variable jfirst_N112075 : boolean;
+    variable l_formType : jl;
+    variable l_rectangle : jl;
+begin
+    l_scrollSelectionForm := jm_getMenuForm_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_deleteAll_0(l_scrollSelectionForm);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_gameLimitedCommandTextItemArrayFactory := \GameLimitedCommandTextItemArrayFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_commandTextItemArrayFactory := jm_getCommandTextItemArrayFactory_0(l_gameLimitedCommandTextItemArrayFactory);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_items := \jm_getInstance_3__hUUU\(l_commandTextItemArrayFactory, jm_getCommandStack_0(this), jm_getBackgroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)), jm_getForegroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_size := jr_alen(l_items);
+    l_index := 0;
+    jfirst_N112075 := true;
+    loop
+        if (not jfirst_N112075) then
+            l_index := ji((l_index + 1));
+        end if;
+        jfirst_N112075 := false;
+        if (not (l_index < l_size)) then
+            exit;
+        end if;
+        jdisc := jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)));
+        if (jexc /= 0) then
+            exit;
+        end if;
+    end loop;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_formType := jm_getFormType_0(\FormTypeFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_rectangle := jm_createFormRectangle_0(\AllBinaryGameCanvas__uget_formUtil\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_init_2__hOO\(l_scrollSelectionForm, l_rectangle, l_formType);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_pause_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_pause_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_closeMenu_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \RunnableCanvas__m_pause_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_toggle_2__hZU\(\AllBinaryGameCanvas__uget_touchButtonFactory\(this), jm_isPaused_0(this), jm_getImmutableInstance_0(\BasicArrayListUtil__s_getInstance_0\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_gc_0(\AllBinaryGameCanvas__uget_tsUtil\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_unPause_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_START(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_UNPAUSE(\AllBinaryGameCanvas__uget_gameStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_closeMenu_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_gc_0(\AllBinaryGameCanvas__uget_tsUtil\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \RunnableCanvas__m_unPause_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_toggle_2__hZU\(\AllBinaryGameCanvas__uget_touchButtonFactory\(this), jm_isPaused_0(this), jm_getImmutableInstance_0(\BasicArrayListUtil__s_getInstance_0\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_unPause_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_isPausable_0\(this : jl) return jl is
+begin
+    if (jm_getUsedRunnable_0(\CurrentDisplayableFactory__s_getInstance_0\) = \NullWaitGameRunnable__s_getInstance_0\) then
+        return 1;
+    else
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_popupMenu_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_popupMenu_1__hO\(\AllBinaryGameCanvas__uget_menuBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_popupMenu2_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_add_1__hU\(\AllBinaryGameCanvas__uget_primaryPlayerQueue\(this), \SelectSound__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setMenuPaintable_1__hO\(this, jm_getFormPaintable_0(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setMenuInputProcessor_1__hO\(this, \AllBinaryGameCanvas__uget_mainMenuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addListenerInterface_1__hO\(\AllBinaryGameCanvas__uget_basicMotionGesturesHandler\(this), \AllBinaryGameCanvas__uget_mainMenuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addListener_1__hO\(\AllBinaryGameCanvas__uget_gameKeyEventHandler\(this), \AllBinaryGameCanvas__uget_mainMenuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_toggleMenu_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_START(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_TOGGLE_MENU(\AllBinaryGameCanvas__uget_gameStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if (jm_getMenuPaintable_0(this) = jm_getOpenMenuPaintable_0(this)) then
+        jdisc := jm_pause_0(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_updateMenu_0(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_popupMenu_0(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    elsif (jm_getMenuPaintable_0(this) = jm_getFormPaintable_0(this)) then
+        jdisc := \jm_add_1__hU\(\AllBinaryGameCanvas__uget_primaryPlayerQueue\(this), \SelectSound__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_unPause_0(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_closeMenu_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_closeMenu_1__hO\(\AllBinaryGameCanvas__uget_menuBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_closeMenu2_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_setMenuPaintable_1__hO\(this, jm_getOpenMenuPaintable_0(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_removeListener_1__hO\(\AllBinaryGameCanvas__uget_basicMotionGesturesHandler\(this), \AllBinaryGameCanvas__uget_mainMenuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_removeListener_1__hO\(\AllBinaryGameCanvas__uget_gameKeyEventHandler\(this), \AllBinaryGameCanvas__uget_mainMenuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setMenuInputProcessor_1__hO\(this, jm_getPopupMenuInputProcessor_0(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_open_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_addListenerInterface_1__hO\(\AllBinaryGameCanvas__uget_basicMotionGesturesHandler\(this), \AllBinaryGameCanvas__uget_menuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addListener_1__hO\(\AllBinaryGameCanvas__uget_gameKeyEventHandler\(this), \AllBinaryGameCanvas__uget_menuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_close_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_removeListener_1__hO\(\AllBinaryGameCanvas__uget_basicMotionGesturesHandler\(this), \AllBinaryGameCanvas__uget_menuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_removeListener_1__hO\(\AllBinaryGameCanvas__uget_gameKeyEventHandler\(this), \AllBinaryGameCanvas__uget_menuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_clear_0(\AllBinaryGameCanvas__uget_primaryPlayerQueue\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_clear_0(\AllBinaryGameCanvas__uget_secondaryPlayerQueue\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_processorInit_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_setMainStateProcessor_1__hU\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_setProcessGameProcessorInit_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setProcessGameProcessorInit_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_setProcessGameProcessor_1__hO\(this, \GameProcessor__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_initSpecialPaint_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_initSpecialPaint_1__hO\(\AllBinaryGameCanvas__uget_menuBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_init_2__pOZ\(this : jl; p_gameLayerManager : jl; p_buffered : jl) return jl is
+    variable l_gameLayerManager : jl;
+    variable l_buffered : jl;
+    variable jdisc : jl;
+    variable l_BUFF_MESSAGE : jl;
+    variable l_features : jl;
+begin
+    l_gameLayerManager := p_gameLayerManager;
+    l_buffered := p_buffered;
+    jdisc := jm_setStartTimeTNT_0(\AllBinaryGameCanvas__uget_gameStateTimeHelper\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setHighScoreSubmitted_1__hZ\(this, 0);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setLayerManager_1__hO\(this, l_gameLayerManager);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(jnot(l_buffered)) then
+        l_BUFF_MESSAGE := jr_str("XXX Not Buffering Causes Concurrency Issues XXX");
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), l_BUFF_MESSAGE, this, jgetf_CONSTRUCTOR(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := jthrow(\Exception__new_1\(jr_str("Buffering is disabled")));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    jdisc := \jm_setGameInputProcessor_1__hU\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_features := \Features__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\jm_isFeature_1__hU\(l_features, jgetf_CHEATING(\GameFeatureFactory__s_getInstance_0\))) then
+        jdisc := \AllBinaryGameCanvas__uset_isCheating\(this, 1);
+        jdisc := \AllBinaryGameCanvas__uset_cheatProcessor\(this, \CheatGameInputProcessor__new_1\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_addListener_1__hO\(\AllBinaryGameCanvas__uget_gameKeyEventHandler\(this), \AllBinaryGameCanvas__uget_cheatProcessor\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := \AllBinaryGameCanvas__uset_isCheating\(this, 0);
+        jdisc := \AllBinaryGameCanvas__uset_cheatProcessor\(this, \NoPlayerGameInput__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_realEndGameProcessor\(this, \EndGameProcessor__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setEndGameProcessor_1__hU\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_realStartIntermissionProcessor\(this, \StartIntermissionProcessor__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_startIntermissionProcessor\(this, \Processor__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setEndGameStatePaintable_1__hO\(this, \EndGamePaintable__new_1\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setEndGamePaintable_1__hU\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setIntermissionPaintable_1__hU\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setListener_1__hO\(jm_getStartIntermissionInterface_0(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_notifyIntermission_1__pZ\(this : jl; p_enable : jl) return jl is
+    variable l_enable : jl;
+    variable jdisc : jl;
+begin
+    l_enable := p_enable;
+    if jt(l_enable) then
+        jdisc := \AllBinaryGameCanvas__uset_startIntermissionProcessor\(this, \AllBinaryGameCanvas__uget_realStartIntermissionProcessor\(this));
+    else
+        jdisc := \AllBinaryGameCanvas__uset_startIntermissionProcessor\(this, \Processor__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if jt(l_enable) then
+        jdisc := \jm_setIntermissionPaintable_1__hO\(this, jm_getStartIntermissionPaintable_0(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := \jm_setIntermissionPaintable_1__hU\(this, \NullPaintable__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_mediaInit_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \ForcedLogUtil__s_log_2__hSO\(jgetf_NOT_IMPLEMENTED(\AllBinaryGameCanvas__uget_commonStrings\(this)), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_initConfigurable_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+    variable l_abeClientInformation : jl;
+    variable l_progressCanvas : jl;
+    variable jdisc : jl;
+    variable l_gameFeatureFactory : jl;
+    variable l_changedGameFeatureListener : jl;
+    variable l_features : jl;
+    variable l_sensorFeatureFactory : jl;
+    variable l_resourceLoadingLevelFactory : jl;
+begin
+    l_abeClientInformation := p_abeClientInformation;
+    l_progressCanvas := \ProgressCanvasFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addNormalPortion_2__hIS\(l_progressCanvas, 50, jr_str("Setting Configurables"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_initGame_3__hOOO\(\GameInitializationUtil__s_getInstance_0\, l_abeClientInformation, this, \AllBinaryGameCanvas__uget_gameInitializationInterfaceFactoryInterface\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_gameFeatureFactory := \GameFeatureFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_changedGameFeatureListener := \ChangedGameFeatureListener__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\jm_isChangedFeature_1__hU\(l_changedGameFeatureListener, jgetf_SOUND(l_gameFeatureFactory))) then
+        l_features := \Features__s_getInstance_0\;
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_appendboolean_1__hZ\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Sound Changing To: ")), \jm_isFeature_1__hU\(l_features, jgetf_SOUND(l_gameFeatureFactory)))), this, jr_str("initConfigurable"));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_mediaInit_0(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_remove_1__hU\(l_changedGameFeatureListener, jgetf_SOUND(l_gameFeatureFactory));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    l_sensorFeatureFactory := \SensorFeatureFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if ((jt(\jm_isChangedFeature_1__hU\(l_changedGameFeatureListener, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) or jt(\jm_isChangedFeature_1__hU\(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)))) or jt(\jm_isChangedFeature_1__hU\(l_changedGameFeatureListener, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) then
+        jdisc := \jm_remove_1__hU\(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_remove_1__hU\(l_changedGameFeatureListener, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_remove_1__hU\(l_changedGameFeatureListener, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    l_resourceLoadingLevelFactory := \ResourceLoadingLevelFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_loadResourceLoadingLevel_1__hU\(this, jgetf_LOAD_GAME(l_resourceLoadingLevelFactory));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_initApp_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+    variable l_abeClientInformation : jl;
+    variable jdisc : jl;
+begin
+    l_abeClientInformation := p_abeClientInformation;
+    jdisc := \jm_initConfigurable_1__hO\(this, l_abeClientInformation);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_processorInit_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_process_1__hO\(\AllBinaryGameCanvas__uget_sensorGameUpdateProcessor\(this), \AllBinaryGameCanvas__uget_gameLayerManager\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_sendNotifications_1__hO\(\AllBinaryGameCanvas__uget_sensorGameUpdateProcessor\(this), \AllBinaryGameCanvas__uget_gameLayerManager\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_initTouch_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_initTouch_0\(this : jl) return jl is
+    variable l_gameInitializedEvent : jl;
+    variable l_resourceLoadingLevelFactory : jl;
+    variable jdisc : jl;
+begin
+    l_gameInitializedEvent := jgetf_EVENT(\GameInitializationUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_resourceLoadingLevelFactory := \ResourceLoadingLevelFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setResourceLoadingLevel_1__hU\(l_gameInitializedEvent, jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_fireEvent_1__hO\(\GameInitializedEventHandler__s_getInstance_0\, l_gameInitializedEvent);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_defaultList_0(\AllBinaryGameCanvas__uget_touchButtonFactory\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_updateTouch_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_postInitTouch_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO\(this : jl; p_nextTouchInput : jl) return jl is
+    variable l_nextTouchInput : jl;
+    variable jdisc : jl;
+begin
+    l_nextTouchInput := p_nextTouchInput;
+    if (l_nextTouchInput /= \AllBinaryGameCanvas__uget_currentTouchInputFactory\(this)) then
+        jdisc := \AllBinaryGameCanvas__uset_currentTouchInputFactory\(this, l_nextTouchInput);
+        jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\AllBinaryGameCanvas__uget_currentTouchInputFactory\(this)), this, jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(\AllBinaryGameCanvas__uget_gameInputStrings\(this)));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_toggle_2__hZU\(\AllBinaryGameCanvas__uget_touchButtonFactory\(this), jm_isPaused_0(this), jm_getList_0(\AllBinaryGameCanvas__uget_currentTouchInputFactory\(this)));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateTouch_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_updateTouch_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateTouch2_0\(this : jl) return jl is
+    variable l_features : jl;
+    variable jdisc : jl;
+begin
+    l_features := \Features__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\jm_isFeature_1__hU\(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(\AllBinaryGameCanvas__uget_touchFeatureFactory\(this)))) then
+        if (ji((jm_getCurrentLevel_0(jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))) - jm_getStartLevel_0(this))) = 1) then
+            jdisc := \jm_setTouchPaintableP_1__hU\(this, \NullPaintable__s_getInstance_0\);
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_postInitTouch_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_setTouchButtonsPaintable_1__hU\(this, \TouchButtonsPaintableFactory__s_getInstance_1__hU\(jm_getForegroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_updateScreenButtonPaintable_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+    variable l_cmdListener : jl;
+    variable jdisc : jl;
+begin
+    l_cmdListener := p_cmdListener;
+    jdisc := jm_removeAllCommands_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_addCommands_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_addCommands_0\(this : jl) return jl is
+    variable l_gameCommandsFactory : jl;
+    variable l_myCommandsFactory : jl;
+    variable jdisc : jl;
+    variable l_isOverScan : jl;
+begin
+    l_gameCommandsFactory := \GameCommandsFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_myCommandsFactory := \MyCommandsFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if (\DebugFactory__s_getInstance_0\ /= \NoDebug__s_getInstance_0\) then
+        jdisc := \jm_addCommand_1__hU\(this, jgetf_START_TRACE(l_gameCommandsFactory));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    jdisc := \jm_addCommand_1__hU\(this, jgetf_RESTART_COMMAND(l_gameCommandsFactory));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addCommand_1__hU\(this, jgetf_PAUSE_COMMAND(l_myCommandsFactory));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addCommand_1__hU\(this, jgetf_QUIT_COMMAND(l_gameCommandsFactory));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_isOverScan := jm_isOverScan_0(jm_getOperatingSystemInstance_0(\OperatingSystemFactory__s_getInstance_0\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\J2MEUtil__s_isHTML_0\) then
+    elsif jt(\SWTUtil__sget_isSWT\) then
+    elsif jt(jnot(l_isOverScan)) then
+        if (jt(jm_isTouch_0(\TouchScreenFactory__s_getInstance_0\)) and jt(jm_isAny_0(\InGameFeatures__new_0\))) then
+            jdisc := \jm_addCommand_1__hU\(this, \InGameOptionsForm__sget_DISPLAY\);
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+        jdisc := \jm_addCommand_1__hU\(this, jgetf_SAVE(l_gameCommandsFactory));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_addCommand_1__hU\(this, jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_itemStateChanged_1__pO\(this : jl; p_item : jl) return jl is
+    variable l_item : jl;
+    variable l_itemLabel : jl;
+    variable jdisc : jl;
+    variable l_gameFeatureUtil : jl;
+    variable l_e : jl;
+begin
+    l_item := p_item;
+    loop
+        l_itemLabel := jm_getLabel_0(l_item);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_ITEM_LABEL(\AllBinaryGameCanvas__uget_commonLabels\(this))), l_itemLabel)), this, jr_str("itemStateChanged"));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        if jisa(jclass(l_item), jcid_ChoiceGroup) then
+            l_gameFeatureUtil := \GameFeatureUtil__s_getInstance_0\;
+            if (jexc /= 0) then
+                exit;
+            end if;
+            if jt(\jm_isExclusive_1__hS\(l_gameFeatureUtil, l_itemLabel)) then
+                jdisc := \jm_updateExclusiveForChoiceGroup_1__hO\(l_gameFeatureUtil, l_item);
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            else
+                jdisc := \jm_updateMultiple_1__hO\(l_gameFeatureUtil, l_item);
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            end if;
+        end if;
+        jdisc := \jm_process_1__hO\(\AllBinaryGameCanvas__uget_sensorGameUpdateProcessor\(this), \AllBinaryGameCanvas__uget_gameLayerManager\(this));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := jm_updateTouch_0(this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := jm_updateScreenButtonPaintable_0(this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_sendNotifications_1__hO\(\AllBinaryGameCanvas__uget_sensorGameUpdateProcessor\(this), \AllBinaryGameCanvas__uget_gameLayerManager\(this));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        jdisc := \jm_put_4__hSOSU\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_EXCEPTION(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jr_str("itemStateChanged"), l_e);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateScreenButtonPaintable_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_updateScreenButtonPaintable_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0\(this : jl) return jl is
+    variable l_features : jl;
+    variable jdisc : jl;
+begin
+    l_features := \Features__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\jm_isFeature_1__hU\(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(\AllBinaryGameCanvas__uget_touchFeatureFactory\(this)))) then
+        jdisc := \jm_setTouchPaintableP_1__hO\(this, jm_getTouchButtonsPaintable_0(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_setStartLevel_1__hI\(this, jm_getCurrentLevel_0(jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    elsif jt(\jm_isFeature_1__hU\(l_features, jgetf_SHOW_SCREEN_BUTTONS(\AllBinaryGameCanvas__uget_touchFeatureFactory\(this)))) then
+        jdisc := \jm_setTouchPaintableP_1__hO\(this, jm_getTouchButtonsPaintable_0(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    elsif jt(\jm_isFeature_1__hU\(l_features, jgetf_HIDE_SCREEN_BUTTONS(\AllBinaryGameCanvas__uget_touchFeatureFactory\(this)))) then
+        jdisc := \jm_setTouchPaintableP_1__hU\(this, \NullPaintable__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := \jm_setTouchPaintableP_1__hU\(this, \NullPaintable__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getLayerManager_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_gameLayerManager\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setLayerManager_1__pO\(this : jl; p_layerManager : jl) return jl is
+    variable l_layerManager : jl;
+    variable jdisc : jl;
+begin
+    l_layerManager := p_layerManager;
+    jdisc := \AllBinaryGameCanvas__uset_gameLayerManager\(this, l_layerManager);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_isGameOver_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_gameOver\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setGameOver_1__pZ\(this : jl; p_gameOver : jl) return jl is
+    variable l_gameOver : jl;
+    variable jdisc : jl;
+begin
+    l_gameOver := p_gameOver;
+    jdisc := \AllBinaryGameCanvas__uset_gameOver\(this, l_gameOver);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_processGameOver_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \PreLogUtil__s_put_3__hSOS\(jgetf_START(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_SET_GAME_OVER(\AllBinaryGameCanvas__uget_gameStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setGameOver_1__hZ\(this, 1);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_removePauseCommand_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setGameState_1__hU\(this, jgetf_SHOW_END_RESULT_GAME_STATE(\AllBinaryGameCanvas__uget_gameStateFactory\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setEndGamePaintable_1__hO\(this, jm_getEndGameStatePaintable_0(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_isHighScoreSubmitted_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_highScoreSubmitted\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ\(this : jl; p_highScoreSubmitted : jl) return jl is
+    variable l_highScoreSubmitted : jl;
+    variable jdisc : jl;
+begin
+    l_highScoreSubmitted := p_highScoreSubmitted;
+    jdisc := \AllBinaryGameCanvas__uset_highScoreSubmitted\(this, l_highScoreSubmitted);
+    if jt(l_highScoreSubmitted) then
+        jdisc := \jm_setSelectedHighScores_1__hU\(\AllBinaryGameCanvas__uget_highScoresHelper\(this), \NullHighScoresSingletonFactory__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_appendboolean_1__hZ\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("isHighScoreSubmitted: ")), l_highScoreSubmitted)), this, jr_str("setHighScoreSubmitted"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getGameState_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_gameState\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setGameState_1__pO\(this : jl; p_gameState : jl) return jl is
+    variable l_gameState : jl;
+    variable jdisc : jl;
+begin
+    l_gameState := p_gameState;
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_GAME_STATE(\AllBinaryGameCanvas__uget_gameStrings\(this))), \jm_toString_1__hO\(\AllBinaryGameCanvas__uget_stringUtil\(this), l_gameState))), this, jgetf_SET_GAME_STATE(\AllBinaryGameCanvas__uget_gameStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_gameState\(this, l_gameState);
+    jdisc := jm_setStartTimeTNT_0(\AllBinaryGameCanvas__uget_gameStateTimeHelper\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_updateEndGameProcessor_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_updateGameKeyEventProcessor_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setGameState_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateGameState_0\(this : jl) return jl is
+    variable l_gameAdState : jl;
+    variable jdisc : jl;
+begin
+    l_gameAdState := jm_getCurrentInstance_0(\AllBinaryGameCanvas__uget_gameAdStateFactory\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_processAdState_2__hOU\(l_gameAdState, \AllBinaryGameCanvas__uget_gameState\(this), jm_getGameType_0(jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if (\AllBinaryGameCanvas__uget_gameState\(this) /= jgetf_PLAYING_GAME_STATE(\AllBinaryGameCanvas__uget_gameStateFactory\(this))) then
+        jdisc := jm_processPageAdState_0(l_gameAdState);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateGameKeyEventProcessor_0\(this : jl) return jl is
+begin
+    if ((jm_getGameState_0(this) /= jgetf_PLAYING_GAME_STATE(\AllBinaryGameCanvas__uget_gameStateFactory\(this))) or jt(\AllBinaryGameCanvas__uget_isCheating\(this))) then
+    else
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_removeAllGameKeyInputListenersOnBuild_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := jm_removeAllGameKeyInputListeners_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_removeAllGameKeyInputListeners_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_index : jl;
+    variable jfirst_N120916 : boolean;
+    variable l_playerGameInput : jl;
+begin
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jr_str("Remove PlayerInput Listeners"), this, jr_str("removeAllGameKeyInputListeners"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_index := ji((jm_size_0(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this)) - 1));
+    jfirst_N120916 := true;
+    loop
+        if (not jfirst_N120916) then
+            l_index := ji((l_index - 1));
+        end if;
+        jfirst_N120916 := false;
+        if (not (l_index >= 0)) then
+            exit;
+        end if;
+        l_playerGameInput := \jm_get_1__hI\(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this), l_index);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_removeKeyInputListener_1__hO\(this, l_playerGameInput);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := jm_removeNonAIInputGameKeyEvents_0(l_playerGameInput);
+        if (jexc /= 0) then
+            exit;
+        end if;
+    end loop;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_removeKeyInputListener_1__pO\(this : jl; p_playerGameInput : jl) return jl is
+    variable l_playerGameInput : jl;
+    variable jdisc : jl;
+begin
+    l_playerGameInput := p_playerGameInput;
+    jdisc := \jm_removeListener_1__hO\(\AllBinaryGameCanvas__uget_gameKeyEventHandler\(this), l_playerGameInput);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateEndGameProcessor_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_updateEndGameProcessor_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateEndGameProcessor2_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    if ((jm_getGameState_0(this) = jgetf_SHOW_END_RESULT_GAME_STATE(\AllBinaryGameCanvas__uget_gameStateFactory\(this))) or (jm_getGameState_0(this) = jgetf_SHOW_HIGH_SCORE_GAME_STATE(\AllBinaryGameCanvas__uget_gameStateFactory\(this)))) then
+        jdisc := \jm_setEndGameProcessor_1__hO\(this, \AllBinaryGameCanvas__uget_realEndGameProcessor\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := \jm_setEndGameProcessor_1__hU\(this, \Processor__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_buildGameInit_1__pZ\(this : jl; p_isPortion : jl) return jl is
+    variable l_isPortion : jl;
+begin
+    l_isPortion := p_isPortion;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_cleanupGame_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_progressCanvas : jl;
+begin
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_START(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_CLEANUP(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_progressCanvas := \ProgressCanvasFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addNormalPortion_2__hIS\(l_progressCanvas, 10, jr_str("Cleaning Up"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_clear_0(\AllBinaryGameCanvas__uget_primaryPlayerQueue\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_clear_0(\AllBinaryGameCanvas__uget_secondaryPlayerQueue\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_clear_0(\GameLevelDisplayChangeEventListenersFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO\(this : jl; p_resourceLoadingLevel : jl) return jl is
+    variable l_resourceLoadingLevel : jl;
+    variable l_gameInitializedEvent : jl;
+    variable jdisc : jl;
+begin
+    l_resourceLoadingLevel := p_resourceLoadingLevel;
+    l_gameInitializedEvent := jgetf_EVENT(\GameInitializationUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setResourceLoadingLevel_1__hO\(l_gameInitializedEvent, l_resourceLoadingLevel);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_fireEvent_1__hO\(\GameInitializedEventHandler__s_getInstance_0\, l_gameInitializedEvent);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_loadResources_1__pI\(this : jl; p_level : jl) return jl is
+    variable l_level : jl;
+    variable l_gameInitializedEvent : jl;
+    variable jdisc : jl;
+begin
+    l_level := p_level;
+    l_gameInitializedEvent := jgetf_EVENT(\GameInitializationUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setLevel_1__hI\(l_gameInitializedEvent, l_level);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_fireEvent_1__hO\(\GameInitializedEventHandler__s_getInstance_0\, l_gameInitializedEvent);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_updateColor_0\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_buildGame_1__pI\(this : jl; p_portion : jl) return jl is
+    variable l_portion : jl;
+    variable jdisc : jl;
+    variable l_progressCanvas : jl;
+    variable l_features : jl;
+begin
+    l_portion := p_portion;
+    jdisc := jm_endRecording_0(\AllBinaryGameCanvas__uget_screenCapture\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_startRecording_0(\AllBinaryGameCanvas__uget_screenCapture\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_progressCanvas := \ProgressCanvasFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_features := \Features__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addNormalPortion_2__hIS\(l_progressCanvas, l_portion, jr_str("Generic Build"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_removeAllGameKeyInputListenersOnBuild_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_updateTouch_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addNormalPortion_2__hIS\(l_progressCanvas, l_portion, jr_str("High Scores"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_fetchHighScores_2__hUO\(\AllBinaryGameCanvas__uget_highScoresFactoryInterface\(this), jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)), \AllBinaryGameCanvas__uget_highScoresHelper\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setHighScoresPaintable_1__hU\(this, \NullPaintable__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addNormalPortion_2__hIS\(l_progressCanvas, l_portion, jr_str("Finishing."));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_update_2__hUO\(jm_getEndGameInfoP_0(this), jm_getGameInfo_0(jm_getLayerManager_0(this)), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_isSingleKeyRepeatableProcessing\(this, \jm_isFeature_1__hU\(l_features, jgetf_SINGLE_KEY_REPEAT_PRESS(\InputFeatureFactory__s_getInstance_0\)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setGameOver_1__hZ\(this, 0);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_addNormalPortion_2__hIS\(l_progressCanvas, l_portion, jr_str("Finishing.."));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_updateColor_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_update_0(jm_getStartIntermissionPaintable_0(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(jnot(jm_isRunningInAnotherThread_0(this))) then
+        return 0;
+    end if;
+    jdisc := \jm_addNormalPortion_2__hIS\(l_progressCanvas, l_portion, jr_str("Finishing..."));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if (jt(jm_isMainCanvas_0(this)) or jt(jnot(jm_isInitialized_0(this)))) then
+        if jt(\jm_isFeature_1__hU\(l_features, jgetf_LOAD_ONDEMAND(\MainFeatureFactory__s_getInstance_0\))) then
+            if (jm_getCustomCommandListener_0(this) /= 0) then
+                jdisc := jm_end_0(l_progressCanvas);
+                if (jexc /= 0) then
+                    return 0;
+                end if;
+            end if;
+        else
+            jdisc := jm_end_0(l_progressCanvas);
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+        jdisc := \jm_setInitialized_1__hZ\(this, 1);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if (jm_getCustomCommandListener_0(this) = \NullCommandListener__sget_NULL_COMMAND_LISTENER\) then
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jr_str("Show Game Paintable in DemoCanvas Thread"), this, \AllBinaryGameCanvas__uget_BUILD_GAME\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_showGamePaintable_0(\AllBinaryGameCanvas__uget_gameCanvasStartListener\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jr_str("No GameCanvasStartListener"), this, \AllBinaryGameCanvas__uget_BUILD_GAME\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    jdisc := \jm_setBasicColorP_1__hU\(\AllBinaryGameCanvas__uget_colorFillPaintable\(this), jm_getBackgroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_buildGame_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_buildGame2_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_playerGameInput : jl;
+    variable l_index : jl;
+    variable jfirst_N123512 : boolean;
+begin
+    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_ENABLE_PLAYER_GAME_INPUTS(\AllBinaryGameCanvas__uget_gameInputStrings\(this))), jm_size_0(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this)))), this, \AllBinaryGameCanvas__uget_BUILD_GAME\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_playerGameInput := 0;
+    l_index := ji((jm_size_0(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this)) - 1));
+    jfirst_N123512 := true;
+    loop
+        if (not jfirst_N123512) then
+            l_index := ji((l_index - 1));
+        end if;
+        jfirst_N123512 := false;
+        if (not (l_index >= 0)) then
+            exit;
+        end if;
+        l_playerGameInput := \jm_get_1__hI\(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this), l_index);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_ENABLE_PLAYER_GAME_INPUT(\AllBinaryGameCanvas__uget_gameInputStrings\(this))), jm_toString_0(l_playerGameInput))), this, \AllBinaryGameCanvas__uget_BUILD_GAME\(this));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := jm_removeNonAIInputGameKeyEvents_0(l_playerGameInput);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_addKeyInputListener_1__hO\(this, l_playerGameInput);
+        if (jexc /= 0) then
+            exit;
+        end if;
+    end loop;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_addKeyInputListener_1__pO\(this : jl; p_playerGameInput : jl) return jl is
+    variable l_playerGameInput : jl;
+    variable jdisc : jl;
+begin
+    l_playerGameInput := p_playerGameInput;
+    jdisc := \jm_addListenerForPlayer_2__hOI\(\GameKeyEventHandler__s_getInstance_0\, l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO\(this : jl; p_gameCanvasStartListener : jl) return jl is
+    variable l_gameCanvasStartListener : jl;
+    variable jdisc : jl;
+begin
+    l_gameCanvasStartListener := p_gameCanvasStartListener;
+    jdisc := \AllBinaryGameCanvas__uset_gameCanvasStartListener\(this, l_gameCanvasStartListener);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_loadState_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_hashtable : jl;
+    variable l_levelAsString : jl;
+    variable l_level : jl;
+    variable l_gameInfo : jl;
+begin
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_START(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_LOAD(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_hashtable := jm_getLoadStateHashtable_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if ((l_hashtable /= 0) and (jm_size_0(l_hashtable) > 0)) then
+        l_levelAsString := \jm_get_1__hO\(l_hashtable, \GameInfo__sget_LEVEL_NAME\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        l_level := jm_intValue_0(\Integer__s_valueOfString_1\(l_levelAsString));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        l_gameInfo := jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_setCurrentLevel_1__hI\(l_gameInfo, l_level);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getLoadStateHashtable_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START_LABEL(\AllBinaryGameCanvas__uget_commonLabels\(this))), \jm_toString_1__hO\(\AllBinaryGameCanvas__uget_stringUtil\(this), \AllBinaryGameCanvas__uget_hashtable\(this)))), this, jr_str("getLoadStateHashtable"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return \AllBinaryGameCanvas__uget_hashtable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO\(this : jl; p_hashtable : jl) return jl is
+    variable l_hashtable : jl;
+    variable jdisc : jl;
+begin
+    l_hashtable := p_hashtable;
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START_LABEL(\AllBinaryGameCanvas__uget_commonLabels\(this))), \jm_toString_1__hO\(\AllBinaryGameCanvas__uget_stringUtil\(this), l_hashtable))), this, jr_str("setLoadStateHashtable"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AllBinaryGameCanvas__uset_hashtable\(this, l_hashtable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getCurrentStateHashtable_0\(this : jl) return jl is
+    variable l_hashtable : jl;
+    variable l_level : jl;
+    variable jdisc : jl;
+begin
+    l_hashtable := jm_createHashtable_0(\AllBinaryGameCanvas__uget_stdUtil\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_level := jm_getCurrentLevel_0(jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_put_2__hSS\(l_hashtable, jm_toString_0(\GameInfo__sget_LEVEL_NAME\), jr_strOfLong(l_level));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("End: ")), \jm_toString_1__hO\(\AllBinaryGameCanvas__uget_stringUtil\(this), l_hashtable))), this, jr_str("getCurrentStateHashtable"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return l_hashtable;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_paintGameOver_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+    variable jdisc : jl;
+begin
+    l_graphics := p_graphics;
+    jdisc := \ForcedLogUtil__s_log_2__hSO\(jgetf_NOT_IMPLEMENTED(\AllBinaryGameCanvas__uget_commonStrings\(this)), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_draw_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+    variable jdisc : jl;
+begin
+    l_graphics := p_graphics;
+    jdisc := \jm_paint_1__hO\(\AllBinaryGameCanvas__uget_colorFillPaintable\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setBasicColorP_2__hOU\(\AllBinaryGameCanvas__uget_basicSetColorUtil\(this), l_graphics, jm_getForegroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_paint_1__hO\(\AllBinaryGameCanvas__uget_gameSpecificPaintable\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_clear_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+    variable jdisc : jl;
+begin
+    l_graphics := p_graphics;
+    jdisc := \jm_paint_1__hO\(\AllBinaryGameCanvas__uget_colorFillPaintable\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+    variable jdisc : jl;
+begin
+    l_graphics := p_graphics;
+    jdisc := \jm_process_1__hO\(\AllBinaryGameCanvas__uget_myFontProcessor\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_nextRefresh_0(\AllBinaryGameCanvas__uget_baseGameStatistics\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_draw_1__hO\(this, l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_paint_1__hO\(\AllBinaryGameCanvas__uget_menuPaintable\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_paint_1__hO\(\AllBinaryGameCanvas__uget_progressPaintable\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+begin
+    l_graphics := p_graphics;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_nonBotPaint_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+    variable jdisc : jl;
+begin
+    l_graphics := p_graphics;
+    jdisc := \jm_paint_1__hO\(\AllBinaryGameCanvas__uget_endGamePaintable\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_paint_1__hO\(\AllBinaryGameCanvas__uget_intermissionPaintable\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_paintIntermission_1__hO\(this, l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_paint_1__hO\(\AllBinaryGameCanvas__uget_touchPaintable\(this), l_graphics);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_paintIntermission_1__pO\(this : jl; p_graphics : jl) return jl is
+    variable l_graphics : jl;
+begin
+    l_graphics := p_graphics;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_keyPressed_1__pI\(this : jl; p_keyCode : jl) return jl is
+    variable l_keyCode : jl;
+    variable jdisc : jl;
+begin
+    l_keyCode := p_keyCode;
+    jdisc := \jm_keyPressedByDevice_2__hII\(this, l_keyCode, 0);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_keyReleased_1__pI\(this : jl; p_keyCode : jl) return jl is
+    variable l_keyCode : jl;
+    variable jdisc : jl;
+begin
+    l_keyCode := p_keyCode;
+    jdisc := \jm_keyReleasedByDevice_2__hII\(this, l_keyCode, 0);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_keyRepeated_1__pI\(this : jl; p_keyCode : jl) return jl is
+    variable l_keyCode : jl;
+    variable jdisc : jl;
+begin
+    l_keyCode := p_keyCode;
+    jdisc := \jm_keyRepeatedByDevice_2__hII\(this, l_keyCode, 0);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_keyPressedByDevice_2__pII\(this : jl; p_keyCode : jl; p_deviceId : jl) return jl is
+    variable l_keyCode : jl;
+    variable l_deviceId : jl;
+    variable jdisc : jl;
+begin
+    l_keyCode := p_keyCode;
+    l_deviceId := p_deviceId;
+    jdisc := \jm_keyPressedByDevice_2__hII\(\AllBinaryGameCanvas__uget_inputProcessor\(this), l_keyCode, l_deviceId);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_keyRepeatedByDevice_2__pII\(this : jl; p_keyCode : jl; p_deviceId : jl) return jl is
+    variable l_keyCode : jl;
+    variable l_deviceId : jl;
+    variable jdisc : jl;
+begin
+    l_keyCode := p_keyCode;
+    l_deviceId := p_deviceId;
+    if jt(\AllBinaryGameCanvas__uget_isSingleKeyRepeatableProcessing\(this)) then
+        jdisc := \jm_keyPressedByDevice_2__hII\(\AllBinaryGameCanvas__uget_inputProcessor\(this), l_keyCode, l_deviceId);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_keyReleasedByDevice_2__pII\(this : jl; p_keyCode : jl; p_deviceId : jl) return jl is
+    variable l_keyCode : jl;
+    variable l_deviceId : jl;
+    variable jdisc : jl;
+begin
+    l_keyCode := p_keyCode;
+    l_deviceId := p_deviceId;
+    jdisc := \jm_keyReleasedByDevice_3__hOII\(\AllBinaryGameCanvas__uget_inputProcessor\(this), this, l_keyCode, l_deviceId);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_handleRawKey_3__pIIZ\(this : jl; p_keyCode : jl; p_deviceId : jl; p_repeated : jl) return jl is
+    variable l_keyCode : jl;
+    variable l_deviceId : jl;
+    variable l_repeated : jl;
+begin
+    l_keyCode := p_keyCode;
+    l_deviceId := p_deviceId;
+    l_repeated := p_repeated;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_endProgress_1__pZ\(this : jl; p_isProgress : jl) return jl is
+    variable l_isProgress : jl;
+    variable l_portion : jl;
+    variable l_myCommandsFactory : jl;
+    variable l_progressCanvas : jl;
+    variable jdisc : jl;
+begin
+    l_isProgress := p_isProgress;
+    l_portion := 30;
+    if (jt(l_isProgress) and jt(jm_isMainCanvas_0(this))) then
+        l_myCommandsFactory := \MyCommandsFactory__s_getInstance_0\;
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        l_progressCanvas := \ProgressCanvasFactory__s_getInstance_0\;
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_start_0(l_progressCanvas);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_commandAction_2__hUO\(jm_getCustomCommandListener_0(this), jgetf_SET_DISPLAYABLE(l_myCommandsFactory), l_progressCanvas);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        l_portion := 4;
+    end if;
+    return l_portion;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_processPlayingGame_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := jm_update_0(\AllBinaryGameCanvas__uget_cheatProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_update_0(jm_getInputSensor_0(\AllBinaryGameCanvas__uget_sensorGameUpdateProcessor\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_process_0(\AllBinaryGameCanvas__uget_gameInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_process_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_process_0(\AllBinaryGameCanvas__uget_startIntermissionProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_threadInit_0\(this : jl) return jl is
+begin
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_processGame_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \RunnableCanvas__m_process_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\AllBinaryMediaManager__s_update_0\) then
+        if jt(jnot(jm_process_0(\AllBinaryGameCanvas__uget_primaryPlayerQueue\(this)))) then
+            jdisc := jm_process_0(\AllBinaryGameCanvas__uget_secondaryPlayerQueue\(this));
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+    end if;
+    jdisc := jm_process_0(\AllBinaryGameCanvas__uget_mainStateProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_processInputList_0(\AllBinaryGameCanvas__uget_menuInputProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_process_0(\AllBinaryGameCanvas__uget_endGameProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_nextFrame_0(\AllBinaryGameCanvas__uget_baseGameStatistics\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_notifyDonePainting_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_notifyObject_1__hO\(\AllBinaryGameCanvas__uget_threadObjectUtil\(this), this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_shouldWait_0\(this : jl) return jl is
+    variable l_features : jl;
+    variable l_openGLImageSpecificFactory : jl;
+    variable jdisc : jl;
+begin
+    l_features := \Features__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\AndroidUtil__s_isAndroid_0\) then
+    elsif jt(\jm_isFeature_1__hU\(l_features, jgetf_OPENGL_2D(\AllBinaryGameCanvas__uget_openGLFeatureFactory\(this)))) then
+    else
+        if jt(\jm_isDefault_1__hU\(l_features, jgetf_OPENGL(\AllBinaryGameCanvas__uget_openGLFeatureFactory\(this)))) then
+            l_openGLImageSpecificFactory := \OpenGLImageSpecificFactory__s_getInstance_0\;
+            if (jexc /= 0) then
+                return 0;
+            end if;
+            while jt(jgetf_updating(l_openGLImageSpecificFactory)) loop
+                jdisc := \Thread__s_sleep_1__hL\(\AllBinaryGameCanvas__uget_YIELD_SLEEP\(this));
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            end loop;
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_run_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_progressCanvas : jl;
+    variable l_gameAdState : jl;
+    variable l_e : jl;
+begin
+    loop
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_START_RUNNABLE(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_RUN(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        l_progressCanvas := \ProgressCanvasFactory__s_getInstance_0\;
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_addNormalPortion_2__hIS\(l_progressCanvas, 50, jr_str("Game Thread"));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := jm_setCurrentThread_0(this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_setRunning_1__hZ\(this, 1);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        if (jm_getCustomCommandListener_0(this) = \NullCommandListener__sget_NULL_COMMAND_LISTENER\) then
+            jdisc := \Thread__s_sleep_1__hL\(\AllBinaryGameCanvas__uget_YIELD_SLEEP\(this));
+            if (jexc /= 0) then
+                exit;
+            end if;
+        end if;
+        jdisc := jm_shouldWait_0(this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := jm_threadInit_0(this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        if (jm_getCustomCommandListener_0(this) = \NullCommandListener__sget_NULL_COMMAND_LISTENER\) then
+            jdisc := \Thread__s_sleep_1__hL\(\AllBinaryGameCanvas__uget_YIELD_SLEEP\(this));
+            if (jexc /= 0) then
+                exit;
+            end if;
+        end if;
+        jdisc := jm_open_0(this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        l_gameAdState := jm_getCurrentInstance_0(\AllBinaryGameCanvas__uget_gameAdStateFactory\(this));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := jm_init_0(l_gameAdState);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_setGameIsReady_1__hZ\(l_gameAdState, 1);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_run_1__hO\(\AllBinaryGameCanvas__uget_gameBehavior\(this), this);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_END_RUNNABLE(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_RUN(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+        if (jexc /= 0) then
+            exit;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        jdisc := \jm_put_4__hSOSU\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_EXCEPTION(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, jgetf_RUN(\AllBinaryGameCanvas__uget_commonStrings\(this)), l_e);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_run2_0\(this : jl) return jl is
+    variable l_features : jl;
+    variable jdisc : jl;
+    variable l_currentDisplayableFactory : jl;
+begin
+    l_features := \Features__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if (jt(\jm_isDefault_1__hU\(l_features, jgetf_OPENGL_AS_GAME_THREAD(\AllBinaryGameCanvas__uget_openGLFeatureFactory\(this)))) or jt(\J2MEUtil__s_isHTML_0\)) then
+        if jt(\jm_isDefault_1__hU\(l_features, jgetf_OPENGL_AS_GAME_THREAD(\AllBinaryGameCanvas__uget_openGLFeatureFactory\(this)))) then
+            jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_getName_0(jgetf_OPENGL_AS_GAME_THREAD(\AllBinaryGameCanvas__uget_openGLFeatureFactory\(this))), this, jgetf_RUN(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+        if jt(\J2MEUtil__s_isHTML_0\) then
+            jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_HTML(\GraphicsStrings__s_getInstance_0\), this, jgetf_RUN(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+            if (jexc /= 0) then
+                return 0;
+            end if;
+        end if;
+        l_currentDisplayableFactory := \CurrentDisplayableFactory__s_getInstance_0\;
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_setRunnable_1__hO\(l_currentDisplayableFactory, \AllBinaryGameCanvas__uget_gameRunnable\(this));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_setDisplayable_1__hO\(l_currentDisplayableFactory, this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_onResume_0(\OpenGLThreadUtil__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    elsif jt(\jm_isDefault_1__hU\(l_features, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(\AllBinaryGameCanvas__uget_openGLFeatureFactory\(this)))) then
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jm_getName_0(jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(\AllBinaryGameCanvas__uget_openGLFeatureFactory\(this))), this, jgetf_RUN(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_onResume_0(\OpenGLThreadUtil__s_getInstance_0\);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        while jt(jm_isRunning_0(this)) loop
+            jdisc := jm_run3_0(this);
+            if (jexc /= 0) then
+                exit;
+            end if;
+        end loop;
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_end_0(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    else
+        jdisc := \jm_putF_3__hSOS\(\AllBinaryGameCanvas__uget_logUtil\(this), jr_str("this thread"), this, jgetf_RUN(\AllBinaryGameCanvas__uget_commonStrings\(this)));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        while jt(jm_isRunning_0(this)) loop
+            jdisc := jm_run3_0(this);
+            if (jexc /= 0) then
+                exit;
+            end if;
+        end loop;
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := jm_end_0(this);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_run3_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \jm_setStartTime_1__hL\(\AllBinaryGameCanvas__uget_loopTimeHelper\(this), jm_setStartTime_0(\AllBinaryGameCanvas__uget_gameTickTimeDelayHelper\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_update_0(\AllBinaryGameCanvas__uget_gameTickDisplayInfoSingleton\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_processGame_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_processLoopSleep_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setRunning_1__pZ\(this : jl; p_running : jl) return jl is
+    variable l_running : jl;
+    variable jdisc : jl;
+    variable l_features : jl;
+    variable l_currentDisplayableFactory : jl;
+    variable l_e : jl;
+begin
+    l_running := p_running;
+    jdisc := \RunnableCanvas__m_setRunning_1__hZ\(this, l_running);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    loop
+        l_features := \Features__s_getInstance_0\;
+        if (jexc /= 0) then
+            exit;
+        end if;
+        if jt(l_running) then
+        else
+            if (jt(\jm_isDefault_1__hU\(l_features, jgetf_OPENGL(\AllBinaryGameCanvas__uget_openGLFeatureFactory\(this)))) or jt(\SWTUtil__sget_isSWT\)) then
+                if (jm_getGameType_0(jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this))) /= jgetf_BOT(\AllBinaryGameCanvas__uget_gameTypeFactory\(this))) then
+                    l_currentDisplayableFactory := \CurrentDisplayableFactory__s_getInstance_0\;
+                    if (jexc /= 0) then
+                        exit;
+                    end if;
+                    jdisc := jm_clearRunnable_0(l_currentDisplayableFactory);
+                    if (jexc /= 0) then
+                        exit;
+                    end if;
+                end if;
+                jdisc := jm_end_0(this);
+                if (jexc /= 0) then
+                    exit;
+                end if;
+            end if;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
+        l_e := jexc;
+        jexc := 0;
+        jdisc := \jm_put_4__hSOUU\(\AllBinaryGameCanvas__uget_logUtil\(this), jgetf_EXCEPTION(\AllBinaryGameCanvas__uget_commonStrings\(this)), this, \AllBinaryGameCanvas__uget_SET_RUNNING\(this), l_e);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_end_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := jm_endRecording_0(\AllBinaryGameCanvas__uget_screenCapture\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_add_1__hS\(\AllBinaryGameCanvas__uget_baseGameStatistics\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jm_toString_0(\AllBinaryGameCanvas__uget_baseGameStatistics\(this))), jgetf_NEW_LINE(\CommonSeps__s_getInstance_0\))));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_init_0(\AllBinaryGameCanvas__uget_baseGameStatistics\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_removeListener_1__hO\(\AllBinaryGameCanvas__uget_gameKeyEventHandler\(this), \AllBinaryGameCanvas__uget_cheatProcessor\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_close_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_removeAllGameKeyInputListeners_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_endGameThread_0(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_endGameThread_0\(this : jl) return jl is
+    variable jdisc : jl;
+    variable l_gameAdState : jl;
+begin
+    jdisc := \jm_removeListener_1__hO\(\DisplayChangeEventHandler__s_getInstance_0\, this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_clear_0(\GameLevelDisplayChangeEventListenersFactory__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_gameAdState := jm_getCurrentInstance_0(\AllBinaryGameCanvas__uget_gameAdStateFactory\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_notPlayingAdState_0(l_gameAdState);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_createHighScore_1__pL\(this : jl; p_score : jl) return jl is
+    variable l_score : jl;
+    variable l_gameInfo : jl;
+begin
+    l_score := p_score;
+    l_gameInfo := jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return \HighScore__new_4\(0, jr_str("NONE"), \GameInfo__new_5\(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jgetf_PLAYER_TYPE_ONE(\PlayerTypesFactory__s_getInstance_0\), 0, 0), l_score);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ\(this : jl; p_abeClientInformation : jl; p_name : jl; p_score : jl; p_autoSubmit : jl; p_isLast : jl) return jl is
+    variable l_abeClientInformation : jl;
+    variable l_name : jl;
+    variable l_score : jl;
+    variable l_autoSubmit : jl;
+    variable l_isLast : jl;
+    variable jdisc : jl;
+begin
+    l_abeClientInformation := p_abeClientInformation;
+    l_name := p_name;
+    l_score := p_score;
+    l_autoSubmit := p_autoSubmit;
+    l_isLast := p_isLast;
+    jdisc := \jm_setHighScore_6__hOOSLZZ\(\AllBinaryGameCanvas__uget_gameBehavior\(this), l_abeClientInformation, this, l_name, l_score, l_autoSubmit, l_isLast);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ\(this : jl; p_abeClientInformation : jl; p_name : jl; p_score : jl; p_autoSubmit : jl; p_isLast : jl) return jl is
+    variable l_abeClientInformation : jl;
+    variable l_name : jl;
+    variable l_score : jl;
+    variable l_autoSubmit : jl;
+    variable l_isLast : jl;
+    variable l_highScore : jl;
+    variable l_textBox : jl;
+    variable jdisc : jl;
+begin
+    l_abeClientInformation := p_abeClientInformation;
+    l_name := p_name;
+    l_score := p_score;
+    l_autoSubmit := p_autoSubmit;
+    l_isLast := p_isLast;
+    l_highScore := \jm_createHighScore_1__hL\(this, l_score);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_textBox := \HighScoreTextBox__new_9\(\AllBinaryGameCanvas__uget_highScoresFactoryInterface\(this), \AllBinaryGameCanvas__uget_highScoresHelper\(this), l_abeClientInformation, jm_getGameInfo_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)), jm_getCustomCommandListener_0(this), l_name, l_highScore, jm_getBackgroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)), jm_getForegroundBasicColor_0(\AllBinaryGameCanvas__uget_gameLayerManager\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(l_isLast) then
+        jdisc := \jm_commandAction_2__hUO\(jm_getCustomCommandListener_0(this), jgetf_SET_MENU_DISPLAYABLE(\GameCommandsFactory__s_getInstance_0\), l_textBox);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    if jt(l_autoSubmit) then
+        jdisc := \jm_runTask_1__hO\(\SecondaryThreadPool__s_getInstance_0\, \SaveHighScoreRunnable__new_2\(l_isLast, l_textBox));
+        if (jexc /= 0) then
+            return 0;
+        end if;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getGameStateTimeHelper_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_gameStateTimeHelper\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setInitialized_1__pZ\(this : jl; p_initialized : jl) return jl is
+    variable l_initialized : jl;
+    variable jdisc : jl;
+begin
+    l_initialized := p_initialized;
+    jdisc := \AllBinaryGameCanvas__uset_initialized\(this, l_initialized);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_isInitialized_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_initialized\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getSourceId_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__sget_id\;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setProgressPaintable_1__pO\(this : jl; p_paintable : jl) return jl is
+    variable l_paintable : jl;
+    variable jdisc : jl;
+begin
+    l_paintable := p_paintable;
+    jdisc := \AllBinaryGameCanvas__uset_progressPaintable\(this, l_paintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getStartIntermissionInterface_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_startIntermissionInterface\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_endLevelIntermissionInterface\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setTouchPaintableP_1__pO\(this : jl; p_paintable : jl) return jl is
+    variable l_paintable : jl;
+    variable jdisc : jl;
+begin
+    l_paintable := p_paintable;
+    jdisc := \AllBinaryGameCanvas__uset_touchPaintable\(this, l_paintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getTouchPaintableP_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_touchPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setEndGamePaintable_1__pO\(this : jl; p_endGamePaintable : jl) return jl is
+    variable l_endGamePaintable : jl;
+    variable jdisc : jl;
+begin
+    l_endGamePaintable := p_endGamePaintable;
+    jdisc := \AllBinaryGameCanvas__uset_endGamePaintable\(this, l_endGamePaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getEndGamePaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_endGamePaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO\(this : jl; p_intermissionPaintable : jl) return jl is
+    variable l_intermissionPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_intermissionPaintable := p_intermissionPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_intermissionPaintable\(this, l_intermissionPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getIntermissionPaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_intermissionPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getEndGameInfoP_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_endGameInfo\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO\(this : jl; p_highScoresPaintable : jl) return jl is
+    variable l_highScoresPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_highScoresPaintable := p_highScoresPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_highScoresPaintable\(this, l_highScoresPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getHighScoresPaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_highScoresPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getRealHighScoresPaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_realHighScoresPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_clearPlayerGameInputList_0\(this : jl) return jl is
+    variable l_playerGameInput : jl;
+    variable l_index : jl;
+    variable jfirst_N132911 : boolean;
+    variable jdisc : jl;
+begin
+    l_playerGameInput := 0;
+    l_index := ji((jm_size_0(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this)) - 1));
+    jfirst_N132911 := true;
+    loop
+        if (not jfirst_N132911) then
+            l_index := ji((l_index - 1));
+        end if;
+        jfirst_N132911 := false;
+        if (not (l_index >= 0)) then
+            exit;
+        end if;
+        l_playerGameInput := \jm_get_1__hI\(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this), l_index);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        jdisc := \jm_removeListener_1__hO\(\AllBinaryGameCanvas__uget_gameKeyEventHandler\(this), l_playerGameInput);
+        if (jexc /= 0) then
+            exit;
+        end if;
+    end loop;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := jm_clear_0(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_addPlayerGameInput_1__pO\(this : jl; p_playerGameInput : jl) return jl is
+    variable l_playerGameInput : jl;
+    variable jdisc : jl;
+begin
+    l_playerGameInput := p_playerGameInput;
+    jdisc := \jm_add_1__hO\(\AllBinaryGameCanvas__uget_localPlayerGameInputList\(this), l_playerGameInput);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO\(this : jl; p_menuInputProcessor : jl) return jl is
+    variable l_menuInputProcessor : jl;
+    variable jdisc : jl;
+begin
+    l_menuInputProcessor := p_menuInputProcessor;
+    jdisc := \AllBinaryGameCanvas__uset_menuInputProcessor\(this, l_menuInputProcessor);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getMenuInputProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_menuInputProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getMenuForm_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_menuForm\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setMenuForm_1__pO\(this : jl; p_menuForm : jl) return jl is
+    variable l_menuForm : jl;
+    variable jdisc : jl;
+begin
+    l_menuForm := p_menuForm;
+    jdisc := \AllBinaryGameCanvas__uset_menuForm\(this, l_menuForm);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getStartLevel_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_startLevel\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setStartLevel_1__pI\(this : jl; p_startLevel : jl) return jl is
+    variable l_startLevel : jl;
+    variable jdisc : jl;
+begin
+    l_startLevel := p_startLevel;
+    jdisc := \AllBinaryGameCanvas__uset_startLevel\(this, l_startLevel);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO\(this : jl; p_touchButtonsPaintable : jl) return jl is
+    variable l_touchButtonsPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_touchButtonsPaintable := p_touchButtonsPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_touchButtonsPaintable\(this, l_touchButtonsPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getTouchButtonsPaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_touchButtonsPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setGameInputProcessor_1__pO\(this : jl; p_gameInputProcessor : jl) return jl is
+    variable l_gameInputProcessor : jl;
+    variable jdisc : jl;
+begin
+    l_gameInputProcessor := p_gameInputProcessor;
+    jdisc := \AllBinaryGameCanvas__uset_gameInputProcessor\(this, l_gameInputProcessor);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getGameInputProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_gameInputProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setEndGameProcessor_1__pO\(this : jl; p_endGameProcessor : jl) return jl is
+    variable l_endGameProcessor : jl;
+    variable jdisc : jl;
+begin
+    l_endGameProcessor := p_endGameProcessor;
+    jdisc := \AllBinaryGameCanvas__uset_endGameProcessor\(this, l_endGameProcessor);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getEndGameProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_endGameProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO\(this : jl; p_endGameStatePaintable : jl) return jl is
+    variable l_endGameStatePaintable : jl;
+    variable jdisc : jl;
+begin
+    l_endGameStatePaintable := p_endGameStatePaintable;
+    jdisc := \AllBinaryGameCanvas__uset_endGameStatePaintable\(this, l_endGameStatePaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getEndGameStatePaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_endGameStatePaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO\(this : jl; p_nonBotPaintable : jl) return jl is
+    variable l_nonBotPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_nonBotPaintable := p_nonBotPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_nonBotPaintable\(this, l_nonBotPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getNonBotPaintableP_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_nonBotPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO\(this : jl; p_startIntermissionPaintable : jl) return jl is
+    variable l_startIntermissionPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_startIntermissionPaintable := p_startIntermissionPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_startIntermissionPaintable\(this, l_startIntermissionPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getStartIntermissionPaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_startIntermissionPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setMainStateProcessor_1__pO\(this : jl; p_mainStateProcessor : jl) return jl is
+    variable l_mainStateProcessor : jl;
+    variable jdisc : jl;
+begin
+    l_mainStateProcessor := p_mainStateProcessor;
+    jdisc := \AllBinaryGameCanvas__uset_mainStateProcessor\(this, l_mainStateProcessor);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getMainStateProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_mainStateProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO\(this : jl; p_processGameProcessor : jl) return jl is
+    variable l_processGameProcessor : jl;
+    variable jdisc : jl;
+begin
+    l_processGameProcessor := p_processGameProcessor;
+    jdisc := \AllBinaryGameCanvas__uset_processGameProcessor\(this, l_processGameProcessor);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getProcessGameProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_processGameProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO\(this : jl; p_openMenuPaintable : jl) return jl is
+    variable l_openMenuPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_openMenuPaintable := p_openMenuPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_openMenuPaintable\(this, l_openMenuPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getOpenMenuPaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_openMenuPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO\(this : jl; p_popupMenuInputProcessor : jl) return jl is
+    variable l_popupMenuInputProcessor : jl;
+    variable jdisc : jl;
+begin
+    l_popupMenuInputProcessor := p_popupMenuInputProcessor;
+    jdisc := \AllBinaryGameCanvas__uset_popupMenuInputProcessor\(this, l_popupMenuInputProcessor);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getPopupMenuInputProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_popupMenuInputProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getSensorGameUpdateProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_sensorGameUpdateProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getRawGameInputProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_rawGameInputProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getRawInputProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_rawInputProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setInputProcessor_1__pO\(this : jl; p_inputProcessor : jl) return jl is
+    variable l_inputProcessor : jl;
+    variable jdisc : jl;
+begin
+    l_inputProcessor := p_inputProcessor;
+    jdisc := \AllBinaryGameCanvas__uset_inputProcessor\(this, l_inputProcessor);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getInputProcessor_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_inputProcessor\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setMenuPaintable_1__pO\(this : jl; p_menuPaintable : jl) return jl is
+    variable l_menuPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_menuPaintable := p_menuPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_menuPaintable\(this, l_menuPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getMenuPaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_menuPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setFormPaintable_1__pO\(this : jl; p_formPaintable : jl) return jl is
+    variable l_formPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_formPaintable := p_formPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_formPaintable\(this, l_formPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getFormPaintable_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_formPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO\(this : jl; p_gameSpecificPaintable : jl) return jl is
+    variable l_gameSpecificPaintable : jl;
+    variable jdisc : jl;
+begin
+    l_gameSpecificPaintable := p_gameSpecificPaintable;
+    jdisc := \AllBinaryGameCanvas__uset_gameSpecificPaintable\(this, l_gameSpecificPaintable);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getGameSpecificPaintableP_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__uget_gameSpecificPaintable\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_isSingleThread_0\(this : jl) return jl is
+begin
+    return jb((jt(jm_isAnyThreed_0(\OpenGLFeatureUtil__s_getInstance_0\)) or jt(\SWTUtil__sget_isSWT\)));
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_isRunningInAnotherThread_0\(this : jl) return jl is
+    variable l_features : jl;
+    variable l_openGLFeatureFactory : jl;
+begin
+    l_features := \Features__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_openGLFeatureFactory := \OpenGLFeatureFactory__s_getInstance_0\;
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    if jt(\jm_isDefault_1__hU\(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) then
+        return 1;
+    else
+        return jm_isRunning_0(this);
+    end if;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getType_0\(this : jl) return jl is
+begin
+    return \AllBinaryGameCanvas__sget_TYPE\;
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_getTitle_0\(this : jl) return jl is
+begin
+    return \RunnableCanvas__m_getTitle_0\(this);
+    return 0;
+end function;
+impure function \AllBinaryGameCanvas__m_isPaused_0\(this : jl) return jl is
+begin
+    return \RunnableCanvas__m_isPaused_0\(this);
+    return 0;
+end function;
+

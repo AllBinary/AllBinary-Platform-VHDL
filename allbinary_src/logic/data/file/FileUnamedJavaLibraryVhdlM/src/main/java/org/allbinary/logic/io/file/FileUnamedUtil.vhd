@@ -1,0 +1,102 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.io.file
+-- jclass FileUnamedUtil extends Object
+-- jfield FileUnamedUtil commonSeps
+variable \FileUnamedUtil__sinit\ : jl := 0;
+variable \FileUnamedUtil__sv_instance\ : jl := 0;
+impure function \FileUnamedUtil__sget_instance\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \FileUnamedUtil__clinit\;
+    return \FileUnamedUtil__sv_instance\;
+end function;
+impure function \FileUnamedUtil__sset_instance\(v : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \FileUnamedUtil__clinit\;
+    \FileUnamedUtil__sv_instance\ := v;
+    return v;
+end function;
+impure function \FileUnamedUtil__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\FileUnamedUtil__sinit\ /= 0) then
+        return 0;
+    end if;
+    \FileUnamedUtil__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    \FileUnamedUtil__sv_instance\ := \FileUnamedUtil__new_0\;
+    return 0;
+end function;
+impure function \FileUnamedUtil__initFields\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \FileUnamedUtil__uset_commonSeps\(this, \CommonSeps__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \FileUnamedUtil__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return \FileUnamedUtil__initFields\(this);
+end function;
+impure function \FileUnamedUtil__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \FileUnamedUtil__clinit\;
+    this := jnew(jcid_FileUnamedUtil, jsize_FileUnamedUtil);
+    jdisc := \FileUnamedUtil__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \FileUnamedUtil__s_getInstance_0\ return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \FileUnamedUtil__clinit\;
+    return \FileUnamedUtil__sget_instance\;
+    return 0;
+end function;
+impure function \FileUnamedUtil__m_process_1__pS\(this : jl; p_string : jl) return jl is
+    variable l_string : jl;
+    variable l_simplifiedString : jl;
+begin
+    l_string := p_string;
+    l_simplifiedString := jm_toLowerCase_0(l_string);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_simplifiedString := \jm_replace_2__hSS\(l_simplifiedString, jgetf_SPACE(\FileUnamedUtil__uget_commonSeps\(this)), jgetf_UNDERSCORE(\FileUnamedUtil__uget_commonSeps\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_simplifiedString := \jm_replace_2__hSS\(l_simplifiedString, jgetf_DASH(\FileUnamedUtil__uget_commonSeps\(this)), jgetf_UNDERSCORE(\FileUnamedUtil__uget_commonSeps\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return l_simplifiedString;
+    return 0;
+end function;
+

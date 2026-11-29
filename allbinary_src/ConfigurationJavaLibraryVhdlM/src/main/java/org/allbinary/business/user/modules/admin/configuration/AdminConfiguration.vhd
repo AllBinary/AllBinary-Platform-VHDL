@@ -1,0 +1,184 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2011 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.business.user.modules.admin.configuration
+-- jclass AdminConfiguration extends Object implements AdminConfigurationInterface
+-- jfield AdminConfiguration logUtil commonStrings contextConfigurationInterface
+variable \AdminConfiguration__sinit\ : jl := 0;
+impure function \AdminConfiguration__clinit\ return jl is
+    variable jdisc : jl;
+begin
+    if (\AdminConfiguration__sinit\ /= 0) then
+        return 0;
+    end if;
+    \AdminConfiguration__sinit\ := 1;
+    jdisc := \Object__clinit\;
+    return 0;
+end function;
+impure function \AdminConfiguration__initFields\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \AdminConfiguration__uset_logUtil\(this, \LogUtil__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AdminConfiguration__uset_commonStrings\(this, \CommonStrings__s_getInstance_0\);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AdminConfiguration__init_0\(this : jl) return jl is
+    variable jdisc : jl;
+begin
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AdminConfiguration__initFields\(this);
+    jdisc := \jm_putF_3__hSOS\(\AdminConfiguration__uget_logUtil\(this), jgetf_START(\AdminConfiguration__uget_commonStrings\(this)), this, jgetf_CONSTRUCTOR(\AdminConfiguration__uget_commonStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AdminConfiguration__uset_contextConfigurationInterface\(this, \jm_getInstance_1__hS\(\ContextConfigurationInterfaceFactory__s_getInstance_0\, \AdminConfigurationData__sget_CONTEXTNAME\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AdminConfiguration__new_0\ return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \AdminConfiguration__clinit\;
+    this := jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
+    jdisc := \AdminConfiguration__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \AdminConfiguration__init_1\(this : jl; p_request : jl) return jl is
+    variable l_request : jl;
+    variable jdisc : jl;
+begin
+    l_request := p_request;
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AdminConfiguration__initFields\(this);
+    jdisc := \jm_putF_3__hSOS\(\AdminConfiguration__uget_logUtil\(this), jgetf_START(\AdminConfiguration__uget_commonStrings\(this)), this, jgetf_CONSTRUCTOR(\AdminConfiguration__uget_commonStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_getFormData_1__hU\(this, jm_toHashMap_0(\RequestParams__new_1\(l_request)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AdminConfiguration__new_1\(p_request : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \AdminConfiguration__clinit\;
+    this := jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
+    jdisc := \AdminConfiguration__init_1\(this, p_request);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \AdminConfiguration__init_b_1\(this : jl; p_storeHashMap : jl) return jl is
+    variable l_storeHashMap : jl;
+    variable jdisc : jl;
+begin
+    l_storeHashMap := p_storeHashMap;
+    jdisc := \Object__init_0\(this);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \AdminConfiguration__initFields\(this);
+    jdisc := \jm_putF_3__hSOS\(\AdminConfiguration__uget_logUtil\(this), jgetf_START(\AdminConfiguration__uget_commonStrings\(this)), this, jgetf_CONSTRUCTOR(\AdminConfiguration__uget_commonStrings\(this)));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_getFormData_1__hO\(this, l_storeHashMap);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AdminConfiguration__new_b_1\(p_storeHashMap : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \AdminConfiguration__clinit\;
+    this := jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
+    jdisc := \AdminConfiguration__init_b_1\(this, p_storeHashMap);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \AdminConfiguration__m_getFormData_1__pO\(this : jl; p_storeHashMap : jl) return jl is
+    variable l_storeHashMap : jl;
+    variable jdisc : jl;
+begin
+    l_storeHashMap := p_storeHashMap;
+    jdisc := \jm_putF_3__hSOS\(\AdminConfiguration__uget_logUtil\(this), jgetf_START(\AdminConfiguration__uget_commonStrings\(this)), this, jr_str("getFormData"));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_setContextConfigurationInterface_1__hO\(this, \ContextConfiguration__new_1\(l_storeHashMap));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AdminConfiguration__m_write_0\(this : jl) return jl is
+    variable l_contextConfigurationDomDocumentMapping : jl;
+    variable l_cryptFileWriter : jl;
+    variable jdisc : jl;
+begin
+    l_contextConfigurationDomDocumentMapping := \ContextConfigurationDomDocumentMapping__new_1\(jm_getContextConfigurationInterface_0(this));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    l_cryptFileWriter := \CryptFileWriter__new_2\(jgetf_UNCRYPTED_EXTENSION(\ContextConfigurationData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\ContextConfigurationData__s_getInstance_0\));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    jdisc := \jm_write_2__hUU\(l_cryptFileWriter, \ContextConfigurationPathUtil__s_getAbPath_1__hS\(\AdminConfigurationData__sget_CONTEXTNAME\), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping));
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return 0;
+end function;
+impure function \AdminConfiguration__m_getContextConfigurationInterface_0\(this : jl) return jl is
+begin
+    return \AdminConfiguration__uget_contextConfigurationInterface\(this);
+    return 0;
+end function;
+impure function \AdminConfiguration__m_setContextConfigurationInterface_1__pO\(this : jl; p_contextConfigurationInterface : jl) return jl is
+    variable l_contextConfigurationInterface : jl;
+    variable jdisc : jl;
+begin
+    l_contextConfigurationInterface := p_contextConfigurationInterface;
+    jdisc := \AdminConfiguration__uset_contextConfigurationInterface\(this, l_contextConfigurationInterface);
+    return 0;
+end function;
+
