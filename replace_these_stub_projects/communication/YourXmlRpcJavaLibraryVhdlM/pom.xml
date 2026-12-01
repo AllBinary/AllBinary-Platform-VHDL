@@ -26,7 +26,7 @@
         <cygwin.home>G:/cygwin64</cygwin.home>
         <planned.language>vhdl</planned.language>
         <planned.compiler>C:/ghdl-mcode-6.1.0-ucrt64/bin/ghdl.exe</planned.compiler>
-        <planned.compiler.flags>--std=08</planned.compiler.flags>
+        <planned.compiler.flags>--std=02</planned.compiler.flags>
         <planned.runtime.directory>G:/mnt/bc/mydev/workvhdl/j2me/J2SEForVhdlLibraryVhdlM/src/main/java</planned.runtime.directory>
         <planned.fail.on.error>true</planned.fail.on.error>
         <buildLabel>${project.version}</buildLabel>
