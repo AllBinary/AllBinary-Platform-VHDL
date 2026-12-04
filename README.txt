@@ -1,4 +1,4 @@
-AllBinary Platform for VHDL (GHDL)
+AllBinary Platform Very High Speed Integrated Circuit Hardware Description Language (VHDL, GHDL)
 
 This is the AllBinary Platform working tree for the VHDL (GHDL) target.
 The main AllBinary Platform repository contains the Java sources and
