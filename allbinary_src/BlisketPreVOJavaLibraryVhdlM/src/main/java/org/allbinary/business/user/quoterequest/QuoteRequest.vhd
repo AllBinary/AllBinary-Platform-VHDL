@@ -65,23 +65,23 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setProjectInfo_1__hO\(this, \jm_getParameter_1__hS\(l_request, jgetf_PROJECT_INFO(l_quoteRequestData)));
+    jdisc := \jm_setProjectInfo_1__hO__xString\(this, \jm_getParameter_1__hS\(l_request, jgetf_PROJECT_INFO(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setUserComments_1__hO\(this, \jm_getParameter_1__hS\(l_request, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)));
+    jdisc := \jm_setUserComments_1__hO__xString\(this, \jm_getParameter_1__hS\(l_request, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBudget_1__hO\(this, \jm_getParameter_1__hS\(l_request, jgetf_BUDGET(l_quoteRequestData)));
+    jdisc := \jm_setBudget_1__hO__xString\(this, \jm_getParameter_1__hS\(l_request, jgetf_BUDGET(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTimeFrame_1__hO\(this, \jm_getParameter_1__hS\(l_request, jgetf_TIMEFRAME(l_quoteRequestData)));
+    jdisc := \jm_setTimeFrame_1__hO__xString\(this, \jm_getParameter_1__hS\(l_request, jgetf_TIMEFRAME(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setComments_1__hO\(this, \jm_getParameter_1__hS\(l_request, jgetf_COMMENTS(l_quoteRequestData)));
+    jdisc := \jm_setComments_1__hO__xString\(this, \jm_getParameter_1__hS\(l_request, jgetf_COMMENTS(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -124,27 +124,27 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setUserName_1__hO\(this, \jm_get_1__hS\(l_hashMap, \UserData__sget_USERNAME\));
+    jdisc := \jm_setUserName_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, \UserData__sget_USERNAME\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setProjectInfo_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_PROJECT_INFO(l_quoteRequestData)));
+    jdisc := \jm_setProjectInfo_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_PROJECT_INFO(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setUserComments_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)));
+    jdisc := \jm_setUserComments_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBudget_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_BUDGET(l_quoteRequestData)));
+    jdisc := \jm_setBudget_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_BUDGET(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTimeFrame_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_TIMEFRAME(l_quoteRequestData)));
+    jdisc := \jm_setTimeFrame_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_TIMEFRAME(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setComments_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_COMMENTS(l_quoteRequestData)));
+    jdisc := \jm_setComments_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_COMMENTS(l_quoteRequestData)));
     if (jexc /= 0) then
         return 0;
     end if;

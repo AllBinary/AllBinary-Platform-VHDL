@@ -65,19 +65,19 @@ begin
     return \ThreadObjectUtil__sget_instance\;
     return 0;
 end function;
-impure function \ThreadObjectUtil__m_notifyObject_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \ThreadObjectUtil__m_notifyObject_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
     return 0;
 end function;
-impure function \ThreadObjectUtil__m_waitObject_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \ThreadObjectUtil__m_waitObject_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
     return 0;
 end function;
-impure function \ThreadObjectUtil__m_waitObjectFor_2__pOL\(this : jl; p_anyType : jl; p_delay : jl) return jl is
+impure function \ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long\(this : jl; p_anyType : jl; p_delay : jl) return jl is
     variable l_anyType : jl;
     variable l_delay : jl;
 begin
@@ -85,7 +85,7 @@ begin
     l_delay := p_delay;
     return 0;
 end function;
-impure function \ThreadObjectUtil__m_processThread_1__pO\(this : jl; p_runnable : jl) return jl is
+impure function \ThreadObjectUtil__m_processThread_1__pO__xRunnable\(this : jl; p_runnable : jl) return jl is
     variable l_runnable : jl;
     variable jdisc : jl;
 begin

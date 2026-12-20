@@ -65,48 +65,48 @@ begin
     end if;
     return this;
 end function;
-impure function \PlayerGameInput__m_onPressGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \jm_add_1__hO\(this, l_gameKeyEvent);
+    jdisc := \jm_add_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addForRemoval_1__hO\(this, l_gameKeyEvent);
+    jdisc := \jm_addForRemoval_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PlayerGameInput__m_onDownGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \jm_add_1__hO\(this, l_gameKeyEvent);
+    jdisc := \jm_add_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PlayerGameInput__m_onDownKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \jm_add_1__hO\(this, l_gameKeyEvent);
+    jdisc := \jm_add_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addForRemoval_1__hO\(this, l_gameKeyEvent);
+    jdisc := \jm_addForRemoval_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PlayerGameInput__m_onDownKey_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \PlayerGameInput__m_onDownKey_1__pO__xInteger\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
@@ -117,24 +117,24 @@ begin
     end if;
     return 0;
 end function;
-impure function \PlayerGameInput__m_onUpGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \jm_addForRemoval_1__hO\(this, l_gameKeyEvent);
+    jdisc := \jm_addForRemoval_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PlayerGameInput__m_onUpKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \PlayerGameInput__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin

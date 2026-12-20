@@ -103,7 +103,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \UnitLayer__uset_decelerationBasicDecimal\(this, \BasicDecimal__new_1\(((-1000))));
+    jdisc := \UnitLayer__uset_decelerationBasicDecimal\(this, \BasicDecimal__new_1\((-1000)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -115,7 +115,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \UnitLayer__uset_captionAnimationHelper\(this, \CaptionAnimationHelper__new_5\(\jm_getInstance_1__hI\(\jm_get_1__hS\(\FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0\, jgetf_RESOURCE(\LayerCaptionResources__s_getInstance_0\)), 0), ((-23)), ((-25)), 6, 0));
+    jdisc := \UnitLayer__uset_captionAnimationHelper\(this, \CaptionAnimationHelper__new_5\(\jm_getInstance_1__hI\(\jm_get_1__hS\(\FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0\, jgetf_RESOURCE(\LayerCaptionResources__s_getInstance_0\)), 0), (-23), (-25), 6, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -203,7 +203,7 @@ begin
         return 0;
     end if;
     jdisc := \UnitLayer__initFields\(this);
-    jdisc := \jm_setCollidableInferface_1__hO\(this, \CollidableUnitBehavior__new_1\(1));
+    jdisc := \jm_setCollidableInferface_1__hO__xCollidableUnitBehavior\(this, \CollidableUnitBehavior__new_1\(1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -230,7 +230,7 @@ begin
         end if;
     end if;
     if jt(\jm_isFeature_1__hU\(\Features__s_getInstance_0\, jgetf_HEALTH_BARS(\GameFeatureFactory__s_getInstance_0\))) then
-        jdisc := \UnitLayer__uset_healthBar\(this, \HealthBar__new_4\(this, jm_getHealthInterface_0(this), \HealthBarTwodAnimation__new_2\(this, jgetf_BOTTOMLEFT(\BasicHudFactory__s_getInstance_0\)), ((-1))));
+        jdisc := \UnitLayer__uset_healthBar\(this, \HealthBar__new_4\(this, jm_getHealthInterface_0(this), \HealthBarTwodAnimation__new_2\(this, jgetf_BOTTOMLEFT(\BasicHudFactory__s_getInstance_0\)), (-1)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -248,16 +248,16 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFrameByDirection_1__hO\(\UnitLayer__uget_initResourceAnimation\(this), l_direction);
+    jdisc := \jm_setFrameByDirection_1__hO__xDirection\(\UnitLayer__uget_initResourceAnimation\(this), l_direction);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFrameByDirection_1__hO\(\UnitLayer__uget_decalAnimation\(this), l_direction);
+    jdisc := \jm_setFrameByDirection_1__hO__xDirection\(\UnitLayer__uget_decalAnimation\(this), l_direction);
     if (jexc /= 0) then
         return 0;
     end if;
     jdisc := \UnitLayer__uset_rotationAnimationInterfaceP\(this, \UnitLayer__uget_indexedButShouldBeRotationAnimationInterface\(this));
-    jdisc := \jm_setFrameByDirection_1__hO\(\UnitLayer__uget_rotationAnimationInterfaceP\(this), l_direction);
+    jdisc := \jm_setFrameByDirection_1__hO__xDirection\(\UnitLayer__uget_rotationAnimationInterfaceP\(this), l_direction);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -288,27 +288,27 @@ begin
     end if;
     return this;
 end function;
-impure function \UnitLayer__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO\(this, l_allBinaryGameLayerManager);
+    jdisc := \AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(this, l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setAllBinaryGameLayerManager_1__hO\(\UnitLayer__uget_initPathAnimation\(this), l_allBinaryGameLayerManager);
+    jdisc := \jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(\UnitLayer__uget_initPathAnimation\(this), l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_updateWaypointBehavior_1__pO\(this : jl; p_geographicMapInterface : jl) return jl is
+impure function \UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap\(this : jl; p_geographicMapInterface : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_hashtable : jl;
     variable jdisc : jl;
     variable l_features : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N104611 : jl;
     variable l_waypoint : jl;
 begin
     l_geographicMapInterface := p_geographicMapInterface;
@@ -328,7 +328,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setWaypointBehavior_1__hO\(this, \UnitWaypointBehavior2__new_2\(this, \jm_getNextInstance_4__hOUUU\(\UnitLayer__uget_waypointLayerInterfaceFactoryInterface\(this), l_hashtable, \UnitLayer__uget_x\(this), \UnitLayer__uget_y\(this), \UnitLayer__uget_z\(this))));
+    jdisc := \jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2\(this, \UnitWaypointBehavior2__new_2\(this, \jm_getNextInstance_4__hOUUU\(\UnitLayer__uget_waypointLayerInterfaceFactoryInterface\(this), l_hashtable, \UnitLayer__uget_x\(this), \UnitLayer__uget_y\(this), \UnitLayer__uget_z\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -337,19 +337,19 @@ begin
         return 0;
     end if;
     if jt(\J2MEUtil__s_isHTML_0\) then
-        jtmp1 := \MultipassNoCacheWaypoint__new_2\(this, \AttackSound__s_getInstance_0\);
+        jtmp_N104611 := \MultipassNoCacheWaypoint__new_2\(this, \AttackSound__s_getInstance_0\);
     else
-        jtmp1 := \NoCacheWaypoint__new_2\(this, \AttackSound__s_getInstance_0\);
+        jtmp_N104611 := \NoCacheWaypoint__new_2\(this, \AttackSound__s_getInstance_0\);
     end if;
-    l_waypoint := jtmp1;
+    l_waypoint := jtmp_N104611;
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setWaypoint_1__hO\(jm_getWaypointBehavior_0(this), l_waypoint);
+    jdisc := \jm_setWaypoint_1__hO__xWaypointBase\(jm_getWaypointBehavior_0(this), l_waypoint);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO\(this, l_geographicMapInterface);
+    jdisc := \AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap\(this, l_geographicMapInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -359,12 +359,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_construct_1__pO\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
+impure function \UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable jdisc : jl;
 begin
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-    jdisc := \AdvancedRTSGameLayer__m_construct_1__hO\(this, l_rtsPlayerLayerInterface);
+    jdisc := \AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface\(this, l_rtsPlayerLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -410,9 +410,9 @@ impure function \UnitLayer__m_updateSensorGeographicMapCellPositionList_0\(this 
     variable l_firstColumn : jl;
     variable l_firstRow : jl;
     variable l_index : jl;
-    variable jfirst_N105285 : boolean;
+    variable jfirst_N106235 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N105293 : boolean;
+    variable jfirst_N106243 : boolean;
     variable l_geographicMapCellPosition : jl;
 begin
     if jt(jm_shouldProcess_0(\VisibleCellPositionsSingleton__s_getInstance_0\)) then
@@ -424,7 +424,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\UnitLayer__uget_sensorGeographicMapCellPositionList\(this), l_currentGeographicMapCellPosition);
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(\UnitLayer__uget_sensorGeographicMapCellPositionList\(this), l_currentGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -477,22 +477,22 @@ begin
             l_firstRow := 0;
         end if;
         l_index := ji((l_lastColumn - 1));
-        jfirst_N105285 := true;
+        jfirst_N106235 := true;
         loop
-            if (not jfirst_N105285) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N106235) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N105285 := false;
+            jfirst_N106235 := false;
             if (not (l_index >= l_firstColumn)) then
                 exit;
             end if;
             l_index2 := ji((l_lastRow - 1));
-            jfirst_N105293 := true;
+            jfirst_N106243 := true;
             loop
-                if (not jfirst_N105293) then
-                    l_index2 := ji((l_index2 - 1));
+                if (not jfirst_N106243) then
+                    l_index2 := ji(l_index2 - 1);
                 end if;
-                jfirst_N105293 := false;
+                jfirst_N106243 := false;
                 if (not (l_index2 >= l_firstRow)) then
                     exit;
                 end if;
@@ -500,8 +500,8 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                if jt(jnot(\jm_contains_1__hO\(\UnitLayer__uget_sensorGeographicMapCellPositionList\(this), l_geographicMapCellPosition))) then
-                    jdisc := \jm_add_1__hO\(\UnitLayer__uget_sensorGeographicMapCellPositionList\(this), l_geographicMapCellPosition);
+                if jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(\UnitLayer__uget_sensorGeographicMapCellPositionList\(this), l_geographicMapCellPosition))) then
+                    jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(\UnitLayer__uget_sensorGeographicMapCellPositionList\(this), l_geographicMapCellPosition);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -579,14 +579,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_setClosestGeographicMapCellHistory_1__pO\(this : jl; p_pathsList : jl) return jl is
+impure function \UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList\(this : jl; p_pathsList : jl) return jl is
     variable l_pathsList : jl;
     variable jdisc : jl;
     variable l_closestIndex : jl;
     variable l_shortestDistance : jl;
     variable l_currentDistance : jl;
     variable l_index : jl;
-    variable jfirst_N106319 : boolean;
+    variable jfirst_N107269 : boolean;
     variable l_geographicMapCellPositionBasicArrayList : jl;
     variable l_geographicMapCellPosition : jl;
 begin
@@ -595,16 +595,16 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_closestIndex := ((-1));
+    l_closestIndex := (-1);
     l_shortestDistance := \Integer__sget_MAX_VALUE\;
     l_currentDistance := \Integer__sget_MAX_VALUE\;
     l_index := ji((jm_size_0(l_pathsList) - 1));
-    jfirst_N106319 := true;
+    jfirst_N107269 := true;
     loop
-        if (not jfirst_N106319) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N107269) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N106319 := false;
+        jfirst_N107269 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -637,27 +637,27 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_teleportTo_1__hO\(this, l_geographicMapCellPosition);
+        jdisc := \jm_teleportTo_1__hO__xGeographicMapCellPosition\(this, l_geographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_init_2__pOO\(this : jl; p_geographicMapCellHistory : jl; p_geographicMapCellPositionBasicArrayList : jl) return jl is
+impure function \UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList\(this : jl; p_geographicMapCellHistory : jl; p_geographicMapCellPositionBasicArrayList : jl) return jl is
     variable l_geographicMapCellHistory : jl;
     variable l_geographicMapCellPositionBasicArrayList : jl;
     variable jdisc : jl;
 begin
     l_geographicMapCellHistory := p_geographicMapCellHistory;
     l_geographicMapCellPositionBasicArrayList := p_geographicMapCellPositionBasicArrayList;
-    jdisc := \jm_trackAll_1__hO\(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList);
+    jdisc := \jm_trackAll_1__hO__xBasicArrayList\(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_onMovement_1__pO\(this : jl; p_trackingEvent : jl) return jl is
+impure function \UnitLayer__m_onMovement_1__pO__xTrackingEvent\(this : jl; p_trackingEvent : jl) return jl is
     variable l_trackingEvent : jl;
     variable l_layerInterface : jl;
     variable jdisc : jl;
@@ -670,7 +670,7 @@ begin
             exit;
         end if;
         if (jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) /= jr_aget(jm_getGroupInterface_0(this), 0)) then
-            jdisc := \jm_add_1__hO\(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
+            jdisc := \jm_add_1__hO__xAdvancedRTSGameLayer\(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -694,7 +694,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_onMovementFound_1__pO\(this : jl; p_trackingEvent : jl) return jl is
+impure function \UnitLayer__m_onMovementFound_1__pO__xTrackingEvent\(this : jl; p_trackingEvent : jl) return jl is
     variable l_trackingEvent : jl;
     variable l_layerInterface : jl;
     variable jdisc : jl;
@@ -705,7 +705,7 @@ begin
         return 0;
     end if;
     if (jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) /= jr_aget(jm_getGroupInterface_0(this), 0)) then
-        jdisc := \jm_add_1__hO\(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
+        jdisc := \jm_add_1__hO__xAdvancedRTSGameLayer\(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -749,7 +749,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_processBuiltTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_currentFrame : jl;
     variable l_size : jl;
@@ -802,7 +802,7 @@ begin
             end if;
         end if;
     else
-        jdisc := \AdvancedRTSGameLayer__m_processBuiltTick_1__hO\(this, l_allBinaryLayerManager);
+        jdisc := \AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -811,13 +811,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_processTick_1__hO\(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager);
+    jdisc := \jm_processTick_1__hO__xAllBinaryLayerManager\(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_teleportTo_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_point : jl;
     variable jdisc : jl;
@@ -850,7 +850,7 @@ begin
         return 0;
     end if;
     l_raceTrackGeographicMap := l_geographicMapInterface;
-    if jt(jnot(\jm_isValid_1__hO\(l_raceTrackGeographicMap, l_geographicMapCellPosition))) then
+    if jt(jnot(\jm_isValid_1__hO__xGeographicMapCellPosition\(l_raceTrackGeographicMap, l_geographicMapCellPosition))) then
         jdisc := jthrow(\Exception__new_1\(jr_concat(jr_str("Position is not really on the map: "), jr_strOf(l_geographicMapCellPosition))));
         if (jexc /= 0) then
             return 0;
@@ -859,7 +859,7 @@ begin
     return l_geographicMapCellPosition;
     return 0;
 end function;
-impure function \UnitLayer__m_fire_2__pOO\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_layerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
@@ -867,7 +867,7 @@ begin
     l_layerManager := p_layerManager;
     l_gameKeyEvent := p_gameKeyEvent;
     if jt(jm_isTimeTNT_0(\UnitLayer__uget_fireTimeHelper\(this))) then
-        jdisc := \jm_fireAll_1__hO\(this, l_layerManager);
+        jdisc := \jm_fireAll_1__hO__xAllBinaryLayerManager\(this, l_layerManager);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -978,12 +978,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N110784 : boolean;
+    variable jfirst_N111734 : boolean;
     variable l_anyType : jl;
     variable l_key : jl;
     variable jdisc : jl;
@@ -998,12 +998,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N110784 := true;
+    jfirst_N111734 := true;
     loop
-        if (not jfirst_N110784) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N111734) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N110784 := false;
+        jfirst_N111734 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -1011,7 +1011,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_key := \GameKeyEventUtil__s_getKey_1__hO\(l_anyType);
+        l_key := \GameKeyEventUtil__s_getKey_1__hO__xAny\(l_anyType);
         if (jexc /= 0) then
             exit;
         end if;
@@ -1037,7 +1037,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_accelerate_1__pO\(this : jl; p_accelerate : jl) return jl is
+impure function \UnitLayer__m_accelerate_1__pO__xBasicDecimal\(this : jl; p_accelerate : jl) return jl is
     variable l_accelerate : jl;
     variable jdisc : jl;
 begin
@@ -1048,7 +1048,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_fireAll_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
     variable l_angleInfo : jl;
     variable l_angle : jl;
@@ -1072,7 +1072,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_process_3__hOII\(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90));
+    jdisc := \jm_process_3__hOII__xAllBinaryLayerManager_short_short\(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1379,7 +1379,7 @@ impure function \UnitLayer__m_trackToDXYTargetAngle_3__pIII\(this : jl; p_dx : j
     variable l_targetAngle : jl;
     variable l_list : jl;
     variable l_index : jl;
-    variable jfirst_N115749 : boolean;
+    variable jfirst_N116699 : boolean;
     variable l_steeringVisitor : jl;
     variable l_anyType : jl;
     variable jdisc : jl;
@@ -1393,12 +1393,12 @@ begin
     end if;
     if (jm_size_0(l_list) > 0) then
         l_index := ji((jm_size_0(l_list) - 1));
-        jfirst_N115749 := true;
+        jfirst_N116699 := true;
         loop
-            if (not jfirst_N115749) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N116699) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N115749 := false;
+            jfirst_N116699 := false;
             if (not (l_index >= 0)) then
                 exit;
             end if;
@@ -1456,7 +1456,7 @@ begin
             return 0;
         end if;
     else
-        jdisc := \jm_update_2__hUU\(\UnitLayer__uget_captionAnimationHelper\(this), jgetf_FIRE(\CommonPhoneStrings__s_getInstance_0\), jgetf_RED(\UnitLayer__uget_basicColorFactory\(this)));
+        jdisc := \jm_update_2__hSU\(\UnitLayer__uget_captionAnimationHelper\(this), jgetf_FIRE(\CommonPhoneStrings__s_getInstance_0\), jgetf_RED(\UnitLayer__uget_basicColorFactory\(this)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1540,11 +1540,11 @@ begin
                 end if;
                 l_x := ji((\UnitLayer__uget_x\(this) + ji(l_velocityXScaled)));
                 l_y := ji((\UnitLayer__uget_y\(this) + ji(l_velocityYScaled)));
-                l_x := \jm_keepOnMapX_3__hOII\(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this));
+                l_x := \jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int\(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this));
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_y := \jm_keepOnMapY_3__hOII\(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this));
+                l_y := \jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int\(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -1553,7 +1553,7 @@ begin
                     exit;
                 end if;
             else
-                l_allbinaryLayer := \jm_getLayerInterface_1__hO\(\DropCellPositionHistory__s_getInstance_0\, l_cellPosition);
+                l_allbinaryLayer := \jm_getLayerInterface_1__hO__xGeographicMapCellPosition\(\DropCellPositionHistory__s_getInstance_0\, l_cellPosition);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -1561,7 +1561,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_addBuildingChase_2__hOO\(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition);
+                jdisc := \jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition\(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -1617,7 +1617,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \UnitLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_viewPosition : jl;
@@ -1626,7 +1626,7 @@ impure function \UnitLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl
 begin
     l_graphics := p_graphics;
     if jt(jm_isVisible_0(this)) then
-        jdisc := \AdvancedRTSGameLayer__m_paint_1__hO\(this, l_graphics);
+        jdisc := \AdvancedRTSGameLayer__m_paint_1__hO__xGraphics\(this, l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1642,42 +1642,42 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(\UnitLayer__uget_decalAnimation\(this), l_graphics, l_viewX, l_viewY);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\UnitLayer__uget_decalAnimation\(this), l_graphics, l_viewX, l_viewY);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(\UnitLayer__uget_rangeAnimation\(this), l_graphics, l_viewX, l_viewY);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\UnitLayer__uget_rangeAnimation\(this), l_graphics, l_viewX, l_viewY);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(\UnitLayer__uget_sensorRangeAnimation\(this), l_graphics, l_viewX, l_viewY);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\UnitLayer__uget_sensorRangeAnimation\(this), l_graphics, l_viewX, l_viewY);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paint_1__hO\(\UnitLayer__uget_damageFloatersPaintableInterface\(this), l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(\UnitLayer__uget_damageFloatersPaintableInterface\(this), l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paint_1__hO\(\UnitLayer__uget_healthBar\(this), l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(\UnitLayer__uget_healthBar\(this), l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(\UnitLayer__uget_captionAnimationHelper\(this), l_graphics, l_viewX, l_viewY);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\UnitLayer__uget_captionAnimationHelper\(this), l_graphics, l_viewX, l_viewY);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(\UnitLayer__uget_pathAnimation\(this), l_graphics, l_viewX, l_viewY);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\UnitLayer__uget_pathAnimation\(this), l_graphics, l_viewX, l_viewY);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(\UnitLayer__uget_resourceAnimation\(this), l_graphics, l_viewX, l_viewY);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\UnitLayer__uget_resourceAnimation\(this), l_graphics, l_viewX, l_viewY);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \UnitLayer__m_onBuildingEvent_1__pO\(this : jl; p_event : jl) return jl is
+impure function \UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
     variable l_buildingLayer : jl;
     variable jdisc : jl;
@@ -1687,7 +1687,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_moveAwayFromBuilding_1__hO\(jm_getUnitWaypointBehavior_0(this), l_buildingLayer);
+    jdisc := \jm_moveAwayFromBuilding_1__hO__xBuildingLayer\(jm_getUnitWaypointBehavior_0(this), l_buildingLayer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1836,7 +1836,7 @@ begin
     jdisc := \UnitLayer__uset_resourceLoad\(this, ji((\UnitLayer__uget_resourceLoad\(this) + l_resource)));
     return 0;
 end function;
-impure function \UnitLayer__m_handleCost_1__pO\(this : jl; p_ownerLayer : jl) return jl is
+impure function \UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface\(this : jl; p_ownerLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable jdisc : jl;
 begin

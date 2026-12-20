@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI\(this : jl; p_allBinaryLayerManager : jl; p_layerInterface : jl; p_index : jl) return jl is
+impure function \OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int\(this : jl; p_allBinaryLayerManager : jl; p_layerInterface : jl; p_index : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_layerInterface : jl;
     variable l_index : jl;
@@ -63,13 +63,13 @@ begin
     l_layerInterface := p_layerInterface;
     l_index := p_index;
     l_gameInputInterface := l_layerInterface;
-    jdisc := \jm_processInput_1__hO\(l_gameInputInterface, l_allBinaryLayerManager);
+    jdisc := \jm_processInput_1__hO__xAllBinaryLayerManager\(l_gameInputInterface, l_allBinaryLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;

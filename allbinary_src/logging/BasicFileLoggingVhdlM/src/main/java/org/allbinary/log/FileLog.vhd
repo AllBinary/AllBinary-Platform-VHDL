@@ -301,7 +301,7 @@ begin
             exit;
         end if;
         while jt(jm_isFile_0(\FileLog__sget_logFileBak\)) loop
-            jdisc := \FileLog__sset_backupIndex\(ji((\FileLog__sget_backupIndex\ + 1)));
+            jdisc := \FileLog__sset_backupIndex\(ji(\FileLog__sget_backupIndex\ + 1));
             jdisc := \jm_delete_2__hII\(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if (jexc /= 0) then
                 exit;
@@ -446,7 +446,7 @@ begin
                 exit;
             end if;
         end if;
-        l_message := \jm_get_4__hSSSO\(\LogFormatUtil__s_getInstance_0\, l_className, l_functionName, l_specialMessage, l_exception);
+        l_message := \jm_get_4__hSSSO__xString_String_String_Throwable\(\LogFormatUtil__s_getInstance_0\, l_className, l_functionName, l_specialMessage, l_exception);
         if (jexc /= 0) then
             exit;
         end if;
@@ -534,7 +534,7 @@ begin
                 exit;
             end if;
         end if;
-        l_message := \jm_get_4__hSSSO\(\LogFormatUtil__s_getInstance_0\, l_className, l_functionName, l_specialMessage, l_exception);
+        l_message := \jm_get_4__hSSSO__xString_String_String_Exception\(\LogFormatUtil__s_getInstance_0\, l_className, l_functionName, l_specialMessage, l_exception);
         if (jexc /= 0) then
             exit;
         end if;

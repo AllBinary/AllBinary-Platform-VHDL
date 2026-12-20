@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LastKeyAIVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \LastKeyAIVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_basicAI : jl;
     variable l_key : jl;
@@ -77,7 +77,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (l_key /= ((-1))) then
+        if (l_key /= (-1)) then
             jdisc := \jm_processKeyAI_1__hI\(l_basicAI, l_key);
             if (jexc /= 0) then
                 exit;

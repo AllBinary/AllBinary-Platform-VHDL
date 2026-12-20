@@ -73,7 +73,7 @@ begin
     return \InventoryItemViewParentTagHelper__sget_instance\;
     return 0;
 end function;
-impure function \InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO\(this : jl; p_inventoryTag : jl) return jl is
+impure function \InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag\(this : jl; p_inventoryTag : jl) return jl is
     variable l_inventoryTag : jl;
     variable jdisc : jl;
     variable l_validationViewHelper : jl;
@@ -125,7 +125,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO\(this : jl; p_inventoryTag : jl) return jl is
+impure function \InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag\(this : jl; p_inventoryTag : jl) return jl is
     variable l_inventoryTag : jl;
     variable jdisc : jl;
     variable l_validationViewHelper : jl;
@@ -177,7 +177,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO\(this : jl; p_inventoryTag : jl) return jl is
+impure function \InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag\(this : jl; p_inventoryTag : jl) return jl is
     variable l_inventoryTag : jl;
     variable jdisc : jl;
     variable l_validationViewHelper : jl;
@@ -229,7 +229,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO\(this : jl; p_helperObject : jl) return jl is
+impure function \InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny\(this : jl; p_helperObject : jl) return jl is
     variable l_helperObject : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;

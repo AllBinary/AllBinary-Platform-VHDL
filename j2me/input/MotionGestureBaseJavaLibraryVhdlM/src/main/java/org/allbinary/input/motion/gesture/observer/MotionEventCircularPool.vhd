@@ -59,7 +59,7 @@ begin
         return 0;
     end if;
     jdisc := \MotionEventCircularPool__initFields\(this);
-    jdisc := \jm_initAllBinaryEventCircularPool_1__hO\(\MotionEventCircularPool__uget_eventPool\(this), \MotionEventFactory__new_2\(\MotionEventCircularPool__uget_eventPool\(this), l_id));
+    jdisc := \jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory\(\MotionEventCircularPool__uget_eventPool\(this), \MotionEventFactory__new_2\(\MotionEventCircularPool__uget_eventPool\(this), l_id));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -77,7 +77,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MotionEventCircularPool__m_getInstance_1__pO\(this : jl; p_motionGestureInput : jl) return jl is
+impure function \MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput\(this : jl; p_motionGestureInput : jl) return jl is
     variable l_motionGestureInput : jl;
 begin
     l_motionGestureInput := p_motionGestureInput;

@@ -66,11 +66,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_tmpOut := \BufferedWriter__new_1\(\FileWriter__new_1\(\AbFileNativeUtil__s_get_1__hO\(l_backupFileBak)));
+    l_tmpOut := \BufferedWriter__new_1\(\FileWriter__new_1\(\AbFileNativeUtil__s_get_1__hO__xAbFile\(l_backupFileBak)));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_tmpIn := \BufferedReader__new_1\(\FileReader__new_1\(\AbFileNativeUtil__s_get_1__hO\(l_backupFile)));
+    l_tmpIn := \BufferedReader__new_1\(\FileReader__new_1\(\AbFileNativeUtil__s_get_1__hO__xAbFile\(l_backupFile)));
     if (jexc /= 0) then
         return 0;
     end if;

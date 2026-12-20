@@ -82,7 +82,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setModel_1__hO\(jm_getActionScriptJTree_0(this), l_defaultTreeModel);
+    jdisc := \jm_setModel_1__hO__xDefaultTreeModel\(jm_getActionScriptJTree_0(this), l_defaultTreeModel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -101,7 +101,7 @@ begin
     return \GenericProfileActionScriptJPanel__uget_genericProfileActionScript\(this);
     return 0;
 end function;
-impure function \GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO\(this : jl; p_genericProfileActionScript : jl) return jl is
+impure function \GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript\(this : jl; p_genericProfileActionScript : jl) return jl is
     variable l_genericProfileActionScript : jl;
     variable jdisc : jl;
 begin
@@ -114,7 +114,7 @@ begin
     return \GenericProfileActionScriptJPanel__uget_actionScriptJTree\(this);
     return 0;
 end function;
-impure function \GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO\(this : jl; p_actionScriptJTree : jl) return jl is
+impure function \GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree\(this : jl; p_actionScriptJTree : jl) return jl is
     variable l_actionScriptJTree : jl;
     variable jdisc : jl;
 begin
@@ -133,15 +133,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GenericProfileActionScriptJPanel__u_setLayout_1__hO\(this, \GridLayout__new_2\(1, 0));
+    jdisc := \GenericProfileActionScriptJPanel__u_setLayout_1__hO__xGridLayout\(this, \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPreferredSize_1__hO\(\GenericProfileActionScriptJPanel__uget_actionScriptJTree\(this), \Dimension__new_2\(500, 500));
+    jdisc := \jm_setPreferredSize_1__hO__xDimension\(\GenericProfileActionScriptJPanel__uget_actionScriptJTree\(this), \Dimension__new_2\(500, 500));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\GenericProfileActionScriptJPanel__uget_actionScriptJTree\(this), \GenericProfileActionScriptJPanel_1__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\GenericProfileActionScriptJPanel__uget_actionScriptJTree\(this), \GenericProfileActionScriptJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -155,7 +155,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_button : jl;
     variable l_treePath : jl;
@@ -194,7 +194,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
@@ -227,23 +227,23 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

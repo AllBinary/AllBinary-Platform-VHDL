@@ -137,7 +137,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MirrorSpriteImageJPanel__uget_jPanel1\(this), l_jPanel1Layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\MirrorSpriteImageJPanel__uget_jPanel1\(this), l_jPanel1Layout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -161,7 +161,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox\(this), \MirrorSpriteImageJPanel_3__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox\(this), \MirrorSpriteImageJPanel_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -193,7 +193,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MirrorSpriteImageJPanel__uget_generateJButton\(this), \MirrorSpriteImageJPanel_4__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MirrorSpriteImageJPanel__uget_generateJButton\(this), \MirrorSpriteImageJPanel_4__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -201,15 +201,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MirrorSpriteImageJPanel__uget_jPanel2\(this), l_jPanel2Layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\MirrorSpriteImageJPanel__uget_jPanel2\(this), l_jPanel2Layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_jPanel2Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hO\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(\jm_addContainerGap_2__hUI\(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \Short__sget_MAX_VALUE\), \MirrorSpriteImageJPanel__uget_verticleJCheckBox\(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_horizontalJCheckBox\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_generateJButton\(this))));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_jPanel2Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJCheckBox\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJCheckBox\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJCheckBox\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJCheckBox\(\jm_addContainerGap_2__hUI\(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \Short__sget_MAX_VALUE\), \MirrorSpriteImageJPanel__uget_verticleJCheckBox\(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_horizontalJCheckBox\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_generateJButton\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_jPanel2Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jm_addContainerGap_0(\jm_add_1__hU\(jm_createSequentialGroup_0(l_jPanel2Layout), \jm_add_4__hOUIU\(\jm_add_1__hO\(\jm_add_1__hO\(\jm_add_1__hO\(\jm_add_4__hOUUI\(\jm_createParallelGroup_1__hI\(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox\(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \Short__sget_MAX_VALUE\), \MirrorSpriteImageJPanel__uget_horizontalJCheckBox\(this)), \MirrorSpriteImageJPanel__uget_verticleJCheckBox\(this)), \MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox\(this)), \MirrorSpriteImageJPanel__uget_generateJButton\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 25, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))))))));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_jPanel2Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jm_addContainerGap_0(\jm_add_1__hU\(jm_createSequentialGroup_0(l_jPanel2Layout), \jm_add_4__hOUIU\(\jm_add_1__hO__xJCheckBox\(\jm_add_1__hO__xJCheckBox\(\jm_add_1__hO__xJCheckBox\(\jm_add_4__hOUUI\(\jm_createParallelGroup_1__hI\(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox\(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \Short__sget_MAX_VALUE\), \MirrorSpriteImageJPanel__uget_horizontalJCheckBox\(this)), \MirrorSpriteImageJPanel__uget_verticleJCheckBox\(this)), \MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox\(this)), \MirrorSpriteImageJPanel__uget_generateJButton\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 25, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))))))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -221,15 +221,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MirrorSpriteImageJPanel__uget_jPanel3\(this), l_jPanel3Layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\MirrorSpriteImageJPanel__uget_jPanel3\(this), l_jPanel3Layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_jPanel3Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_addContainerGap_2__hII\(\jm_add_1__hO\(jm_createSequentialGroup_0(l_jPanel3Layout), \MirrorSpriteImageJPanel__uget_jLabel2\(this)), 448, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_jPanel3Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_addContainerGap_2__hII\(\jm_add_1__hO__xJLabel\(jm_createSequentialGroup_0(l_jPanel3Layout), \MirrorSpriteImageJPanel__uget_jLabel2\(this)), 448, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_jPanel3Layout, \jm_add_1__hO\(\jm_createParallelGroup_1__hU\(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_jLabel2\(this)));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_jPanel3Layout, \jm_add_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \MirrorSpriteImageJPanel__uget_jLabel2\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -237,7 +237,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -251,7 +251,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -262,7 +262,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
@@ -273,7 +273,7 @@ begin
     return \MirrorSpriteImageJPanel__uget_imageProcessorInput\(this);
     return 0;
 end function;
-impure function \MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO\(this : jl; p_imageProcessorInput : jl) return jl is
+impure function \MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput\(this : jl; p_imageProcessorInput : jl) return jl is
     variable l_imageProcessorInput : jl;
     variable jdisc : jl;
 begin
@@ -340,7 +340,7 @@ begin
         jfirst_N71631 := true;
         loop
             if (not jfirst_N71631) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N71631 := false;
             if (not (l_index < jr_alen(l_bufferedImageArray))) then
@@ -350,7 +350,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \MirrorSpriteImageJPanel_1__uset_result\(this, \jm_createSpriteImage_1__hA\(\BufferedImageUtil2__s_getInstance_0\, l_generatedBufferedImageArray));
+            jdisc := \MirrorSpriteImageJPanel_1__uset_result\(this, \jm_createSpriteImage_1__hA__xBufferedImageA\(\BufferedImageUtil2__s_getInstance_0\, l_generatedBufferedImageArray));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -384,7 +384,7 @@ begin
                     exit;
                 end if;
             end if;
-            l_isWritten := \ImageIO__s_write_3__hOSO\(\MirrorSpriteImageJPanel_1__uget_result\(this), jgetf_PNG(\MirrorSpriteImageJPanel_1__uget_imageStrings\(this)), l_file);
+            l_isWritten := \ImageIO__s_write_3__hOSO__xRenderedImage_String_File\(\MirrorSpriteImageJPanel_1__uget_result\(this), jgetf_PNG(\MirrorSpriteImageJPanel_1__uget_imageStrings\(this)), l_file);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -438,7 +438,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MirrorSpriteImageJPanel_2__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MirrorSpriteImageJPanel_2__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -478,12 +478,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MirrorSpriteImageJPanel_3__u_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MirrorSpriteImageJPanel_3__u_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -516,12 +516,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MirrorSpriteImageJPanel_4__u_generateJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MirrorSpriteImageJPanel_4__u_generateJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

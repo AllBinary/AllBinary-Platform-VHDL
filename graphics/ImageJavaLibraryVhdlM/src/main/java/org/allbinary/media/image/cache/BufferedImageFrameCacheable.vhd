@@ -44,7 +44,7 @@ begin
     end if;
     jdisc := \BufferedImageFrameCacheable__initFields\(this);
     jdisc := \BufferedImageFrameCacheable__uset_frame\(this, l_frame);
-    jdisc := \jm_setBufferedImage_1__hO\(this, l_bufferedImage);
+    jdisc := \jm_setBufferedImage_1__hO__xBufferedImage\(this, l_bufferedImage);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -72,7 +72,7 @@ begin
     return \BufferedImageFrameCacheable__uget_bufferedImage\(this);
     return 0;
 end function;
-impure function \BufferedImageFrameCacheable__m_setBufferedImage_1__pO\(this : jl; p_bufferedImage : jl) return jl is
+impure function \BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage\(this : jl; p_bufferedImage : jl) return jl is
     variable l_bufferedImage : jl;
     variable jdisc : jl;
 begin
@@ -85,7 +85,7 @@ begin
     return \BufferedImageFrameCacheable__uget_frame\(this);
     return 0;
 end function;
-impure function \BufferedImageFrameCacheable__m_setFrame_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \BufferedImageFrameCacheable__m_setFrame_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable jdisc : jl;
 begin

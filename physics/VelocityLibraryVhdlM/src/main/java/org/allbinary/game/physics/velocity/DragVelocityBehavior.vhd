@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DragVelocityBehavior__m_reduce_3__pOII\(this : jl; p_velocityProperties : jl; p_nominator : jl; p_denominator : jl) return jl is
+impure function \DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int\(this : jl; p_velocityProperties : jl; p_nominator : jl; p_denominator : jl) return jl is
     variable l_velocityProperties : jl;
     variable l_nominator : jl;
     variable l_denominator : jl;
@@ -106,7 +106,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DragVelocityBehavior__m_reduceX_3__pOII\(this : jl; p_velocityProperties : jl; p_nominator : jl; p_denominator : jl) return jl is
+impure function \DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int\(this : jl; p_velocityProperties : jl; p_nominator : jl; p_denominator : jl) return jl is
     variable l_velocityProperties : jl;
     variable l_nominator : jl;
     variable l_denominator : jl;
@@ -132,7 +132,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DragVelocityBehavior__m_reduceY_3__pOII\(this : jl; p_velocityProperties : jl; p_nominator : jl; p_denominator : jl) return jl is
+impure function \DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int\(this : jl; p_velocityProperties : jl; p_nominator : jl; p_denominator : jl) return jl is
     variable l_velocityProperties : jl;
     variable l_nominator : jl;
     variable l_denominator : jl;

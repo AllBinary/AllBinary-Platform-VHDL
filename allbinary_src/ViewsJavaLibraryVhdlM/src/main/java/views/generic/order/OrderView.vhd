@@ -92,7 +92,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OrderView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \OrderView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_orderHistoryNode : jl;
     variable l_node : jl;
@@ -101,7 +101,7 @@ impure function \OrderView__m_toXmlNode_1__pO\(this : jl; p_document : jl) retur
 begin
     l_document := p_document;
     loop
-        l_orderHistoryNode := \jm_toXmlNode_1__hO\(\OrderView__uget_orderHistory\(this), l_document);
+        l_orderHistoryNode := \jm_toXmlNode_1__hO__xDocument\(\OrderView__uget_orderHistory\(this), l_document);
         if (jexc /= 0) then
             exit;
         end if;
@@ -109,11 +109,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_orderHistoryNode, \jm_toXmlNode_1__hO\(\OrderView__uget_basketReview\(this), l_document));
+        jdisc := \jm_appendChild_1__hU\(l_orderHistoryNode, \jm_toXmlNode_1__hO__xDocument\(\OrderView__uget_basketReview\(this), l_document));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_node, l_orderHistoryNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_orderHistoryNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -139,7 +139,7 @@ end function;
 impure function \OrderView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

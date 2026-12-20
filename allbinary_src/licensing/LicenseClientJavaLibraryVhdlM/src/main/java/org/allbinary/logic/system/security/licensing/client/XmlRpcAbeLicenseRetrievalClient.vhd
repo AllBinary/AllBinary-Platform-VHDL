@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO\(this : jl; p_anyType : jl; p_cryptInterface : jl) return jl is
+impure function \XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO__xAny_CryptInterface\(this : jl; p_anyType : jl; p_cryptInterface : jl) return jl is
     variable l_anyType : jl;
     variable l_cryptInterface : jl;
     variable l_server : jl;
@@ -113,7 +113,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setClient_1__hO\(this, l_xmlRpcClient);
+        jdisc := \jm_setClient_1__hO__xXmlRpcClient\(this, l_xmlRpcClient);
         if (jexc /= 0) then
             exit;
         end if;
@@ -129,7 +129,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_param, l_hashtable);
+        jdisc := \jm_add_1__hO__xABHashtable\(l_param, l_hashtable);
         if (jexc /= 0) then
             exit;
         end if;
@@ -142,12 +142,12 @@ begin
             exit;
         end if;
         l_resultHashtable := l_result;
-        if jt(jnot(\AbeClientLicense__s_hasRequiredKeys_1__hO\(l_resultHashtable))) then
+        if jt(jnot(\AbeClientLicense__s_hasRequiredKeys_1__hO__xABHashtable\(l_resultHashtable))) then
             jdisc := \jm_putF_3__hUOS\(\XmlRpcAbeLicenseRetrievalClient__uget_logUtil\(this), \XmlRpcAbeLicenseRetrievalClient__uget_INVALID\(this), this, jgetf_GET(\XmlRpcAbeLicenseRetrievalClient__uget_commonStrings\(this)));
             if (jexc /= 0) then
                 exit;
             end if;
-            return \jm_tryAnother_1__hO\(this, l_anyType);
+            return \jm_tryAnother_1__hO__xAny\(this, l_anyType);
         end if;
         l_abeLicenseInterface := \AbeClientLicense__new_1\(l_resultHashtable);
         if (jexc /= 0) then
@@ -173,7 +173,7 @@ begin
             return 0;
         end if;
         if jt(jnot(\jm_startsWith_1__hU\(jm_getMessage_0(l_e), \XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED\(this)))) then
-            return \jm_tryAnother_1__hO\(this, l_anyType);
+            return \jm_tryAnother_1__hO__xAny\(this, l_anyType);
         else
             jdisc := \XmlRpcAbeLicenseRetrievalClient__uset_isOnline\(this, 0);
             jdisc := jthrow(\Exception__new_1\(\XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED_MSG\(this)));
@@ -188,7 +188,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        return \jm_tryAnother_1__hO\(this, l_anyType);
+        return \jm_tryAnother_1__hO__xAny\(this, l_anyType);
     elsif ((jexc /= 0) and (jr_catch(jcid_Exception))) then
         l_e := jexc;
         jexc := 0;
@@ -196,7 +196,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        return \jm_tryAnother_1__hO\(this, l_anyType);
+        return \jm_tryAnother_1__hO__xAny\(this, l_anyType);
     end if;
     if (jexc /= 0) then
         return 0;

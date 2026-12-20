@@ -94,7 +94,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CategoryEntity__m_insert_1__pO\(this : jl; p_category : jl) return jl is
+impure function \CategoryEntity__m_insert_1__pO__xCategory\(this : jl; p_category : jl) return jl is
     variable l_category : jl;
     variable l_categoryVector : jl;
     variable l_values : jl;
@@ -119,7 +119,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -236,12 +236,12 @@ begin
     return \AbSqlBean__m_createTable_1__hO\(this, jm_createTableStatement_0(this));
     return 0;
 end function;
-impure function \CategoryEntity__m_update_1__pO\(this : jl; p_updatedValues : jl) return jl is
+impure function \CategoryEntity__m_update_1__pO__xHashMap\(this : jl; p_updatedValues : jl) return jl is
     variable l_updatedValues : jl;
     variable jdisc : jl;
 begin
     l_updatedValues := p_updatedValues;
-    jdisc := \AbSqlBean__m_updateWhere_3__hSOO\(this, jgetf_NAME(\CategoryData__s_getInstance_0\), \jm_get_1__hS\(l_updatedValues, jgetf_NAME(\CategoryData__s_getInstance_0\)), l_updatedValues);
+    jdisc := \AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap\(this, jgetf_NAME(\CategoryData__s_getInstance_0\), \jm_get_1__hS\(l_updatedValues, jgetf_NAME(\CategoryData__s_getInstance_0\)), l_updatedValues);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -252,12 +252,12 @@ begin
     return \AbSqlBean__m_dropTable_0\(this);
     return 0;
 end function;
-impure function \CategoryEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \CategoryEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
 begin
     l_values := p_values;
-    jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+    jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
     if (jexc /= 0) then
         return 0;
     end if;

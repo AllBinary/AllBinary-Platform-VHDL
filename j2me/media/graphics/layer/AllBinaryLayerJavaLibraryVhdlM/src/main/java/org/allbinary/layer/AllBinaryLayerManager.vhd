@@ -75,7 +75,7 @@ begin
     return \AllBinaryLayerManager__uget_basicLayerProcessorArray\(this);
     return 0;
 end function;
-impure function \AllBinaryLayerManager__m_setLayerProcessorArray_1__pA\(this : jl; p_layerProcessorArray : jl) return jl is
+impure function \AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA\(this : jl; p_layerProcessorArray : jl) return jl is
     variable l_layerProcessorArray : jl;
     variable jdisc : jl;
 begin
@@ -86,17 +86,17 @@ end function;
 impure function \AllBinaryLayerManager__m_log_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70008 : boolean;
+    variable jfirst_N70023 : boolean;
     variable l_layerProcessorInterface : jl;
 begin
     l_size := jr_alen(\AllBinaryLayerManager__uget_basicLayerProcessorArray\(this));
     l_index := 0;
-    jfirst_N70008 := true;
+    jfirst_N70023 := true;
     loop
-        if (not jfirst_N70008) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70023) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70008 := false;
+        jfirst_N70023 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -110,51 +110,51 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryLayerManager__m_append_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
 begin
     l_layerInterface := p_layerInterface;
-    if jt(jnot(\jm_contains_1__hO\(this, l_layerInterface))) then
-        jdisc := \jm_appendProcessors_1__hO\(this, l_layerInterface);
+    if jt(jnot(\jm_contains_1__hO__xAllBinaryLayer\(this, l_layerInterface))) then
+        jdisc := \jm_appendProcessors_1__hO__xAllBinaryLayer\(this, l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \LayerManager__m_append_1__hO\(this, l_layerInterface);
+        jdisc := \LayerManager__m_append_1__hO__xAllBinaryLayer\(this, l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \AllBinaryLayerManager__m_appendAt_2__pOI\(this : jl; p_layerInterface : jl; p_index : jl) return jl is
+impure function \AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int\(this : jl; p_layerInterface : jl; p_index : jl) return jl is
     variable l_layerInterface : jl;
     variable l_index : jl;
     variable jdisc : jl;
 begin
     l_layerInterface := p_layerInterface;
     l_index := p_index;
-    if jt(jnot(\jm_contains_1__hO\(this, l_layerInterface))) then
-        jdisc := \jm_appendProcessors_1__hO\(this, l_layerInterface);
+    if jt(jnot(\jm_contains_1__hO__xAllBinaryLayer\(this, l_layerInterface))) then
+        jdisc := \jm_appendProcessors_1__hO__xAllBinaryLayer\(this, l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \LayerManager__m_appendAt_2__hOI\(this, l_layerInterface, l_index);
+        jdisc := \LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int\(this, l_layerInterface, l_index);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \AllBinaryLayerManager__m_appendProcessors_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
     variable l_layerProcessorInterface : jl;
     variable l_index : jl;
-    variable jfirst_N70619 : boolean;
+    variable jfirst_N70634 : boolean;
 begin
     l_layerInterface := p_layerInterface;
-    jdisc := \jm_setLayerInterface_1__hO\(\AllBinaryLayerManager__uget_createLayerManagerEvent\(this), l_layerInterface);
+    jdisc := \jm_setLayerInterface_1__hO__xAllBinaryLayer\(\AllBinaryLayerManager__uget_createLayerManagerEvent\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -164,9 +164,9 @@ begin
     end if;
     l_layerProcessorInterface := 0;
     l_index := jr_alen(\AllBinaryLayerManager__uget_basicLayerProcessorArray\(this));
-    jfirst_N70619 := true;
+    jfirst_N70634 := true;
     loop
-        jfirst_N70619 := false;
+        jfirst_N70634 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -175,8 +175,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_isProcessorLayer_1__hO\(l_layerProcessorInterface, l_layerInterface)) then
-            jdisc := \jm_append_1__hO\(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
+        if jt(\jm_isProcessorLayer_1__hO__xAllBinaryLayer\(l_layerProcessorInterface, l_layerInterface)) then
+            jdisc := \jm_append_1__hO__xAllBinaryLayer\(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -187,15 +187,15 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryLayerManager__m_remove_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
     variable l_layerProcessorInterface : jl;
     variable l_index : jl;
-    variable jfirst_N70987 : boolean;
+    variable jfirst_N71002 : boolean;
 begin
     l_layerInterface := p_layerInterface;
-    jdisc := \jm_setLayerInterface_1__hO\(\AllBinaryLayerManager__uget_deleteLayerManagerEvent\(this), l_layerInterface);
+    jdisc := \jm_setLayerInterface_1__hO__xAllBinaryLayer\(\AllBinaryLayerManager__uget_deleteLayerManagerEvent\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -205,9 +205,9 @@ begin
     end if;
     l_layerProcessorInterface := 0;
     l_index := jr_alen(\AllBinaryLayerManager__uget_basicLayerProcessorArray\(this));
-    jfirst_N70987 := true;
+    jfirst_N71002 := true;
     loop
-        jfirst_N70987 := false;
+        jfirst_N71002 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -216,7 +216,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_remove_1__hO\(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
+        jdisc := \jm_remove_1__hO__xAllBinaryLayer\(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -224,7 +224,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LayerManager__m_remove_1__hO\(this, l_layerInterface);
+    jdisc := \LayerManager__m_remove_1__hO__xAllBinaryLayer\(this, l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -234,18 +234,18 @@ impure function \AllBinaryLayerManager__m_process_0\(this : jl) return jl is
     variable l_layerProcessorInterface : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71317 : boolean;
+    variable jfirst_N71332 : boolean;
     variable jdisc : jl;
 begin
     l_layerProcessorInterface := 0;
     l_size := jr_alen(\AllBinaryLayerManager__uget_basicLayerProcessorArray\(this));
     l_index := 0;
-    jfirst_N71317 := true;
+    jfirst_N71332 := true;
     loop
-        if (not jfirst_N71317) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71332) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71317 := false;
+        jfirst_N71332 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -267,18 +267,18 @@ impure function \AllBinaryLayerManager__m_cleanup_0\(this : jl) return jl is
     variable l_layerProcessorInterface : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71574 : boolean;
+    variable jfirst_N71589 : boolean;
     variable jdisc : jl;
 begin
     l_layerProcessorInterface := 0;
     l_size := jr_alen(\AllBinaryLayerManager__uget_basicLayerProcessorArray\(this));
     l_index := 0;
-    jfirst_N71574 := true;
+    jfirst_N71589 := true;
     loop
-        if (not jfirst_N71574) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71589) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71574 := false;
+        jfirst_N71589 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

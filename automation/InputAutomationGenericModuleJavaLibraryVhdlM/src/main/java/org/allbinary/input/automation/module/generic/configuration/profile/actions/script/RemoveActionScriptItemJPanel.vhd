@@ -75,7 +75,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \RemoveActionScriptItemJPanel__u_setLayout_1__hO\(this, \GridLayout__new_0\);
+    jdisc := \RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout\(this, \GridLayout__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -83,7 +83,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\RemoveActionScriptItemJPanel__uget_removeJButton\(this), \RemoveActionScriptItemJPanel_1__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\RemoveActionScriptItemJPanel__uget_removeJButton\(this), \RemoveActionScriptItemJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -93,7 +93,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_genericProfileAction : jl;
     variable jdisc : jl;
@@ -147,12 +147,12 @@ begin
     end if;
     return this;
 end function;
-impure function \RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

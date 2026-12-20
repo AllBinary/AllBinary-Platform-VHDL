@@ -74,7 +74,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(this, l_inputAutomationModuleConfiguration);
+        jdisc := \jm_add_1__hO__xInputAutomationModuleConfiguration\(this, l_inputAutomationModuleConfiguration);
         if (jexc /= 0) then
             exit;
         end if;
@@ -104,7 +104,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationModuleFactoryFactory__m_add_1__pO\(this : jl; p_inputAutomationModuleConfiguration : jl) return jl is
+impure function \InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration\(this : jl; p_inputAutomationModuleConfiguration : jl) return jl is
     variable l_inputAutomationModuleConfiguration : jl;
     variable l_inputAutomationModuleInterface : jl;
     variable jdisc : jl;
@@ -116,7 +116,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hSO\(\InputAutomationModuleFactoryFactory__uget_hashMap\(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface);
+    jdisc := \jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface\(\InputAutomationModuleFactoryFactory__uget_hashMap\(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -128,12 +128,12 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(jnot(\JavaHelpSetNotifier__s_isNotified_1__hO\(l_helpSet))) then
+    if jt(jnot(\JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet\(l_helpSet))) then
         l_helpSetEvent := \HelpSetEvent__new_3\(this, l_helpSet, \HelpSetEvent__sget_HELPSET_ADDED\);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_helpSetAdded_1__hO\(\InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface\(this), l_helpSetEvent);
+        jdisc := \jm_helpSetAdded_1__hO__xHelpSetEvent\(\InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface\(this), l_helpSetEvent);
         if (jexc /= 0) then
             return 0;
         end if;

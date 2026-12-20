@@ -83,13 +83,13 @@ begin
     return \ImageModifierUtil__sget_instance\;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
 begin
     l_basicColor := p_basicColor;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setColor_4__pOOIO\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
+impure function \ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
     variable l_unusedOriginalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -107,16 +107,16 @@ impure function \ImageModifierUtil__m_setColor_4__pOOIO\(this : jl; p_unusedOrig
     variable l_gx : jl;
     variable l_bx : jl;
     variable l_index : jl;
-    variable jfirst_N72282 : boolean;
+    variable jfirst_N72309 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N72290 : boolean;
+    variable jfirst_N72317 : boolean;
     variable jdisc : jl;
 begin
     l_unusedOriginalImage := p_unusedOriginalImage;
     l_image := p_image;
     l_imageIndex := p_imageIndex;
     l_basicColor := p_basicColor;
-    l_newBufferedImage := \jm_getBufferedImage_1__hO\(\ImageModifierUtil__uget_imageUtil\(this), l_image);
+    l_newBufferedImage := \jm_getBufferedImage_1__hO__xImage\(\ImageModifierUtil__uget_imageUtil\(this), l_image);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -138,22 +138,22 @@ begin
     l_gx := 0;
     l_bx := 0;
     l_index := 0;
-    jfirst_N72282 := true;
+    jfirst_N72309 := true;
     loop
-        if (not jfirst_N72282) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72309) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72282 := false;
+        jfirst_N72309 := false;
         if (not (l_index < l_width)) then
             exit;
         end if;
         l_index2 := 0;
-        jfirst_N72290 := true;
+        jfirst_N72317 := true;
         loop
-            if (not jfirst_N72290) then
-                l_index2 := ji((l_index2 + 1));
+            if (not jfirst_N72317) then
+                l_index2 := ji(l_index2 + 1);
             end if;
-            jfirst_N72290 := false;
+            jfirst_N72317 := false;
             if (not (l_index2 < l_height)) then
                 exit;
             end if;
@@ -165,24 +165,24 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_ax := \jm_getAlpha_1__hO\(l_colorModel, l_dataElements);
+            l_ax := \jm_getAlpha_1__hO__xAny\(l_colorModel, l_dataElements);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_rx := \jm_getRed_1__hO\(l_colorModel, l_dataElements);
+            l_rx := \jm_getRed_1__hO__xAny\(l_colorModel, l_dataElements);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_gx := \jm_getGreen_1__hO\(l_colorModel, l_dataElements);
+            l_gx := \jm_getGreen_1__hO__xAny\(l_colorModel, l_dataElements);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_bx := \jm_getBlue_1__hO\(l_colorModel, l_dataElements);
+            l_bx := \jm_getBlue_1__hO__xAny\(l_colorModel, l_dataElements);
             if (jexc /= 0) then
                 exit;
             end if;
             if (((l_rx /= 0) or (l_gx /= 0)) or (l_bx /= 0)) then
-                jdisc := \jm_setRGB_3__hIII\(l_newBufferedImage, l_index, l_index2, (jr_bor((jr_bor((jr_bor((jishl(l_ax, 24)), (jishl(l_r, 16)))), (jishl(l_g, 8)))), (l_b))));
+                jdisc := \jm_setRGB_3__hIII\(l_newBufferedImage, l_index, l_index2, jr_bor(jr_bor(jr_bor((jishl(l_ax, 24)), (jishl(l_r, 16))), (jishl(l_g, 8))), (l_b)));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -197,7 +197,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_changeColor_4__pOOIO\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
+impure function \ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
     variable l_unusedOriginalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -216,16 +216,16 @@ impure function \ImageModifierUtil__m_changeColor_4__pOOIO\(this : jl; p_unusedO
     variable l_gx : jl;
     variable l_bx : jl;
     variable l_index : jl;
-    variable jfirst_N73576 : boolean;
+    variable jfirst_N73603 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N73584 : boolean;
+    variable jfirst_N73611 : boolean;
     variable jdisc : jl;
 begin
     l_unusedOriginalImage := p_unusedOriginalImage;
     l_image := p_image;
     l_imageIndex := p_imageIndex;
     l_basicColor := p_basicColor;
-    l_newBufferedImage := \jm_getBufferedImage_1__hO\(\ImageModifierUtil__uget_imageUtil\(this), l_image);
+    l_newBufferedImage := \jm_getBufferedImage_1__hO__xImage\(\ImageModifierUtil__uget_imageUtil\(this), l_image);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -248,22 +248,22 @@ begin
     l_gx := 0;
     l_bx := 0;
     l_index := 0;
-    jfirst_N73576 := true;
+    jfirst_N73603 := true;
     loop
-        if (not jfirst_N73576) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73603) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73576 := false;
+        jfirst_N73603 := false;
         if (not (l_index < l_width)) then
             exit;
         end if;
         l_index2 := 0;
-        jfirst_N73584 := true;
+        jfirst_N73611 := true;
         loop
-            if (not jfirst_N73584) then
-                l_index2 := ji((l_index2 + 1));
+            if (not jfirst_N73611) then
+                l_index2 := ji(l_index2 + 1);
             end if;
-            jfirst_N73584 := false;
+            jfirst_N73611 := false;
             if (not (l_index2 < l_height)) then
                 exit;
             end if;
@@ -275,26 +275,26 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_ax := \jm_getAlpha_1__hO\(l_colorModel, l_dataElements);
+            l_ax := \jm_getAlpha_1__hO__xAny\(l_colorModel, l_dataElements);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_rx := \jm_getRed_1__hO\(l_colorModel, l_dataElements);
+            l_rx := \jm_getRed_1__hO__xAny\(l_colorModel, l_dataElements);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_gx := \jm_getGreen_1__hO\(l_colorModel, l_dataElements);
+            l_gx := \jm_getGreen_1__hO__xAny\(l_colorModel, l_dataElements);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_bx := \jm_getBlue_1__hO\(l_colorModel, l_dataElements);
+            l_bx := \jm_getBlue_1__hO__xAny\(l_colorModel, l_dataElements);
             if (jexc /= 0) then
                 exit;
             end if;
             l_rx := jr_d2i(jd2f(jd((jf(l_rx) * jf(l_r)))));
             l_gx := jr_d2i(jd2f(jd((jf(l_gx) * jf(l_g)))));
             l_bx := jr_d2i(jd2f(jd((jf(l_bx) * jf(l_b)))));
-            jdisc := \jm_setRGB_3__hIII\(l_newBufferedImage, l_index, l_index2, (jr_bor((jr_bor((jr_bor((jishl(l_ax, 24)), (jishl(l_rx, 16)))), (jishl(l_gx, 8)))), (l_bx))));
+            jdisc := \jm_setRGB_3__hIII\(l_newBufferedImage, l_index, l_index2, jr_bor(jr_bor(jr_bor((jishl(l_ax, 24)), (jishl(l_rx, 16))), (jishl(l_gx, 8))), (l_bx)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -308,7 +308,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setAlpha_4__pOOII\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_alphaInt : jl) return jl is
+impure function \ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_alphaInt : jl) return jl is
     variable l_unusedOriginalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -319,9 +319,9 @@ impure function \ImageModifierUtil__m_setAlpha_4__pOOII\(this : jl; p_unusedOrig
     variable l_height : jl;
     variable l_raster : jl;
     variable l_index : jl;
-    variable jfirst_N74573 : boolean;
+    variable jfirst_N74600 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N74581 : boolean;
+    variable jfirst_N74608 : boolean;
     variable jdisc : jl;
 begin
     l_unusedOriginalImage := p_unusedOriginalImage;
@@ -329,7 +329,7 @@ begin
     l_imageIndex := p_imageIndex;
     l_alphaInt := p_alphaInt;
     l_alpha := jr_i8(l_alphaInt);
-    l_newBufferedImage := \jm_getBufferedImage_1__hO\(\ImageModifierUtil__uget_imageUtil\(this), l_image);
+    l_newBufferedImage := \jm_getBufferedImage_1__hO__xImage\(\ImageModifierUtil__uget_imageUtil\(this), l_image);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -346,22 +346,22 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N74573 := true;
+    jfirst_N74600 := true;
     loop
-        if (not jfirst_N74573) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74600) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74573 := false;
+        jfirst_N74600 := false;
         if (not (l_index < l_width)) then
             exit;
         end if;
         l_index2 := 0;
-        jfirst_N74581 := true;
+        jfirst_N74608 := true;
         loop
-            if (not jfirst_N74581) then
-                l_index2 := ji((l_index2 + 1));
+            if (not jfirst_N74608) then
+                l_index2 := ji(l_index2 + 1);
             end if;
-            jfirst_N74581 := false;
+            jfirst_N74608 := false;
             if (not (l_index2 < l_height)) then
                 exit;
             end if;
@@ -369,7 +369,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := jr_aset(\ImageModifierUtil__uget_colorArray\(this), 0, (jr_band(l_alpha, jr_aget(\ImageModifierUtil__uget_colorArray\(this), 0))));
+            jdisc := jr_aset(\ImageModifierUtil__uget_colorArray\(this), 0, jr_band(l_alpha, jr_aget(\ImageModifierUtil__uget_colorArray\(this), 0)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -387,13 +387,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_getImageArray_1__pA\(this : jl; p_originalImageArray : jl) return jl is
+impure function \ImageModifierUtil__m_getImageArray_1__pA__xImageA\(this : jl; p_originalImageArray : jl) return jl is
     variable l_originalImageArray : jl;
     variable l_newImageArray : jl;
     variable l_size : jl;
     variable l_originalImage : jl;
     variable l_index : jl;
-    variable jfirst_N75156 : boolean;
+    variable jfirst_N75183 : boolean;
     variable l_image : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -408,12 +408,12 @@ begin
         l_size := jr_alen(l_newImageArray);
         l_originalImage := 0;
         l_index := 0;
-        jfirst_N75156 := true;
+        jfirst_N75183 := true;
         loop
-            if (not jfirst_N75156) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N75183) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N75156 := false;
+            jfirst_N75183 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -425,7 +425,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_drawImage_4__hOIII\(jm_getGraphics_0(l_image), l_originalImage, 0, 0, \Anchor__sget_TOP_LEFT\);
+            jdisc := \jm_drawImage_4__hOIII__xImage_int_int_int\(jm_getGraphics_0(l_image), l_originalImage, 0, 0, \Anchor__sget_TOP_LEFT\);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -458,7 +458,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_handleImage_3__pAIO\(this : jl; p_imageArray : jl; p_index : jl; p_image : jl) return jl is
+impure function \ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image\(this : jl; p_imageArray : jl; p_index : jl; p_image : jl) return jl is
     variable l_imageArray : jl;
     variable l_index : jl;
     variable l_image : jl;

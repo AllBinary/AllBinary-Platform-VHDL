@@ -54,7 +54,7 @@ begin
         return 0;
     end if;
     jdisc := \AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields\(this);
-    jdisc := \jm_setImage_1__hO\(this, l_image);
+    jdisc := \jm_setImage_1__hO__xImage\(this, l_image);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -91,7 +91,7 @@ begin
     return \AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement\(this);
     return 0;
 end function;
-impure function \AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO\(this : jl; p_image : jl) return jl is
+impure function \AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable jdisc : jl;
 begin
@@ -104,7 +104,7 @@ begin
     return \AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image\(this);
     return 0;
 end function;
-impure function \AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

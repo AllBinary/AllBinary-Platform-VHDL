@@ -87,7 +87,7 @@ begin
     return \BasicCryptUtil__sget_instance\;
     return 0;
 end function;
-impure function \BasicCryptUtil__m_getDecryptedInputStream_2__pOO\(this : jl; p_inputStream : jl; p_cryptInterface : jl) return jl is
+impure function \BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface\(this : jl; p_inputStream : jl; p_cryptInterface : jl) return jl is
     variable l_inputStream : jl;
     variable l_cryptInterface : jl;
     variable l_buffer : jl;
@@ -109,7 +109,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (l_ch = ((-1))) then
+        if (l_ch = (-1)) then
             exit;
         end if;
         jdisc := \jm_write_1__hI\(l_buffer, l_ch);

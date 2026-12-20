@@ -68,7 +68,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(\Replace__uget_hashMap\(this), jr_arrayOf(jl_vec'(0 => l_key)), jr_arrayOf(jl_vec'(0 => l_value)));
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(\Replace__uget_hashMap\(this), jr_arrayOf(jl_vec'(0 => l_key)), jr_arrayOf(jl_vec'(0 => l_value)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,7 +102,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(\Replace__uget_hashMap\(this), l_keys, l_values);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(\Replace__uget_hashMap\(this), l_keys, l_values);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -162,7 +162,7 @@ impure function \Replace__m_upTo_2__pSI\(this : jl; p_replace : jl; p_total : jl
     variable l_keyArray : jl;
     variable l_size : jl;
     variable l_index2 : jl;
-    variable jfirst_N70836 : boolean;
+    variable jfirst_N70822 : boolean;
     variable l_foundTotal : jl;
     variable l_index : jl;
     variable l_nextKey : jl;
@@ -188,12 +188,12 @@ begin
     end if;
     l_size := jr_alen(l_keyArray);
     l_index2 := 0;
-    jfirst_N70836 := true;
+    jfirst_N70822 := true;
     loop
-        if (not jfirst_N70836) then
-            l_index2 := ji((l_index2 + 1));
+        if (not jfirst_N70822) then
+            l_index2 := ji(l_index2 + 1);
         end if;
-        jfirst_N70836 := false;
+        jfirst_N70822 := false;
         if (not (l_index2 < l_size)) then
             exit;
         end if;
@@ -201,7 +201,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_values := \jm_get_1__hA\(\Replace__uget_hashMap\(this), l_keys);
+        l_values := \jm_get_1__hA__xStringA\(\Replace__uget_hashMap\(this), l_keys);
         if (jexc /= 0) then
             exit;
         end if;
@@ -216,7 +216,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if (l_begin /= ((-1))) then
+            if (l_begin /= (-1)) then
                 l_foundTotal := jladd(l_foundTotal, 1);
                 if (jlrem(l_foundTotal, 100) = 0) then
                     jdisc := jr_println(jr_concat(\Replace__uget_FOUND_KEY\(this), jr_strOfLong(l_foundTotal)));
@@ -265,7 +265,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    if (l_begin2 /= ((-1))) then
+                    if (l_begin2 /= (-1)) then
                         l_end2 := ji((l_begin2 + jm_length_0(l_nextSecondKey)));
                         if (jexc /= 0) then
                             exit;
@@ -296,7 +296,7 @@ begin
                         end if;
                     end if;
                 end if;
-                l_totalNumberOfReplaces := ji((l_totalNumberOfReplaces + 1));
+                l_totalNumberOfReplaces := ji(l_totalNumberOfReplaces + 1);
                 if ((l_total /= \Integer__sget_MIN_VALUE\) and (l_totalNumberOfReplaces >= l_total)) then
                     exit;
                 end if;
@@ -331,7 +331,7 @@ impure function \Replace__m_line_1__pS\(this : jl; p_replace : jl) return jl is
     variable l_keyArray : jl;
     variable l_size : jl;
     variable l_index2 : jl;
-    variable jfirst_N72844 : boolean;
+    variable jfirst_N72830 : boolean;
     variable l_index : jl;
     variable jdisc : jl;
     variable l_begin : jl;
@@ -351,12 +351,12 @@ begin
     end if;
     l_size := jr_alen(l_keyArray);
     l_index2 := 0;
-    jfirst_N72844 := true;
+    jfirst_N72830 := true;
     loop
-        if (not jfirst_N72844) then
-            l_index2 := ji((l_index2 + 1));
+        if (not jfirst_N72830) then
+            l_index2 := ji(l_index2 + 1);
         end if;
-        jfirst_N72844 := false;
+        jfirst_N72830 := false;
         if (not (l_index2 < l_size)) then
             exit;
         end if;
@@ -378,7 +378,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if (l_begin /= ((-1))) then
+            if (l_begin /= (-1)) then
                 jdisc := jr_println(\Replace__uget_FOUND_KEY\(this));
                 if (jexc /= 0) then
                     exit;
@@ -404,7 +404,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    l_totalNumberOfReplaces := ji((l_totalNumberOfReplaces + 1));
+                    l_totalNumberOfReplaces := ji(l_totalNumberOfReplaces + 1);
                 end if;
             else
                 exit;
@@ -451,7 +451,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \URLGLOBALS__s_init_1__hO\(l_appUrlGlobals);
+        jdisc := \URLGLOBALS__s_init_1__hO__xAppUrlGlobals\(l_appUrlGlobals);
         if (jexc /= 0) then
             exit;
         end if;

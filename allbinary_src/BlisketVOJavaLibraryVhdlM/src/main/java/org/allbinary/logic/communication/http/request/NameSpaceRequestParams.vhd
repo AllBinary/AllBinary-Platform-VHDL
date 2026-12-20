@@ -124,7 +124,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NameSpaceRequestParams__m_createPackageNode_3__pOSO\(this : jl; p_document : jl; p_packageName : jl; p_packagePropertiesHashMap : jl) return jl is
+impure function \NameSpaceRequestParams__m_createPackageNode_3__pOSO__xDocument_String_HashMap\(this : jl; p_document : jl; p_packageName : jl; p_packagePropertiesHashMap : jl) return jl is
     variable l_document : jl;
     variable l_packageName : jl;
     variable l_packagePropertiesHashMap : jl;
@@ -133,7 +133,7 @@ impure function \NameSpaceRequestParams__m_createPackageNode_3__pOSO\(this : jl;
     variable l_propertyKeySetArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71676 : boolean;
+    variable jfirst_N72974 : boolean;
     variable l_propertyName : jl;
     variable l_propertyValue : jl;
     variable l_propertyNode : jl;
@@ -156,12 +156,12 @@ begin
     end if;
     l_size := jr_alen(l_propertyKeySetArray);
     l_index := 0;
-    jfirst_N71676 := true;
+    jfirst_N72974 := true;
     loop
-        if (not jfirst_N71676) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72974) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71676 := false;
+        jfirst_N72974 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -173,11 +173,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_propertyNode := \ModDomHelper__s_createTextNode_3__hOSS\(l_document, l_propertyName, l_propertyValue);
+        l_propertyNode := \ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String\(l_document, l_propertyName, l_propertyValue);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_node, l_propertyNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_propertyNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -188,7 +188,7 @@ begin
     return l_node;
     return 0;
 end function;
-impure function \NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO\(this : jl; p_document : jl; p_nameSpaceRequestParam : jl; p_packageName : jl; p_packagePropertiesHashMap : jl) return jl is
+impure function \NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO__xDocument_NameSpaceRequestParam_String_HashMap\(this : jl; p_document : jl; p_nameSpaceRequestParam : jl; p_packageName : jl; p_packagePropertiesHashMap : jl) return jl is
     variable l_document : jl;
     variable l_nameSpaceRequestParam : jl;
     variable l_packageName : jl;
@@ -235,22 +235,22 @@ begin
             return 0;
         end if;
     end if;
-    l_nextNode := \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, l_multiElementPackage, l_selectedValue);
+    l_nextNode := \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, l_multiElementPackage, l_selectedValue);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_indexNode := \ModDomHelper__s_createTextNode_3__hOSS\(l_document, \DomData__sget_INDEX\, l_indexValue);
+    l_indexNode := \ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String\(l_document, \DomData__sget_INDEX\, l_indexValue);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_nextNode, l_indexNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_nextNode, l_indexNode);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_nextNode;
     return 0;
 end function;
-impure function \NameSpaceRequestParams__m_getRootNode_3__pSOO\(this : jl; p_rootElementPackage : jl; p_packagePropertiesHashMap : jl; p_document : jl) return jl is
+impure function \NameSpaceRequestParams__m_getRootNode_3__pSOO__xString_HashMap_Document\(this : jl; p_rootElementPackage : jl; p_packagePropertiesHashMap : jl; p_document : jl) return jl is
     variable l_rootElementPackage : jl;
     variable l_packagePropertiesHashMap : jl;
     variable l_document : jl;
@@ -272,16 +272,16 @@ begin
                 return 0;
             end if;
         end if;
-        l_node := \jm_createPackageNode_3__hOSO\(this, l_document, l_rootElementPackage, l_packagePropertiesHashMap);
+        l_node := \jm_createPackageNode_3__hOSO__xDocument_String_HashMap\(this, l_document, l_rootElementPackage, l_packagePropertiesHashMap);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_document, l_node);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_document, l_node);
         if (jexc /= 0) then
             return 0;
         end if;
         if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_HTTPREQUEST(\LogConfigTypeFactory__s_getInstance_0\))) then
-            jdisc := \jm_putF_3__hSOS\(\NameSpaceRequestParams__uget_logUtil\(this), jr_concat(jr_str(("" & character'val(10) & "Appended Document Created: ")), \XmlDocumentHelper__s_toString_1__hO\(l_document)), this, jr_str("getRootNode"));
+            jdisc := \jm_putF_3__hSOS\(\NameSpaceRequestParams__uget_logUtil\(this), jr_concat(jr_str(("" & character'val(10) & "Appended Document Created: ")), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document)), this, jr_str("getRootNode"));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -298,7 +298,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NameSpaceRequestParams__m_addNewProperties_3__pOOO\(this : jl; p_document : jl; p_node : jl; p_nextPackagePropertiesHashMap : jl) return jl is
+impure function \NameSpaceRequestParams__m_addNewProperties_3__pOOO__xDocument_Node_HashMap\(this : jl; p_document : jl; p_node : jl; p_nextPackagePropertiesHashMap : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_nextPackagePropertiesHashMap : jl;
@@ -307,7 +307,7 @@ impure function \NameSpaceRequestParams__m_addNewProperties_3__pOOO\(this : jl; 
     variable l_propertyNameSetArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73997 : boolean;
+    variable jfirst_N75295 : boolean;
     variable l_nextPropertyName : jl;
     variable l_propertyValue : jl;
     variable l_valueNode : jl;
@@ -333,12 +333,12 @@ begin
     end if;
     l_size := jr_alen(l_propertyNameSetArray);
     l_index := 0;
-    jfirst_N73997 := true;
+    jfirst_N75295 := true;
     loop
-        if (not jfirst_N73997) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75295) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73997 := false;
+        jfirst_N75295 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -346,7 +346,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_propertyValue := \jm_getNonNull_1__hO\(\StringUtil__s_getInstance_0\, \jm_get_1__hS\(l_nextPackagePropertiesHashMap, l_nextPropertyName));
+        l_propertyValue := \jm_getNonNull_1__hO__xString\(\StringUtil__s_getInstance_0\, \jm_get_1__hS\(l_nextPackagePropertiesHashMap, l_nextPropertyName));
         if (jexc /= 0) then
             exit;
         end if;
@@ -355,7 +355,7 @@ begin
             exit;
         end if;
         if (l_valueNode /= 0) then
-            l_existingElementNodeTextNodeValue := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_valueNode);
+            l_existingElementNodeTextNodeValue := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_valueNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -384,11 +384,11 @@ begin
                     exit;
                 end if;
             end if;
-            l_newPropertyNode := \ModDomHelper__s_createTextNode_3__hOSS\(l_document, l_nextPropertyName, l_propertyValue);
+            l_newPropertyNode := \ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String\(l_document, l_nextPropertyName, l_propertyValue);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hO\(l_node, l_newPropertyNode);
+            jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_newPropertyNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -400,7 +400,7 @@ begin
     return l_node;
     return 0;
 end function;
-impure function \NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO\(this : jl; p_nextPackagePropertiesHashMap : jl; p_node : jl) return jl is
+impure function \NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO__xHashMap_Node\(this : jl; p_nextPackagePropertiesHashMap : jl; p_node : jl) return jl is
     variable l_nextPackagePropertiesHashMap : jl;
     variable l_node : jl;
     variable jdisc : jl;
@@ -425,7 +425,7 @@ begin
         return 0;
     end if;
     if (l_valueNode /= 0) then
-        l_existingElementNodeTextNodeValue := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_valueNode);
+        l_existingElementNodeTextNodeValue := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_valueNode);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -444,13 +444,13 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO\(this : jl; p_nextPackagePropertiesHashMap : jl; p_elementNodeVector : jl) return jl is
+impure function \NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArrayList\(this : jl; p_nextPackagePropertiesHashMap : jl; p_elementNodeVector : jl) return jl is
     variable l_nextPackagePropertiesHashMap : jl;
     variable l_elementNodeVector : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75924 : boolean;
+    variable jfirst_N77222 : boolean;
     variable l_existingElementNode : jl;
 begin
     l_nextPackagePropertiesHashMap := p_nextPackagePropertiesHashMap;
@@ -466,12 +466,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N75924 := true;
+    jfirst_N77222 := true;
     loop
-        if (not jfirst_N75924) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77222) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75924 := false;
+        jfirst_N77222 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -479,17 +479,17 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_isElementValueTextNodeEqual_2__hOO\(this, l_nextPackagePropertiesHashMap, l_existingElementNode)) then
+        if jt(\jm_isElementValueTextNodeEqual_2__hOO__xHashMap_Node\(this, l_nextPackagePropertiesHashMap, l_existingElementNode)) then
             return l_index;
         end if;
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
-impure function \NameSpaceRequestParams__m_addChildren_3__pOOO\(this : jl; p_document : jl; p_rootNode : jl; p_nameSpaceRequestParam : jl) return jl is
+impure function \NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestParam\(this : jl; p_document : jl; p_rootNode : jl; p_nameSpaceRequestParam : jl) return jl is
     variable l_document : jl;
     variable l_rootNode : jl;
     variable l_nameSpaceRequestParam : jl;
@@ -497,7 +497,7 @@ impure function \NameSpaceRequestParams__m_addChildren_3__pOOO\(this : jl; p_doc
     variable l_packageVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N76343 : boolean;
+    variable jfirst_N77641 : boolean;
     variable l_nextPackageName : jl;
     variable jdisc : jl;
     variable l_nextPackagePropertiesHashMap : jl;
@@ -519,12 +519,12 @@ begin
         return 0;
     end if;
     l_index := 1;
-    jfirst_N76343 := true;
+    jfirst_N77641 := true;
     loop
-        if (not jfirst_N76343) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77641) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N76343 := false;
+        jfirst_N77641 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -552,16 +552,16 @@ begin
                 exit;
             end if;
         end if;
-        l_isElementValueTextNodeUniqueIndex := \jm_isElementValueTextNodeUnique_2__hOO\(this, l_nextPackagePropertiesHashMap, l_elementNodeVector);
+        l_isElementValueTextNodeUniqueIndex := \jm_isElementValueTextNodeUnique_2__hOO__xHashMap_BasicArrayList\(this, l_nextPackagePropertiesHashMap, l_elementNodeVector);
         if (jexc /= 0) then
             exit;
         end if;
-        if (((jm_size_0(l_elementNodeVector) = 0) or (l_isElementValueTextNodeUniqueIndex = ((-1)))) and jt(jnot(\jm_endsWith_1__hS\(l_nextPackageName, jgetf_BRACKET_CLOSE(\CommonSeps__s_getInstance_0\))))) then
-            l_nextNode := \jm_createPackageNode_3__hOSO\(this, l_document, l_nextPackageName, l_nextPackagePropertiesHashMap);
+        if ((((jm_size_0(l_elementNodeVector) = 0) or (l_isElementValueTextNodeUniqueIndex = (-1)))) and jt(jnot(\jm_endsWith_1__hS\(l_nextPackageName, jgetf_BRACKET_CLOSE(\CommonSeps__s_getInstance_0\))))) then
+            l_nextNode := \jm_createPackageNode_3__hOSO__xDocument_String_HashMap\(this, l_document, l_nextPackageName, l_nextPackagePropertiesHashMap);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hO\(l_node, l_nextNode);
+            jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_nextNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -571,7 +571,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_putF_3__hSOS\(\NameSpaceRequestParams__uget_logUtil\(this), jr_concat(jr_str(("" & character'val(10) & "Appended Document Created: ")), \XmlDocumentHelper__s_toString_1__hO\(l_document)), this, jr_str("addChildren"));
+                jdisc := \jm_putF_3__hSOS\(\NameSpaceRequestParams__uget_logUtil\(this), jr_concat(jr_str(("" & character'val(10) & "Appended Document Created: ")), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document)), this, jr_str("addChildren"));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -583,17 +583,17 @@ begin
                     exit;
                 end if;
             end if;
-            l_nextNode := \jm_createPackageMultiNode_4__hOOSO\(this, l_document, l_nameSpaceRequestParam, l_nextPackageName, l_nextPackagePropertiesHashMap);
+            l_nextNode := \jm_createPackageMultiNode_4__hOOSO__xDocument_NameSpaceRequestParam_String_HashMap\(this, l_document, l_nameSpaceRequestParam, l_nextPackageName, l_nextPackagePropertiesHashMap);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hO\(l_node, l_nextNode);
+            jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_nextNode);
             if (jexc /= 0) then
                 exit;
             end if;
             l_node := l_nextNode;
             if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_HTTPREQUEST(\LogConfigTypeFactory__s_getInstance_0\))) then
-                jdisc := \jm_putF_3__hSOS\(\NameSpaceRequestParams__uget_logUtil\(this), jr_concat(jr_str(("" & character'val(10) & "Appended Multinode Element: ")), \XmlDocumentHelper__s_toString_1__hO\(l_document)), this, jr_str("addChildren"));
+                jdisc := \jm_putF_3__hSOS\(\NameSpaceRequestParams__uget_logUtil\(this), jr_concat(jr_str(("" & character'val(10) & "Appended Multinode Element: ")), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document)), this, jr_str("addChildren"));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -609,7 +609,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_node := \jm_addNewProperties_3__hOOO\(this, l_document, l_nodeNameDuplicateNode, l_nextPackagePropertiesHashMap);
+            l_node := \jm_addNewProperties_3__hOOO__xDocument_Node_HashMap\(this, l_document, l_nodeNameDuplicateNode, l_nextPackagePropertiesHashMap);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -627,7 +627,7 @@ begin
     return l_document;
     return 0;
 end function;
-impure function \NameSpaceRequestParams__m_addNameSpace_3__pSSO\(this : jl; p_key : jl; p_value : jl; p_document : jl) return jl is
+impure function \NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document\(this : jl; p_key : jl; p_value : jl; p_document : jl) return jl is
     variable l_key : jl;
     variable l_value : jl;
     variable l_document : jl;
@@ -636,7 +636,7 @@ impure function \NameSpaceRequestParams__m_addNameSpace_3__pSSO\(this : jl; p_ke
     variable l_packageVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N78624 : boolean;
+    variable jfirst_N79922 : boolean;
     variable l_packageName : jl;
     variable l_packagePropertiesHashMap : jl;
     variable l_rootNode : jl;
@@ -663,12 +663,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N78624 := true;
+    jfirst_N79922 := true;
     loop
-        if (not jfirst_N78624) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79922) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78624 := false;
+        jfirst_N79922 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -680,12 +680,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_rootNode := \jm_getRootNode_3__hSOO\(this, l_packageName, l_packagePropertiesHashMap, l_document);
+        l_rootNode := \jm_getRootNode_3__hSOO__xString_HashMap_Document\(this, l_packageName, l_packagePropertiesHashMap, l_document);
         if (jexc /= 0) then
             exit;
         end if;
         if (l_index < ji((l_size - 1))) then
-            return \jm_addChildren_3__hOOO\(this, l_document, l_rootNode, l_nameSpaceRequestParam);
+            return \jm_addChildren_3__hOOO__xDocument_Node_NameSpaceRequestParam\(this, l_document, l_rootNode, l_nameSpaceRequestParam);
         end if;
     end loop;
     if (jexc /= 0) then
@@ -702,7 +702,7 @@ impure function \NameSpaceRequestParams__m_toHashMap_0\(this : jl) return jl is
     variable l_keySize : jl;
     variable jdisc : jl;
     variable l_i : jl;
-    variable jfirst_N79483 : boolean;
+    variable jfirst_N80781 : boolean;
     variable l_key : jl;
     variable l_anyType : jl;
     variable l_className : jl;
@@ -733,12 +733,12 @@ begin
         end if;
     end if;
     l_i := 0;
-    jfirst_N79483 := true;
+    jfirst_N80781 := true;
     loop
-        if (not jfirst_N79483) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N80781) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N79483 := false;
+        jfirst_N80781 := false;
         if (not (l_i < l_keySize)) then
             exit;
         end if;
@@ -772,17 +772,17 @@ begin
                         exit;
                     end if;
                 end if;
-                jdisc := \jm_put_2__hOO\(l_hashMap, jr_newString1(l_key), jr_newString1(l_value));
+                jdisc := \jm_put_2__hOO__xString_String\(l_hashMap, jr_newString1(l_key), jr_newString1(l_value));
                 if (jexc /= 0) then
                     exit;
                 end if;
             else
-                l_document := \jm_addNameSpace_3__hOOO\(this, jr_newString1(l_key), jr_newString1(l_value), l_document);
+                l_document := \jm_addNameSpace_3__hOOO__xString_String_Document\(this, jr_newString1(l_key), jr_newString1(l_value), l_document);
                 if (jexc /= 0) then
                     exit;
                 end if;
             end if;
-        elsif jisa(jclass(\jm_get_1__hS\(jm_getMap_0(this), l_key)), \jcid_\) then
+        elsif jisa(jclass(\jm_get_1__hS\(jm_getMap_0(this), l_key)), jcid_JArray) then
             l_values := \jm_get_1__hS\(jm_getMap_0(this), l_key);
             if (jexc /= 0) then
                 exit;
@@ -794,12 +794,12 @@ begin
                         exit;
                     end if;
                 end if;
-                jdisc := \jm_put_2__hOO\(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
+                jdisc := \jm_put_2__hOO__xString_String\(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
                 if (jexc /= 0) then
                     exit;
                 end if;
             else
-                l_document := \jm_addNameSpace_3__hOOO\(this, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)), l_document);
+                l_document := \jm_addNameSpace_3__hOOO__xString_String_Document\(this, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)), l_document);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -810,12 +810,12 @@ begin
         return 0;
     end if;
     if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_HTTPREQUEST(\LogConfigTypeFactory__s_getInstance_0\))) then
-        jdisc := \jm_putF_3__hSOS\(\NameSpaceRequestParams__uget_logUtil\(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("NameSpaceRequestParams: "), jm_toString_0(jm_getMap_0(this))), jr_str(("" & character'val(10) & "toHashMap(): "))), jm_toString_0(l_hashMap)), jr_str(("" & character'val(10) & "Document Created: "))), \XmlDocumentHelper__s_toString_1__hO\(l_document)), this, jr_str("toHashMap()"));
+        jdisc := \jm_putF_3__hSOS\(\NameSpaceRequestParams__uget_logUtil\(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("NameSpaceRequestParams: "), jm_toString_0(jm_getMap_0(this))), jr_str(("" & character'val(10) & "toHashMap(): "))), jm_toString_0(l_hashMap)), jr_str(("" & character'val(10) & "Document Created: "))), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document)), this, jr_str("toHashMap()"));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    jdisc := \jm_put_2__hSO\(l_hashMap, \NameSpaceRequestParamData__sget_DOCUMENT\, l_document);
+    jdisc := \jm_put_2__hSO__xString_Document\(l_hashMap, \NameSpaceRequestParamData__sget_DOCUMENT\, l_document);
     if (jexc /= 0) then
         return 0;
     end if;

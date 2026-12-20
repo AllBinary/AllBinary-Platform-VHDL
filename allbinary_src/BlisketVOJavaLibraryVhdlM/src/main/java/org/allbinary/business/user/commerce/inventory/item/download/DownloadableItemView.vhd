@@ -65,7 +65,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DownloadableItemView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \DownloadableItemView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable jdisc : jl;
     variable l_hashMap : jl;
@@ -89,7 +89,7 @@ impure function \DownloadableItemView__m_toXmlNode_1__pO\(this : jl; p_document 
     variable l_nameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72093 : boolean;
+    variable jfirst_N73221 : boolean;
     variable l_name : jl;
     variable l_value : jl;
 begin
@@ -206,12 +206,12 @@ begin
     end if;
     l_size := jr_alen(l_nameArray);
     l_index := 0;
-    jfirst_N72093 := true;
+    jfirst_N73221 := true;
     loop
-        if (not jfirst_N72093) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73221) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72093 := false;
+        jfirst_N73221 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -227,7 +227,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, l_name, l_value));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, l_name, l_value));
         if (jexc /= 0) then
             exit;
         end if;

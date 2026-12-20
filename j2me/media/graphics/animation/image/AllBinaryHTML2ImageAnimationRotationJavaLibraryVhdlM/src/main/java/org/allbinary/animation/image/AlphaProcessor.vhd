@@ -73,7 +73,7 @@ begin
     return \AlphaProcessor__sget_instanceC\;
     return 0;
 end function;
-impure function \AlphaProcessor__m_setAlpha_4__pOOOI\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_alpha : jl) return jl is
+impure function \AlphaProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_alpha : jl) return jl is
     variable l_imageModifierUtil : jl;
     variable l_originalImage : jl;
     variable l_imageToShow : jl;
@@ -84,7 +84,7 @@ begin
     l_originalImage := p_originalImage;
     l_imageToShow := p_imageToShow;
     l_alpha := p_alpha;
-    jdisc := \jm_setAlpha3_2__hOI\(l_imageModifierUtil, l_imageToShow, l_alpha);
+    jdisc := \jm_setAlpha3_2__hOI__xImage_int\(l_imageModifierUtil, l_imageToShow, l_alpha);
     if (jexc /= 0) then
         return 0;
     end if;

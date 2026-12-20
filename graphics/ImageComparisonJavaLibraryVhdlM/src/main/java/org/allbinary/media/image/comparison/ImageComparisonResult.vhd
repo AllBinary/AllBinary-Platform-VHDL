@@ -42,7 +42,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ImageComparisonResult__uset_matchingPercent\(this, jd2f(jl2d(((-1)))));
+    jdisc := \ImageComparisonResult__uset_matchingPercent\(this, jd2f(jl2d((-1))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -131,11 +131,11 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\ImageComparisonResult__uget_logUtil\(this), jr_concat(jr_str("1: "), \jm_toString_1__hO\(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(\ImageComparisonResult__uget_commonStrings\(this)));
+        jdisc := \jm_putF_3__hSOS\(\ImageComparisonResult__uget_logUtil\(this), jr_concat(jr_str("1: "), \jm_toString_1__hO__xBufferedImage\(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(\ImageComparisonResult__uget_commonStrings\(this)));
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\ImageComparisonResult__uget_logUtil\(this), jr_concat(jr_str("2: "), \jm_toString_1__hO\(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(\ImageComparisonResult__uget_commonStrings\(this)));
+        jdisc := \jm_putF_3__hSOS\(\ImageComparisonResult__uget_logUtil\(this), jr_concat(jr_str("2: "), \jm_toString_1__hO__xBufferedImage\(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(\ImageComparisonResult__uget_commonStrings\(this)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -157,18 +157,18 @@ end function;
 impure function \ImageComparisonResult__m_getMatchingPercent_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    if (jf(\ImageComparisonResult__uget_matchingPercent\(this)) = jf(jd2f(jl2d(((-1)))))) then
+    if (jf(\ImageComparisonResult__uget_matchingPercent\(this)) = jf(jd2f(jl2d((-1))))) then
         jdisc := \ImageComparisonResult__uset_matchingPercent\(this, jd2f(jd((jf(jd2f(jl2d(\ImageComparisonResult__uget_pixelsThatMatch\(this)))) / jf(jd2f(jl2d((ji((\ImageComparisonResult__uget_imageWidth\(this) * \ImageComparisonResult__uget_imageHeight\(this)))))))))));
     end if;
     return \ImageComparisonResult__uget_matchingPercent\(this);
     return 0;
 end function;
-impure function \ImageComparisonResult__m_add_1__pO\(this : jl; p_pixel : jl) return jl is
+impure function \ImageComparisonResult__m_add_1__pO__xPixelDelta\(this : jl; p_pixel : jl) return jl is
     variable l_pixel : jl;
     variable jdisc : jl;
 begin
     l_pixel := p_pixel;
-    jdisc := \jm_add_1__hO\(\ImageComparisonResult__uget_nonMatchingPixelVector\(this), l_pixel);
+    jdisc := \jm_add_1__hO__xPixelDelta\(\ImageComparisonResult__uget_nonMatchingPixelVector\(this), l_pixel);
     if (jexc /= 0) then
         return 0;
     end if;

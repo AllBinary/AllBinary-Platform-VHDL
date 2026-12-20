@@ -73,7 +73,7 @@ begin
     return \ItemIndexDx__sget_instance\;
     return 0;
 end function;
-impure function \ItemIndexDx__m_getDx_4__pIOII\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_dx : jl;

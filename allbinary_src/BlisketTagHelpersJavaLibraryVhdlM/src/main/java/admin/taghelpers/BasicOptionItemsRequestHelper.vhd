@@ -321,7 +321,7 @@ begin
         jfirst_N75182 := true;
         loop
             if (not jfirst_N75182) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N75182 := false;
             if (not (l_index < l_size)) then
@@ -347,7 +347,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_insert_1__hO\(jm_getBasicOptionItemsEntityInstance_0(\BasicOptionItemsEntityFactory__s_getInstance_0\), l_values);
+        jdisc := \jm_insert_1__hO__xBasicArrayList\(jm_getBasicOptionItemsEntityInstance_0(\BasicOptionItemsEntityFactory__s_getInstance_0\), l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -429,7 +429,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_1__hO\(jm_getBasicOptionItemsEntityInstance_0(\BasicOptionItemsEntityFactory__s_getInstance_0\), l_values);
+        jdisc := \jm_update_1__hO__xHashMap\(jm_getBasicOptionItemsEntityInstance_0(\BasicOptionItemsEntityFactory__s_getInstance_0\), l_values);
         if (jexc /= 0) then
             exit;
         end if;

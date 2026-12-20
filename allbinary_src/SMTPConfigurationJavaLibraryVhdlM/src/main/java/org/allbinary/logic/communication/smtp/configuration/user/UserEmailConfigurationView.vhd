@@ -67,7 +67,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_userEmailEventsConfigurationNode := \DomSearchHelper__s_getNodeNoThrow_2__hSO\(\UserEmailEventsConfigurationData__sget_NAME\, l_childNodeList);
+    l_userEmailEventsConfigurationNode := \DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList\(\UserEmailEventsConfigurationData__sget_NAME\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,7 +123,7 @@ begin
     return \UserEmailConfigurationView__uget_userEmailConfigurationInterface\(this);
     return 0;
 end function;
-impure function \UserEmailConfigurationView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_emailConfigurationMapping : jl;
     variable l_hashMap : jl;
@@ -142,7 +142,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, \UserEmailConfigurationData__sget_NAME\, l_hashMap);
+    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, \UserEmailConfigurationData__sget_NAME\, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -158,7 +158,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_userEmailEventsConfigurationView, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_userEmailEventsConfigurationView, l_document));
     if (jexc /= 0) then
         return 0;
     end if;

@@ -112,7 +112,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CompoundIndexedAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \CompoundIndexedAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -132,7 +132,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CompoundIndexedAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -141,13 +141,13 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_paintXY_3__hOII\(jr_aget(\CompoundIndexedAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\CompoundIndexedAnimation__uget_circularIndexUtil\(this))), l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jr_aget(\CompoundIndexedAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\CompoundIndexedAnimation__uget_circularIndexUtil\(this))), l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -158,7 +158,7 @@ begin
     l_x := p_x;
     l_y := p_y;
     l_z := p_z;
-    jdisc := \jm_paintThreedXYZ_4__hOIII\(jr_aget(\CompoundIndexedAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\CompoundIndexedAnimation__uget_circularIndexUtil\(this))), l_graphics, l_x, l_y, l_z);
+    jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(jr_aget(\CompoundIndexedAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\CompoundIndexedAnimation__uget_circularIndexUtil\(this))), l_graphics, l_x, l_y, l_z);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -230,7 +230,7 @@ begin
     return \CompoundIndexedAnimation__uget_animationInterfaceArray\(this);
     return 0;
 end function;
-impure function \CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA\(this : jl; p_animationInterfaceArray : jl) return jl is
+impure function \CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA\(this : jl; p_animationInterfaceArray : jl) return jl is
     variable l_animationInterfaceArray : jl;
     variable jdisc : jl;
 begin
@@ -238,7 +238,7 @@ begin
     jdisc := \CompoundIndexedAnimation__uset_animationInterfaceArray\(this, l_animationInterfaceArray);
     return 0;
 end function;
-impure function \CompoundIndexedAnimation__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \CompoundIndexedAnimation__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_index : jl;
     variable jfirst_N70214 : boolean;
@@ -253,7 +253,7 @@ begin
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_set_1__hO\(jr_aget(\CompoundIndexedAnimation__uget_animationInterfaceArray\(this), l_index), l_gl);
+        jdisc := \jm_set_1__hO__xGL\(jr_aget(\CompoundIndexedAnimation__uget_animationInterfaceArray\(this), l_index), l_gl);
         if (jexc /= 0) then
             exit;
         end if;

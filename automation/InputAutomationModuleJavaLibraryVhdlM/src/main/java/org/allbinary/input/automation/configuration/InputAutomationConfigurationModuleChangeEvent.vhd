@@ -41,7 +41,7 @@ begin
         return 0;
     end if;
     jdisc := \InputAutomationConfigurationModuleChangeEvent__initFields\(this);
-    jdisc := \jm_setInputAutomationModuleConfiguration_1__hO\(this, l_inputAutomationModuleConfiguration);
+    jdisc := \jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration\(this, l_inputAutomationModuleConfiguration);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -64,7 +64,7 @@ begin
     return \InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration\(this);
     return 0;
 end function;
-impure function \InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO\(this : jl; p_inputAutomationModuleConfiguration : jl) return jl is
+impure function \InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration\(this : jl; p_inputAutomationModuleConfiguration : jl) return jl is
     variable l_inputAutomationModuleConfiguration : jl;
     variable jdisc : jl;
 begin

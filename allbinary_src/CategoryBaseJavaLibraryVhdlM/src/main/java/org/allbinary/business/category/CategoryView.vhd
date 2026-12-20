@@ -66,14 +66,14 @@ begin
     return \CategoryView__uget_categoryInterface\(this);
     return 0;
 end function;
-impure function \CategoryView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CategoryView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_childCategoryVector : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N69977 : boolean;
+    variable jfirst_N71105 : boolean;
     variable l_anyType : jl;
     variable l_categoryPropertiesInterface : jl;
     variable l_categoryInterface : jl;
@@ -100,12 +100,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N69977 := true;
+    jfirst_N71105 := true;
     loop
-        if (not jfirst_N69977) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N71105) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N69977 := false;
+        jfirst_N71105 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -114,9 +114,9 @@ begin
             exit;
         end if;
         l_categoryPropertiesInterface := 0;
-        if jt(\InterfaceUtil__s_isImplemented_2__hSO\(jr_str("CategoryPropertiesInterface"), l_anyType)) then
+        if jt(\InterfaceUtil__s_isImplemented_2__hSO__xString_Any\(jr_str("CategoryPropertiesInterface"), l_anyType)) then
             l_categoryPropertiesInterface := l_anyType;
-        elsif jt(\InterfaceUtil__s_isImplemented_2__hSO\(jr_str("CategoryInterface"), l_anyType)) then
+        elsif jt(\InterfaceUtil__s_isImplemented_2__hSO__xString_Any\(jr_str("CategoryInterface"), l_anyType)) then
             l_categoryInterface := l_anyType;
             l_categoryPropertiesInterface := jm_getProperties_0(l_categoryInterface);
             if (jexc /= 0) then
@@ -132,11 +132,11 @@ begin
                 exit;
             end if;
         end if;
-        l_childCategoryNode := \jm_toXmlNode_1__hO\(\CategoryPropertiesView__new_1\(l_categoryPropertiesInterface), l_document);
+        l_childCategoryNode := \jm_toXmlNode_1__hO__xDocument\(\CategoryPropertiesView__new_1\(l_categoryPropertiesInterface), l_document);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_node, l_childCategoryNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_childCategoryNode);
         if (jexc /= 0) then
             exit;
         end if;

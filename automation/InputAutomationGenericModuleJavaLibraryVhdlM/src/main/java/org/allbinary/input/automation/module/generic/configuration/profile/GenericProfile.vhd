@@ -41,7 +41,7 @@ impure function \GenericProfile__init_1\(this : jl; p_node : jl) return jl is
     variable jdisc : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N71119 : boolean;
+    variable jfirst_N72417 : boolean;
     variable l_profileNode : jl;
     variable l_genericProfileDataWorkerType : jl;
 begin
@@ -51,7 +51,7 @@ begin
         return 0;
     end if;
     jdisc := \GenericProfile__initFields\(this);
-    jdisc := \jm_setName_1__hS\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_node));
+    jdisc := \jm_setName_1__hS\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_node));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -68,12 +68,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71119 := true;
+    jfirst_N72417 := true;
     loop
-        if (not jfirst_N71119) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72417) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71119 := false;
+        jfirst_N72417 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -82,7 +82,7 @@ begin
             exit;
         end if;
         if (\jm_compareTo_1__hS\(jm_getNodeName_0(l_profileNode), \GenericProfileDataWorkerData__sget_NAME\) = 0) then
-            l_genericProfileDataWorkerType := \GenericProfileDataWorkerType__s_getInstance_1__hO\(l_profileNode);
+            l_genericProfileDataWorkerType := \GenericProfileDataWorkerType__s_getInstance_1__hO__xNode\(l_profileNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -90,7 +90,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(\GenericProfile__uget_vector\(this), l_genericProfileDataWorkerType);
+            jdisc := \jm_add_1__hO__xGenericProfileDataWorkerType\(\GenericProfile__uget_vector\(this), l_genericProfileDataWorkerType);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -150,41 +150,41 @@ begin
     return \GenericProfile__uget_vector\(this);
     return 0;
 end function;
-impure function \GenericProfile__m_add_1__pO\(this : jl; p_genericProfileDataWorkerType : jl) return jl is
+impure function \GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType\(this : jl; p_genericProfileDataWorkerType : jl) return jl is
     variable l_genericProfileDataWorkerType : jl;
     variable jdisc : jl;
 begin
     l_genericProfileDataWorkerType := p_genericProfileDataWorkerType;
-    if jt(jnot(\jm_contains_1__hO\(\GenericProfile__uget_vector\(this), l_genericProfileDataWorkerType))) then
-        jdisc := \jm_add_1__hO\(\GenericProfile__uget_vector\(this), l_genericProfileDataWorkerType);
+    if jt(jnot(\jm_contains_1__hO__xGenericProfileDataWorkerType\(\GenericProfile__uget_vector\(this), l_genericProfileDataWorkerType))) then
+        jdisc := \jm_add_1__hO__xGenericProfileDataWorkerType\(\GenericProfile__uget_vector\(this), l_genericProfileDataWorkerType);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \GenericProfile__m_remove_1__pO\(this : jl; p_genericProfileDataWorkerType : jl) return jl is
+impure function \GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType\(this : jl; p_genericProfileDataWorkerType : jl) return jl is
     variable l_genericProfileDataWorkerType : jl;
     variable jdisc : jl;
 begin
     l_genericProfileDataWorkerType := p_genericProfileDataWorkerType;
-    jdisc := \jm_remove_1__hO\(\GenericProfile__uget_vector\(this), l_genericProfileDataWorkerType);
+    jdisc := \jm_remove_1__hO__xGenericProfileDataWorkerType\(\GenericProfile__uget_vector\(this), l_genericProfileDataWorkerType);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GenericProfile__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GenericProfile__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71978 : boolean;
+    variable jfirst_N73276 : boolean;
     variable l_genericProfileDataWorkerType : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_node := \ModDomHelper__s_createTextNode_3__hOSS\(l_document, \GenericProfileData__sget_NAME\, \GenericProfile__uget_name\(this));
+    l_node := \ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String\(l_document, \GenericProfileData__sget_NAME\, \GenericProfile__uget_name\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -193,12 +193,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71978 := true;
+    jfirst_N73276 := true;
     loop
-        if (not jfirst_N71978) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73276) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71978 := false;
+        jfirst_N73276 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -206,7 +206,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_genericProfileDataWorkerType, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_genericProfileDataWorkerType, l_document));
         if (jexc /= 0) then
             exit;
         end if;
@@ -235,7 +235,7 @@ begin
     return \GenericProfile__uget_genericProfileActions\(this);
     return 0;
 end function;
-impure function \GenericProfile__m_setGenericProfileActions_1__pO\(this : jl; p_genericProfileActions : jl) return jl is
+impure function \GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions\(this : jl; p_genericProfileActions : jl) return jl is
     variable l_genericProfileActions : jl;
     variable jdisc : jl;
 begin

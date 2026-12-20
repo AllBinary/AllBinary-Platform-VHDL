@@ -127,7 +127,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameInputMappingInstructionsCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable jdisc : jl;
 begin
@@ -140,24 +140,24 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameInputMappingInstructionsCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_halfWidth : jl;
     variable l_beginWidth : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\GameInputMappingInstructionsCanvas__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\GameInputMappingInstructionsCanvas__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\GameInputMappingInstructionsCanvas__uget_colorFillPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\GameInputMappingInstructionsCanvas__uget_colorFillPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -181,7 +181,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GameCommandCanvas__m_paint_1__hO\(this, l_graphics);
+    jdisc := \GameCommandCanvas__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

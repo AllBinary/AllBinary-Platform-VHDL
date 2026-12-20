@@ -105,7 +105,7 @@ begin
     end if;
     jdisc := \LogoValidation__initFields\(this);
     jdisc := \LogoValidation__uset_isFile\(this, 1);
-    jdisc := \jm_getFormData_1__hO\(this, l_hashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,7 +123,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LogoValidation__m_getFormData_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \LogoValidation__m_getFormData_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
     variable l_stringBuffer : jl;
@@ -284,7 +284,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \LogoValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \LogoValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
@@ -330,7 +330,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \LogoValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \LogoValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
 begin
@@ -339,7 +339,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, jgetf_NAME(\LogoData__s_getInstance_0\), l_hashMap);
+    return \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, jgetf_NAME(\LogoData__s_getInstance_0\), l_hashMap);
     return 0;
 end function;
 impure function \LogoValidation__m_processLogoFile_0\(this : jl) return jl is

@@ -87,7 +87,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_init_1__hO\(this, l_rectangle);
+    jdisc := \jm_init_1__hO__xRectangle\(this, l_rectangle);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -105,16 +105,15 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicPopupMenuPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable l_features : jl;
     variable l_isOpenGL : jl;
     variable jdisc : jl;
     variable l_BORDER : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
-    variable jtmp3 : jl;
+    variable jtmp_N78702 : jl;
+    variable jtmp_N78729 : jl;
 begin
     l_graphics := p_graphics;
     l_font := jm_getFont_0(l_graphics);
@@ -129,23 +128,23 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_updateMeasurement_2__hOS\(\BasicPopupMenuPaintable__uget_drawStringUtil\(this), l_graphics, \BasicPopupMenuPaintable__uget_label\(this));
+    jdisc := \jm_updateMeasurement_2__hOS__xGraphics_String\(\BasicPopupMenuPaintable__uget_drawStringUtil\(this), l_graphics, \BasicPopupMenuPaintable__uget_label\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     l_BORDER := 0;
     if (jt(\J2MEUtil__s_isHTML_0\) or jt(l_isOpenGL)) then
-        l_BORDER := jidiv(\MyFontProcessor__s_defaultCharWidth_1__hO\(l_font), 2);
+        l_BORDER := jidiv(\MyFontProcessor__s_defaultCharWidth_1__hO__xFont\(l_font), 2);
         if (jexc /= 0) then
             return 0;
         end if;
     elsif ((jt(\AndroidUtil__s_isAndroid_0\) or jt(\J2MEUtil__s_isJ2SE_0\)) or jt(\SWTUtil__sget_isSWT\)) then
-        l_BORDER := \MyFontProcessor__s_defaultCharWidth_1__hO\(l_font);
+        l_BORDER := \MyFontProcessor__s_defaultCharWidth_1__hO__xFont\(l_font);
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        l_BORDER := ji((\MyFontProcessor__s_defaultCharWidth_1__hO\(l_font) * 2));
+        l_BORDER := ji((\MyFontProcessor__s_defaultCharWidth_1__hO__xFont\(l_font) * 2));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -172,14 +171,13 @@ begin
             end if;
         end if;
     end if;
-    jtmp3 := this;
-    jtmp2 := (jishr(\BasicPopupMenuPaintable__uget_heightOffset\(this), 1));
+    jtmp_N78702 := (jishr(\BasicPopupMenuPaintable__uget_heightOffset\(this), 1));
     if jt(jm_isJOGL_0(\SWTJOGLProcessor__s_getInstance_0\)) then
-        jtmp1 := 4;
+        jtmp_N78729 := 4;
     else
-        jtmp1 := 0;
+        jtmp_N78729 := 0;
     end if;
-    jdisc := \BasicPopupMenuPaintable__uset_offset\(jtmp3, ji((jtmp2 + (jtmp1))));
+    jdisc := \BasicPopupMenuPaintable__uset_offset\(this, ji((jtmp_N78702 + (jtmp_N78729))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -189,7 +187,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicPopupMenuPaintable__m_init_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \BasicPopupMenuPaintable__m_init_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
     variable jdisc : jl;
     variable l_width : jl;
@@ -220,7 +218,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicPopupMenuPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BasicPopupMenuPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_point : jl;
@@ -230,7 +228,7 @@ impure function \BasicPopupMenuPaintable__m_paint_1__pO\(this : jl; p_graphics :
     variable l_height : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\BasicPopupMenuPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\BasicPopupMenuPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -254,7 +252,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(\BasicPopupMenuPaintable__uget_animationInterface\(this), l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\BasicPopupMenuPaintable__uget_animationInterface\(this), l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -262,7 +260,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintVerticle_5__hOSIII\(\BasicPopupMenuPaintable__uget_drawStringUtil\(this), l_graphics, \BasicPopupMenuPaintable__uget_label\(this), ji((l_x + \BasicPopupMenuPaintable__uget_BORDER\(this))), ji((l_y + \BasicPopupMenuPaintable__uget_offset\(this))), 0);
+    jdisc := \jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int\(\BasicPopupMenuPaintable__uget_drawStringUtil\(this), l_graphics, \BasicPopupMenuPaintable__uget_label\(this), ji((l_x + \BasicPopupMenuPaintable__uget_BORDER\(this))), ji((l_y + \BasicPopupMenuPaintable__uget_offset\(this))), 0);
     if (jexc /= 0) then
         return 0;
     end if;

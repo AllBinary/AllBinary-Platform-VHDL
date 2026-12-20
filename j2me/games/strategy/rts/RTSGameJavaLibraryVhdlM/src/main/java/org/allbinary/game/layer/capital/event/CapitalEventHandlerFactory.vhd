@@ -33,7 +33,7 @@ end function;
 impure function \CapitalEventHandlerFactory__clinit\ return jl is
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N67645 : boolean;
+    variable jfirst_N68855 : boolean;
 begin
     if (\CapitalEventHandlerFactory__sinit\ /= 0) then
         return 0;
@@ -42,12 +42,12 @@ begin
     jdisc := \Object__clinit\;
     \CapitalEventHandlerFactory__sv_capitalEventHandlerArray\ := jr_newArray(10);
     l_index := ji((jr_alen(\CapitalEventHandlerFactory__sget_capitalEventHandlerArray\) - 1));
-    jfirst_N67645 := true;
+    jfirst_N68855 := true;
     loop
-        if (not jfirst_N67645) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N68855) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N67645 := false;
+        jfirst_N68855 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -103,16 +103,16 @@ end function;
 impure function \CapitalEventHandlerFactory__s_removeAll_0\ return jl is
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N67944 : boolean;
+    variable jfirst_N69154 : boolean;
 begin
     jdisc := \CapitalEventHandlerFactory__clinit\;
     l_index := ji((jr_alen(\CapitalEventHandlerFactory__sget_capitalEventHandlerArray\) - 1));
-    jfirst_N67944 := true;
+    jfirst_N69154 := true;
     loop
-        if (not jfirst_N67944) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N69154) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N67944 := false;
+        jfirst_N69154 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;

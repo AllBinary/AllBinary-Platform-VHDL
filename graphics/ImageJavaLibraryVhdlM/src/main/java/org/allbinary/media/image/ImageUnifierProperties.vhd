@@ -68,7 +68,7 @@ begin
     return \ImageUnifierProperties__uget_rows\(this);
     return 0;
 end function;
-impure function \ImageUnifierProperties__m_setRows_1__pO\(this : jl; p_rows : jl) return jl is
+impure function \ImageUnifierProperties__m_setRows_1__pO__xInteger\(this : jl; p_rows : jl) return jl is
     variable l_rows : jl;
     variable jdisc : jl;
 begin
@@ -81,7 +81,7 @@ begin
     return \ImageUnifierProperties__uget_columns\(this);
     return 0;
 end function;
-impure function \ImageUnifierProperties__m_setColumns_1__pO\(this : jl; p_columns : jl) return jl is
+impure function \ImageUnifierProperties__m_setColumns_1__pO__xInteger\(this : jl; p_columns : jl) return jl is
     variable l_columns : jl;
     variable jdisc : jl;
 begin
@@ -94,7 +94,7 @@ begin
     return \ImageUnifierProperties__uget_imageUnifierCell\(this);
     return 0;
 end function;
-impure function \ImageUnifierProperties__m_setImageUnifierCell_1__pO\(this : jl; p_imageUnifierCell : jl) return jl is
+impure function \ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell\(this : jl; p_imageUnifierCell : jl) return jl is
     variable l_imageUnifierCell : jl;
     variable jdisc : jl;
 begin

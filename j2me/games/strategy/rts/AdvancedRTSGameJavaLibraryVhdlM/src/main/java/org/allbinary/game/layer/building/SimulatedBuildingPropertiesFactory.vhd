@@ -73,14 +73,14 @@ begin
     return \SimulatedBuildingPropertiesFactory__sget_instanceC\;
     return 0;
 end function;
-impure function \SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO\(this : jl; p_buildingLayer : jl) return jl is
+impure function \SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer\(this : jl; p_buildingLayer : jl) return jl is
     variable l_buildingLayer : jl;
 begin
     l_buildingLayer := p_buildingLayer;
     return 0;
     return 0;
 end function;
-impure function \SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO\(this : jl; p_buildingLayer : jl) return jl is
+impure function \SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer\(this : jl; p_buildingLayer : jl) return jl is
     variable l_buildingLayer : jl;
     variable l_damageFloaters : jl;
     variable jdisc : jl;
@@ -94,7 +94,7 @@ begin
     return l_damageFloaters;
     return 0;
 end function;
-impure function \SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO\(this : jl; p_buildingLayer : jl) return jl is
+impure function \SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer\(this : jl; p_buildingLayer : jl) return jl is
     variable l_buildingLayer : jl;
 begin
     l_buildingLayer := p_buildingLayer;
@@ -106,7 +106,7 @@ begin
     return jgetf_NULL_TABLE(\StdUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO\(this : jl; p_buildingLayer : jl) return jl is
+impure function \SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer\(this : jl; p_buildingLayer : jl) return jl is
     variable l_buildingLayer : jl;
 begin
     l_buildingLayer := p_buildingLayer;

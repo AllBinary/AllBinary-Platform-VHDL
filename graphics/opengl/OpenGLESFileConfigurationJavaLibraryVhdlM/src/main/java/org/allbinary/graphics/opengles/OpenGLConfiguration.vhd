@@ -295,7 +295,7 @@ impure function \OpenGLConfiguration__m_write_0\(this : jl) return jl is
     variable l_fileOutputStream : jl;
     variable l_dataOutputStream : jl;
     variable l_e : jl;
-    variable jsave_N75077 : jl;
+    variable jsave_N75197 : jl;
 begin
     l_closeable := \NullCloseable__sget_NULL_CLOSEABLE\;
     loop
@@ -357,14 +357,14 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N75077 := jexc;
+    jsave_N75197 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_closeable);
+    jdisc := \jm_close_1__hO__xCloseable\(\StreamUtil__s_getInstance_0\, l_closeable);
     if (jexc /= 0) then
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N75077;
+        jexc := jsave_N75197;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -455,7 +455,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLConfiguration__m_update_2__pOZ\(this : jl; p_gameFeature : jl; p_colorLocked : jl) return jl is
+impure function \OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean\(this : jl; p_gameFeature : jl; p_colorLocked : jl) return jl is
     variable l_gameFeature : jl;
     variable l_colorLocked : jl;
     variable l_features : jl;
@@ -475,7 +475,7 @@ begin
     end if;
     l_modified := 0;
     if (l_gameFeature = jgetf_OPENGL(l_openGLFeatureFactory)) then
-        if jt(\jm_isFeature_1__hO\(l_features, l_gameFeature)) then
+        if jt(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature)) then
             if jt(jnot(jm_isOpenGL_0(this))) then
                 jdisc := \jm_setOpenGL_1__hZ\(this, 1);
                 if (jexc /= 0) then
@@ -494,9 +494,9 @@ begin
         end if;
     end if;
     if ((l_gameFeature = jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory)) or (l_gameFeature = jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) then
-        if jt(\jm_isFeature_1__hO\(l_features, l_gameFeature)) then
+        if jt(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature)) then
             if (l_gameFeature /= jm_getType_0(this)) then
-                jdisc := \jm_setType_1__hO\(this, l_gameFeature);
+                jdisc := \jm_setType_1__hO__xOpenGLFeature\(this, l_gameFeature);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -505,9 +505,9 @@ begin
         end if;
     end if;
     if (((l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) or (l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))) or (l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))) then
-        if jt(\jm_isFeature_1__hO\(l_features, l_gameFeature)) then
+        if jt(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature)) then
             if (jm_getImageColor_0(this) /= l_gameFeature) then
-                jdisc := \jm_setImageColor_1__hO\(this, l_gameFeature);
+                jdisc := \jm_setImageColor_1__hO__xOpenGLFeature\(this, l_gameFeature);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -534,9 +534,9 @@ begin
         end if;
     end if;
     if (((l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)) or (l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))) or (l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))) then
-        if jt(\jm_isFeature_1__hO\(l_features, l_gameFeature)) then
+        if jt(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature)) then
             if (jm_getColor_0(this) /= l_gameFeature) then
-                jdisc := \jm_setColor_1__hO\(this, l_gameFeature);
+                jdisc := \jm_setColor_1__hO__xOpenGLFeature\(this, l_gameFeature);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -545,8 +545,8 @@ begin
         end if;
     end if;
     if ((l_gameFeature = jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) or (l_gameFeature = jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))) then
-        if jt(\jm_isFeature_1__hO\(l_features, l_gameFeature)) then
-            jdisc := \jm_setVersionSelector_1__hO\(this, l_gameFeature);
+        if jt(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature)) then
+            jdisc := \jm_setVersionSelector_1__hO__xOpenGLFeature\(this, l_gameFeature);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -574,7 +574,7 @@ begin
     return \OpenGLConfiguration__uget_opengl\(this);
     return 0;
 end function;
-impure function \OpenGLConfiguration__m_setImageColor_1__pO\(this : jl; p_imageColor : jl) return jl is
+impure function \OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature\(this : jl; p_imageColor : jl) return jl is
     variable l_imageColor : jl;
     variable jdisc : jl;
 begin
@@ -587,7 +587,7 @@ begin
     return \OpenGLConfiguration__uget_imageColor\(this);
     return 0;
 end function;
-impure function \OpenGLConfiguration__m_setColor_1__pO\(this : jl; p_color : jl) return jl is
+impure function \OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
     variable jdisc : jl;
 begin
@@ -600,7 +600,7 @@ begin
     return \OpenGLConfiguration__uget_color\(this);
     return 0;
 end function;
-impure function \OpenGLConfiguration__m_setVersionSelector_1__pO\(this : jl; p_versionSelector : jl) return jl is
+impure function \OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature\(this : jl; p_versionSelector : jl) return jl is
     variable l_versionSelector : jl;
     variable jdisc : jl;
 begin
@@ -613,7 +613,7 @@ begin
     return \OpenGLConfiguration__uget_versionSelector\(this);
     return 0;
 end function;
-impure function \OpenGLConfiguration__m_setType_1__pO\(this : jl; p_type : jl) return jl is
+impure function \OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature\(this : jl; p_type : jl) return jl is
     variable l_type : jl;
     variable jdisc : jl;
 begin

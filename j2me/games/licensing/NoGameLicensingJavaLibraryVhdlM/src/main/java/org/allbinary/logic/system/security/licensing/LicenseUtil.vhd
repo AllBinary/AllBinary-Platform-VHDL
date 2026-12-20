@@ -88,7 +88,7 @@ begin
     l_running := p_running;
     return 0;
 end function;
-impure function \LicenseUtil__m_shouldWait_1__pO\(this : jl; p_commandListener : jl) return jl is
+impure function \LicenseUtil__m_shouldWait_1__pO__xCommandListener\(this : jl; p_commandListener : jl) return jl is
     variable l_commandListener : jl;
 begin
     l_commandListener := p_commandListener;

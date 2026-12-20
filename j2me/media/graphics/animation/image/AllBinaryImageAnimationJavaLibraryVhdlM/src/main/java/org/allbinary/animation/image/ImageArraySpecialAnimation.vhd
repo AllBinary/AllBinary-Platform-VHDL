@@ -108,7 +108,7 @@ begin
                 return 0;
             end if;
             if (jm_getFrame_0(this) = 0) then
-                jdisc := \ImageArraySpecialAnimation__uset_loopCount\(this, ji((\ImageArraySpecialAnimation__uget_loopCount\(this) + 1)));
+                jdisc := \ImageArraySpecialAnimation__uset_loopCount\(this, ji(\ImageArraySpecialAnimation__uget_loopCount\(this) + 1));
             end if;
         end if;
     end if;
@@ -123,7 +123,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageArraySpecialAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -137,7 +137,7 @@ begin
         return 0;
     end if;
     l_y := 5;
-    jdisc := \ImageArrayAnimation__m_paintXY_3__hOII\(this, l_graphics, l_x, l_y);
+    jdisc := \ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int\(this, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;

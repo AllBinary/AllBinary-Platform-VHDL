@@ -100,7 +100,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -122,7 +122,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicHud__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BasicHud__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -199,11 +199,11 @@ begin
     if (jgetf_BOTTOMLEFT(l_basicHudFactory) = jm_getLocation_0(this)) then
         l_x := ji((\BasicHud__uget_bufferZone\(this) + 2));
         l_y := ji((ji((l_height - l_maxHeight)) - \BasicHud__uget_bufferZone\(this)));
-        l_anchor := (jr_band(\Graphics__sget_BOTTOM\, \Graphics__sget_LEFT\));
+        l_anchor := jr_band(\Graphics__sget_BOTTOM\, \Graphics__sget_LEFT\);
     elsif (jgetf_BOTTOMRIGHT(l_basicHudFactory) = jm_getLocation_0(this)) then
         l_x := ji((l_width - l_maxWidth));
         l_y := ji((ji((l_height - l_maxHeight)) - \BasicHud__uget_bufferZone\(this)));
-        l_anchor := (jr_band(\Graphics__sget_BOTTOM\, \Graphics__sget_RIGHT\));
+        l_anchor := jr_band(\Graphics__sget_BOTTOM\, \Graphics__sget_RIGHT\);
     elsif (jgetf_TOPLEFT(l_basicHudFactory) = jm_getLocation_0(this)) then
         l_x := ji((\BasicHud__uget_bufferZone\(this) + 2));
         l_y := \BasicHud__uget_bufferZoneY\(this);
@@ -211,15 +211,15 @@ begin
     elsif (jgetf_TOPRIGHT(l_basicHudFactory) = jm_getLocation_0(this)) then
         l_x := ji((l_width - l_maxWidth));
         l_y := \BasicHud__uget_bufferZoneY\(this);
-        l_anchor := (jr_band(\Graphics__sget_TOP\, \Graphics__sget_RIGHT\));
+        l_anchor := jr_band(\Graphics__sget_TOP\, \Graphics__sget_RIGHT\);
     elsif (jgetf_TOPCENTER(l_basicHudFactory) = jm_getLocation_0(this)) then
         l_x := (jidiv((ji((l_width - l_maxWidth))), 2));
         l_y := \BasicHud__uget_bufferZoneY\(this);
-        l_anchor := (jr_band(\Graphics__sget_TOP\, \Graphics__sget_HCENTER\));
+        l_anchor := jr_band(\Graphics__sget_TOP\, \Graphics__sget_HCENTER\);
     elsif (jgetf_BOTTOMCENTER(l_basicHudFactory) = jm_getLocation_0(this)) then
         l_x := (jidiv((ji((l_width - l_maxWidth))), 2));
         l_y := ji((ji((l_height - l_maxHeight)) - \BasicHud__uget_bufferZone\(this)));
-        l_anchor := (jr_band(\Graphics__sget_BOTTOM\, \Graphics__sget_HCENTER\));
+        l_anchor := jr_band(\Graphics__sget_BOTTOM\, \Graphics__sget_HCENTER\);
     elsif (jgetf_ABSOLUTE(l_basicHudFactory) = jm_getLocation_0(this)) then
         l_x := l_maxHeight;
         l_y := l_maxWidth;
@@ -228,7 +228,7 @@ begin
     return \HudGraphicsPosition__new_2\(\jm_getPoint_2__hII\(this, l_x, l_y), l_anchor);
     return 0;
 end function;
-impure function \BasicHud__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \BasicHud__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -239,7 +239,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicHud__m_onDisplayChangeEvent_1__pO\(this : jl; p_displayChangeEvent : jl) return jl is
+impure function \BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent\(this : jl; p_displayChangeEvent : jl) return jl is
     variable l_displayChangeEvent : jl;
     variable jdisc : jl;
 begin
@@ -313,7 +313,7 @@ begin
     jdisc := \BasicHud__uset_x\(this, l_x);
     return 0;
 end function;
-impure function \BasicHud__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \BasicHud__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -339,7 +339,7 @@ begin
     return \BasicHud__uget_y\(this);
     return 0;
 end function;
-impure function \BasicHud__m_paintSSO_4__pOSSI\(this : jl; p_graphics : jl; p_string : jl; p_string2 : jl; p_offset : jl) return jl is
+impure function \BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int\(this : jl; p_graphics : jl; p_string : jl; p_string2 : jl; p_offset : jl) return jl is
     variable l_graphics : jl;
     variable l_string : jl;
     variable l_string2 : jl;
@@ -350,7 +350,7 @@ begin
     l_string := p_string;
     l_string2 := p_string2;
     l_offset := p_offset;
-    jdisc := \jm_process_1__hO\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -368,7 +368,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicHud__m_paintSSOO_5__pOSSII\(this : jl; p_graphics : jl; p_string : jl; p_string2 : jl; p_offset : jl; p_offset2 : jl) return jl is
+impure function \BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int\(this : jl; p_graphics : jl; p_string : jl; p_string2 : jl; p_offset : jl; p_offset2 : jl) return jl is
     variable l_graphics : jl;
     variable l_string : jl;
     variable l_string2 : jl;
@@ -381,7 +381,7 @@ begin
     l_string2 := p_string2;
     l_offset := p_offset;
     l_offset2 := p_offset2;
-    jdisc := \jm_process_1__hO\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -399,7 +399,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicHud__m_paintDXY_9__pOAIIAIIII\(this : jl; p_graphics : jl; p_charArray : jl; p_offset : jl; p_len : jl; p_charArray2 : jl; p_offset2 : jl; p_len2 : jl; p_xOffset : jl; p_xOffset2 : jl) return jl is
+impure function \BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int\(this : jl; p_graphics : jl; p_charArray : jl; p_offset : jl; p_len : jl; p_charArray2 : jl; p_offset2 : jl; p_len2 : jl; p_xOffset : jl; p_xOffset2 : jl) return jl is
     variable l_graphics : jl;
     variable l_charArray : jl;
     variable l_offset : jl;
@@ -421,7 +421,7 @@ begin
     l_len2 := p_len2;
     l_xOffset := p_xOffset;
     l_xOffset2 := p_xOffset2;
-    jdisc := \jm_process_1__hO\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -433,17 +433,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray, l_offset, l_len, ji((\BasicHud__uget_x\(this) + l_xOffset)), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
+    jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray, l_offset, l_len, ji((\BasicHud__uget_x\(this) + l_xOffset)), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray2, l_offset2, l_len2, ji((\BasicHud__uget_x\(this) + l_xOffset2)), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
+    jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray2, l_offset2, l_len2, ji((\BasicHud__uget_x\(this) + l_xOffset2)), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicHud__m_paintDX_8__pOAIIAIII\(this : jl; p_graphics : jl; p_charArray : jl; p_offset : jl; p_len : jl; p_charArray2 : jl; p_offset2 : jl; p_len2 : jl; p_xOffset : jl) return jl is
+impure function \BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int\(this : jl; p_graphics : jl; p_charArray : jl; p_offset : jl; p_len : jl; p_charArray2 : jl; p_offset2 : jl; p_len2 : jl; p_xOffset : jl) return jl is
     variable l_graphics : jl;
     variable l_charArray : jl;
     variable l_offset : jl;
@@ -463,7 +463,7 @@ begin
     l_offset2 := p_offset2;
     l_len2 := p_len2;
     l_xOffset := p_xOffset;
-    jdisc := \jm_process_1__hO\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -475,17 +475,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray, l_offset, l_len, \BasicHud__uget_x\(this), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
+    jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray, l_offset, l_len, \BasicHud__uget_x\(this), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray2, l_offset2, l_len2, ji((\BasicHud__uget_x\(this) + l_xOffset)), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
+    jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray2, l_offset2, l_len2, ji((\BasicHud__uget_x\(this) + l_xOffset)), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicHud__m_paintOffsetAndLength_4__pOAII\(this : jl; p_graphics : jl; p_charArray : jl; p_offset : jl; p_len : jl) return jl is
+impure function \BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int\(this : jl; p_graphics : jl; p_charArray : jl; p_offset : jl; p_len : jl) return jl is
     variable l_graphics : jl;
     variable l_charArray : jl;
     variable l_offset : jl;
@@ -497,7 +497,7 @@ begin
     l_charArray := p_charArray;
     l_offset := p_offset;
     l_len := p_len;
-    jdisc := \jm_process_1__hO\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -509,13 +509,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray, l_offset, l_len, \BasicHud__uget_x\(this), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
+    jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray, l_offset, l_len, \BasicHud__uget_x\(this), l_y, jm_getAnchor_0(\BasicHud__uget_hudGraphicsPosition\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicHud__m_paintString_2__pOS\(this : jl; p_graphics : jl; p_string : jl) return jl is
+impure function \BasicHud__m_paintString_2__pOS__xGraphics_String\(this : jl; p_graphics : jl; p_string : jl) return jl is
     variable l_graphics : jl;
     variable l_string : jl;
     variable jdisc : jl;
@@ -523,7 +523,7 @@ impure function \BasicHud__m_paintString_2__pOS\(this : jl; p_graphics : jl; p_s
 begin
     l_graphics := p_graphics;
     l_string := p_string;
-    jdisc := \jm_process_1__hO\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\BasicHud__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

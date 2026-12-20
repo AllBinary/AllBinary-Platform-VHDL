@@ -46,11 +46,11 @@ begin
         return 0;
     end if;
     jdisc := \HtmlTextInput__initFields\(this);
-    jdisc := \HtmlTextInput__u_setSize_1__hO\(this, \Integer__new_1\(19));
+    jdisc := \HtmlTextInput__u_setSize_1__hO__xInteger\(this, \Integer__new_1\(19));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \HtmlTextInput__u_setMaxLength_1__hO\(this, \Integer__new_1\(60));
+    jdisc := \HtmlTextInput__u_setMaxLength_1__hO__xInteger\(this, \Integer__new_1\(60));
     if (jexc /= 0) then
         return 0;
     end if;

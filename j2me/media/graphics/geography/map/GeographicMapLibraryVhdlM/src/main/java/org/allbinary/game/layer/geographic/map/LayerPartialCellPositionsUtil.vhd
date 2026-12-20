@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LayerPartialCellPositionsUtil__m_getAll_3__pOOO\(this : jl; p_geographicMapInterface : jl; p_layerInterface : jl; p_reusableList : jl) return jl is
+impure function \LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList\(this : jl; p_geographicMapInterface : jl; p_layerInterface : jl; p_reusableList : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_layerInterface : jl;
     variable l_reusableList : jl;
@@ -100,25 +100,25 @@ begin
         return 0;
     end if;
     if (l_topLeftGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) then
-        jdisc := \jm_add_1__hO\(l_reusableList, l_topLeftGeographicMapCellPosition);
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_topLeftGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     if ((l_topRightGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and (l_topLeftGeographicMapCellPosition /= l_topRightGeographicMapCellPosition)) then
-        jdisc := \jm_add_1__hO\(l_reusableList, l_topRightGeographicMapCellPosition);
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_topRightGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    if ((l_bottomLeftGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and jt(jnot(\jm_contains_1__hO\(l_reusableList, l_bottomLeftGeographicMapCellPosition)))) then
-        jdisc := \jm_add_1__hO\(l_reusableList, l_bottomLeftGeographicMapCellPosition);
+    if ((l_bottomLeftGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(l_reusableList, l_bottomLeftGeographicMapCellPosition)))) then
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_bottomLeftGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    if ((l_bottomRightGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and jt(jnot(\jm_contains_1__hO\(l_reusableList, l_bottomRightGeographicMapCellPosition)))) then
-        jdisc := \jm_add_1__hO\(l_reusableList, l_bottomRightGeographicMapCellPosition);
+    if ((l_bottomRightGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(l_reusableList, l_bottomRightGeographicMapCellPosition)))) then
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_bottomRightGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -126,7 +126,7 @@ begin
     return l_reusableList;
     return 0;
 end function;
-impure function \LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO\(this : jl; p_geographicMapInterface : jl; p_layerInterface : jl; p_dx : jl; p_dy : jl; p_reusableList : jl) return jl is
+impure function \LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList\(this : jl; p_geographicMapInterface : jl; p_layerInterface : jl; p_dx : jl; p_dy : jl; p_reusableList : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_layerInterface : jl;
     variable l_dx : jl;
@@ -164,25 +164,25 @@ begin
         return 0;
     end if;
     if (l_topLeftGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) then
-        jdisc := \jm_add_1__hO\(l_reusableList, l_topLeftGeographicMapCellPosition);
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_topLeftGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     if ((l_topRightGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and (l_topLeftGeographicMapCellPosition /= l_topRightGeographicMapCellPosition)) then
-        jdisc := \jm_add_1__hO\(l_reusableList, l_topRightGeographicMapCellPosition);
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_topRightGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    if ((l_bottomLeftGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and jt(jnot(\jm_contains_1__hO\(l_reusableList, l_bottomLeftGeographicMapCellPosition)))) then
-        jdisc := \jm_add_1__hO\(l_reusableList, l_bottomLeftGeographicMapCellPosition);
+    if ((l_bottomLeftGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(l_reusableList, l_bottomLeftGeographicMapCellPosition)))) then
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_bottomLeftGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    if ((l_bottomRightGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and jt(jnot(\jm_contains_1__hO\(l_reusableList, l_bottomRightGeographicMapCellPosition)))) then
-        jdisc := \jm_add_1__hO\(l_reusableList, l_bottomRightGeographicMapCellPosition);
+    if ((l_bottomRightGeographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) and jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(l_reusableList, l_bottomRightGeographicMapCellPosition)))) then
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_bottomRightGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;

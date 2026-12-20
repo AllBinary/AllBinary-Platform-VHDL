@@ -70,7 +70,7 @@ begin
     jfirst_N66168 := true;
     loop
         if (not jfirst_N66168) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N66168 := false;
         if (not (l_i < l_len)) then

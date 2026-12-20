@@ -67,7 +67,7 @@ end function;
 impure function \WorkFlowsView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -104,12 +104,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkFlowsView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \WorkFlowsView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71751 : boolean;
+    variable jfirst_N72879 : boolean;
     variable l_workFlowInterface : jl;
     variable l_e : jl;
     variable jdisc : jl;
@@ -125,12 +125,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N71751 := true;
+        jfirst_N72879 := true;
         loop
-            if (not jfirst_N71751) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72879) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71751 := false;
+            jfirst_N72879 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DemoSetup__m_init_1__pO\(this : jl; p_gameMidlet : jl) return jl is
+impure function \DemoSetup__m_init_1__pO__xGameMidlet\(this : jl; p_gameMidlet : jl) return jl is
     variable l_gameMidlet : jl;
 begin
     l_gameMidlet := p_gameMidlet;

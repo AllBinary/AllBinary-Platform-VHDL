@@ -89,9 +89,9 @@ impure function \CustomMapGenerator__m_copyMapIntoCustomMap_0\(this : jl) return
     variable l_mapArray : jl;
     variable l_startIndex2 : jl;
     variable l_index : jl;
-    variable jfirst_N77438 : boolean;
+    variable jfirst_N77453 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N77446 : boolean;
+    variable jfirst_N77461 : boolean;
     variable jdisc : jl;
 begin
     l_mapArray := jm_getMapArray_0(jm_getRaceTrackData_0(\CustomMapGenerator__uget_raceTrackGeographicMap\(this)));
@@ -103,22 +103,22 @@ begin
         return 0;
     end if;
     l_index := ji((jr_alen(l_mapArray) - 1));
-    jfirst_N77438 := true;
+    jfirst_N77453 := true;
     loop
-        if (not jfirst_N77438) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N77453) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N77438 := false;
+        jfirst_N77453 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
         l_index2 := l_startIndex2;
-        jfirst_N77446 := true;
+        jfirst_N77461 := true;
         loop
-            if (not jfirst_N77446) then
-                l_index2 := ji((l_index2 - 1));
+            if (not jfirst_N77461) then
+                l_index2 := ji(l_index2 - 1);
             end if;
-            jfirst_N77446 := false;
+            jfirst_N77461 := false;
             if (not (l_index2 >= 0)) then
                 exit;
             end if;
@@ -161,8 +161,8 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_isCellPositionWithDrop_1__hO\(\CustomMapGenerator__uget_dropCellPositionHistory\(this), l_cellPosition)) then
-        l_layer := \jm_getLayerInterface_1__hO\(\CustomMapGenerator__uget_dropCellPositionHistory\(this), l_cellPosition);
+    if jt(\jm_isCellPositionWithDrop_1__hO__xCellPosition\(\CustomMapGenerator__uget_dropCellPositionHistory\(this), l_cellPosition)) then
+        l_layer := \jm_getLayerInterface_1__hO__xCellPosition\(\CustomMapGenerator__uget_dropCellPositionHistory\(this), l_cellPosition);
         if (jexc /= 0) then
             return 0;
         end if;

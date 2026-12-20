@@ -78,7 +78,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLImageCache__m_addListener_1__pO\(this : jl; p_renderer : jl) return jl is
+impure function \OpenGLImageCache__m_addListener_1__pO__xAny\(this : jl; p_renderer : jl) return jl is
     variable l_renderer : jl;
     variable jdisc : jl;
 begin
@@ -86,22 +86,22 @@ begin
     jdisc := \OpenGLImageCache__uset_renderer\(this, l_renderer);
     return 0;
 end function;
-impure function \OpenGLImageCache__m_update_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLImageCache__m_update_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N77471 : boolean;
+    variable jfirst_N77576 : boolean;
     variable l_openGLESImage : jl;
 begin
     l_gl := p_gl;
     jdisc := \OpenGLImageCache__uset_gl\(this, l_gl);
     l_index := ji((jm_size_0(\OpenGLImageCache__uget_list\(this)) - 1));
-    jfirst_N77471 := true;
+    jfirst_N77576 := true;
     loop
-        if (not jfirst_N77471) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N77576) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N77471 := false;
+        jfirst_N77576 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -110,7 +110,7 @@ begin
             exit;
         end if;
         if (l_openGLESImage /= \OpenGLESImage__sget_NULL_OPENGL_IMAGE\) then
-            jdisc := \jm_set_1__hO\(l_openGLESImage, l_gl);
+            jdisc := \jm_set_1__hO__xGL10\(l_openGLESImage, l_gl);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -138,7 +138,7 @@ begin
         l_textureSize := l_height;
     end if;
     while ((jirem(l_textureSize, 4)) /= 0) loop
-        l_textureSize := ji((l_textureSize + 1));
+        l_textureSize := ji(l_textureSize + 1);
     end loop;
     l_width := l_textureSize;
     l_height := l_textureSize;
@@ -146,12 +146,12 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_image := \jm_encapsulate_1__hO\(\OpenGLImageCache__uget_preResourceImageUtil\(this), l_image2);
+    l_image := \jm_encapsulate_1__hO__xImage\(\OpenGLImageCache__uget_preResourceImageUtil\(this), l_image2);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_image /= \NullImage__sget_NULL_IMAGE\) then
-        jdisc := \jm_add_1__hO\(\OpenGLImageCache__uget_list\(this), l_image);
+        jdisc := \jm_add_1__hO__xImage\(\OpenGLImageCache__uget_list\(this), l_image);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -159,7 +159,7 @@ begin
     return l_image;
     return 0;
 end function;
-impure function \OpenGLImageCache__m_createImageFromInputStream_2__pOO\(this : jl; p_key : jl; p_inputStream : jl) return jl is
+impure function \OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream\(this : jl; p_key : jl; p_inputStream : jl) return jl is
     variable l_key : jl;
     variable l_inputStream : jl;
     variable l_cachedImage : jl;
@@ -168,16 +168,16 @@ impure function \OpenGLImageCache__m_createImageFromInputStream_2__pOO\(this : j
 begin
     l_key := p_key;
     l_inputStream := p_inputStream;
-    l_cachedImage := \jm_getWithKey_1__hO\(\OpenGLImageCache__uget_imageCache\(this), l_key);
+    l_cachedImage := \jm_getWithKey_1__hO__xAny\(\OpenGLImageCache__uget_imageCache\(this), l_key);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_image := \jm_encapsulate_1__hO\(\OpenGLImageCache__uget_preResourceImageUtil\(this), l_cachedImage);
+    l_image := \jm_encapsulate_1__hO__xImage\(\OpenGLImageCache__uget_preResourceImageUtil\(this), l_cachedImage);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_image /= \NullImage__sget_NULL_IMAGE\) then
-        jdisc := \jm_add_1__hO\(\OpenGLImageCache__uget_list\(this), l_image);
+        jdisc := \jm_add_1__hO__xImage\(\OpenGLImageCache__uget_list\(this), l_image);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -190,24 +190,24 @@ begin
     return \OpenGLImageCache__uget_gl\(this);
     return 0;
 end function;
-impure function \OpenGLImageCache__m_init_1__pO\(this : jl; p_image : jl) return jl is
+impure function \OpenGLImageCache__m_init_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_image := p_image;
     loop
-        if jt(\jm_contains_1__hO\(\OpenGLImageCache__uget_list\(this), l_image)) then
+        if jt(\jm_contains_1__hO__xImage\(\OpenGLImageCache__uget_list\(this), l_image)) then
             jdisc := jthrow(\RuntimeException__new_0\);
             if (jexc /= 0) then
                 exit;
             end if;
         end if;
-        jdisc := \jm_add_1__hO\(\OpenGLImageCache__uget_list\(this), l_image);
+        jdisc := \jm_add_1__hO__xImage\(\OpenGLImageCache__uget_list\(this), l_image);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\OpenGLImageCache__uget_renderer\(this), l_image);
+        jdisc := \jm_add_1__hO__xImage\(\OpenGLImageCache__uget_renderer\(this), l_image);
         if (jexc /= 0) then
             exit;
         end if;

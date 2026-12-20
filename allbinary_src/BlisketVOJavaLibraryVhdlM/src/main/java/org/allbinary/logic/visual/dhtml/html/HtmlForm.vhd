@@ -105,23 +105,23 @@ begin
     jdisc := \HtmlForm__uset_method\(this, \HtmlForm__uget_GET\(this));
     return 0;
 end function;
-impure function \HtmlForm__m_addInput_1__pO\(this : jl; p_htmlInput : jl) return jl is
+impure function \HtmlForm__m_addInput_1__pO__xHtmlInput\(this : jl; p_htmlInput : jl) return jl is
     variable l_htmlInput : jl;
     variable jdisc : jl;
 begin
     l_htmlInput := p_htmlInput;
-    jdisc := \jm_add_1__hO\(\HtmlForm__uget_inputs\(this), l_htmlInput);
+    jdisc := \jm_add_1__hO__xHtmlInput\(\HtmlForm__uget_inputs\(this), l_htmlInput);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \HtmlForm__m_addTable_1__pO\(this : jl; p_htmlTable : jl) return jl is
+impure function \HtmlForm__m_addTable_1__pO__xHtmlTable\(this : jl; p_htmlTable : jl) return jl is
     variable l_htmlTable : jl;
     variable jdisc : jl;
 begin
     l_htmlTable := p_htmlTable;
-    jdisc := \jm_add_1__hO\(\HtmlForm__uget_inputs\(this), l_htmlTable);
+    jdisc := \jm_add_1__hO__xHtmlTable\(\HtmlForm__uget_inputs\(this), l_htmlTable);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -157,7 +157,7 @@ begin
     jfirst_N69034 := true;
     loop
         if (not jfirst_N69034) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N69034 := false;
         if (not (l_i < l_inputSize)) then

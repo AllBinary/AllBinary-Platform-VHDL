@@ -66,7 +66,7 @@ begin
     return \JTreeInterfaceFactory__sget_instance\;
     return 0;
 end function;
-impure function \JTreeInterfaceFactory__m_set_1__pO\(this : jl; p_jTreeInterface : jl) return jl is
+impure function \JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface\(this : jl; p_jTreeInterface : jl) return jl is
     variable l_jTreeInterface : jl;
     variable jdisc : jl;
 begin

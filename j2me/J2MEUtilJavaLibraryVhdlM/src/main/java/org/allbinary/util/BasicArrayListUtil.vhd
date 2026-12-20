@@ -87,33 +87,33 @@ begin
     return \BasicArrayListUtil__sget_instance\;
     return 0;
 end function;
-impure function \BasicArrayListUtil__m_getRandom_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_i_random : jl;
 begin
     l_list := p_list;
-    l_i_random := \jm_getRandomIndex_1__hO\(this, l_list);
+    l_i_random := \jm_getRandomIndex_1__hO__xBasicArrayList\(this, l_list);
     if (jexc /= 0) then
         return 0;
     end if;
     return jr_aget(jgetf_objectArray(l_list), l_i_random);
     return 0;
 end function;
-impure function \BasicArrayListUtil__m_getRandomIndex_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
 begin
     l_list := p_list;
     return \jm_getAbsoluteNextInt_1__hI\(\BasicArrayListUtil__uget_myRandomFactory\(this), jm_size_0(l_list));
     return 0;
 end function;
-impure function \BasicArrayListUtil__m_reverse_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_lastMinusOneIndex : jl;
     variable l_temp : jl;
     variable l_size : jl;
     variable l_secondSwapIndex : jl;
     variable l_index : jl;
-    variable jfirst_N68128 : boolean;
+    variable jfirst_N68114 : boolean;
     variable jdisc : jl;
 begin
     l_list := p_list;
@@ -125,12 +125,12 @@ begin
     l_size := jidiv(l_lastMinusOneIndex, 2);
     l_secondSwapIndex := 0;
     l_index := 0;
-    jfirst_N68128 := true;
+    jfirst_N68114 := true;
     loop
-        if (not jfirst_N68128) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68114) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68128 := false;
+        jfirst_N68114 := false;
         if (not (l_index <= l_size)) then
             exit;
         end if;
@@ -143,7 +143,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addAt_2__hIO\(l_list, ji((l_secondSwapIndex + 1)), l_temp);
+        jdisc := \jm_addAt_2__hIO__xint_Any\(l_list, ji((l_secondSwapIndex + 1)), l_temp);
         if (jexc /= 0) then
             exit;
         end if;
@@ -153,14 +153,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicArrayListUtil__m_log_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicArrayListUtil__m_log_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_S_LABEL : jl;
     variable l_size : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N68654 : boolean;
+    variable jfirst_N68640 : boolean;
     variable l_usedList : jl;
 begin
     l_list := p_list;
@@ -182,12 +182,12 @@ begin
         return 0;
     end if;
     l_index := ji((l_size - 1));
-    jfirst_N68654 := true;
+    jfirst_N68640 := true;
     loop
-        if (not jfirst_N68654) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N68640) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N68654 := false;
+        jfirst_N68640 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -267,7 +267,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_reverse_1__hO\(\BasicArrayListUtil__s_getInstance_0\, l_list);
+    jdisc := \jm_reverse_1__hO__xBasicArrayList\(\BasicArrayListUtil__s_getInstance_0\, l_list);
     if (jexc /= 0) then
         return 0;
     end if;

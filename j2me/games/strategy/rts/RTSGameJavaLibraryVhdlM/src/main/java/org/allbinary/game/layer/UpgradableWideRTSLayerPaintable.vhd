@@ -60,12 +60,12 @@ begin
     end if;
     return this;
 end function;
-impure function \UpgradableWideRTSLayerPaintable__m_update_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    jdisc := \RTSLayerCompositePaintable__m_update_1__hO\(this, l_rtsLayer);
+    jdisc := \RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer\(this, l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -75,7 +75,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \UpgradableWideRTSLayerPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin

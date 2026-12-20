@@ -51,19 +51,19 @@ begin
     end if;
     return this;
 end function;
-impure function \MidletActivityBase__m_onGameFeatureChange_1__pO\(this : jl; p_gameFeatureEvent : jl) return jl is
+impure function \MidletActivityBase__m_onGameFeatureChange_1__pO__xGameFeatureEvent\(this : jl; p_gameFeatureEvent : jl) return jl is
     variable l_gameFeatureEvent : jl;
 begin
     l_gameFeatureEvent := p_gameFeatureEvent;
     return 0;
 end function;
-impure function \MidletActivityBase__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \MidletActivityBase__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
 begin
     l_eventObject := p_eventObject;
     return 0;
 end function;
-impure function \MidletActivityBase__m_onGameInitialized_1__pO\(this : jl; p_gameInitializedEvent : jl) return jl is
+impure function \MidletActivityBase__m_onGameInitialized_1__pO__xGameInitializedEvent\(this : jl; p_gameInitializedEvent : jl) return jl is
     variable l_gameInitializedEvent : jl;
 begin
     l_gameInitializedEvent := p_gameInitializedEvent;
@@ -77,13 +77,13 @@ begin
     l_text := p_text;
     return 0;
 end function;
-impure function \MidletActivityBase__m_onDismissProgress_1__pA\(this : jl; p_animationSequence : jl) return jl is
+impure function \MidletActivityBase__m_onDismissProgress_1__pA__xintA\(this : jl; p_animationSequence : jl) return jl is
     variable l_animationSequence : jl;
 begin
     l_animationSequence := p_animationSequence;
     return 0;
 end function;
-impure function \MidletActivityBase__m_onShowProgress_2__pZA\(this : jl; p_indeterminate : jl; p_animationSequence : jl) return jl is
+impure function \MidletActivityBase__m_onShowProgress_2__pZA__xboolean_intA\(this : jl; p_indeterminate : jl; p_animationSequence : jl) return jl is
     variable l_indeterminate : jl;
     variable l_animationSequence : jl;
 begin
@@ -109,13 +109,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \MidletActivityBase__m_setKeyInputView_1__pO\(this : jl; p_keyInputView : jl) return jl is
+impure function \MidletActivityBase__m_setKeyInputView_1__pO__xView\(this : jl; p_keyInputView : jl) return jl is
     variable l_keyInputView : jl;
 begin
     l_keyInputView := p_keyInputView;
     return 0;
 end function;
-impure function \MidletActivityBase__m_onGenericMotionEvent_1__pO\(this : jl; p_event : jl) return jl is
+impure function \MidletActivityBase__m_onGenericMotionEvent_1__pO__xMotionEvent\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
     variable jdisc : jl;
 begin

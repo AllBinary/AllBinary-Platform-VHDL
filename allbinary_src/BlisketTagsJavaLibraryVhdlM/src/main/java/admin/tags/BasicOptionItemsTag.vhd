@@ -39,11 +39,11 @@ begin
         return 0;
     end if;
     jdisc := \BasicOptionItemsTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \BasicOptionItemsHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xBasicOptionItemsHelperFactory\(this, \BasicOptionItemsHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \BasicOptionItemsRequestHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xBasicOptionItemsRequestHelperFactory\(this, \BasicOptionItemsRequestHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

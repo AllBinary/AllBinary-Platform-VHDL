@@ -245,7 +245,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\ImageToolJFrame__uget_analysisActionJDialog\(this), \Dimension__new_2\(350, 250));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\ImageToolJFrame__uget_analysisActionJDialog\(this), \Dimension__new_2\(350, 250));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -281,7 +281,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_okJButton\(this), \ImageToolJFrame_1__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_okJButton\(this), \ImageToolJFrame_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -289,15 +289,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(jm_getContentPane_0(\ImageToolJFrame__uget_analysisActionJDialog\(this)), l_analysisActionJDialogLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(jm_getContentPane_0(\ImageToolJFrame__uget_analysisActionJDialog\(this)), l_analysisActionJDialogLayout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_analysisActionJDialogLayout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hU\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), \jm_add_2__hUU\(\jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jm_addContainerGap_0(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hU\(\jm_add_3__hIII\(\jm_add_1__hU\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), \jm_add_1__hO\(\jm_add_1__hO\(\jm_add_1__hO\(\jm_add_1__hO\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_blueJLabel\(this)), \ImageToolJFrame__uget_greenJLabel\(this)), \ImageToolJFrame__uget_redJLabel\(this)), \ImageToolJFrame__uget_colorRangeJLabel\(this))), 29, 29, 29), \jm_add_1__hU\(\jm_add_5__hUOUII\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_minJLabel\(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 58, \Short__sget_MAX_VALUE\), \jm_add_2__hUO\(\jm_add_5__hUOUII\(\jm_add_2__hUO\(\jm_add_2__hUO\(\jm_createParallelGroup_2__hUZ\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_minBlueJTextField\(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_minGreenJTextField\(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_minRedJTextField\(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 42, \Short__sget_MAX_VALUE\), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_okJButton\(this)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_5__hUOUII\(\jm_add_2__hUU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \jm_addPreferredGap_3__hUII\(\jm_add_1__hU\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), \jm_add_2__hUU\(\jm_add_2__hUO\(\jm_createParallelGroup_2__hUZ\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_maxRedJTextField\(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \jm_add_1__hU\(\jm_add_3__hIII\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1, 1, 1), \jm_add_4__hOUIU\(\jm_add_1__hO\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_maxBlueJTextField\(this)), \ImageToolJFrame__uget_maxGreenJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 43, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\))), 17, \Short__sget_MAX_VALUE\)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_maxJLabel\(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 61, \Short__sget_MAX_VALUE\)))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \jm_add_3__hIII\(\jm_add_1__hO\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), \ImageToolJFrame__uget_titleJLabel\(this)), 25, 25, 25)))));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_analysisActionJDialogLayout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hU\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), \jm_add_2__hUU\(\jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jm_addContainerGap_0(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hU\(\jm_add_3__hIII\(\jm_add_1__hU\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), \jm_add_1__hO__xJLabel\(\jm_add_1__hO__xJLabel\(\jm_add_1__hO__xJLabel\(\jm_add_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_blueJLabel\(this)), \ImageToolJFrame__uget_greenJLabel\(this)), \ImageToolJFrame__uget_redJLabel\(this)), \ImageToolJFrame__uget_colorRangeJLabel\(this))), 29, 29, 29), \jm_add_1__hU\(\jm_add_5__hUOUII\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_minJLabel\(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 58, \Short__sget_MAX_VALUE\), \jm_add_2__hUO\(\jm_add_5__hUOUII\(\jm_add_2__hUO\(\jm_add_2__hUO\(\jm_createParallelGroup_2__hUZ\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_minBlueJTextField\(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_minGreenJTextField\(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_minRedJTextField\(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 42, \Short__sget_MAX_VALUE\), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_okJButton\(this)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_5__hUOUII\(\jm_add_2__hUU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \jm_addPreferredGap_3__hUII\(\jm_add_1__hU\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), \jm_add_2__hUU\(\jm_add_2__hUO\(\jm_createParallelGroup_2__hUZ\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_maxRedJTextField\(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \jm_add_1__hU\(\jm_add_3__hIII\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1, 1, 1), \jm_add_4__hOUIU\(\jm_add_1__hO__xJTextField\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_maxBlueJTextField\(this)), \ImageToolJFrame__uget_maxGreenJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 43, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\))), 17, \Short__sget_MAX_VALUE\)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \ImageToolJFrame__uget_maxJLabel\(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), 61, \Short__sget_MAX_VALUE\)))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \jm_add_3__hIII\(\jm_add_1__hO__xJLabel\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), \ImageToolJFrame__uget_titleJLabel\(this)), 25, 25, 25)))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_analysisActionJDialogLayout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_addContainerGap_2__hUI\(\jm_add_1__hO\(\jm_add_3__hIII\(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), \ImageToolJFrame__uget_titleJLabel\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hO\(\jm_add_1__hO\(\jm_add_1__hO\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_minJLabel\(this)), \ImageToolJFrame__uget_colorRangeJLabel\(this)), \ImageToolJFrame__uget_maxJLabel\(this))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hU\(\jm_add_1__hO\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_redJLabel\(this)), \jm_add_4__hOUUU\(\jm_add_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_minRedJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_maxRedJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hU\(\jm_add_1__hO\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_greenJLabel\(this)), \jm_add_4__hOUUU\(\jm_add_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_minGreenJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_maxGreenJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hU\(\jm_add_1__hO\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_blueJLabel\(this)), \jm_add_4__hOUUU\(\jm_add_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_minBlueJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_maxBlueJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))))), 16, 16, 16), \ImageToolJFrame__uget_okJButton\(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_analysisActionJDialogLayout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_addContainerGap_2__hUI\(\jm_add_1__hO__xJButton\(\jm_add_3__hIII\(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hU\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJLabel\(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), \ImageToolJFrame__uget_titleJLabel\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hO__xJLabel\(\jm_add_1__hO__xJLabel\(\jm_add_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_minJLabel\(this)), \ImageToolJFrame__uget_colorRangeJLabel\(this)), \ImageToolJFrame__uget_maxJLabel\(this))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hU\(\jm_add_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_redJLabel\(this)), \jm_add_4__hOUUU\(\jm_add_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_minRedJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_maxRedJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hU\(\jm_add_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_greenJLabel\(this)), \jm_add_4__hOUUU\(\jm_add_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_minGreenJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_maxGreenJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_1__hU\(\jm_add_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_blueJLabel\(this)), \jm_add_4__hOUUU\(\jm_add_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_minBlueJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \ImageToolJFrame__uget_maxBlueJTextField\(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))))), 16, 16, 16), \ImageToolJFrame__uget_okJButton\(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -305,11 +305,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\ImageToolJFrame__u_getContentPane_0\(this), \GridLayout__new_2\(1, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\ImageToolJFrame__u_getContentPane_0\(this), \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), \GridLayout__new_2\(1, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\ImageToolJFrame__uget_jPanel1\(this), \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -321,7 +321,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_fileJMenu\(this), \ImageToolJFrame_2__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_fileJMenu\(this), \ImageToolJFrame_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -329,7 +329,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_openImageJMenuItem\(this), \ImageToolJFrame_3__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_openImageJMenuItem\(this), \ImageToolJFrame_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -345,7 +345,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_processingJMenu\(this), \ImageToolJFrame_4__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_processingJMenu\(this), \ImageToolJFrame_4__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -353,7 +353,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_analyzeJMenuItem\(this), \ImageToolJFrame_5__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_analyzeJMenuItem\(this), \ImageToolJFrame_5__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -365,7 +365,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_generateMirrorSpriteMenuItem\(this), \ImageToolJFrame_6__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_generateMirrorSpriteMenuItem\(this), \ImageToolJFrame_6__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -377,7 +377,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_generateRotationSpriteJMenuItem\(this), \ImageToolJFrame_7__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_generateRotationSpriteJMenuItem\(this), \ImageToolJFrame_7__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -389,7 +389,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_generateSpriteSplitterMenuItem\(this), \ImageToolJFrame_8__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_generateSpriteSplitterMenuItem\(this), \ImageToolJFrame_8__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -401,7 +401,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_generateRotationMenuItem\(this), \ImageToolJFrame_9__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_generateRotationMenuItem\(this), \ImageToolJFrame_9__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -413,7 +413,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_createStripImageJMenuItem\(this), \ImageToolJFrame_10__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_createStripImageJMenuItem\(this), \ImageToolJFrame_10__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -425,7 +425,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_mirrorJMenuItem\(this), \ImageToolJFrame_11__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_mirrorJMenuItem\(this), \ImageToolJFrame_11__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -437,7 +437,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_scaleImagesJMenuItem\(this), \ImageToolJFrame_12__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_scaleImagesJMenuItem\(this), \ImageToolJFrame_12__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -449,7 +449,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_canvasImagesJMenuItem\(this), \ImageToolJFrame_13__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_canvasImagesJMenuItem\(this), \ImageToolJFrame_13__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -461,7 +461,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ImageToolJFrame__uget_createIconImagesJMenuItem\(this), \ImageToolJFrame_14__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ImageToolJFrame__uget_createIconImagesJMenuItem\(this), \ImageToolJFrame_14__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -483,7 +483,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_imageUnifierJPanel : jl;
     variable jdisc : jl;
@@ -499,7 +499,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_imageUnifierJPanel);
+        jdisc := \jm_add_1__hO__xImageUnifierJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_imageUnifierJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -523,7 +523,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_okJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_imageAnalysisResultsArray : jl;
@@ -543,7 +543,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), \ImageAnalysisResultsJPanel__new_1\(l_imageAnalysisResultsArray));
+        jdisc := \jm_add_1__hO__xImageAnalysisResultsJPanel\(\ImageToolJFrame__uget_jPanel1\(this), \ImageAnalysisResultsJPanel__new_1\(l_imageAnalysisResultsArray));
         if (jexc /= 0) then
             exit;
         end if;
@@ -571,13 +571,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_processingJMenuActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -607,7 +607,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_onFiles_1__pA\(this : jl; p_files : jl) return jl is
+impure function \ImageToolJFrame__m_onFiles_1__pA__xFileA\(this : jl; p_files : jl) return jl is
     variable l_files : jl;
     variable jdisc : jl;
     variable l_bufferedImageArray : jl;
@@ -621,7 +621,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \Arrays__s_sort_2__hAO\(l_files, \ImageToolJFrame_15__new_1\(this));
+        jdisc := \Arrays__s_sort_2__hAO__xFileA_Comparator\(l_files, \ImageToolJFrame_15__new_1\(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -633,7 +633,7 @@ begin
         jfirst_N82111 := true;
         loop
             if (not jfirst_N82111) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N82111 := false;
             if (not (l_index < jr_alen(l_files))) then
@@ -682,13 +682,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_fileJMenuActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -718,7 +718,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_spriteImageJPanel : jl;
@@ -738,7 +738,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_spriteImageJPanel);
+        jdisc := \jm_add_1__hO__xRotationSpriteImageJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_spriteImageJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -762,7 +762,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_imageJPanel : jl;
@@ -782,7 +782,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_imageJPanel);
+        jdisc := \jm_add_1__hO__xSpriteSplitterImageJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_imageJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -806,7 +806,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_rotationImageJPanel : jl;
@@ -826,7 +826,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_rotationImageJPanel);
+        jdisc := \jm_add_1__hO__xRotationImageJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_rotationImageJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -850,7 +850,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_resizeImageJPanel : jl;
@@ -870,7 +870,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_resizeImageJPanel);
+        jdisc := \jm_add_1__hO__xResizeImageJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_resizeImageJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -894,7 +894,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_createIconImagesJPanel : jl;
@@ -914,7 +914,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_createIconImagesJPanel);
+        jdisc := \jm_add_1__hO__xCreateIconImagesJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_createIconImagesJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -938,7 +938,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_resizeImageJPanel : jl;
@@ -958,7 +958,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_resizeImageJPanel);
+        jdisc := \jm_add_1__hO__xCanvasImageJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_resizeImageJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -982,7 +982,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_spriteImageJPanel : jl;
@@ -1002,7 +1002,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_spriteImageJPanel);
+        jdisc := \jm_add_1__hO__xMirrorSpriteImageJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_spriteImageJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -1026,7 +1026,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_mirrorImageJPanel : jl;
@@ -1046,7 +1046,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ImageToolJFrame__uget_jPanel1\(this), l_mirrorImageJPanel);
+        jdisc := \jm_add_1__hO__xMirrorImageJPanel\(\ImageToolJFrame__uget_jPanel1\(this), l_mirrorImageJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -1110,7 +1110,7 @@ begin
     return \ImageToolJFrame__uget_maxBlueJTextField\(this);
     return 0;
 end function;
-impure function \ImageToolJFrame__m_setMaxBlueJTextField_1__pO\(this : jl; p_maxBlueJTextField : jl) return jl is
+impure function \ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField\(this : jl; p_maxBlueJTextField : jl) return jl is
     variable l_maxBlueJTextField : jl;
     variable jdisc : jl;
 begin
@@ -1123,7 +1123,7 @@ begin
     return \ImageToolJFrame__uget_maxGreenJTextField\(this);
     return 0;
 end function;
-impure function \ImageToolJFrame__m_setMaxGreenJTextField_1__pO\(this : jl; p_maxGreenJTextField : jl) return jl is
+impure function \ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField\(this : jl; p_maxGreenJTextField : jl) return jl is
     variable l_maxGreenJTextField : jl;
     variable jdisc : jl;
 begin
@@ -1136,7 +1136,7 @@ begin
     return \ImageToolJFrame__uget_maxRedJTextField\(this);
     return 0;
 end function;
-impure function \ImageToolJFrame__m_setMaxRedJTextField_1__pO\(this : jl; p_maxRedJTextField : jl) return jl is
+impure function \ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField\(this : jl; p_maxRedJTextField : jl) return jl is
     variable l_maxRedJTextField : jl;
     variable jdisc : jl;
 begin
@@ -1149,7 +1149,7 @@ begin
     return \ImageToolJFrame__uget_minBlueJTextField\(this);
     return 0;
 end function;
-impure function \ImageToolJFrame__m_setMinBlueJTextField_1__pO\(this : jl; p_minBlueJTextField : jl) return jl is
+impure function \ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField\(this : jl; p_minBlueJTextField : jl) return jl is
     variable l_minBlueJTextField : jl;
     variable jdisc : jl;
 begin
@@ -1162,7 +1162,7 @@ begin
     return \ImageToolJFrame__uget_minGreenJTextField\(this);
     return 0;
 end function;
-impure function \ImageToolJFrame__m_setMinGreenJTextField_1__pO\(this : jl; p_minGreenJTextField : jl) return jl is
+impure function \ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField\(this : jl; p_minGreenJTextField : jl) return jl is
     variable l_minGreenJTextField : jl;
     variable jdisc : jl;
 begin
@@ -1175,7 +1175,7 @@ begin
     return \ImageToolJFrame__uget_minRedJTextField\(this);
     return 0;
 end function;
-impure function \ImageToolJFrame__m_setMinRedJTextField_1__pO\(this : jl; p_minRedJTextField : jl) return jl is
+impure function \ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField\(this : jl; p_minRedJTextField : jl) return jl is
     variable l_minRedJTextField : jl;
     variable jdisc : jl;
 begin
@@ -1210,12 +1210,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1248,12 +1248,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_2__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1286,12 +1286,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_3__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1324,12 +1324,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_4__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1362,12 +1362,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_5__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1400,12 +1400,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_6__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1438,12 +1438,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_7__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1476,12 +1476,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_8__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1514,12 +1514,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_9__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1552,12 +1552,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_10__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1590,12 +1590,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_11__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1628,12 +1628,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_12__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1666,12 +1666,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_13__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1704,12 +1704,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_14__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1742,7 +1742,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToolJFrame_15__m_compare_2__pOO\(this : jl; p_file1 : jl; p_file2 : jl) return jl is
+impure function \ImageToolJFrame_15__m_compare_2__pOO__xFile_File\(this : jl; p_file1 : jl; p_file2 : jl) return jl is
     variable l_file1 : jl;
     variable l_file2 : jl;
     variable l_fileNameIndexValue1 : jl;

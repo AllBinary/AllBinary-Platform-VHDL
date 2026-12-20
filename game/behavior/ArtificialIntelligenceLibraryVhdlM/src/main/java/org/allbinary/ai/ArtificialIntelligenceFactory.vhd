@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ArtificialIntelligenceFactory__m_getInstance_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin

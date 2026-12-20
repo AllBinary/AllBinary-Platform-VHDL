@@ -69,7 +69,7 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkWaypoint__m_visit_1__pO\(this : jl; p_unitLayer : jl) return jl is
+impure function \WorkWaypoint__m_visit_1__pO__xUnitLayer\(this : jl; p_unitLayer : jl) return jl is
     variable l_unitLayer : jl;
     variable l_size : jl;
     variable l_occupyList : jl;
@@ -77,7 +77,7 @@ impure function \WorkWaypoint__m_visit_1__pO\(this : jl; p_unitLayer : jl) retur
     variable l_geologicalGeographicMapCellPosition : jl;
     variable l_geologicalResource : jl;
     variable l_index : jl;
-    variable jfirst_N79331 : boolean;
+    variable jfirst_N79346 : boolean;
     variable l_maxResourceLoad : jl;
     variable jdisc : jl;
     variable l_waypointInfoHudPaintable : jl;
@@ -101,9 +101,9 @@ begin
         l_geologicalGeographicMapCellPosition := 0;
         l_geologicalResource := 0;
         l_index := jm_size_0(l_occupyList);
-        jfirst_N79331 := true;
+        jfirst_N79346 := true;
         loop
-            jfirst_N79331 := false;
+            jfirst_N79346 := false;
             l_index := ji(l_index - 1);
             if (not (l_index >= 0)) then
                 exit;
@@ -157,12 +157,12 @@ begin
                     exit;
                 end if;
                 if jt(jm_isDestroyed_0(l_rtsLayer)) then
-                    jdisc := \jm_remove_1__hO\(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+                    jdisc := \jm_remove_1__hO__xRTSLayer\(jm_getConnectedWaypointList_0(this), l_rtsLayer);
                     if (jexc /= 0) then
                         exit;
                     end if;
                 else
-                    jdisc := \jm_insertWaypoint_2__hIO\(l_unitWaypointBehavior, 0, l_rtsLayer);
+                    jdisc := \jm_insertWaypoint_2__hIO__xint_RTSLayer\(l_unitWaypointBehavior, 0, l_rtsLayer);
                     if (jexc /= 0) then
                         exit;
                     end if;

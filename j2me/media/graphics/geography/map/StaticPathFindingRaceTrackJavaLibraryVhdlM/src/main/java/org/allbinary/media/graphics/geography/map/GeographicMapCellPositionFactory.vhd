@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapCellPositionFactory__m_getInstance_1__pO\(this : jl; p_geographicMapInterface : jl) return jl is
+impure function \GeographicMapCellPositionFactory__m_getInstance_1__pO__xBasicGeographicMap\(this : jl; p_geographicMapInterface : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_commonStrings : jl;
     variable l_allBinaryTiledLayer : jl;

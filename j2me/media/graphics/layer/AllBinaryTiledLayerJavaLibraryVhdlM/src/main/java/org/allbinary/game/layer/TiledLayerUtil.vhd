@@ -73,7 +73,7 @@ begin
     return \TiledLayerUtil__sget_instance\;
     return 0;
 end function;
-impure function \TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII\(this : jl; p_terrainTiledLayer : jl; p_x : jl; p_width : jl; p_mapBorderBufferWidth : jl) return jl is
+impure function \TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int\(this : jl; p_terrainTiledLayer : jl; p_x : jl; p_width : jl; p_mapBorderBufferWidth : jl) return jl is
     variable l_terrainTiledLayer : jl;
     variable l_x : jl;
     variable l_width : jl;
@@ -99,7 +99,7 @@ begin
     return l_newX;
     return 0;
 end function;
-impure function \TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII\(this : jl; p_terrainTiledLayer : jl; p_y : jl; p_height : jl; p_mapBorderBufferHeight : jl) return jl is
+impure function \TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int\(this : jl; p_terrainTiledLayer : jl; p_y : jl; p_height : jl; p_mapBorderBufferHeight : jl) return jl is
     variable l_terrainTiledLayer : jl;
     variable l_y : jl;
     variable l_height : jl;
@@ -125,7 +125,7 @@ begin
     return l_newY;
     return 0;
 end function;
-impure function \TiledLayerUtil__m_keepOnMapX_3__pOII\(this : jl; p_terrainTiledLayer : jl; p_x : jl; p_width : jl) return jl is
+impure function \TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int\(this : jl; p_terrainTiledLayer : jl; p_x : jl; p_width : jl) return jl is
     variable l_terrainTiledLayer : jl;
     variable l_x : jl;
     variable l_width : jl;
@@ -149,7 +149,7 @@ begin
     return l_newX;
     return 0;
 end function;
-impure function \TiledLayerUtil__m_keepOnMapY_3__pOII\(this : jl; p_terrainTiledLayer : jl; p_y : jl; p_height : jl) return jl is
+impure function \TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int\(this : jl; p_terrainTiledLayer : jl; p_y : jl; p_height : jl) return jl is
     variable l_terrainTiledLayer : jl;
     variable l_y : jl;
     variable l_height : jl;

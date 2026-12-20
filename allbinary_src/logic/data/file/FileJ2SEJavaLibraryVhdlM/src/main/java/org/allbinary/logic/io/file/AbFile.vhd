@@ -239,11 +239,11 @@ begin
     return jm_list_0(\AbFile__uget_file\(this));
     return 0;
 end function;
-impure function \AbFile__m_listWithFilter_1__pO\(this : jl; p_filter : jl) return jl is
+impure function \AbFile__m_listWithFilter_1__pO__xFilenameFilter\(this : jl; p_filter : jl) return jl is
     variable l_filter : jl;
 begin
     l_filter := p_filter;
-    return \jm_list_1__hO\(\AbFile__uget_file\(this), l_filter);
+    return \jm_list_1__hO__xFilenameFilter\(\AbFile__uget_file\(this), l_filter);
     return 0;
 end function;
 impure function \AbFile__m_listFiles_0\(this : jl) return jl is
@@ -251,18 +251,18 @@ begin
     return jm_listFiles_0(\AbFile__uget_file\(this));
     return 0;
 end function;
-impure function \AbFile__m_listFilesFileNameFilter_1__pO\(this : jl; p_filter : jl) return jl is
+impure function \AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter\(this : jl; p_filter : jl) return jl is
     variable l_filter : jl;
 begin
     l_filter := p_filter;
-    return \jm_listFiles_1__hO\(\AbFile__uget_file\(this), l_filter);
+    return \jm_listFiles_1__hO__xFilenameFilter\(\AbFile__uget_file\(this), l_filter);
     return 0;
 end function;
-impure function \AbFile__m_listFilesFileFilter_1__pO\(this : jl; p_filter : jl) return jl is
+impure function \AbFile__m_listFilesFileFilter_1__pO__xFileFilter\(this : jl; p_filter : jl) return jl is
     variable l_filter : jl;
 begin
     l_filter := p_filter;
-    return \jm_listFiles_1__hO\(\AbFile__uget_file\(this), l_filter);
+    return \jm_listFiles_1__hO__xFileFilter\(\AbFile__uget_file\(this), l_filter);
     return 0;
 end function;
 impure function \AbFile__m_mkdir_0\(this : jl) return jl is
@@ -275,7 +275,7 @@ begin
     return jm_mkdirs_0(\AbFile__uget_file\(this));
     return 0;
 end function;
-impure function \AbFile__m_renameTo_1__pO\(this : jl; p_dest : jl) return jl is
+impure function \AbFile__m_renameTo_1__pO__xAbFile\(this : jl; p_dest : jl) return jl is
     variable l_dest : jl;
 begin
     l_dest := p_dest;
@@ -362,14 +362,14 @@ begin
     return jm_getUsableSpace_0(\AbFile__uget_file\(this));
     return 0;
 end function;
-impure function \AbFile__m_compareTo_1__pO\(this : jl; p_pathname : jl) return jl is
+impure function \AbFile__m_compareTo_1__pO__xFile\(this : jl; p_pathname : jl) return jl is
     variable l_pathname : jl;
 begin
     l_pathname := p_pathname;
-    return \jm_compareTo_1__hO\(\AbFile__uget_file\(this), l_pathname);
+    return \jm_compareTo_1__hO__xFile\(\AbFile__uget_file\(this), l_pathname);
     return 0;
 end function;
-impure function \AbFile__m_equals_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \AbFile__m_equals_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;

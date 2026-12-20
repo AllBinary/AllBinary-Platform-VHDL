@@ -66,14 +66,14 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicPaintablesCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BasicPaintablesCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N78999 : boolean;
+    variable jfirst_N79104 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\BasicPaintablesCanvas__uget_colorFillPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\BasicPaintablesCanvas__uget_colorFillPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -82,16 +82,16 @@ begin
         return 0;
     end if;
     l_index := ji((jr_alen(\BasicPaintablesCanvas__uget_paintableArray\(this)) - 1));
-    jfirst_N78999 := true;
+    jfirst_N79104 := true;
     loop
-        if (not jfirst_N78999) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N79104) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N78999 := false;
+        jfirst_N79104 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_paint_1__hO\(jr_aget(\BasicPaintablesCanvas__uget_paintableArray\(this), l_index), l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(jr_aget(\BasicPaintablesCanvas__uget_paintableArray\(this), l_index), l_graphics);
         if (jexc /= 0) then
             exit;
         end if;
@@ -99,7 +99,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GameCommandCanvas__m_paint_1__hO\(this, l_graphics);
+    jdisc := \GameCommandCanvas__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

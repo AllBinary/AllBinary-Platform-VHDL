@@ -86,7 +86,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HelpPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \HelpPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -112,7 +112,7 @@ begin
     jfirst_N70491 := true;
     loop
         if (not jfirst_N70491) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70491 := false;
         if (not (l_index < l_size)) then
@@ -132,7 +132,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HelpPaintable__m_setInputInfoP_1__pA\(this : jl; p_inputInfo : jl) return jl is
+impure function \HelpPaintable__m_setInputInfoP_1__pA__xStringA\(this : jl; p_inputInfo : jl) return jl is
     variable l_inputInfo : jl;
     variable jdisc : jl;
 begin
@@ -145,7 +145,7 @@ begin
     jdisc := \HelpPaintable__uset_myFontProcessor\(this, \HelpPaintable__uget_updateMyFontProcessor\(this));
     return 0;
 end function;
-impure function \HelpPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \HelpPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_halfWidth : jl;
@@ -154,7 +154,7 @@ impure function \HelpPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) retur
     variable jfirst_N71179 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\HelpPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\HelpPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -175,7 +175,7 @@ begin
     jfirst_N71179 := true;
     loop
         if (not jfirst_N71179) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71179 := false;
         if (not (l_index < l_size)) then

@@ -112,7 +112,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO\(this : jl; p_abeClientInformation : jl; p_gameInfo : jl) return jl is
+impure function \HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo\(this : jl; p_abeClientInformation : jl; p_gameInfo : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_gameInfo : jl;
     variable l_size : jl;
@@ -131,7 +131,7 @@ begin
     jfirst_N72793 := true;
     loop
         if (not jfirst_N72793) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N72793 := false;
         if (not (l_index < l_size)) then
@@ -141,7 +141,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_delete_3__hOOI\(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
+        jdisc := \jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int\(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
         if (jexc /= 0) then
             exit;
         end if;
@@ -155,14 +155,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoreNamePersistanceSingleton__m_getRecordId_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
-    return \jm_getRecordId_2__hOS\(\HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil\(this), l_abeClientInformation, \HighScoreNamePersistanceSingleton__uget_RECORD_ID\(this));
+    return \jm_getRecordId_2__hOS__xAbeClientInformationInterface_String\(\HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil\(this), l_abeClientInformation, \HighScoreNamePersistanceSingleton__uget_RECORD_ID\(this));
     return 0;
 end function;
-impure function \HighScoreNamePersistanceSingleton__m_delete_3__pOOI\(this : jl; p_abeClientInformation : jl; p_gameInfo : jl; p_deleteId : jl) return jl is
+impure function \HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int\(this : jl; p_abeClientInformation : jl; p_gameInfo : jl; p_deleteId : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_gameInfo : jl;
     variable l_deleteId : jl;
@@ -180,7 +180,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_recordStore := \RecordStore__s_openRecordStore_2__hOZ\(\jm_getRecordId_1__hO\(this, l_abeClientInformation), 1);
+        l_recordStore := \RecordStore__s_openRecordStore_2__hOZ\(\jm_getRecordId_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation), 1);
         if (jexc /= 0) then
             exit;
         end if;
@@ -223,7 +223,7 @@ begin
     return \HighScoreNamePersistanceSingleton__uget_nameBasicArrayList\(this);
     return 0;
 end function;
-impure function \HighScoreNamePersistanceSingleton__m_load_2__pOO\(this : jl; p_abeClientInformation : jl; p_gameInfo : jl) return jl is
+impure function \HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo\(this : jl; p_abeClientInformation : jl; p_gameInfo : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_gameInfo : jl;
     variable l_recordStore : jl;
@@ -244,7 +244,7 @@ begin
     loop
         if (\HighScoreNamePersistanceSingleton__uget_name\(this) = jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)) then
             l_LOADING_ID := jr_str("Loading id: ");
-            l_recordStore := \RecordStore__s_openRecordStore_2__hOZ\(\jm_getRecordId_1__hO\(this, l_abeClientInformation), 1);
+            l_recordStore := \RecordStore__s_openRecordStore_2__hOZ\(\jm_getRecordId_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation), 1);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -268,7 +268,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_recordAsBytes := \jm_getRecord_2__hOI\(\HighScoreNamePersistanceSingleton__uget_tsUtil\(this), l_recordStore, l_id);
+                l_recordAsBytes := \jm_getRecord_2__hOI__xRecordStore_int\(\HighScoreNamePersistanceSingleton__uget_tsUtil\(this), l_recordStore, l_id);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -303,7 +303,7 @@ begin
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
         l_e := jexc;
         jexc := 0;
-        jdisc := \jm_save_3__hOOS\(this, l_abeClientInformation, l_gameInfo, \HighScoreNamePersistanceSingleton__uget_name\(this));
+        jdisc := \jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String\(this, l_abeClientInformation, l_gameInfo, \HighScoreNamePersistanceSingleton__uget_name\(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -347,7 +347,7 @@ begin
     return \HighScoreNamePersistanceSingleton__uget_name\(this);
     return 0;
 end function;
-impure function \HighScoreNamePersistanceSingleton__m_save_3__pOOS\(this : jl; p_abeClientInformation : jl; p_gameInfo : jl; p_name : jl) return jl is
+impure function \HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String\(this : jl; p_abeClientInformation : jl; p_gameInfo : jl; p_name : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_gameInfo : jl;
     variable l_name : jl;
@@ -368,7 +368,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_recordStore := \RecordStore__s_openRecordStore_2__hOZ\(\jm_getRecordId_1__hO\(this, l_abeClientInformation), 1);
+        l_recordStore := \RecordStore__s_openRecordStore_2__hOZ\(\jm_getRecordId_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation), 1);
         if (jexc /= 0) then
             exit;
         end if;
@@ -388,7 +388,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addRecord_3__hAII\(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
+        jdisc := \jm_addRecord_3__hAII__xbyteA_int_int\(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
         if (jexc /= 0) then
             exit;
         end if;

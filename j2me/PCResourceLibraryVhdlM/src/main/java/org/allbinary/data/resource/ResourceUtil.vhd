@@ -99,7 +99,7 @@ begin
     jdisc := \ResourceUtil__uset_ext\(this, l_ext);
     return 0;
 end function;
-impure function \ResourceUtil__m_setClassLoader_1__pO\(this : jl; p_classLoader : jl) return jl is
+impure function \ResourceUtil__m_setClassLoader_1__pO__xClassLoader\(this : jl; p_classLoader : jl) return jl is
     variable l_classLoader : jl;
 begin
     l_classLoader := p_classLoader;
@@ -148,7 +148,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_getByteArray_3__hOOA\(\StreamUtil__s_getInstance_0\, l_inputStream, \ByteArrayOutputStream__new_0\, l_byteArray);
+        jdisc := \jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA\(\StreamUtil__s_getInstance_0\, l_inputStream, \ByteArrayOutputStream__new_0\, l_byteArray);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -157,7 +157,7 @@ begin
     return l_inputStream;
     return 0;
 end function;
-impure function \ResourceUtil__m_addResource_2__pSO\(this : jl; p_resource : jl; p_value : jl) return jl is
+impure function \ResourceUtil__m_addResource_2__pSO__xString_Integer\(this : jl; p_resource : jl; p_value : jl) return jl is
     variable l_resource : jl;
     variable l_value : jl;
 begin

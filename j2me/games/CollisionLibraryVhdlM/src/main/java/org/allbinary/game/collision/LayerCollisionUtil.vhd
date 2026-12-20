@@ -96,13 +96,13 @@ begin
     end if;
     return this;
 end function;
-impure function \LayerCollisionUtil__m_isCollision_2__pOO\(this : jl; p_myLayer : jl; p_myLayer2 : jl) return jl is
+impure function \LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer\(this : jl; p_myLayer : jl; p_myLayer2 : jl) return jl is
     variable l_myLayer : jl;
     variable l_myLayer2 : jl;
 begin
     l_myLayer := p_myLayer;
     l_myLayer2 := p_myLayer2;
-    return \jm_isCollision_2__hOO\(\LayerCollisionUtil__uget_collisionProcessor\(this), l_myLayer, l_myLayer2);
+    return \jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer\(\LayerCollisionUtil__uget_collisionProcessor\(this), l_myLayer, l_myLayer2);
     return 0;
 end function;
 

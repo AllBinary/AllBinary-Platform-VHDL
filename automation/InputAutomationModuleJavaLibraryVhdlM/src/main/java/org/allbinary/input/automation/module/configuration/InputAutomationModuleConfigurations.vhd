@@ -49,7 +49,7 @@ impure function \InputAutomationModuleConfigurations__init_2\(this : jl; p_abeCl
     variable l_nodeList : jl;
     variable l_nameNodeList : jl;
     variable l_index : jl;
-    variable jfirst_N78286 : boolean;
+    variable jfirst_N78409 : boolean;
     variable l_node : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
@@ -59,7 +59,7 @@ begin
         return 0;
     end if;
     jdisc := \InputAutomationModuleConfigurations__initFields\(this);
-    jdisc := \jm_setHashMap_1__hO\(this, \HashMap__new_0\);
+    jdisc := \jm_setHashMap_1__hO__xHashMap\(this, \HashMap__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -71,7 +71,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_length := \jm_read_1__hA\(l_idFile, l_bytes);
+    l_length := \jm_read_1__hA__xbyteA\(l_idFile, l_bytes);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -101,12 +101,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N78286 := true;
+        jfirst_N78409 := true;
         loop
-            if (not jfirst_N78286) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N78409) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N78286 := false;
+            jfirst_N78409 := false;
             if (not (l_index < jm_getLength_0(l_nameNodeList))) then
                 exit;
             end if;
@@ -114,7 +114,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(this, \InputAutomationModuleConfiguration__new_2\(l_abeClientInformation, l_node));
+            jdisc := \jm_add_1__hO__xInputAutomationModuleConfiguration\(this, \InputAutomationModuleConfiguration__new_2\(l_abeClientInformation, l_node));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -143,7 +143,7 @@ impure function \InputAutomationModuleConfigurations__init_b_2\(this : jl; p_abe
     variable jdisc : jl;
     variable l_nameNodeList : jl;
     variable l_index : jl;
-    variable jfirst_N78722 : boolean;
+    variable jfirst_N78845 : boolean;
     variable l_node : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
@@ -153,7 +153,7 @@ begin
         return 0;
     end if;
     jdisc := \InputAutomationModuleConfigurations__initFields\(this);
-    jdisc := \jm_setHashMap_1__hO\(this, \HashMap__new_0\);
+    jdisc := \jm_setHashMap_1__hO__xHashMap\(this, \HashMap__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -166,12 +166,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N78722 := true;
+    jfirst_N78845 := true;
     loop
-        if (not jfirst_N78722) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78845) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78722 := false;
+        jfirst_N78845 := false;
         if (not (l_index < jm_getLength_0(l_nameNodeList))) then
             exit;
         end if;
@@ -179,7 +179,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(this, \InputAutomationModuleConfiguration__new_2\(l_abeClientInformation, l_node));
+        jdisc := \jm_add_1__hO__xInputAutomationModuleConfiguration\(this, \InputAutomationModuleConfiguration__new_2\(l_abeClientInformation, l_node));
         if (jexc /= 0) then
             exit;
         end if;
@@ -207,7 +207,7 @@ impure function \InputAutomationModuleConfigurations__init_1\(this : jl; p_input
     variable l_size : jl;
     variable l_inputAutomationModuleConfiguration : jl;
     variable l_index : jl;
-    variable jfirst_N79094 : boolean;
+    variable jfirst_N79217 : boolean;
 begin
     l_inputAutomationModuleConfigurationList := p_inputAutomationModuleConfigurationList;
     jdisc := \Object__init_0\(this);
@@ -215,7 +215,7 @@ begin
         return 0;
     end if;
     jdisc := \InputAutomationModuleConfigurations__initFields\(this);
-    jdisc := \jm_setHashMap_1__hO\(this, \HashMap__new_0\);
+    jdisc := \jm_setHashMap_1__hO__xHashMap\(this, \HashMap__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -225,12 +225,12 @@ begin
     end if;
     l_inputAutomationModuleConfiguration := 0;
     l_index := 0;
-    jfirst_N79094 := true;
+    jfirst_N79217 := true;
     loop
-        if (not jfirst_N79094) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79217) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79094 := false;
+        jfirst_N79217 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -238,7 +238,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(this, l_inputAutomationModuleConfiguration);
+        jdisc := \jm_add_1__hO__xInputAutomationModuleConfiguration\(this, l_inputAutomationModuleConfiguration);
         if (jexc /= 0) then
             exit;
         end if;
@@ -268,7 +268,7 @@ begin
         return 0;
     end if;
     jdisc := \InputAutomationModuleConfigurations__initFields\(this);
-    jdisc := \jm_setHashMap_1__hO\(this, \HashMap__new_0\);
+    jdisc := \jm_setHashMap_1__hO__xHashMap\(this, \HashMap__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -286,18 +286,18 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationModuleConfigurations__m_add_1__pO\(this : jl; p_inputAutomationModuleConfiguration : jl) return jl is
+impure function \InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration\(this : jl; p_inputAutomationModuleConfiguration : jl) return jl is
     variable l_inputAutomationModuleConfiguration : jl;
     variable jdisc : jl;
 begin
     l_inputAutomationModuleConfiguration := p_inputAutomationModuleConfiguration;
-    jdisc := \jm_put_2__hSO\(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration);
+    jdisc := \jm_put_2__hSO__xString_InputAutomationModuleConfiguration\(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputAutomationModuleConfigurations__m_remove_1__pO\(this : jl; p_inputAutomationModuleConfiguration : jl) return jl is
+impure function \InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration\(this : jl; p_inputAutomationModuleConfiguration : jl) return jl is
     variable l_inputAutomationModuleConfiguration : jl;
     variable jdisc : jl;
 begin
@@ -313,7 +313,7 @@ begin
     return \InputAutomationModuleConfigurations__uget_hashMap\(this);
     return 0;
 end function;
-impure function \InputAutomationModuleConfigurations__m_setHashMap_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
 begin

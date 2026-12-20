@@ -39,7 +39,7 @@ begin
     end if;
     \LapInfo__sinit\ := 1;
     jdisc := \Object__clinit\;
-    \LapInfo__sv_NULL_LAP_INFO\ := \LapInfo__new_1\(((-1)));
+    \LapInfo__sv_NULL_LAP_INFO\ := \LapInfo__new_1\((-1));
     return 0;
 end function;
 impure function \LapInfo__initFields\(this : jl) return jl is
@@ -75,7 +75,7 @@ end function;
 impure function \LapInfo__m_add_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \LapInfo__uset_numberOfLaps\(this, ji((\LapInfo__uget_numberOfLaps\(this) + 1)));
+    jdisc := \LapInfo__uset_numberOfLaps\(this, ji(\LapInfo__uget_numberOfLaps\(this) + 1));
     return 0;
 end function;
 impure function \LapInfo__m_getCurrentLap_0\(this : jl) return jl is

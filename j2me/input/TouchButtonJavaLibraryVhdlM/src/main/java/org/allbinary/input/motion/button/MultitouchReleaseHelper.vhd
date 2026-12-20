@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MultitouchReleaseHelper__m_release_2__pOI\(this : jl; p_touchButtonInput : jl; p_deviceId : jl) return jl is
+impure function \MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int\(this : jl; p_touchButtonInput : jl; p_deviceId : jl) return jl is
     variable l_touchButtonInput : jl;
     variable l_deviceId : jl;
     variable l_cancelTouchButtonInput : jl;
@@ -66,7 +66,7 @@ impure function \MultitouchReleaseHelper__m_release_2__pOI\(this : jl; p_touchBu
 begin
     l_touchButtonInput := p_touchButtonInput;
     l_deviceId := p_deviceId;
-    l_cancelTouchButtonInput := \jm_getCancel_1__hO\(\CancelTouchButtonInputFactory__s_getInstance_0\, l_touchButtonInput);
+    l_cancelTouchButtonInput := \jm_getCancel_1__hO__xTouchButtonInput\(\CancelTouchButtonInputFactory__s_getInstance_0\, l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -76,7 +76,7 @@ begin
     jfirst_N67291 := true;
     loop
         if (not jfirst_N67291) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N67291 := false;
         if (not (l_index >= 0)) then
@@ -91,11 +91,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(jgetf_upGameKeyEventHandler(\MultitouchReleaseHelper__uget_touchButtonRecognizer\(this)), l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(jgetf_upGameKeyEventHandler(\MultitouchReleaseHelper__uget_touchButtonRecognizer\(this)), l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\jm_getInstanceForDevice_1__hI\(jgetf_upGameKeyEventHandler(\MultitouchReleaseHelper__uget_touchButtonRecognizer\(this)), l_deviceId), l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\jm_getInstanceForDevice_1__hI\(jgetf_upGameKeyEventHandler(\MultitouchReleaseHelper__uget_touchButtonRecognizer\(this)), l_deviceId), l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;

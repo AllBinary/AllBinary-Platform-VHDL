@@ -95,7 +95,7 @@ end function;
 impure function \UserNameOrderHistoryView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -132,14 +132,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \UserNameOrderHistoryView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_orderHistoryEntity : jl;
     variable l_orderReviewVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77180 : boolean;
+    variable jfirst_N78308 : boolean;
     variable l_orderHistory : jl;
     variable l_orderHistoryNode : jl;
     variable l_orderNode : jl;
@@ -165,12 +165,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N77180 := true;
+        jfirst_N78308 := true;
         loop
-            if (not jfirst_N77180) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N78308) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N77180 := false;
+            jfirst_N78308 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -178,7 +178,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_orderHistoryNode := \jm_toXmlNode_1__hO\(l_orderHistory, l_document);
+            l_orderHistoryNode := \jm_toXmlNode_1__hO__xDocument\(l_orderHistory, l_document);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -186,7 +186,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_orderHistory, l_document));
+            jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_orderHistory, l_document));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -200,23 +200,23 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_PREPROCESSINGNAME\, \OrderHistoryData__sget_PREPROCESSING\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_PREPROCESSINGNAME\, \OrderHistoryData__sget_PREPROCESSING\));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_PROCESSINGNAME\, \OrderHistoryData__sget_PROCESSING\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_PROCESSINGNAME\, \OrderHistoryData__sget_PROCESSING\));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_CANCELLEDNAME\, \OrderHistoryData__sget_CANCELLED\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_CANCELLEDNAME\, \OrderHistoryData__sget_CANCELLED\));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_PARTIALLYSHIPPEDNAME\, \OrderHistoryData__sget_PARTIALLYSHIPPED\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_PARTIALLYSHIPPEDNAME\, \OrderHistoryData__sget_PARTIALLYSHIPPED\));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_SHIPPEDNAME\, \OrderHistoryData__sget_SHIPPED\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_SHIPPEDNAME\, \OrderHistoryData__sget_SHIPPED\));
         if (jexc /= 0) then
             exit;
         end if;
@@ -263,7 +263,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \UserNameOrderHistoryView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UserNameOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

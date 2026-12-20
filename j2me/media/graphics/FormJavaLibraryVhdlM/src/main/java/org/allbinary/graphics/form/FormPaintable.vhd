@@ -56,12 +56,12 @@ begin
     end if;
     return this;
 end function;
-impure function \FormPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \FormPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\FormPaintable__uget_form\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\FormPaintable__uget_form\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

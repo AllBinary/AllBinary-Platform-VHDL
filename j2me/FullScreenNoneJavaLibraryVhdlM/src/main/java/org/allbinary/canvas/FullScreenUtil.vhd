@@ -73,7 +73,7 @@ begin
     return \FullScreenUtil__sget_instance\;
     return 0;
 end function;
-impure function \FullScreenUtil__m_initOnRun_2__pOO\(this : jl; p_fullScreenInterface : jl; p_commandListener : jl) return jl is
+impure function \FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener\(this : jl; p_fullScreenInterface : jl; p_commandListener : jl) return jl is
     variable l_fullScreenInterface : jl;
     variable l_commandListener : jl;
     variable jdisc : jl;
@@ -81,14 +81,14 @@ begin
     l_fullScreenInterface := p_fullScreenInterface;
     l_commandListener := p_commandListener;
     if (l_commandListener /= 0) then
-        jdisc := \jm_init_1__hO\(this, l_fullScreenInterface);
+        jdisc := \jm_init_1__hO__xCanvas\(this, l_fullScreenInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \FullScreenUtil__m_init_1__pO\(this : jl; p_fullScreenInterface : jl) return jl is
+impure function \FullScreenUtil__m_init_1__pO__xCanvas\(this : jl; p_fullScreenInterface : jl) return jl is
     variable l_fullScreenInterface : jl;
 begin
     l_fullScreenInterface := p_fullScreenInterface;
@@ -114,7 +114,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \FullScreenUtil__m_isScreenChangeCanvas_1__pO\(this : jl; p_fullScreenInterface : jl) return jl is
+impure function \FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas\(this : jl; p_fullScreenInterface : jl) return jl is
     variable l_fullScreenInterface : jl;
 begin
     l_fullScreenInterface := p_fullScreenInterface;

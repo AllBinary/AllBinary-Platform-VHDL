@@ -161,7 +161,7 @@ begin
     jfirst_N68466 := true;
     loop
         if (not jfirst_N68466) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N68466 := false;
         if (not (l_index >= \SmallIntegerSingletonFactory__uget_lastMin\(this))) then
@@ -179,13 +179,13 @@ begin
     jfirst_N68627 := true;
     loop
         if (not jfirst_N68627) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N68627 := false;
         if (not (l_index >= \SmallIntegerSingletonFactory__uget_lastNegativeMin\(this))) then
             exit;
         end if;
-        jdisc := jr_aset(\SmallIntegerSingletonFactory__uget_INTEGER_ARRAY\(this), l_index, \Integer__new_1\(ji((0 - l_index))));
+        jdisc := jr_aset(\SmallIntegerSingletonFactory__uget_INTEGER_ARRAY\(this), l_index, \Integer__new_1\(ji(0 - l_index)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -213,7 +213,7 @@ begin
         jfirst_N69052 := true;
         loop
             if (not jfirst_N69052) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N69052 := false;
             if (not (l_index >= \SmallIntegerSingletonFactory__uget_lastMin\(this))) then
@@ -231,13 +231,13 @@ begin
         jfirst_N69216 := true;
         loop
             if (not jfirst_N69216) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N69216 := false;
             if (not (l_index >= \SmallIntegerSingletonFactory__uget_lastNegativeMin\(this))) then
                 exit;
             end if;
-            jdisc := jr_aset(\SmallIntegerSingletonFactory__uget_INTEGER_ARRAY\(this), l_index, \Integer__new_1\(ji((0 - l_index))));
+            jdisc := jr_aset(\SmallIntegerSingletonFactory__uget_INTEGER_ARRAY\(this), l_index, \Integer__new_1\(ji(0 - l_index)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -289,7 +289,7 @@ impure function \SmallIntegerSingletonFactory__m_getAtNoThrow_1__pI\(this : jl; 
 begin
     l_index := p_index;
     if (ji((l_index + \SmallIntegerSingletonFactory__uget_NEGATIVE_MAX\(this))) > ji((jr_alen(\SmallIntegerSingletonFactory__uget_INTEGER_ARRAY\(this)) - 1))) then
-        return jr_aget(\SmallIntegerSingletonFactory__uget_INTEGER_ARRAY\(this), ji((((-1)) + \SmallIntegerSingletonFactory__uget_NEGATIVE_MAX\(this))));
+        return jr_aget(\SmallIntegerSingletonFactory__uget_INTEGER_ARRAY\(this), ji(((-1) + \SmallIntegerSingletonFactory__uget_NEGATIVE_MAX\(this))));
     end if;
     return jr_aget(\SmallIntegerSingletonFactory__uget_INTEGER_ARRAY\(this), ji((l_index + \SmallIntegerSingletonFactory__uget_NEGATIVE_MAX\(this))));
     return 0;

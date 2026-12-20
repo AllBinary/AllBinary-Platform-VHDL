@@ -74,30 +74,30 @@ begin
     return \LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface\(this);
     return 0;
 end function;
-impure function \LayerInterfaceFactoryImageItem__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N75991 : boolean;
+    variable jfirst_N76026 : boolean;
 begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \ABCustomImageItem__m_paintXY_3__hOII\(this, l_graphics, l_x, l_y);
+    jdisc := \ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int\(this, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
     l_index := jr_alen(\LayerInterfaceFactoryImageItem__uget_animationArray\(this));
-    jfirst_N75991 := true;
+    jfirst_N76026 := true;
     loop
-        jfirst_N75991 := false;
+        jfirst_N76026 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(jr_aget(\LayerInterfaceFactoryImageItem__uget_animationArray\(this), l_index), l_graphics, l_x, l_y);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jr_aget(\LayerInterfaceFactoryImageItem__uget_animationArray\(this), l_index), l_graphics, l_x, l_y);
         if (jexc /= 0) then
             exit;
         end if;

@@ -71,7 +71,7 @@ begin
     return \TestInputForMotionRectanglesResultsWorker__uget_motionRectanglesVector\(this);
     return 0;
 end function;
-impure function \TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO\(this : jl; p_motionRectanglesImageComparisonResultsEvent : jl) return jl is
+impure function \TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent\(this : jl; p_motionRectanglesImageComparisonResultsEvent : jl) return jl is
     variable l_motionRectanglesImageComparisonResultsEvent : jl;
     variable jdisc : jl;
 begin
@@ -86,12 +86,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO\(this : jl; p_allBinaryEventObject : jl) return jl is
+impure function \TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_allBinaryEventObject : jl) return jl is
     variable l_allBinaryEventObject : jl;
     variable jdisc : jl;
 begin
     l_allBinaryEventObject := p_allBinaryEventObject;
-    jdisc := \jm_onMotionRectanglesImageComparisonResultsEvent_1__hO\(this, l_allBinaryEventObject);
+    jdisc := \jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent\(this, l_allBinaryEventObject);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -120,7 +120,7 @@ impure function \TestInputForMotionRectanglesResultsWorker__m_run_0\(this : jl) 
     variable l_inputTypeNameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72789 : boolean;
+    variable jfirst_N72859 : boolean;
     variable l_inputTypeNameString : jl;
     variable l_inputRobotInterface : jl;
     variable l_e : jl;
@@ -165,12 +165,12 @@ begin
             end if;
             l_size := jr_alen(l_inputTypeNameArray);
             l_index := 0;
-            jfirst_N72789 := true;
+            jfirst_N72859 := true;
             loop
-                if (not jfirst_N72789) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N72859) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N72789 := false;
+                jfirst_N72859 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -182,7 +182,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_mouseMoveToTarget_1__hO\(l_inputRobotInterface, l_rectangle);
+                jdisc := \jm_mouseMoveToTarget_1__hO__xRectangle\(l_inputRobotInterface, l_rectangle);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -290,7 +290,7 @@ begin
             end if;
         end if;
         jdisc := \TestInputForMotionRectanglesResultsWorker__uset_index\(this, jladd(\TestInputForMotionRectanglesResultsWorker__uget_index\(this), 1));
-        jdisc := \jm_remove_1__hO\(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
+        jdisc := \jm_remove_1__hO__xMotionRectangles\(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
         if (jexc /= 0) then
             exit;
         end if;

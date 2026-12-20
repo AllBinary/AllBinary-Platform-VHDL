@@ -149,7 +149,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO\(this : jl; p_gl : jl; p_filename : jl; p_cellSize : jl; p_basicColor : jl) return jl is
+impure function \TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor\(this : jl; p_gl : jl; p_filename : jl; p_cellSize : jl; p_basicColor : jl) return jl is
     variable l_gl : jl;
     variable l_filename : jl;
     variable l_cellSize : jl;
@@ -171,7 +171,7 @@ impure function \TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO\(this : jl; p_gl :
     variable l_x : jl;
     variable l_y : jl;
     variable l_index : jl;
-    variable jfirst_N84472 : boolean;
+    variable jfirst_N84697 : boolean;
     variable l_image : jl;
 begin
     l_gl := p_gl;
@@ -202,7 +202,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setTypeface_1__hO\(l_paint, l_typeface);
+        jdisc := \jm_setTypeface_1__hO__xTypeface\(l_paint, l_typeface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -226,12 +226,12 @@ begin
         l_x := 0;
         l_y := 0;
         l_index := 0;
-        jfirst_N84472 := true;
+        jfirst_N84697 := true;
         loop
-            if (not jfirst_N84472) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N84697) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N84472 := false;
+            jfirst_N84697 := false;
             if (not (l_index < \TrueTypeFontUtil__uget_size\(this))) then
                 exit;
             end if;
@@ -292,11 +292,11 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_image := \AndroidImmutableImage__s_create_1__hO\(l_bitmap);
+        l_image := \AndroidImmutableImage__s_create_1__hO__xBitmap\(l_bitmap);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \TrueTypeFontUtil__uset_fontImage\(this, \jm_encapsulate_1__hO\(\TrueTypeFontUtil__uget_preResourceImageUtil\(this), l_image));
+        jdisc := \TrueTypeFontUtil__uset_fontImage\(this, \jm_encapsulate_1__hO__xImage\(\TrueTypeFontUtil__uget_preResourceImageUtil\(this), l_image));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -314,7 +314,7 @@ impure function \TrueTypeFontUtil__m_getFontWidths_2__pSI\(this : jl; p_filename
     variable jdisc : jl;
     variable l_bounds : jl;
     variable l_index : jl;
-    variable jfirst_N86100 : boolean;
+    variable jfirst_N86325 : boolean;
 begin
     l_filename := p_filename;
     l_fontSize := p_fontSize;
@@ -323,7 +323,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTypeface_1__hO\(l_paint, l_typeface);
+    jdisc := \jm_setTypeface_1__hO__xTypeface\(l_paint, l_typeface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -340,12 +340,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N86100 := true;
+    jfirst_N86325 := true;
     loop
-        if (not jfirst_N86100) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N86325) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N86100 := false;
+        jfirst_N86325 := false;
         if (not (l_index < \TrueTypeFontUtil__uget_size\(this))) then
             exit;
         end if;

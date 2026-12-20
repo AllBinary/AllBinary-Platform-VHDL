@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryTiledLayerFactory__m_getInstance_2__pOO\(this : jl; p_raceTrackInfo : jl; p_raceTrackData : jl) return jl is
+impure function \AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData\(this : jl; p_raceTrackInfo : jl; p_raceTrackData : jl) return jl is
     variable l_raceTrackInfo : jl;
     variable l_raceTrackData : jl;
     variable l_allbinaryTiledLayer : jl;
@@ -61,7 +61,7 @@ begin
     l_raceTrackInfo := p_raceTrackInfo;
     l_raceTrackData := p_raceTrackData;
     l_allbinaryTiledLayer := 0;
-    l_tiledLayer := \jm_getInstance_1__hO\(\TiledLayerFactory__new_0\, l_raceTrackData);
+    l_tiledLayer := \jm_getInstance_1__hO__xRaceTrackData\(\TiledLayerFactory__new_0\, l_raceTrackData);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -76,7 +76,7 @@ begin
     return l_allbinaryTiledLayer;
     return 0;
 end function;
-impure function \AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO\(this : jl; p_raceTrackData : jl) return jl is
+impure function \AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData\(this : jl; p_raceTrackData : jl) return jl is
     variable l_raceTrackData : jl;
     variable l_smallIntegerSingletonFactory : jl;
     variable l_tiledLayer : jl;
@@ -88,7 +88,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_tiledLayer := \jm_getMiniInstance_1__hO\(\TiledLayerFactory__new_0\, l_raceTrackData);
+    l_tiledLayer := \jm_getMiniInstance_1__hO__xRaceTrackData\(\TiledLayerFactory__new_0\, l_raceTrackData);
     if (jexc /= 0) then
         return 0;
     end if;

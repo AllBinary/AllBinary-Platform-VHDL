@@ -87,7 +87,7 @@ begin
     return \ScaleProcessor__sget_instanceC\;
     return 0;
 end function;
-impure function \ScaleProcessor__m_update_8__pOAAIDDDD\(this : jl; p_originalImage : jl; p_originalImageArray : jl; p_ximageToShowArray : jl; p_unused : jl; p_scaleX : jl; p_scaleY : jl; p_maxScaleX : jl; p_maxScaleY : jl) return jl is
+impure function \ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float\(this : jl; p_originalImage : jl; p_originalImageArray : jl; p_ximageToShowArray : jl; p_unused : jl; p_scaleX : jl; p_scaleY : jl; p_maxScaleX : jl; p_maxScaleY : jl) return jl is
     variable l_originalImage : jl;
     variable l_originalImageArray : jl;
     variable l_ximageToShowArray : jl;
@@ -108,7 +108,7 @@ begin
     l_maxScaleX := p_maxScaleX;
     l_maxScaleY := p_maxScaleY;
     loop
-        jdisc := \jm_scale2_8__hOAAIDDDD\(\ScaleProcessor__uget_imageScaleUtil\(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY);
+        jdisc := \jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float\(\ScaleProcessor__uget_imageScaleUtil\(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY);
         if (jexc /= 0) then
             exit;
         end if;

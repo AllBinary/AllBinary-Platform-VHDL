@@ -75,7 +75,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullAllBinaryGameCanvas__m_addCommand_1__pO\(this : jl; p_cmd : jl) return jl is
+impure function \NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand\(this : jl; p_cmd : jl) return jl is
     variable l_cmd : jl;
     variable jdisc : jl;
 begin
@@ -104,7 +104,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullAllBinaryGameCanvas__m_removeCommand_1__pO\(this : jl; p_cmd : jl) return jl is
+impure function \NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand\(this : jl; p_cmd : jl) return jl is
     variable l_cmd : jl;
     variable jdisc : jl;
 begin
@@ -115,7 +115,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullAllBinaryGameCanvas__m_setCommandListener_1__pO\(this : jl; p_l : jl) return jl is
+impure function \NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener\(this : jl; p_l : jl) return jl is
     variable l_l : jl;
     variable jdisc : jl;
 begin

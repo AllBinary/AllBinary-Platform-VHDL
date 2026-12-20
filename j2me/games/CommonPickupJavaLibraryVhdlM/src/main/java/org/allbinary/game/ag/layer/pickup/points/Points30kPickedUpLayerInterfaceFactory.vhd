@@ -95,12 +95,12 @@ begin
     return \Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface\;
     return 0;
 end function;
-impure function \Points30kPickedUpLayerInterfaceFactory__m_process_1__pO\(this : jl; p_sourceLayerInterface : jl) return jl is
+impure function \Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer\(this : jl; p_sourceLayerInterface : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable jdisc : jl;
 begin
     l_sourceLayerInterface := p_sourceLayerInterface;
-    jdisc := \jm_visit_1__hO\(\Points30kPickedUpLayerInterfaceFactory__uget_pool\(this), l_sourceLayerInterface);
+    jdisc := \jm_visit_1__hO__xAllBinaryLayer\(\Points30kPickedUpLayerInterfaceFactory__uget_pool\(this), l_sourceLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;

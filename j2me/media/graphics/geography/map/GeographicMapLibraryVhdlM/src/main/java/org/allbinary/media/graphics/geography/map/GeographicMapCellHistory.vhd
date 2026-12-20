@@ -113,7 +113,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapCellHistory__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -148,7 +148,7 @@ begin
     return jm_size_0(\GeographicMapCellHistory__uget_list\(this));
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_trackAll_1__pO\(this : jl; p_list : jl) return jl is
+impure function \GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable jdisc : jl;
@@ -174,7 +174,7 @@ begin
     jfirst_N74055 := true;
     loop
         if (not jfirst_N74055) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N74055 := false;
         if (not (l_index < l_size)) then
@@ -184,7 +184,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_track_1__hO\(this, l_geographicMapCellPosition);
+        jdisc := \jm_track_1__hO__xGeographicMapCellPosition\(this, l_geographicMapCellPosition);
         if (jexc /= 0) then
             exit;
         end if;
@@ -194,13 +194,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_track_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    if jt(jnot(\jm_contains_1__hO\(\GeographicMapCellHistory__uget_list\(this), l_geographicMapCellPosition))) then
-        jdisc := \jm_add_1__hO\(\GeographicMapCellHistory__uget_list\(this), l_geographicMapCellPosition);
+    if jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(\GeographicMapCellHistory__uget_list\(this), l_geographicMapCellPosition))) then
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(\GeographicMapCellHistory__uget_list\(this), l_geographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -221,14 +221,14 @@ begin
     return \GeographicMapCellHistory__uget_visitedList\(this);
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_getAfterIfNotLast_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_localList : jl;
     variable l_index : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     l_localList := \GeographicMapCellHistory__uget_list\(this);
-    l_index := \jm_indexOf_1__hO\(l_localList, l_geographicMapCellPosition);
+    l_index := \jm_indexOf_1__hO__xGeographicMapCellPosition\(l_localList, l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -257,7 +257,7 @@ begin
     jfirst_N74966 := true;
     loop
         if (not jfirst_N74966) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N74966 := false;
         if (not (l_index < l_size)) then
@@ -294,7 +294,7 @@ begin
     jfirst_N75358 := true;
     loop
         if (not jfirst_N75358) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N75358 := false;
         if (not (l_index < l_size)) then
@@ -314,7 +314,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_getInPathButNotTracked_1__pO\(this : jl; p_pathList : jl) return jl is
+impure function \GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList\(this : jl; p_pathList : jl) return jl is
     variable l_pathList : jl;
     variable l_inPathButNotTrackedList : jl;
     variable l_localList : jl;
@@ -339,7 +339,7 @@ begin
     jfirst_N75744 := true;
     loop
         if (not jfirst_N75744) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N75744 := false;
         if (not (l_index < l_size)) then
@@ -349,8 +349,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(jnot(\jm_contains_1__hO\(l_localList, l_geographicMapCellPosition))) then
-            jdisc := \jm_add_1__hO\(l_inPathButNotTrackedList, l_geographicMapCellPosition);
+        if jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(l_localList, l_geographicMapCellPosition))) then
+            jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_inPathButNotTrackedList, l_geographicMapCellPosition);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -362,17 +362,17 @@ begin
     return l_inPathButNotTrackedList;
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_isVisited_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_index : jl;
     variable l_value : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_index := \jm_indexOf_1__hO\(\GeographicMapCellHistory__uget_list\(this), l_geographicMapCellPosition);
+    l_index := \jm_indexOf_1__hO__xGeographicMapCellPosition\(\GeographicMapCellHistory__uget_list\(this), l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
-    if (l_index /= ((-1))) then
+    if (l_index /= (-1)) then
         l_value := \jm_get_1__hI\(\GeographicMapCellHistory__uget_visitedList\(this), l_index);
         if (jexc /= 0) then
             return 0;
@@ -385,7 +385,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_visit_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_index : jl;
     variable l_value : jl;
@@ -393,23 +393,23 @@ impure function \GeographicMapCellHistory__m_visit_1__pO\(this : jl; p_geographi
     variable jdisc : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_index := \jm_indexOf_1__hO\(\GeographicMapCellHistory__uget_list\(this), l_geographicMapCellPosition);
+    l_index := \jm_indexOf_1__hO__xGeographicMapCellPosition\(\GeographicMapCellHistory__uget_list\(this), l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
     l_value := 0;
-    if (l_index /= ((-1))) then
+    if (l_index /= (-1)) then
         l_value := \jm_get_1__hI\(\GeographicMapCellHistory__uget_visitedList\(this), l_index);
         if (jexc /= 0) then
             return 0;
         end if;
         l_TRUE := jgetf_TRUE(\GeographicMapCellHistory__uget_booleanFactory\(this));
         if (l_value /= l_TRUE) then
-            jdisc := \jm_set_2__hIO\(\GeographicMapCellHistory__uget_visitedList\(this), l_index, l_TRUE);
+            jdisc := \jm_set_2__hIO__xint_Boolean\(\GeographicMapCellHistory__uget_visitedList\(this), l_index, l_TRUE);
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \GeographicMapCellHistory__uset_totalVisited\(this, ji((\GeographicMapCellHistory__uget_totalVisited\(this) + 1)));
+            jdisc := \GeographicMapCellHistory__uset_totalVisited\(this, ji(\GeographicMapCellHistory__uget_totalVisited\(this) + 1));
             return 1;
         end if;
     else
@@ -435,7 +435,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_isPortionVisited_1__pO\(this : jl; p_basicDecimal : jl) return jl is
+impure function \GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal\(this : jl; p_basicDecimal : jl) return jl is
     variable l_basicDecimal : jl;
     variable l_size : jl;
     variable l_numberRequired : jl;
@@ -479,13 +479,13 @@ begin
     jfirst_N77356 := true;
     loop
         if (not jfirst_N77356) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N77356 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_set_2__hIO\(l_localVisitedList, l_index, l_localFalseBoolean);
+        jdisc := \jm_set_2__hIO__xint_Boolean\(l_localVisitedList, l_index, l_localFalseBoolean);
         if (jexc /= 0) then
             exit;
         end if;
@@ -496,7 +496,7 @@ begin
     jdisc := \GeographicMapCellHistory__uset_totalVisited\(this, 0);
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO\(this : jl; p_graphics : jl; p_tiledLayer : jl; p_point : jl) return jl is
+impure function \GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint\(this : jl; p_graphics : jl; p_tiledLayer : jl; p_point : jl) return jl is
     variable l_graphics : jl;
     variable l_tiledLayer : jl;
     variable l_point : jl;
@@ -523,13 +523,13 @@ begin
         end if;
     end if;
     l_height := ji((2 * \GeographicMapCellHistory__uget_fontHeight\(this)));
-    jdisc := \jm_paintXY_3__hOII\(\GeographicMapCellHistory__uget_animation\(this), l_graphics, ji((l_x + \GeographicMapCellHistory__uget_halfWidth\(this))), ji((l_y + (l_height))));
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\GeographicMapCellHistory__uget_animation\(this), l_graphics, ji((l_x + \GeographicMapCellHistory__uget_halfWidth\(this))), ji((l_y + (l_height))));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellHistory__m_paintNotVisited_2__pOO\(this : jl; p_graphics : jl; p_geographicMapInterface : jl) return jl is
+impure function \GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap\(this : jl; p_graphics : jl; p_geographicMapInterface : jl) return jl is
     variable l_graphics : jl;
     variable l_geographicMapInterface : jl;
     variable jdisc : jl;
@@ -545,7 +545,7 @@ begin
     l_graphics := p_graphics;
     l_geographicMapInterface := p_geographicMapInterface;
     loop
-        jdisc := \jm_process_1__hO\(\GeographicMapCellHistory__uget_myFontProcessor\(this), l_graphics);
+        jdisc := \jm_process_1__hO__xGraphics\(\GeographicMapCellHistory__uget_myFontProcessor\(this), l_graphics);
         if (jexc /= 0) then
             exit;
         end if;

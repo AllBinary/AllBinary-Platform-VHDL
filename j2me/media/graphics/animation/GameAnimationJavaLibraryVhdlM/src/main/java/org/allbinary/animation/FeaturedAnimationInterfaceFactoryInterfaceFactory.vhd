@@ -90,7 +90,7 @@ impure function \FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectang
     variable l_scale : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69182 : boolean;
+    variable jfirst_N69194 : boolean;
     variable l_featureInterface : jl;
     variable l_rectangle : jl;
     variable jdisc : jl;
@@ -115,12 +115,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69182 := true;
+    jfirst_N69194 := true;
     loop
-        if (not jfirst_N69182) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69194) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69182 := false;
+        jfirst_N69194 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -169,7 +169,7 @@ impure function \FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAn
     variable l_featureInterface : jl;
     variable l_animationInterfaceFactoryInterface : jl;
     variable l_index : jl;
-    variable jfirst_N70174 : boolean;
+    variable jfirst_N70186 : boolean;
     variable jdisc : jl;
     variable l_NO_ANIMATION_AVAILABLE_FROM : jl;
     variable l_FOR_FACTORIES : jl;
@@ -178,9 +178,9 @@ impure function \FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAn
     variable l_RESOURCES_LABEL : jl;
     variable l_stringBuffer : jl;
     variable l_size2 : jl;
-    variable jfirst_N71419 : boolean;
-    variable jfirst_N71660 : boolean;
-    variable jfirst_N70538 : boolean;
+    variable jfirst_N71431 : boolean;
+    variable jfirst_N71672 : boolean;
+    variable jfirst_N70550 : boolean;
     variable l_result : jl;
 begin
     l_resource := p_resource;
@@ -199,12 +199,12 @@ begin
     l_featureInterface := 0;
     l_animationInterfaceFactoryInterface := 0;
     l_index := 0;
-    jfirst_N70174 := true;
+    jfirst_N70186 := true;
     loop
-        if (not jfirst_N70174) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70186) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70174 := false;
+        jfirst_N70186 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -213,7 +213,7 @@ begin
             exit;
         end if;
         if jt(jm_isFeature_0(l_featureInterface)) then
-            jdisc := \jm_add_1__hO\(l_resourceTypeAvailableList, l_featureInterface);
+            jdisc := \jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface\(l_resourceTypeAvailableList, l_featureInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -264,12 +264,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N71419 := true;
+        jfirst_N71431 := true;
         loop
-            if (not jfirst_N71419) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71431) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71419 := false;
+            jfirst_N71431 := false;
             if (not (l_index < l_size2)) then
                 exit;
             end if;
@@ -294,12 +294,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N71660 := true;
+        jfirst_N71672 := true;
         loop
-            if (not jfirst_N71660) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71672) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71660 := false;
+            jfirst_N71672 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -312,7 +312,7 @@ begin
                 exit;
             end if;
             if jt(jm_isFeature_0(l_featureInterface)) then
-                jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_featureInterface));
+                jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface\(\StringUtil__s_getInstance_0\, l_featureInterface));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -343,12 +343,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N70538 := true;
+        jfirst_N70550 := true;
         loop
-            if (not jfirst_N70538) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N70550) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70538 := false;
+            jfirst_N70550 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

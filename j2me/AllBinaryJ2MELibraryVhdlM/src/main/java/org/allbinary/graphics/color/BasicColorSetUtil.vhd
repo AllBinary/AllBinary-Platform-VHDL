@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicColorSetUtil__m_setBasicColorP_2__pOO\(this : jl; p_graphics : jl; p_basicColor : jl) return jl is
+impure function \BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor\(this : jl; p_graphics : jl; p_basicColor : jl) return jl is
     variable l_graphics : jl;
     variable l_basicColor : jl;
     variable jdisc : jl;
@@ -87,7 +87,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicColorSetUtil__m_setBasicColorP3_3__pOOI\(this : jl; p_graphics : jl; p_basicColor : jl; p_value : jl) return jl is
+impure function \BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int\(this : jl; p_graphics : jl; p_basicColor : jl; p_value : jl) return jl is
     variable l_graphics : jl;
     variable l_basicColor : jl;
     variable l_value : jl;

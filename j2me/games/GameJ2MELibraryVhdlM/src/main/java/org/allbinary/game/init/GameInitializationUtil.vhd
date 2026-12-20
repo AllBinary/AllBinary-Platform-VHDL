@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameInitializationUtil__m_initDemo_3__pOOO\(this : jl; p_abeClientInformation : jl; p_canvas : jl; p_gameInitializationInterfaceFactoryInterface : jl) return jl is
+impure function \GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory\(this : jl; p_abeClientInformation : jl; p_canvas : jl; p_gameInitializationInterfaceFactoryInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_canvas : jl;
     variable l_gameInitializationInterfaceFactoryInterface : jl;
@@ -99,7 +99,7 @@ begin
             return 0;
         end if;
         if jt(\jm_isFeature_1__hU\(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory))) then
-            jdisc := \jm_initGame_3__hOOO\(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
+            jdisc := \jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory\(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -129,7 +129,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameInitializationUtil__m_initGame_3__pOOO\(this : jl; p_abeClientInformation : jl; p_canvas : jl; p_gameInitializationInterfaceFactoryInterface : jl) return jl is
+impure function \GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory\(this : jl; p_abeClientInformation : jl; p_canvas : jl; p_gameInitializationInterfaceFactoryInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_canvas : jl;
     variable l_gameInitializationInterfaceFactoryInterface : jl;

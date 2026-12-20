@@ -31,7 +31,7 @@ end function;
 impure function \ViewSwapper__initFields\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \ViewSwapper__uset_currentMainViewId\(this, ((-1)));
+    jdisc := \ViewSwapper__uset_currentMainViewId\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -73,7 +73,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ViewSwapper__m_setMainViews_1__pA\(this : jl; p_viewArray : jl) return jl is
+impure function \ViewSwapper__m_setMainViews_1__pA__xViewA\(this : jl; p_viewArray : jl) return jl is
     variable l_viewArray : jl;
     variable jdisc : jl;
 begin
@@ -81,7 +81,7 @@ begin
     jdisc := \ViewSwapper__uset_mainViewArray\(this, l_viewArray);
     return 0;
 end function;
-impure function \ViewSwapper__m_setTopViewArray_1__pA\(this : jl; p_topViewArray : jl) return jl is
+impure function \ViewSwapper__m_setTopViewArray_1__pA__xViewA\(this : jl; p_topViewArray : jl) return jl is
     variable l_topViewArray : jl;
     variable jdisc : jl;
 begin
@@ -109,7 +109,7 @@ begin
         jfirst_N66398 := true;
         loop
             if (not jfirst_N66398) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N66398 := false;
             if (not (l_index < jr_alen(\ViewSwapper__uget_topViewArray\(this)))) then
@@ -127,7 +127,7 @@ begin
         jfirst_N66529 := true;
         loop
             if (not jfirst_N66529) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N66529 := false;
             if (not (l_index < jr_alen(\ViewSwapper__uget_mainViewArray\(this)))) then
@@ -147,7 +147,7 @@ begin
         jfirst_N66715 := true;
         loop
             if (not jfirst_N66715) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N66715 := false;
             if (not (l_index < jr_alen(\ViewSwapper__uget_mainViewArray\(this)))) then
@@ -168,7 +168,7 @@ begin
         jfirst_N66929 := true;
         loop
             if (not jfirst_N66929) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N66929 := false;
             if (not (l_index < jr_alen(\ViewSwapper__uget_topViewArray\(this)))) then

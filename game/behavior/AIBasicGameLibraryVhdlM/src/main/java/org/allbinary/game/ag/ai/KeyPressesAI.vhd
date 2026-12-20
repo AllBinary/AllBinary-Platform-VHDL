@@ -44,7 +44,7 @@ impure function \KeyPressesAI__init_3\(this : jl; p_hashtable : jl; p_ownerLayer
     variable l_objectArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71134 : boolean;
+    variable jfirst_N71192 : boolean;
 begin
     l_hashtable := p_hashtable;
     l_ownerLayerInterface := p_ownerLayerInterface;
@@ -58,22 +58,22 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectArray := \jm_getKeysAsArray_1__hO\(\HashtableUtil__s_getInstance_0\, l_hashtable);
+    l_objectArray := \jm_getKeysAsArray_1__hO__xABHashtable\(\HashtableUtil__s_getInstance_0\, l_hashtable);
     if (jexc /= 0) then
         return 0;
     end if;
     l_size := jr_alen(l_objectArray);
     l_index := 0;
-    jfirst_N71134 := true;
+    jfirst_N71192 := true;
     loop
-        if (not jfirst_N71134) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71192) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71134 := false;
+        jfirst_N71192 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := jr_aset(\KeyPressesAI__uget_keys\(this), l_index, \jm_get_1__hO\(l_hashtable, jr_aget(l_objectArray, l_index)));
+        jdisc := jr_aset(\KeyPressesAI__uget_keys\(this), l_index, \jm_get_1__hO__xAny\(l_hashtable, jr_aget(l_objectArray, l_index)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -95,21 +95,21 @@ begin
     end if;
     return this;
 end function;
-impure function \KeyPressesAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_index : jl;
-    variable jfirst_N71417 : boolean;
+    variable jfirst_N71475 : boolean;
     variable jdisc : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;
     if jt(\KeyPressesAI__uget_on\(this)) then
         l_index := 0;
-        jfirst_N71417 := true;
+        jfirst_N71475 := true;
         loop
-            if (not jfirst_N71417) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71475) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71417 := false;
+            jfirst_N71475 := false;
             if (not (l_index < jr_alen(\KeyPressesAI__uget_keys\(this)))) then
                 exit;
             end if;

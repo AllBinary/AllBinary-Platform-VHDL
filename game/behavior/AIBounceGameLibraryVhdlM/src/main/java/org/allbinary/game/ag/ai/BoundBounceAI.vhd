@@ -68,7 +68,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BoundBounceAI__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BoundBounceAI__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_rectange : jl;
     variable jdisc : jl;
@@ -84,7 +84,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BoundBounceAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin

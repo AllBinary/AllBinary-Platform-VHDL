@@ -138,7 +138,7 @@ begin
     jfirst_N71897 := true;
     loop
         if (not jfirst_N71897) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71897 := false;
         if (not (l_index < l_size)) then
@@ -152,7 +152,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hOO\(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
+        jdisc := \jm_put_2__hOO__xString_String\(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -184,7 +184,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_getFormData_2__hOO\(this, l_abeClientInformation, l_hashMap);
+    jdisc := \jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap\(this, l_abeClientInformation, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -214,7 +214,7 @@ begin
         return 0;
     end if;
     jdisc := \InitializerDatabase__initFields\(this);
-    jdisc := \jm_getFormData_2__hOO\(this, l_abeClientInformation, l_initHashMap);
+    jdisc := \jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap\(this, l_abeClientInformation, l_initHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -232,7 +232,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InitializerDatabase__m_getFormData_2__pOO\(this : jl; p_abeClientInformation : jl; p_hashMap : jl) return jl is
+impure function \InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap\(this : jl; p_abeClientInformation : jl; p_hashMap : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_hashMap : jl;
     variable l_initializerData : jl;
@@ -248,27 +248,27 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setAdminDbUserName_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_DBUSER(l_initializerData)));
+        jdisc := \jm_setAdminDbUserName_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_DBUSER(l_initializerData)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setAdminDbPassword_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_DBPASSWORD(l_initializerData)));
+        jdisc := \jm_setAdminDbPassword_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_DBPASSWORD(l_initializerData)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setAdminJdbcDriver_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)));
+        jdisc := \jm_setAdminJdbcDriver_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setAdminSchema_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)));
+        jdisc := \jm_setAdminSchema_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setAdminServer_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_ADMINSERVER(l_initializerData)));
+        jdisc := \jm_setAdminServer_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_ADMINSERVER(l_initializerData)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setAdminPort_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_ADMINPORT(l_initializerData)));
+        jdisc := \jm_setAdminPort_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_ADMINPORT(l_initializerData)));
         if (jexc /= 0) then
             exit;
         end if;

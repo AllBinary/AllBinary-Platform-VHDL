@@ -104,7 +104,7 @@ impure function \ShippingMethodsFactory__init_2\(this : jl; p_abeClientInformati
     variable l_data : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N72554 : boolean;
+    variable jfirst_N73852 : boolean;
     variable l_node : jl;
     variable l_shippingMethodNodeChildren : jl;
     variable l_shippingMethodNameNode : jl;
@@ -153,7 +153,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_data := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_abPath);
+    l_data := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_abPath);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -170,12 +170,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N72554 := true;
+    jfirst_N73852 := true;
     loop
-        if (not jfirst_N72554) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73852) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72554 := false;
+        jfirst_N73852 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -187,7 +187,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_shippingMethodNameNode := \DomSearchHelper__s_getNode_2__hSO\(\ShippingMethodData__sget_NAME\, l_shippingMethodNodeChildren);
+        l_shippingMethodNameNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(\ShippingMethodData__sget_NAME\, l_shippingMethodNodeChildren);
         if (jexc /= 0) then
             exit;
         end if;
@@ -195,15 +195,15 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_shippingMethodClassName := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_classNameNode);
+        l_shippingMethodClassName := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_classNameNode);
         if (jexc /= 0) then
             exit;
         end if;
-        l_shippingMethodInterface := \jm_getInstance_2__hOS\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, l_shippingMethodClassName);
+        l_shippingMethodInterface := \jm_getInstance_2__hOS__xAbeClientInformationInterface_String\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, l_shippingMethodClassName);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ShippingMethodsFactory__uget_shippingVector\(this), l_shippingMethodInterface);
+        jdisc := \jm_add_1__hO__xShippingInterface\(\ShippingMethodsFactory__uget_shippingVector\(this), l_shippingMethodInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -211,7 +211,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_defaultShippingMethodNameNodeValue := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_defaultShippingMethodNameNode);
+        l_defaultShippingMethodNameNodeValue := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_defaultShippingMethodNameNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -231,7 +231,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\ShippingMethodsFactory__uget_shippingVector\(this), \NoShippingModuleView__new_0\);
+        jdisc := \jm_add_1__hO__xNoShippingModuleView\(\ShippingMethodsFactory__uget_shippingVector\(this), \NoShippingModuleView__new_0\);
         if (jexc /= 0) then
             return 0;
         end if;

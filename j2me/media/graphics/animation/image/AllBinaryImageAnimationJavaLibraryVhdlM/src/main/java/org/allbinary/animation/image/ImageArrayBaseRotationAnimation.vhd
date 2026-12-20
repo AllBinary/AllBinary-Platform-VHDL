@@ -59,7 +59,7 @@ begin
     end if;
     jdisc := \ImageArrayBaseRotationAnimation__initFields\(this);
     jdisc := \ImageArrayBaseRotationAnimation__uset_originalImageArray\(this, l_originalImageArray);
-    jdisc := \jm_setImageArray_1__hU\(this, \jm_getImageArray_1__hA\(\ImageArrayBaseRotationAnimation__uget_imageModifierUtil\(this), l_originalImageArray));
+    jdisc := \jm_setImageArray_1__hU\(this, \jm_getImageArray_1__hA__xImageA\(\ImageArrayBaseRotationAnimation__uget_imageModifierUtil\(this), l_originalImageArray));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -180,7 +180,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageArrayBaseRotationAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -191,7 +191,7 @@ begin
     return \PrimitiveIntUtil__s_getArrayInstance_0\;
     return 0;
 end function;
-impure function \ImageArrayBaseRotationAnimation__m_setImageArray_1__pA\(this : jl; p_imageArray : jl) return jl is
+impure function \ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA\(this : jl; p_imageArray : jl) return jl is
     variable l_imageArray : jl;
     variable jdisc : jl;
 begin
@@ -204,7 +204,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageArrayBaseRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -223,10 +223,10 @@ impure function \ImageArrayBaseRotationAnimation__m_close_0\(this : jl) return j
     variable l_disposalUtil : jl;
     variable l_size2 : jl;
     variable l_index : jl;
-    variable jfirst_N75155 : boolean;
+    variable jfirst_N75182 : boolean;
     variable jdisc : jl;
     variable l_size : jl;
-    variable jfirst_N75324 : boolean;
+    variable jfirst_N75351 : boolean;
 begin
     l_disposalUtil := \DisposalUtil__s_getInstance_0\;
     if (jexc /= 0) then
@@ -234,12 +234,12 @@ begin
     end if;
     l_size2 := jr_alen(\ImageArrayBaseRotationAnimation__uget_imageArray\(this));
     l_index := 0;
-    jfirst_N75155 := true;
+    jfirst_N75182 := true;
     loop
-        if (not jfirst_N75155) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75182) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75155 := false;
+        jfirst_N75182 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -253,12 +253,12 @@ begin
     end if;
     l_size := jr_alen(\ImageArrayBaseRotationAnimation__uget_originalImageArray\(this));
     l_index := 0;
-    jfirst_N75324 := true;
+    jfirst_N75351 := true;
     loop
-        if (not jfirst_N75324) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75351) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75324 := false;
+        jfirst_N75351 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -280,10 +280,10 @@ impure function \ImageArrayBaseRotationAnimation__m_finalize_0\(this : jl) retur
     variable l_disposalUtil : jl;
     variable l_size2 : jl;
     variable l_index : jl;
-    variable jfirst_N75613 : boolean;
+    variable jfirst_N75640 : boolean;
     variable jdisc : jl;
     variable l_size : jl;
-    variable jfirst_N75782 : boolean;
+    variable jfirst_N75809 : boolean;
 begin
     l_disposalUtil := \DisposalUtil__s_getInstance_0\;
     if (jexc /= 0) then
@@ -291,12 +291,12 @@ begin
     end if;
     l_size2 := jr_alen(\ImageArrayBaseRotationAnimation__uget_imageArray\(this));
     l_index := 0;
-    jfirst_N75613 := true;
+    jfirst_N75640 := true;
     loop
-        if (not jfirst_N75613) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75640) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75613 := false;
+        jfirst_N75640 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -310,12 +310,12 @@ begin
     end if;
     l_size := jr_alen(\ImageArrayBaseRotationAnimation__uget_originalImageArray\(this));
     l_index := 0;
-    jfirst_N75782 := true;
+    jfirst_N75809 := true;
     loop
-        if (not jfirst_N75782) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75809) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75782 := false;
+        jfirst_N75809 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

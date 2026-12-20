@@ -53,7 +53,7 @@ impure function \BasicTopViewGeographicMapCellTypeFactory__init_2\(this : jl; p_
     variable l_key : jl;
     variable l_basicPlatormGeographicMapCellType : jl;
     variable l_index : jl;
-    variable jfirst_N69310 : boolean;
+    variable jfirst_N69353 : boolean;
 begin
     l_tileTypeToTileIdsMap := p_tileTypeToTileIdsMap;
     l_maxTileId := p_maxTileId;
@@ -101,7 +101,7 @@ begin
     l_STAIRS_UP_CELL_TYPE := l_BLOCK_CELL_TYPE;
     l_STAIRS_DOWN_CELL_TYPE := l_BLOCK_CELL_TYPE;
     l_OTHER_CELL_TYPE := l_BLOCK_CELL_TYPE;
-    l_keyArray := \jm_getKeysAsArray_1__hO\(\HashtableUtil__s_getInstance_0\, l_tileTypeToTileIdsMap);
+    l_keyArray := \jm_getKeysAsArray_1__hO__xABHashtable\(\HashtableUtil__s_getInstance_0\, l_tileTypeToTileIdsMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -110,12 +110,12 @@ begin
     l_key := 0;
     l_basicPlatormGeographicMapCellType := 0;
     l_index := 0;
-    jfirst_N69310 := true;
+    jfirst_N69353 := true;
     loop
-        if (not jfirst_N69310) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69353) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69310 := false;
+        jfirst_N69353 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -226,11 +226,11 @@ begin
     return jr_aget(jm_getTypes_0(\BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE\(this)), 0);
     return 0;
 end function;
-impure function \BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO\(this : jl; p_cellType : jl) return jl is
+impure function \BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType\(this : jl; p_cellType : jl) return jl is
     variable l_cellType : jl;
 begin
     l_cellType := p_cellType;
-    if jt(\jm_isType_1__hO\(\BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE\(this), l_cellType)) then
+    if jt(\jm_isType_1__hO__xGeographicMapCellType\(\BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE\(this), l_cellType)) then
         return 1;
     end if;
     return 0;

@@ -92,7 +92,7 @@ begin
     return \HttpComponentView__uget_transformDocumentInterface\(this);
     return 0;
 end function;
-impure function \HttpComponentView__m_setTransformDocumentInterface_1__pO\(this : jl; p_transformDocumentInterface : jl) return jl is
+impure function \HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface\(this : jl; p_transformDocumentInterface : jl) return jl is
     variable l_transformDocumentInterface : jl;
     variable jdisc : jl;
 begin
@@ -100,12 +100,12 @@ begin
     jdisc := \HttpComponentView__uset_transformDocumentInterface\(this, l_transformDocumentInterface);
     return 0;
 end function;
-impure function \HttpComponentView__m_addDomNodeInterface_1__pO\(this : jl; p_domNodeInterface : jl) return jl is
+impure function \HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface\(this : jl; p_domNodeInterface : jl) return jl is
     variable l_domNodeInterface : jl;
     variable jdisc : jl;
 begin
     l_domNodeInterface := p_domNodeInterface;
-    jdisc := \jm_add_1__hO\(\HttpComponentView__uget_domNodeInterfaceVector\(this), l_domNodeInterface);
+    jdisc := \jm_add_1__hO__xDomNodeInterface\(\HttpComponentView__uget_domNodeInterfaceVector\(this), l_domNodeInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -114,7 +114,7 @@ end function;
 impure function \HttpComponentView__m_toXmlDoc_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72441 : boolean;
+    variable jfirst_N73569 : boolean;
     variable l_domNodeInterface : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -125,12 +125,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N72441 := true;
+        jfirst_N73569 := true;
         loop
-            if (not jfirst_N72441) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N73569) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N72441 := false;
+            jfirst_N73569 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -178,17 +178,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \DomNodeHelper__s_getFirstChildElement_1__hO\(l_document);
+    l_node := \DomNodeHelper__s_getFirstChildElement_1__hO__xDocument\(l_document);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_node /= 0) then
-        l_dataNode := \jm_importNode_2__hOZ\(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), l_node, 1);
+        l_dataNode := \jm_importNode_2__hOZ__xNode_boolean\(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), l_node, 1);
         if (jexc /= 0) then
             return 0;
         end if;
         if (l_dataNode /= 0) then
-            jdisc := \jm_appendChild_1__hO\(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
+            jdisc := \jm_appendChild_1__hO__xNode\(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
             if (jexc /= 0) then
                 return 0;
             end if;

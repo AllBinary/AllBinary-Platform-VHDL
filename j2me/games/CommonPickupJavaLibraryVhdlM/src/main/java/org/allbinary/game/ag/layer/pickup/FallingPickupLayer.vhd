@@ -69,7 +69,7 @@ begin
     end if;
     return this;
 end function;
-impure function \FallingPickupLayer__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin

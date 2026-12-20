@@ -64,7 +64,7 @@ begin
     return \VehicleProperties__uget_vehicleFrictionProperties\(this);
     return 0;
 end function;
-impure function \VehicleProperties__m_setVehicleFrictionProperties_1__pO\(this : jl; p_vehicleFrictionProperties : jl) return jl is
+impure function \VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties\(this : jl; p_vehicleFrictionProperties : jl) return jl is
     variable l_vehicleFrictionProperties : jl;
     variable jdisc : jl;
 begin

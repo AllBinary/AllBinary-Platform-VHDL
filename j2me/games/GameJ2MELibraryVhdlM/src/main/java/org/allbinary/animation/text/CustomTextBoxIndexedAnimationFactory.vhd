@@ -92,7 +92,7 @@ begin
     return \CustomTextBoxIndexedAnimation__new_1\(l_customTextBox);
     return 0;
 end function;
-impure function \CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
     variable l_fontSize : jl;
     variable jdisc : jl;

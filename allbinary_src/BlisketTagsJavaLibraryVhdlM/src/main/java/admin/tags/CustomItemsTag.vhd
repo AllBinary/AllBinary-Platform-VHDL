@@ -38,11 +38,11 @@ begin
         return 0;
     end if;
     jdisc := \CustomItemsTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \CustomItemsHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xCustomItemsHelperFactory\(this, \CustomItemsHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \CustomItemsRequestHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xCustomItemsRequestHelperFactory\(this, \CustomItemsRequestHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

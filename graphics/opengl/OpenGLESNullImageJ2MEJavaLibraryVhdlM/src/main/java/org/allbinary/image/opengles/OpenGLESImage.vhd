@@ -99,7 +99,7 @@ begin
         return 0;
     end if;
     jdisc := \OpenGLESImage__initFields\(this);
-    jdisc := \OpenGLESImage__uset_openGLBitmap\(this, \jm_createBitmap_1__hO\(l_bitmapFactory, l_image));
+    jdisc := \OpenGLESImage__uset_openGLBitmap\(this, \jm_createBitmap_1__hO__xImage\(l_bitmapFactory, l_image));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLESImage__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLESImage__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable jdisc : jl;
 begin
@@ -129,14 +129,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLESImage__m_initTexture_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLESImage__m_initTexture_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
 begin
     l_gl := p_gl;
     return 0;
     return 0;
 end function;
-impure function \OpenGLESImage__m_drawRegion_9__pOIDDDDIII\(this : jl; p_gl : jl; p_viewHeight : jl; p_x_src : jl; p_y_src : jl; p_width : jl; p_height : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int\(this : jl; p_gl : jl; p_viewHeight : jl; p_x_src : jl; p_y_src : jl; p_width : jl; p_height : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_gl : jl;
     variable l_viewHeight : jl;
     variable l_x_src : jl;
@@ -158,7 +158,7 @@ begin
     l_z := p_z;
     return 0;
 end function;
-impure function \OpenGLESImage__m_draw_4__pOIII\(this : jl; p_gl : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int\(this : jl; p_gl : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_gl : jl;
     variable l_x : jl;
     variable l_y : jl;

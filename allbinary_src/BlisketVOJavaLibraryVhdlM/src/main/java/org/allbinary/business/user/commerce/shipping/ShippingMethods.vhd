@@ -84,7 +84,7 @@ impure function \ShippingMethods__m_getShippingInterface_1__pS\(this : jl; p_nam
     variable l_shipping : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70384 : boolean;
+    variable jfirst_N70486 : boolean;
     variable l_error : jl;
     variable jdisc : jl;
 begin
@@ -95,12 +95,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70384 := true;
+    jfirst_N70486 := true;
     loop
-        if (not jfirst_N70384) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70486) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70384 := false;
+        jfirst_N70486 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

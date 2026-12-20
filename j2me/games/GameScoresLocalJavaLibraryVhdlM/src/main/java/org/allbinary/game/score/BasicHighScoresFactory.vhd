@@ -69,7 +69,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicHighScoresFactory__m_fetchHighScores_2__pOO\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl) return jl is
+impure function \BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl) return jl is
     variable l_gameInfo : jl;
     variable l_highScoresResultsListener : jl;
     variable jdisc : jl;
@@ -80,13 +80,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fetchHighScoresPreload_3__hOOZ\(this, l_gameInfo, l_highScoresResultsListener, 1);
+    jdisc := \jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean\(this, l_gameInfo, l_highScoresResultsListener, 1);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl; p_preload : jl) return jl is
+impure function \BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl; p_preload : jl) return jl is
     variable l_gameInfo : jl;
     variable l_highScoresResultsListener : jl;
     variable l_preload : jl;

@@ -156,7 +156,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setDownloads_1__hO\(this, \jm_get_1__hS\(l_itemHashMap, jgetf_DOWNLOADS(\BasicItem__uget_basicItemData\(this))));
+    jdisc := \jm_setDownloads_1__hO__xString\(this, \jm_get_1__hS\(l_itemHashMap, jgetf_DOWNLOADS(\BasicItem__uget_basicItemData\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -424,7 +424,7 @@ begin
     jdisc := \BasicItem__uset_lastModified\(this, l_value);
     return 0;
 end function;
-impure function \BasicItem__m_setPrice_1__pO\(this : jl; p_value : jl) return jl is
+impure function \BasicItem__m_setPrice_1__pO__xMoney\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin

@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \Intermission__m_setListener_1__pO\(this : jl; p_enableListener : jl) return jl is
+impure function \Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface\(this : jl; p_enableListener : jl) return jl is
     variable l_enableListener : jl;
     variable jdisc : jl;
 begin

@@ -151,7 +151,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicTouchInputFactory__m_init_1__pO\(this : jl; p_inputToGameKeyMapping : jl) return jl is
+impure function \BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping\(this : jl; p_inputToGameKeyMapping : jl) return jl is
     variable l_inputToGameKeyMapping : jl;
     variable jdisc : jl;
 begin
@@ -217,7 +217,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicTouchInputFactory__m_updateAll_1__pO\(this : jl; p_inputToGameKeyMapping : jl) return jl is
+impure function \BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping\(this : jl; p_inputToGameKeyMapping : jl) return jl is
     variable l_inputToGameKeyMapping : jl;
     variable jdisc : jl;
 begin
@@ -228,7 +228,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicTouchInputFactory__m_updateAllFromList_2__pOO\(this : jl; p_list : jl; p_inputToGameKeyMapping : jl) return jl is
+impure function \BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping\(this : jl; p_list : jl; p_inputToGameKeyMapping : jl) return jl is
     variable l_list : jl;
     variable l_inputToGameKeyMapping : jl;
     variable jdisc : jl;
@@ -247,7 +247,7 @@ begin
     jfirst_N71622 := true;
     loop
         if (not jfirst_N71622) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N71622 := false;
         if (not (l_index >= 0)) then
@@ -257,7 +257,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_1__hO\(l_touchButtonInput, l_inputToGameKeyMapping);
+        jdisc := \jm_update_1__hO__xInputToGameKeyMapping\(l_touchButtonInput, l_inputToGameKeyMapping);
         if (jexc /= 0) then
             exit;
         end if;

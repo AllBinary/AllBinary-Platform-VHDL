@@ -64,7 +64,7 @@ begin
     return \ImageModifierUtil__new_0\;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setColor_4__pOOIO\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
+impure function \ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
     variable l_unusedOriginalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -75,13 +75,13 @@ begin
     l_image := p_image;
     l_imageIndex := p_imageIndex;
     l_basicColor := p_basicColor;
-    jdisc := \jm_setColorFilter_1__hO\(\ImageModifierUtil__uget_paint\(this), \PorterDuffColorFilter__new_2\(jm_intValue_0(l_basicColor), jgetf_SRC_IN(\PorterDuff__sget_Mode\)));
+    jdisc := \jm_setColorFilter_1__hO__xPorterDuffColorFilter\(\ImageModifierUtil__uget_paint\(this), \PorterDuffColorFilter__new_2\(jm_intValue_0(l_basicColor), jgetf_SRC_IN(\PorterDuff__sget_Mode\)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_changeColor_4__pOOIO\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
+impure function \ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
     variable l_unusedOriginalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -92,13 +92,13 @@ begin
     l_image := p_image;
     l_imageIndex := p_imageIndex;
     l_basicColor := p_basicColor;
-    jdisc := \jm_setColorFilter_1__hO\(\ImageModifierUtil__uget_paint\(this), \PorterDuffColorFilter__new_2\(jm_intValue_0(l_basicColor), jgetf_SRC_IN(\PorterDuff__sget_Mode\)));
+    jdisc := \jm_setColorFilter_1__hO__xPorterDuffColorFilter\(\ImageModifierUtil__uget_paint\(this), \PorterDuffColorFilter__new_2\(jm_intValue_0(l_basicColor), jgetf_SRC_IN(\PorterDuff__sget_Mode\)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setAlpha_4__pOOII\(this : jl; p_originalImage : jl; p_image : jl; p_imageIndex : jl; p_alphaInt : jl) return jl is
+impure function \ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int\(this : jl; p_originalImage : jl; p_image : jl; p_imageIndex : jl; p_alphaInt : jl) return jl is
     variable l_originalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -117,14 +117,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_getImageArray_1__pA\(this : jl; p_originalImageArray : jl) return jl is
+impure function \ImageModifierUtil__m_getImageArray_1__pA__xImageA\(this : jl; p_originalImageArray : jl) return jl is
     variable l_originalImageArray : jl;
 begin
     l_originalImageArray := p_originalImageArray;
     return l_originalImageArray;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_handleImage_3__pAIO\(this : jl; p_imageArray : jl; p_index : jl; p_image : jl) return jl is
+impure function \ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image\(this : jl; p_imageArray : jl; p_index : jl; p_image : jl) return jl is
     variable l_imageArray : jl;
     variable l_index : jl;
     variable l_image : jl;

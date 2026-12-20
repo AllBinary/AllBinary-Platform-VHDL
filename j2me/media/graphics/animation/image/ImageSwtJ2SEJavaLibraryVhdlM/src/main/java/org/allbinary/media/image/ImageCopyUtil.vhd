@@ -120,7 +120,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageCopyUtil__m_createImageForRotation_1__pO\(this : jl; p_originalImage : jl) return jl is
+impure function \ImageCopyUtil__m_createImageForRotation_1__pO__xImage\(this : jl; p_originalImage : jl) return jl is
     variable l_originalImage : jl;
     variable l_image : jl;
 begin
@@ -133,11 +133,11 @@ begin
         end if;
         return l_image;
     else
-        return \jm_createImage_1__hO\(this, l_originalImage);
+        return \jm_createImage_1__hO__xImage\(this, l_originalImage);
     end if;
     return 0;
 end function;
-impure function \ImageCopyUtil__m_createImage_1__pO\(this : jl; p_originalImage : jl) return jl is
+impure function \ImageCopyUtil__m_createImage_1__pO__xImage\(this : jl; p_originalImage : jl) return jl is
     variable l_originalImage : jl;
     variable jdisc : jl;
     variable l_originalImage2 : jl;
@@ -157,11 +157,11 @@ begin
     l_originalImage2 := l_originalImage;
     if jt(\jm_isFeature_1__hU\(\ImageCopyUtil__uget_features\(this), jgetf_OPENGL(\ImageCopyUtil__uget_openGLFeatureFactory\(this)))) then
         if (jm_getType_0(l_originalImage) >= \OpenGLESImage__sget_TYPE\) then
-            l_openGLESImage := \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO\(l_originalImage);
+            l_openGLESImage := \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage\(l_originalImage);
             if (jexc /= 0) then
                 return 0;
             end if;
-            l_originalImage2 := \SwtOpenGLESImageBridge__s_getBitmapImage_1__hO\(l_openGLESImage);
+            l_originalImage2 := \SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage\(l_openGLESImage);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -188,7 +188,7 @@ begin
     return l_image;
     return 0;
 end function;
-impure function \ImageCopyUtil__m_createImageWH_4__pOIIZ\(this : jl; p_originalImage : jl; p_width : jl; p_height : jl; p_mutable : jl) return jl is
+impure function \ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean\(this : jl; p_originalImage : jl; p_width : jl; p_height : jl; p_mutable : jl) return jl is
     variable l_originalImage : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -216,14 +216,14 @@ begin
     end if;
     if jt(\jm_isFeature_1__hU\(\ImageCopyUtil__uget_features\(this), jgetf_OPENGL(\ImageCopyUtil__uget_openGLFeatureFactory\(this)))) then
         if jt(\SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO\(\ImageCopyUtil__uget_openGLESImageExclusionUtil\(this), l_originalImage)) then
-            return \jm_createImage2_4__hOIIZ\(this, l_originalImage, l_width, l_height, l_mutable);
+            return \jm_createImage2_4__hOIIZ__xImage_int_int_boolean\(this, l_originalImage, l_width, l_height, l_mutable);
         end if;
         if (jm_getType_0(l_originalImage) >= \OpenGLESImage__sget_TYPE\) then
-            l_openGLESImage := \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO\(l_originalImage);
+            l_openGLESImage := \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage\(l_originalImage);
             if (jexc /= 0) then
                 return 0;
             end if;
-            l_originalImage2 := \SwtOpenGLESImageBridge__s_getBitmapImage_1__hO\(l_openGLESImage);
+            l_originalImage2 := \SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage\(l_openGLESImage);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -241,7 +241,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            l_image := \SwtMutableImage__new_1\(\SwtDeviceComponent__s_createImage_1__hO\(l_imageData));
+            l_image := \SwtMutableImage__new_1\(\SwtDeviceComponent__s_createImage_1__hO__xImageData\(l_imageData));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -263,7 +263,7 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                l_image := \SwtImmutableImage__new_2\(jm_getName_0(l_originalImage), \SwtDeviceComponent__s_createImage_1__hO\(l_imageData));
+                l_image := \SwtImmutableImage__new_2\(jm_getName_0(l_originalImage), \SwtDeviceComponent__s_createImage_1__hO__xImageData\(l_imageData));
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -291,7 +291,7 @@ begin
     return l_image;
     return 0;
 end function;
-impure function \ImageCopyUtil__m_createImage2_4__pOIIZ\(this : jl; p_originalImage : jl; p_width : jl; p_height : jl; p_mutable : jl) return jl is
+impure function \ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean\(this : jl; p_originalImage : jl; p_width : jl; p_height : jl; p_mutable : jl) return jl is
     variable l_originalImage : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -329,7 +329,7 @@ begin
             return 0;
         end if;
         if (jm_getType_0(l_originalImage) >= \OpenGLESImage__sget_TYPE\) then
-            l_openGLESImage := \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO\(l_originalImage);
+            l_openGLESImage := \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage\(l_originalImage);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -352,7 +352,7 @@ begin
                 jdisc := jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))))))));
                 jdisc := jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))))))));
             end if;
-            l_image := \SwtOpenGLESImageBridge__s_asImage_1__hO\(l_openGLESImage);
+            l_image := \SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage\(l_openGLESImage);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -398,7 +398,7 @@ begin
                         return 0;
                     end if;
                     l_openGLESDeviceImageTranslate := jgetf_openGLESImageTranslate(l_openGLESImage);
-                    jdisc := jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd((jf(jd2f(jl2d(jidiv(ji((0 - jm_getLastWidth_0(l_displayInfoSingleton))), 40)))) / jf(jgetf_scaleX(l_openGLESImageProperties))))));
+                    jdisc := jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd((jf(jd2f(jl2d(jidiv(ji(0 - jm_getLastWidth_0(l_displayInfoSingleton)), 40)))) / jf(jgetf_scaleX(l_openGLESImageProperties))))));
                     if (jexc /= 0) then
                         return 0;
                     end if;
@@ -409,7 +409,7 @@ begin
                     jdisc := jsetf_scaleY(l_openGLESImageProperties, jd(1.0));
                 end if;
             end if;
-            l_image := \SwtOpenGLESImageBridge__s_asImage_1__hO\(l_openGLESImage);
+            l_image := \SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage\(l_openGLESImage);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -426,7 +426,7 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                l_image := \SwtMutableImage__new_1\(\SwtDeviceComponent__s_createImage_1__hO\(l_imageData));
+                l_image := \SwtMutableImage__new_1\(\SwtDeviceComponent__s_createImage_1__hO__xImageData\(l_imageData));
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -447,7 +447,7 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                l_image := \SwtImmutableImage__new_2\(jm_getName_0(l_originalImage), \SwtDeviceComponent__s_createImage_1__hO\(l_imageData));
+                l_image := \SwtImmutableImage__new_2\(jm_getName_0(l_originalImage), \SwtDeviceComponent__s_createImage_1__hO__xImageData\(l_imageData));
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -466,7 +466,7 @@ begin
     return l_image;
     return 0;
 end function;
-impure function \ImageCopyUtil__m_createImageScale_3__pODZ\(this : jl; p_originalImage : jl; p_canvasScale : jl; p_resize : jl) return jl is
+impure function \ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean\(this : jl; p_originalImage : jl; p_canvasScale : jl; p_resize : jl) return jl is
     variable l_originalImage : jl;
     variable l_canvasScale : jl;
     variable l_resize : jl;
@@ -483,15 +483,15 @@ impure function \ImageCopyUtil__m_createImageScale_3__pODZ\(this : jl; p_origina
     variable l_width : jl;
     variable l_height : jl;
     variable l_i : jl;
-    variable jfirst_N91542 : boolean;
+    variable jfirst_N91888 : boolean;
     variable l_index : jl;
-    variable jfirst_N91692 : boolean;
+    variable jfirst_N92038 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N91700 : boolean;
+    variable jfirst_N92046 : boolean;
     variable l_originalImmutableImage : jl;
-    variable jfirst_N90388 : boolean;
-    variable jfirst_N90538 : boolean;
-    variable jfirst_N90546 : boolean;
+    variable jfirst_N90734 : boolean;
+    variable jfirst_N90884 : boolean;
+    variable jfirst_N90892 : boolean;
 begin
     l_originalImage := p_originalImage;
     l_canvasScale := p_canvasScale;
@@ -519,7 +519,7 @@ begin
             l_newHeight := l_newWidth;
         end if;
     end if;
-    l_image := \jm_createImageWH_4__hOIIZ\(this, l_originalImage, l_newWidth, l_newHeight, 1);
+    l_image := \jm_createImageWH_4__hOIIZ__xImage_int_int_boolean\(this, l_originalImage, l_newWidth, l_newHeight, 1);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -554,16 +554,16 @@ begin
             return 0;
         end if;
         l_i := 0;
-        jfirst_N91542 := true;
+        jfirst_N91888 := true;
         loop
-            if (not jfirst_N91542) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N91888) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N91542 := false;
+            jfirst_N91888 := false;
             if (not (l_i < l_height)) then
                 exit;
             end if;
-            jdisc := \jm_getPixels_5__hIIIAI\(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))));
+            jdisc := \jm_getPixels_5__hIIIAI__xint_int_int_intA_int\(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -572,22 +572,22 @@ begin
             return 0;
         end if;
         l_index := l_halfWidthDelta;
-        jfirst_N91692 := true;
+        jfirst_N92038 := true;
         loop
-            if (not jfirst_N91692) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N92038) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N91692 := false;
+            jfirst_N92038 := false;
             if (not (l_index < l_width)) then
                 exit;
             end if;
             l_index2 := l_halfHeightDelta;
-            jfirst_N91700 := true;
+            jfirst_N92046 := true;
             loop
-                if (not jfirst_N91700) then
-                    l_index2 := ji((l_index2 + 1));
+                if (not jfirst_N92046) then
+                    l_index2 := ji(l_index2 + 1);
                 end if;
-                jfirst_N91700 := false;
+                jfirst_N92046 := false;
                 if (not (l_index2 < l_height)) then
                     exit;
                 end if;
@@ -603,7 +603,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setPixels_5__hIIIAI\(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0);
+        jdisc := \jm_setPixels_5__hIIIAI__xint_int_int_intA_int\(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -639,16 +639,16 @@ begin
             return 0;
         end if;
         l_i := 0;
-        jfirst_N90388 := true;
+        jfirst_N90734 := true;
         loop
-            if (not jfirst_N90388) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N90734) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N90388 := false;
+            jfirst_N90734 := false;
             if (not (l_i < l_height)) then
                 exit;
             end if;
-            jdisc := \jm_getPixels_5__hIIIAI\(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))));
+            jdisc := \jm_getPixels_5__hIIIAI__xint_int_int_intA_int\(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -657,22 +657,22 @@ begin
             return 0;
         end if;
         l_index := l_halfWidthDelta;
-        jfirst_N90538 := true;
+        jfirst_N90884 := true;
         loop
-            if (not jfirst_N90538) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N90884) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N90538 := false;
+            jfirst_N90884 := false;
             if (not (l_index < l_width)) then
                 exit;
             end if;
             l_index2 := l_halfHeightDelta;
-            jfirst_N90546 := true;
+            jfirst_N90892 := true;
             loop
-                if (not jfirst_N90546) then
-                    l_index2 := ji((l_index2 + 1));
+                if (not jfirst_N90892) then
+                    l_index2 := ji(l_index2 + 1);
                 end if;
-                jfirst_N90546 := false;
+                jfirst_N90892 := false;
                 if (not (l_index2 < l_height)) then
                     exit;
                 end if;
@@ -688,7 +688,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setPixels_5__hIIIAI\(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0);
+        jdisc := \jm_setPixels_5__hIIIAI__xint_int_int_intA_int\(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0);
         if (jexc /= 0) then
             return 0;
         end if;

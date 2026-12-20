@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SWTProcessor__m_process_1__pO\(this : jl; p_display : jl) return jl is
+impure function \SWTProcessor__m_process_1__pO__xEclipseDisplay\(this : jl; p_display : jl) return jl is
     variable l_display : jl;
     variable jdisc : jl;
 begin

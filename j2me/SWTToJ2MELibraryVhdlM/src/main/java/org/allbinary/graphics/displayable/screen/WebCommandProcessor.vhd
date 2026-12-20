@@ -87,7 +87,7 @@ begin
     return \WebCommandProcessor__sget_instance\;
     return 0;
 end function;
-impure function \WebCommandProcessor__m_process_3__pOOO\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
+impure function \WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
     variable l_midletCommandListener : jl;
     variable l_command : jl;
     variable l_canvas : jl;
@@ -100,7 +100,7 @@ begin
     l_canvas := p_canvas;
     loop
         if (jt(\Desktop__s_isDesktopSupported_0\) and jt(\jm_isSupported_1__hU\(\Desktop__s_getDesktop_0\, jgetf_BROWSE(\Desktop__sget_Action\)))) then
-            jdisc := \jm_browse_1__hO\(\Desktop__s_getDesktop_0\, \URI__new_1\(\jm_removeAt_1__hI\(\WebCommandProcessor__uget_list\(this), 0)));
+            jdisc := \jm_browse_1__hO__xURI\(\Desktop__s_getDesktop_0\, \URI__new_1\(\jm_removeAt_1__hI\(\WebCommandProcessor__uget_list\(this), 0)));
             if (jexc /= 0) then
                 exit;
             end if;

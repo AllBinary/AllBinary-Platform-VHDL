@@ -158,7 +158,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HtmlTable__m_addRow_1__pO\(this : jl; p_htmlRow : jl) return jl is
+impure function \HtmlTable__m_addRow_1__pO__xHtmlRow\(this : jl; p_htmlRow : jl) return jl is
     variable l_htmlRow : jl;
     variable jdisc : jl;
 begin
@@ -169,7 +169,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_add_1__hO\(\HtmlTable__uget_htmlRowsVector\(this), l_htmlRow);
+    jdisc := \jm_add_1__hO__xHtmlRow\(\HtmlTable__uget_htmlRowsVector\(this), l_htmlRow);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -202,7 +202,7 @@ begin
     jfirst_N69551 := true;
     loop
         if (not jfirst_N69551) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N69551 := false;
         if (not (l_i < jr_alen(l_attributeKeys))) then
@@ -235,7 +235,7 @@ begin
     jfirst_N70003 := true;
     loop
         if (not jfirst_N70003) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N70003 := false;
         if (not (l_i < l_size)) then

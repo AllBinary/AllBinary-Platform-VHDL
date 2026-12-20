@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicItemView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \BasicItemView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable jdisc : jl;
     variable l_hashMap : jl;
@@ -83,12 +83,12 @@ impure function \BasicItemView__m_toXmlNode_1__pO\(this : jl; p_document : jl) r
     variable l_nameArray : jl;
     variable l_size2 : jl;
     variable l_index : jl;
-    variable jfirst_N70931 : boolean;
+    variable jfirst_N72059 : boolean;
     variable l_name : jl;
     variable l_value : jl;
     variable l_totalNode : jl;
     variable l_size : jl;
-    variable jfirst_N71420 : boolean;
+    variable jfirst_N72548 : boolean;
     variable l_domNodeInterface : jl;
     variable l_customNode : jl;
 begin
@@ -129,12 +129,12 @@ begin
     end if;
     l_size2 := jr_alen(l_nameArray);
     l_index := 0;
-    jfirst_N70931 := true;
+    jfirst_N72059 := true;
     loop
-        if (not jfirst_N70931) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72059) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70931 := false;
+        jfirst_N72059 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -150,7 +150,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, l_name, l_value));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, l_name, l_value));
         if (jexc /= 0) then
             exit;
         end if;
@@ -158,11 +158,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_totalNode := \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, jgetf_TOTAL(\BasicItemView__uget_basicItemData\(this)), jm_toString_0(jm_getTotal_0(\BasicItemView__uget_itemInterface\(this))));
+    l_totalNode := \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, jgetf_TOTAL(\BasicItemView__uget_basicItemData\(this)), jm_toString_0(jm_getTotal_0(\BasicItemView__uget_itemInterface\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_node, l_totalNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_totalNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -171,12 +171,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71420 := true;
+    jfirst_N72548 := true;
     loop
-        if (not jfirst_N71420) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72548) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71420 := false;
+        jfirst_N72548 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -184,11 +184,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_customNode := \jm_toXmlNode_1__hO\(l_domNodeInterface, l_document);
+        l_customNode := \jm_toXmlNode_1__hO__xDocument\(l_domNodeInterface, l_document);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_node, l_customNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_customNode);
         if (jexc /= 0) then
             exit;
         end if;

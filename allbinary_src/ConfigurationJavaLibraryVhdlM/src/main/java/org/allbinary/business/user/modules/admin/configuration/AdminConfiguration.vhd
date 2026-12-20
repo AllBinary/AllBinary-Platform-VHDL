@@ -116,7 +116,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_getFormData_1__hO\(this, l_storeHashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_storeHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -134,7 +134,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AdminConfiguration__m_getFormData_1__pO\(this : jl; p_storeHashMap : jl) return jl is
+impure function \AdminConfiguration__m_getFormData_1__pO__xHashMap\(this : jl; p_storeHashMap : jl) return jl is
     variable l_storeHashMap : jl;
     variable jdisc : jl;
 begin
@@ -143,7 +143,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setContextConfigurationInterface_1__hO\(this, \ContextConfiguration__new_1\(l_storeHashMap));
+    jdisc := \jm_setContextConfigurationInterface_1__hO__xContextConfigurationInterface\(this, \ContextConfiguration__new_1\(l_storeHashMap));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -173,7 +173,7 @@ begin
     return \AdminConfiguration__uget_contextConfigurationInterface\(this);
     return 0;
 end function;
-impure function \AdminConfiguration__m_setContextConfigurationInterface_1__pO\(this : jl; p_contextConfigurationInterface : jl) return jl is
+impure function \AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface\(this : jl; p_contextConfigurationInterface : jl) return jl is
     variable l_contextConfigurationInterface : jl;
     variable jdisc : jl;
 begin

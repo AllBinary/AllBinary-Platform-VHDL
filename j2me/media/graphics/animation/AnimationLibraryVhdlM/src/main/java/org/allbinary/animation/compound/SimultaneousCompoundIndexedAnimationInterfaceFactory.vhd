@@ -63,7 +63,7 @@ begin
     return jr_newArray(l_size);
     return 0;
 end function;
-impure function \SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA\(this : jl; p_animationArray : jl) return jl is
+impure function \SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA\(this : jl; p_animationArray : jl) return jl is
     variable l_animationArray : jl;
 begin
     l_animationArray := p_animationArray;

@@ -140,7 +140,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendboolean_1__hO\(l_stringBuffer, l_valid);
+            jdisc := \jm_appendboolean_1__hO__xBoolean\(l_stringBuffer, l_valid);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -206,7 +206,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \TitleNotRequiredValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

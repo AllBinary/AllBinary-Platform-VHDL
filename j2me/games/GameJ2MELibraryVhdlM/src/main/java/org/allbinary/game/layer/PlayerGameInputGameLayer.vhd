@@ -77,13 +77,13 @@ impure function \PlayerGameInputGameLayer__m_initInputProcessors_0\(this : jl) r
 begin
     return 0;
 end function;
-impure function \PlayerGameInputGameLayer__m_processInput_1__pO\(this : jl; p_myManager : jl) return jl is
+impure function \PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_myManager : jl) return jl is
     variable l_myManager : jl;
 begin
     l_myManager := p_myManager;
     return 0;
 end function;
-impure function \PlayerGameInputGameLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PlayerGameInputGameLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

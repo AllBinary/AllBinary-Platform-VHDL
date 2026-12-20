@@ -48,11 +48,11 @@ begin
         return 0;
     end if;
     jdisc := \Line__uset_p2\(this, \Line__uget_p1\(this));
-    jdisc := \jm_setP1_1__hO\(this, l_p1);
+    jdisc := \jm_setP1_1__hO__xGPoint\(this, l_p1);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setP2_1__hO\(this, l_p2);
+    jdisc := \jm_setP2_1__hO__xGPoint\(this, l_p2);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -108,7 +108,7 @@ begin
     return \Line__uget_p2\(this);
     return 0;
 end function;
-impure function \Line__m_setP1_1__pO\(this : jl; p_p1 : jl) return jl is
+impure function \Line__m_setP1_1__pO__xGPoint\(this : jl; p_p1 : jl) return jl is
     variable l_p1 : jl;
     variable jdisc : jl;
 begin
@@ -120,7 +120,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Line__m_setP2_1__pO\(this : jl; p_p2 : jl) return jl is
+impure function \Line__m_setP2_1__pO__xGPoint\(this : jl; p_p2 : jl) return jl is
     variable l_p2 : jl;
     variable jdisc : jl;
 begin

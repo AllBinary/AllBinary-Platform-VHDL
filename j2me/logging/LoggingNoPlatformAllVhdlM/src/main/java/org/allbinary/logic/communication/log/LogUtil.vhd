@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LogUtil__m_putL_1__pO\(this : jl; p_log : jl) return jl is
+impure function \LogUtil__m_putL_1__pO__xLog\(this : jl; p_log : jl) return jl is
     variable l_log : jl;
     variable l_specialMessage : jl;
     variable l_anyType : jl;
@@ -105,7 +105,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LogUtil__m_putF_3__pSOS\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl) return jl is
+impure function \LogUtil__m_putF_3__pSOS__xString_Any_String\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl) return jl is
     variable l_specialMessage : jl;
     variable l_anyType : jl;
     variable l_functionName : jl;
@@ -135,7 +135,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LogUtil__m_put_4__pSOSO\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl; p_exception : jl) return jl is
+impure function \LogUtil__m_put_4__pSOSO__xString_Any_String_Any\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl; p_exception : jl) return jl is
     variable l_specialMessage : jl;
     variable l_anyType : jl;
     variable l_functionName : jl;

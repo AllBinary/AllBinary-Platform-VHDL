@@ -73,7 +73,7 @@ begin
     return \ColorUtil__sget_instance\;
     return 0;
 end function;
-impure function \ColorUtil__m_isGreyishOrWhiteLike_1__pO\(this : jl; p_color : jl) return jl is
+impure function \ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
 begin
     l_color := p_color;
@@ -83,7 +83,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \ColorUtil__m_isDark_1__pO\(this : jl; p_color : jl) return jl is
+impure function \ColorUtil__m_isDark_1__pO__xColor\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
 begin
     l_color := p_color;

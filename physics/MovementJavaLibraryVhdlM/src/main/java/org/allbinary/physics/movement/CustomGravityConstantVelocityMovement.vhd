@@ -63,13 +63,13 @@ begin
     end if;
     return this;
 end function;
-impure function \CustomGravityConstantVelocityMovement__m_process_1__pO\(this : jl; p_layer : jl) return jl is
+impure function \CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer\(this : jl; p_layer : jl) return jl is
     variable l_layer : jl;
     variable jdisc : jl;
     variable l_velocityProperties : jl;
 begin
     l_layer := p_layer;
-    jdisc := \BasicConstantVelocityMovement__m_process_1__hO\(this, l_layer);
+    jdisc := \BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer\(this, l_layer);
     if (jexc /= 0) then
         return 0;
     end if;

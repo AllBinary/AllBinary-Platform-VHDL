@@ -96,7 +96,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerInterfaceFactory__m_getNexInstance_4__pOIII\(this : jl; p_hashtable : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int\(this : jl; p_hashtable : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_hashtable : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -114,11 +114,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(\LayerInterfaceFactory__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \LayerInterfaceFactory__uget_HASHTABLE_LABEL\(this)), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings));
+    jdisc := \jm_putF_3__hSOS\(\LayerInterfaceFactory__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \LayerInterfaceFactory__uget_HASHTABLE_LABEL\(this)), \jm_toString_1__hO__xABHashtable\(\StringUtil__s_getInstance_0\, l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_typeInteger := \jm_get_1__hO\(l_hashtable, \Layer__sget_ID\);
+    l_typeInteger := \jm_get_1__hO__xAny\(l_hashtable, \Layer__sget_ID\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -126,15 +126,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getNextInstance_4__hOIII\(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z);
+    return \jm_getNextInstance_4__hOIII__xABHashtable_int_int_int\(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z);
     return 0;
 end function;
-impure function \LayerInterfaceFactory__m_add_1__pO\(this : jl; p_layerInterfaceFactoryInterface : jl) return jl is
+impure function \LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface\(this : jl; p_layerInterfaceFactoryInterface : jl) return jl is
     variable l_layerInterfaceFactoryInterface : jl;
     variable jdisc : jl;
 begin
     l_layerInterfaceFactoryInterface := p_layerInterfaceFactoryInterface;
-    jdisc := \jm_add_1__hO\(\LayerInterfaceFactory__uget_list\(this), l_layerInterfaceFactoryInterface);
+    jdisc := \jm_add_1__hO__xLayerInterfaceFactoryInterface\(\LayerInterfaceFactory__uget_list\(this), l_layerInterfaceFactoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -90,7 +90,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CombatGameCanvas__m_initApp_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
 begin
@@ -99,7 +99,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AllBinaryGameCanvas__m_initApp_1__hO\(this, l_abeClientInformation);
+    jdisc := \AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,16 +156,16 @@ end function;
 impure function \CombatGameCanvas__m_processPlayingGame_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N84425 : boolean;
+    variable jfirst_N84503 : boolean;
 begin
     jdisc := \AllBinaryGameCanvas__m_processPlayingGame_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
     l_index := jr_alen(\CombatGameCanvas__sget_basicLayerProcessor\);
-    jfirst_N84425 := true;
+    jfirst_N84503 := true;
     loop
-        jfirst_N84425 := false;
+        jfirst_N84503 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -183,16 +183,16 @@ end function;
 impure function \CombatGameCanvas__m_cleanupGame_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N84620 : boolean;
+    variable jfirst_N84698 : boolean;
 begin
     jdisc := \AllBinaryGameCanvas__m_cleanupGame_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
     l_index := jr_alen(\CombatGameCanvas__sget_basicLayerProcessor\);
-    jfirst_N84620 := true;
+    jfirst_N84698 := true;
     loop
-        jfirst_N84620 := false;
+        jfirst_N84698 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;

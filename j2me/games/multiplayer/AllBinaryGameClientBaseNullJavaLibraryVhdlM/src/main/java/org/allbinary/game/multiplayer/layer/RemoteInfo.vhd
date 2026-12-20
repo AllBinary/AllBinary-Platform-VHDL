@@ -45,7 +45,7 @@ begin
     \RemoteInfo__sinit\ := 1;
     jdisc := \Object__clinit\;
     \RemoteInfo__sv_NEW_PLAYER_ID\ := 0;
-    \RemoteInfo__sv_REMOTE_INFO\ := \RemoteInfo__new_4\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\), ((-1)), ((-1)), \RemoteInfo__sget_NEW_PLAYER_ID\);
+    \RemoteInfo__sv_REMOTE_INFO\ := \RemoteInfo__new_4\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\), (-1), (-1), \RemoteInfo__sget_NEW_PLAYER_ID\);
     return 0;
 end function;
 impure function \RemoteInfo__initFields\(this : jl) return jl is

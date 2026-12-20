@@ -90,7 +90,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryGameLayer__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \AllBinaryGameLayer__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable jdisc : jl;
 begin
@@ -110,7 +110,7 @@ begin
     return \AllBinaryGameLayer__uget_gameKeyEventList\(this);
     return 0;
 end function;
-impure function \AllBinaryGameLayer__m_processInput_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -121,7 +121,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryGameLayer__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -132,7 +132,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryGameLayer__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -152,7 +152,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryGameLayer__m_onChangeEvent_1__pO\(this : jl; p_layerManagerEvent : jl) return jl is
+impure function \AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent\(this : jl; p_layerManagerEvent : jl) return jl is
     variable l_layerManagerEvent : jl;
     variable jdisc : jl;
 begin
@@ -170,18 +170,18 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryGameLayer__m_paintFirst_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\AllBinaryGameLayer__uget_paintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\AllBinaryGameLayer__uget_paintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AllBinaryGameLayer__m_paintDebug_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_viewPosition : jl;
     variable l_viewX : jl;

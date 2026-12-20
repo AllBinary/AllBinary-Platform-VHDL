@@ -127,7 +127,7 @@ begin
     return \InputToGameKeyMapping__s_getNullInstance_0\;
     return 0;
 end function;
-impure function \PersistentInputMapping__m_setDefault_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
 begin
@@ -140,28 +140,28 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_save_1__hO\(this, l_abeClientInformation);
+    jdisc := \jm_save_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PersistentInputMapping__m_update_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
-    jdisc := \jm_deleteAll_1__hO\(\PersistentInputMapping__uget_inputPersistance\(this), l_abeClientInformation);
+    jdisc := \jm_deleteAll_1__hO__xAbeClientInformationInterface\(\PersistentInputMapping__uget_inputPersistance\(this), l_abeClientInformation);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_save_1__hO\(this, l_abeClientInformation);
+    jdisc := \jm_save_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PersistentInputMapping__m_save_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
 begin
@@ -182,7 +182,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PersistentInputMapping__m_init_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -194,7 +194,7 @@ impure function \PersistentInputMapping__m_init_1__pO\(this : jl; p_abeClientInf
     variable l_mappedToInput : jl;
     variable l_gameActionInput : jl;
     variable l_index : jl;
-    variable jfirst_N72047 : boolean;
+    variable jfirst_N72090 : boolean;
     variable l_stringBuffer : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
@@ -203,7 +203,7 @@ begin
         return 0;
     end if;
     loop
-        jdisc := \jm_loadAll_1__hO\(\PersistentInputMapping__uget_inputPersistance\(this), l_abeClientInformation);
+        jdisc := \jm_loadAll_1__hO__xAbeClientInformationInterface\(\PersistentInputMapping__uget_inputPersistance\(this), l_abeClientInformation);
         if (jexc /= 0) then
             exit;
         end if;
@@ -216,15 +216,15 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_deleteRecoreStore_1__hO\(\PersistentInputMapping__uget_inputPersistance\(this), l_abeClientInformation);
+        jdisc := \jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface\(\PersistentInputMapping__uget_inputPersistance\(this), l_abeClientInformation);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setDefault_1__hO\(this, l_abeClientInformation);
+        jdisc := \jm_setDefault_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_loadAll_1__hO\(\PersistentInputMapping__uget_inputPersistance\(this), l_abeClientInformation);
+        jdisc := \jm_loadAll_1__hO__xAbeClientInformationInterface\(\PersistentInputMapping__uget_inputPersistance\(this), l_abeClientInformation);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -246,12 +246,12 @@ begin
     l_mappedToInput := 0;
     l_gameActionInput := 0;
     l_index := 0;
-    jfirst_N72047 := true;
+    jfirst_N72090 := true;
     loop
-        if (not jfirst_N72047) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72090) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72047 := false;
+        jfirst_N72090 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -263,17 +263,17 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        while jt(\jm_hasMoreElements_1__hO\(\PersistentInputMapping__uget_enumerationUtil\(this), l_enumeration)) loop
-            l_mappedToInput := \jm_nextElement_1__hO\(\PersistentInputMapping__uget_enumerationUtil\(this), l_enumeration);
+        while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\PersistentInputMapping__uget_enumerationUtil\(this), l_enumeration)) loop
+            l_mappedToInput := \jm_nextElement_1__hO__xEnumeration\(\PersistentInputMapping__uget_enumerationUtil\(this), l_enumeration);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_gameActionInput := \jm_get_1__hO\(l_hashtable, l_mappedToInput);
+            l_gameActionInput := \jm_get_1__hO__xInput\(l_hashtable, l_mappedToInput);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_totalMappedTo := ji((l_totalMappedTo + 1));
-            jdisc := \jm_add_2__hOO\(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
+            l_totalMappedTo := ji(l_totalMappedTo + 1);
+            jdisc := \jm_add_2__hOO__xInput_Input\(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -311,7 +311,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO\(this : jl; p_inputMappingEventListenerInterface : jl) return jl is
+impure function \PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface\(this : jl; p_inputMappingEventListenerInterface : jl) return jl is
     variable l_inputMappingEventListenerInterface : jl;
     variable jdisc : jl;
 begin
@@ -329,7 +329,7 @@ begin
     return \PersistentInputMapping__uget_inputMapping\(this);
     return 0;
 end function;
-impure function \PersistentInputMapping__m_isDelete_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PersistentInputMapping__m_isDelete_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
     variable jdisc : jl;
 begin
@@ -340,7 +340,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PersistentInputMapping__m_isSystemInput_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PersistentInputMapping__m_isSystemInput_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
     variable jdisc : jl;
 begin

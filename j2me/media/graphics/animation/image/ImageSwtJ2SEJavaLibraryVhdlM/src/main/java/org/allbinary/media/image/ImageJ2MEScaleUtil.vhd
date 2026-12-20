@@ -74,13 +74,13 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageJ2MEScaleUtil__m_scaleArray_3__pAII\(this : jl; p_images : jl; p_width : jl; p_height : jl) return jl is
+impure function \ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int\(this : jl; p_images : jl; p_width : jl; p_height : jl) return jl is
     variable l_images : jl;
     variable l_width : jl;
     variable l_height : jl;
     variable l_scaledImages : jl;
     variable l_index : jl;
-    variable jfirst_N71406 : boolean;
+    variable jfirst_N71433 : boolean;
     variable jdisc : jl;
 begin
     l_images := p_images;
@@ -91,9 +91,9 @@ begin
         return 0;
     end if;
     l_index := jr_alen(l_images);
-    jfirst_N71406 := true;
+    jfirst_N71433 := true;
     loop
-        jfirst_N71406 := false;
+        jfirst_N71433 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -109,7 +109,7 @@ begin
     return l_scaledImages;
     return 0;
 end function;
-impure function \ImageJ2MEScaleUtil__m_scale_3__pOII\(this : jl; p_image : jl; p_width : jl; p_height : jl) return jl is
+impure function \ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int\(this : jl; p_image : jl; p_width : jl; p_height : jl) return jl is
     variable l_image : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -118,7 +118,7 @@ begin
     l_image := p_image;
     l_width := p_width;
     l_height := p_height;
-    l_scaledImage := \jm_createImageWH_4__hOIIZ\(\ImageCopyUtil__s_getInstance_0\, l_image, l_width, l_height, 1);
+    l_scaledImage := \jm_createImageWH_4__hOIIZ__xImage_int_int_boolean\(\ImageCopyUtil__s_getInstance_0\, l_image, l_width, l_height, 1);
     if (jexc /= 0) then
         return 0;
     end if;

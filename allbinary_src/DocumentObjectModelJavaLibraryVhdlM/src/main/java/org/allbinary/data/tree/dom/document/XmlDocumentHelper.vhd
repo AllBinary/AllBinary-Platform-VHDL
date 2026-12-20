@@ -105,10 +105,11 @@ impure function \XmlDocumentHelper__m_createTransformer_2__pIZ\(this : jl; p_ind
     variable l_booleanFactory : jl;
     variable l_transformerFactory : jl;
     variable jdisc : jl;
+    variable l_e : jl;
     variable l_transformer : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
-    variable jtmp3 : jl;
+    variable jtmp_N70812 : jl;
+    variable jtmp_N70822 : jl;
+    variable jtmp_N70838 : jl;
 begin
     l_indent := p_indent;
     l_ignoreDeclaration := p_ignoreDeclaration;
@@ -116,11 +117,21 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_transformerFactory := \TransformerFactory__s_newInstance_0\;
+    l_transformerFactory := jm_newTransformerFactory_0(\XslHelper__s_getInstance_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setAttribute_2__hSI\(l_transformerFactory, \XmlDocumentHelper__uget_INDENT_NUMBER\(this), l_indent);
+    loop
+        jdisc := \jm_setAttribute_2__hSI\(l_transformerFactory, \XmlDocumentHelper__uget_INDENT_NUMBER\(this), l_indent);
+        if (jexc /= 0) then
+            exit;
+        end if;
+        exit;
+    end loop;
+    if ((jexc /= 0) and (jr_catch(jcid_IllegalArgumentException))) then
+        l_e := jexc;
+        jexc := 0;
+    end if;
     if (jexc /= 0) then
         return 0;
     end if;
@@ -132,14 +143,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jtmp2 := l_transformer;
-    jtmp3 := \OutputKeys__sget_OMIT_XML_DECLARATION\;
+    jtmp_N70812 := l_transformer;
+    jtmp_N70822 := \OutputKeys__sget_OMIT_XML_DECLARATION\;
     if jt(l_ignoreDeclaration) then
-        jtmp1 := jgetf_YES(l_booleanFactory);
+        jtmp_N70838 := jgetf_YES(l_booleanFactory);
     else
-        jtmp1 := jgetf_NO(l_booleanFactory);
+        jtmp_N70838 := jgetf_NO(l_booleanFactory);
     end if;
-    jdisc := \jm_setOutputProperty_2__hUU\(jtmp2, jtmp3, jtmp1);
+    jdisc := \jm_setOutputProperty_2__hUU\(jtmp_N70812, jtmp_N70822, jtmp_N70838);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -168,7 +179,7 @@ begin
     return \jm_formatWithTransformer_2__hSO\(this, l_xmlString, jm_createTransformer_0(this));
     return 0;
 end function;
-impure function \XmlDocumentHelper__m_formatWithTransformer_2__pSO\(this : jl; p_xmlString : jl; p_transformer : jl) return jl is
+impure function \XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer\(this : jl; p_xmlString : jl; p_transformer : jl) return jl is
     variable l_xmlString : jl;
     variable l_transformer : jl;
     variable l_src : jl;
@@ -182,7 +193,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_document := \jm_parse_1__hO\(jm_newDocumentBuilder_0(\DocumentBuilderFactory__s_newInstance_0\), l_src);
+    l_document := \jm_parse_1__hO__xInputSource\(jm_newDocumentBuilder_0(\DocumentBuilderFactory__s_newInstance_0\), l_src);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -190,7 +201,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_transform_2__hOO\(l_transformer, \DOMSource__new_1\(l_document), \StreamResult__new_1\(l_out));
+    jdisc := \jm_transform_2__hOO__xDOMSource_StreamResult\(l_transformer, \DOMSource__new_1\(l_document), \StreamResult__new_1\(l_out));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -222,7 +233,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_copyTransformerFactory := \TransformerFactory__s_newInstance_0\;
+        l_copyTransformerFactory := jm_newTransformerFactory_0(\XslHelper__s_getInstance_0\);
         if (jexc /= 0) then
             exit;
         end if;
@@ -230,7 +241,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_transform_2__hOO\(l_copyTransformer, l_domSource, l_streamResult);
+        jdisc := \jm_transform_2__hOO__xDOMSource_StreamResult\(l_copyTransformer, l_domSource, l_streamResult);
         if (jexc /= 0) then
             exit;
         end if;

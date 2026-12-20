@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoresHelperBase__m_setHighScoresArray_1__pA\(this : jl; p_highScoresArrayP : jl) return jl is
+impure function \HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA\(this : jl; p_highScoresArrayP : jl) return jl is
     variable l_highScoresArrayP : jl;
     variable l_commonStrings : jl;
     variable jdisc : jl;
@@ -103,7 +103,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresHelperBase__m_setSelectedHighScores_1__pO\(this : jl; p_selectedHighScores : jl) return jl is
+impure function \HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores\(this : jl; p_selectedHighScores : jl) return jl is
     variable l_selectedHighScores : jl;
 begin
     l_selectedHighScores := p_selectedHighScores;

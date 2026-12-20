@@ -57,7 +57,7 @@ begin
     return \ProductStoreAdminUser__new_0\;
     return 0;
 end function;
-impure function \ProductStoreAdminUserFactory__m_getInstance_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \ProductStoreAdminUserFactory__m_getInstance_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
 begin
     l_hashMap := p_hashMap;

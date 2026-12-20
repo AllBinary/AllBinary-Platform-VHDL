@@ -184,7 +184,7 @@ impure function \ShippingAddressHelper__m_restore_0\(this : jl) return jl is
 begin
     loop
         l_success := jr_str("Restore Successful");
-        l_result := \jm_restoreTable_2__hOO\(\AbSqlTableUtil__s_getInstance_0\, \ShippingAddressesEntity__new_1\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)), \ShippingAddressHelper__uget_portion\(this));
+        l_result := \jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion\(\AbSqlTableUtil__s_getInstance_0\, \ShippingAddressesEntity__new_1\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)), \ShippingAddressHelper__uget_portion\(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -223,7 +223,7 @@ impure function \ShippingAddressHelper__m_backup_0\(this : jl) return jl is
 begin
     loop
         l_success := jr_str("Backup Successful");
-        l_result := \jm_backupTable_1__hO\(\AbSqlTableUtil__s_getInstance_0\, \ShippingAddressesEntity__new_1\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)));
+        l_result := \jm_backupTable_1__hO__xShippingAddressesEntity\(\AbSqlTableUtil__s_getInstance_0\, \ShippingAddressesEntity__new_1\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -341,7 +341,7 @@ begin
             exit;
         end if;
         if (l_streetAddress /= 0) then
-            jdisc := \jm_add_1__hO\(\jm_getInstance_1__hS\(\ShippingAddressesEntityFactory__s_getInstance_0\, jm_getUserName_0(\ShippingAddressHelper__uget_weblisketSession\(this))), l_streetAddress);
+            jdisc := \jm_add_1__hO__xStreetAddress\(\jm_getInstance_1__hS\(\ShippingAddressesEntityFactory__s_getInstance_0\, jm_getUserName_0(\ShippingAddressHelper__uget_weblisketSession\(this))), l_streetAddress);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -376,7 +376,7 @@ impure function \ShippingAddressHelper__m_delete_0\(this : jl) return jl is
 begin
     loop
         l_success := jr_str("Successfully Removed Shipping Address");
-        jdisc := \jm_remove_1__hO\(\jm_getInstance_1__hS\(\ShippingAddressesEntityFactory__s_getInstance_0\, jm_getUserName_0(\ShippingAddressHelper__uget_weblisketSession\(this))), \Integer__new_1\(jm_getId_0(\ShippingAddressHelper__uget_streetAddress\(this))));
+        jdisc := \jm_remove_1__hO__xInteger\(\jm_getInstance_1__hS\(\ShippingAddressesEntityFactory__s_getInstance_0\, jm_getUserName_0(\ShippingAddressHelper__uget_weblisketSession\(this))), \Integer__new_1\(jm_getId_0(\ShippingAddressHelper__uget_streetAddress\(this))));
         if (jexc /= 0) then
             exit;
         end if;

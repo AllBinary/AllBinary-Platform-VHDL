@@ -100,7 +100,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreThemeCategoryFactory__m_getRootInstance_1__pO\(this : jl; p_categoryAbPath : jl) return jl is
+impure function \StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath\(this : jl; p_categoryAbPath : jl) return jl is
     variable l_categoryAbPath : jl;
     variable l_level : jl;
     variable l_categoryPropertiesFactoryInterface : jl;
@@ -109,7 +109,7 @@ impure function \StoreThemeCategoryFactory__m_getRootInstance_1__pO\(this : jl; 
 begin
     l_categoryAbPath := p_categoryAbPath;
     loop
-        l_level := \CategoryUtil__s_getPathLevel_1__hO\(l_categoryAbPath);
+        l_level := \CategoryUtil__s_getPathLevel_1__hO__xAbPath\(l_categoryAbPath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -136,7 +136,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO\(this : jl; p_node : jl) return jl is
+impure function \StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable l_categoryPropertiesFactoryInterface : jl;
     variable l_categoryPath : jl;
@@ -150,11 +150,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_categoryPath := \AbPath__new_2\(\CategoryUtil__s_getNameFromNode_1__hO\(l_node), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
+        l_categoryPath := \AbPath__new_2\(\CategoryUtil__s_getNameFromNode_1__hO__xNode\(l_node), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
         if (jexc /= 0) then
             exit;
         end if;
-        l_level := \CategoryUtil__s_getPathLevel_1__hO\(l_categoryPath);
+        l_level := \CategoryUtil__s_getPathLevel_1__hO__xAbPath\(l_categoryPath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -210,7 +210,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreThemeCategoryFactory__m_getInstance_3__pOOS\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_categoryPath : jl) return jl is
+impure function \StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_categoryPath : jl) return jl is
     variable l_rootCategoryInterface : jl;
     variable l_parentCategoryInterface : jl;
     variable l_categoryPath : jl;
@@ -245,7 +245,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreThemeCategoryFactory__m_getInstance_2__pOI\(this : jl; p_node : jl; p_level : jl) return jl is
+impure function \StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int\(this : jl; p_node : jl; p_level : jl) return jl is
     variable l_node : jl;
     variable l_level : jl;
     variable l_categoryPropertiesFactoryInterface : jl;
@@ -278,7 +278,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreThemeCategoryFactory__m_getInstance_3__pOOO\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_node : jl) return jl is
+impure function \StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_node : jl) return jl is
     variable l_rootCategoryInterface : jl;
     variable l_parentCategoryInterface : jl;
     variable l_node : jl;
@@ -313,7 +313,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreThemeCategoryFactory__m_getInstance_2__pOI\(this : jl; p_categoryPropertiesHashMap : jl; p_level : jl) return jl is
+impure function \StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int\(this : jl; p_categoryPropertiesHashMap : jl; p_level : jl) return jl is
     variable l_categoryPropertiesHashMap : jl;
     variable l_level : jl;
     variable l_categoryPropertiesFactoryInterface : jl;
@@ -346,7 +346,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreThemeCategoryFactory__m_getInstance_3__pOOO\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_categoryPropertiesHashMap : jl) return jl is
+impure function \StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_categoryPropertiesHashMap : jl) return jl is
     variable l_rootCategoryInterface : jl;
     variable l_parentCategoryInterface : jl;
     variable l_categoryPropertiesHashMap : jl;

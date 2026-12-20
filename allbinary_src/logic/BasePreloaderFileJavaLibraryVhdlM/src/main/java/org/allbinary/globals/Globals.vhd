@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \Globals__m_init_2__pOS\(this : jl; p_classLoader : jl; p_pathString : jl) return jl is
+impure function \Globals__m_init_2__pOS__xClassLoader_String\(this : jl; p_classLoader : jl; p_pathString : jl) return jl is
     variable l_classLoader : jl;
     variable l_pathString : jl;
     variable l_commonStrings : jl;
@@ -103,11 +103,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \URLGLOBALS__s_init_1__hO\(l_appUrlGlobals);
+    jdisc := \URLGLOBALS__s_init_1__hO__xAppUrlGlobals\(l_appUrlGlobals);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \WebappClassLoaderInfo__s_setLoader_1__hO\(l_classLoader);
+    jdisc := \WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader\(l_classLoader);
     if (jexc /= 0) then
         return 0;
     end if;

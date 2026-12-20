@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoShippingModule__m_getCost_1__pO\(this : jl; p_order : jl) return jl is
+impure function \NoShippingModule__m_getCost_1__pO__xOrderInterface\(this : jl; p_order : jl) return jl is
     variable l_order : jl;
 begin
     l_order := p_order;

@@ -67,14 +67,14 @@ begin
     end if;
     return this;
 end function;
-impure function \ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
     loop
-        jdisc := \CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO\(this, l_gameKeyEvent);
+        jdisc := \CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
         if (jexc /= 0) then
             exit;
         end if;
@@ -103,14 +103,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
     loop
-        jdisc := \CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO\(this, l_gameKeyEvent);
+        jdisc := \CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
         if (jexc /= 0) then
             exit;
         end if;
@@ -139,14 +139,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
     loop
-        jdisc := \CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO\(this, l_gameKeyEvent);
+        jdisc := \CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
         if (jexc /= 0) then
             exit;
         end if;
@@ -175,14 +175,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_motionGestureEvent := p_motionGestureEvent;
     loop
-        jdisc := \CommandFormInputProcessor__m_onMotionGestureEvent_1__hO\(this, l_motionGestureEvent);
+        jdisc := \CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_motionGestureEvent);
         if (jexc /= 0) then
             exit;
         end if;

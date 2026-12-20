@@ -44,11 +44,11 @@ begin
         return 0;
     end if;
     jdisc := \StoreFrontsTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \StoreFrontsHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xStoreFrontsHelperFactory\(this, \StoreFrontsHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \StoreFrontsRequestHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xStoreFrontsRequestHelperFactory\(this, \StoreFrontsRequestHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

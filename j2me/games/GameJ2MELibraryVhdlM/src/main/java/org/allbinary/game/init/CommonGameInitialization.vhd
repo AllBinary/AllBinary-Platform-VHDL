@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CommonGameInitialization__m_init_3__pOOI\(this : jl; p_abeClientInformation : jl; p_commandListener : jl; p_level : jl) return jl is
+impure function \CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int\(this : jl; p_abeClientInformation : jl; p_commandListener : jl; p_level : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_commandListener : jl;
     variable l_level : jl;
@@ -73,7 +73,7 @@ begin
     l_abeClientInformation := p_abeClientInformation;
     l_commandListener := p_commandListener;
     l_level := p_level;
-    jdisc := \BaseGameInitialization__m_init_3__hOOI\(this, l_abeClientInformation, l_commandListener, l_level);
+    jdisc := \BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int\(this, l_abeClientInformation, l_commandListener, l_level);
     if (jexc /= 0) then
         return 0;
     end if;

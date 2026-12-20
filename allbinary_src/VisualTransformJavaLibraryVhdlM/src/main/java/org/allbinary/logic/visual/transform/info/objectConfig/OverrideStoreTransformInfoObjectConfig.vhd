@@ -122,12 +122,12 @@ begin
     end if;
     return this;
 end function;
-impure function \OverrideStoreTransformInfoObjectConfig__m_generate_1__pO\(this : jl; p_objectConfigDocument : jl) return jl is
+impure function \OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument\(this : jl; p_objectConfigDocument : jl) return jl is
     variable l_objectConfigDocument : jl;
     variable l_newObjectConfigDocument : jl;
 begin
     l_objectConfigDocument := p_objectConfigDocument;
-    l_newObjectConfigDocument := \GenericStoreTransformInfoObjectConfig__m_generate_1__hO\(this, l_objectConfigDocument);
+    l_newObjectConfigDocument := \GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument\(this, l_objectConfigDocument);
     if (jexc /= 0) then
         return 0;
     end if;

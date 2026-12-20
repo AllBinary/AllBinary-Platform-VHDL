@@ -72,16 +72,16 @@ begin
     end if;
     return this;
 end function;
-impure function \GameInput__m_add_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \GameInput__m_add_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    if (jt(\GameInput__uget_isRemoveDuplicateKeyPresses\(this)) and jt(\jm_contains_1__hO\(\GameInput__uget_gameKeyEventList\(this), l_gameKeyEvent))) then
+    if (jt(\GameInput__uget_isRemoveDuplicateKeyPresses\(this)) and jt(\jm_contains_1__hO__xGameKeyEvent\(\GameInput__uget_gameKeyEventList\(this), l_gameKeyEvent))) then
         return 0;
     end if;
     if (l_gameKeyEvent /= 0) then
-        jdisc := \jm_add_1__hO\(\GameInput__uget_gameKeyEventList\(this), l_gameKeyEvent);
+        jdisc := \jm_add_1__hO__xGameKeyEvent\(\GameInput__uget_gameKeyEventList\(this), l_gameKeyEvent);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -93,22 +93,22 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameInput__m_addForRemoval_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \GameInput__m_addForRemoval_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \jm_add_1__hO\(\GameInput__uget_removalGameKeyEventList\(this), l_gameKeyEvent);
+    jdisc := \jm_add_1__hO__xGameKeyEvent\(\GameInput__uget_removalGameKeyEventList\(this), l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameInput__m_isForRemoval_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \GameInput__m_isForRemoval_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    return \jm_contains_1__hO\(\GameInput__uget_removalGameKeyEventList\(this), l_gameKeyEvent);
+    return \jm_contains_1__hO__xGameKeyEvent\(\GameInput__uget_removalGameKeyEventList\(this), l_gameKeyEvent);
     return 0;
 end function;
 impure function \GameInput__m_clear_0\(this : jl) return jl is
@@ -174,7 +174,7 @@ begin
     jfirst_N69389 := true;
     loop
         if (not jfirst_N69389) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69389 := false;
         if (not (l_index < l_size)) then

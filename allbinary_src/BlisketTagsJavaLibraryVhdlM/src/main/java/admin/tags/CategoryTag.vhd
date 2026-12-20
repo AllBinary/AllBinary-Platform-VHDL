@@ -44,11 +44,11 @@ begin
         return 0;
     end if;
     jdisc := \CategoryTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \CategoryHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xCategoryHelperFactory\(this, \CategoryHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \CategoryRequestHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xCategoryRequestHelperFactory\(this, \CategoryRequestHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -192,7 +192,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                if (\jm_compareTo_1__hU\(jm_getCommand_0(this), jgetf_VIEW(\CategoryData__s_getInstance_0\)) = 0) then
+                if (\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_VIEW(\CategoryData__s_getInstance_0\)) = 0) then
                     l_output := jm_viewCategory_0(this);
                     if (jexc /= 0) then
                         exit;
@@ -203,7 +203,7 @@ begin
                             exit;
                         end if;
                     end if;
-                elsif (\jm_compareTo_1__hU\(jm_getCommand_0(this), jgetf_VIEW(\CategoryData__s_getInstance_0\)) = 0) then
+                elsif (\jm_compareTo_1__hS\(jm_getCommand_0(this), jgetf_VIEW(\CategoryData__s_getInstance_0\)) = 0) then
                     l_output := jm_viewCategories_0(this);
                     if (jexc /= 0) then
                         exit;

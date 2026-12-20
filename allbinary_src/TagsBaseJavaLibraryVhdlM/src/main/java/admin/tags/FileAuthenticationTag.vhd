@@ -90,7 +90,7 @@ begin
     jdisc := \FileAuthenticationTag__uset_newPassword\(this, l_value);
     return 0;
 end function;
-impure function \FileAuthenticationTag__m_setRoles_1__pO\(this : jl; p_values : jl) return jl is
+impure function \FileAuthenticationTag__m_setRoles_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
 begin
@@ -98,7 +98,7 @@ begin
     jdisc := \FileAuthenticationTag__uset_roles\(this, l_values);
     return 0;
 end function;
-impure function \FileAuthenticationTag__m_makeSessionValid_2__pOS\(this : jl; p_storedRole : jl; p_userName : jl) return jl is
+impure function \FileAuthenticationTag__m_makeSessionValid_2__pOS__xBasicUserRole_String\(this : jl; p_storedRole : jl; p_userName : jl) return jl is
     variable l_storedRole : jl;
     variable l_userName : jl;
     variable jdisc : jl;
@@ -109,7 +109,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setRole_1__hO\(\FileAuthenticationTag__uget_weblisketSession\(this), l_storedRole);
+    jdisc := \jm_setRole_1__hO__xBasicUserRole\(\FileAuthenticationTag__uget_weblisketSession\(this), l_storedRole);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,12 +156,12 @@ impure function \FileAuthenticationTag__m_nextAttempt_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if ((\FileAuthenticationTag__uget_attemptsInteger\(this) /= 0) and (jm_intValue_0(\FileAuthenticationTag__uget_attemptsInteger\(this)) > 0)) then
-        jdisc := \jm_setAttempts_1__hO\(\FileAuthenticationTag__uget_weblisketSession\(this), \Integer__new_1\(ji((jm_intValue_0(\FileAuthenticationTag__uget_attemptsInteger\(this)) + 1))));
+        jdisc := \jm_setAttempts_1__hO__xInteger\(\FileAuthenticationTag__uget_weblisketSession\(this), \Integer__new_1\(ji((jm_intValue_0(\FileAuthenticationTag__uget_attemptsInteger\(this)) + 1))));
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        jdisc := \jm_setAttempts_1__hO\(\FileAuthenticationTag__uget_weblisketSession\(this), \Integer__new_1\(1));
+        jdisc := \jm_setAttempts_1__hO__xInteger\(\FileAuthenticationTag__uget_weblisketSession\(this), \Integer__new_1\(1));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -564,7 +564,7 @@ begin
             jfirst_N76196 := true;
             loop
                 if (not jfirst_N76196) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N76196 := false;
                 if (not (l_index < l_size)) then
@@ -574,7 +574,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                if ((\FileAuthenticationTag__uget_sessionUserName\(this) /= 0) and jt(\jm_equals_1__hO\(\FileAuthenticationTag__uget_role\(this), l_mustBeOfRole))) then
+                if ((\FileAuthenticationTag__uget_sessionUserName\(this) /= 0) and jt(\jm_equals_1__hO__xBasicUserRole\(\FileAuthenticationTag__uget_role\(this), l_mustBeOfRole))) then
                     return jm_booleanValue_0(1);
                 end if;
             end loop;
@@ -627,7 +627,7 @@ begin
                 l_login := \GLOBALS2__sget_LOGINFAILED\;
             end if;
             if (\jm_compareTo_1__hS\(l_login, \GLOBALS2__sget_LOGINSUCCESS\) = 0) then
-                jdisc := \jm_setAttempts_1__hO\(\FileAuthenticationTag__uget_weblisketSession\(this), \Integer__new_1\(0));
+                jdisc := \jm_setAttempts_1__hO__xInteger\(\FileAuthenticationTag__uget_weblisketSession\(this), \Integer__new_1\(0));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -787,7 +787,7 @@ begin
                         end if;
                     end if;
                 end if;
-                if (((((\FileAuthenticationTag__uget_userName\(this) = 0) or (\jm_compareTo_1__hS\(\FileAuthenticationTag__uget_userName\(this), jgetf_EMPTY_STRING(l_stringUtil)) = 0)) and ((\FileAuthenticationTag__uget_password\(this) = 0) or (\jm_compareTo_1__hS\(\FileAuthenticationTag__uget_password\(this), jgetf_EMPTY_STRING(l_stringUtil)) = 0))) and (\FileAuthenticationTag__uget_roles\(this) /= 0)) and jt(jm_isAuthenticationSessionValid_0(this))) then
+                if ((((((\FileAuthenticationTag__uget_userName\(this) = 0) or (\jm_compareTo_1__hS\(\FileAuthenticationTag__uget_userName\(this), jgetf_EMPTY_STRING(l_stringUtil)) = 0))) and (((\FileAuthenticationTag__uget_password\(this) = 0) or (\jm_compareTo_1__hS\(\FileAuthenticationTag__uget_password\(this), jgetf_EMPTY_STRING(l_stringUtil)) = 0)))) and (\FileAuthenticationTag__uget_roles\(this) /= 0)) and jt(jm_isAuthenticationSessionValid_0(this))) then
                     if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_JSPTAG(\LogConfigTypeFactory__s_getInstance_0\))) then
                         jdisc := \jm_putF_3__hSOS\(\FileAuthenticationTag__uget_logUtil\(this), jr_str("Authenticated session is valid"), this, jgetf_DO_START_TAG(\FileAuthenticationTag__uget_tagStrings\(this)));
                         if (jexc /= 0) then

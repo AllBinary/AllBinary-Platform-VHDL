@@ -82,13 +82,13 @@ begin
     jdisc := \WaypointPathRunnableBase__uset_runningP\(this, l_isRunning);
     return 0;
 end function;
-impure function \WaypointPathRunnableBase__m_setThread_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \WaypointPathRunnableBase__m_setThread_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
 begin
     l_thread := p_thread;
     return 0;
 end function;
-impure function \WaypointPathRunnableBase__m_setTargetLayer_1__pO\(this : jl; p_waypointLayer : jl) return jl is
+impure function \WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface\(this : jl; p_waypointLayer : jl) return jl is
     variable l_waypointLayer : jl;
     variable jdisc : jl;
 begin
@@ -110,7 +110,7 @@ begin
     l_pathFindingLayer := \WaypointPathRunnableBase__uget_pathFindingLayer\(this);
     l_targetLayer := \WaypointPathRunnableBase__uget_targetPathFindingLayer\(this);
     if (l_targetLayer /= 0) then
-        l_distance := \jm_getDistance_2__hOO\(\WaypointPathRunnableBase__uget_layerDistanceUtil\(this), l_targetLayer, l_pathFindingLayer);
+        l_distance := \jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer\(\WaypointPathRunnableBase__uget_layerDistanceUtil\(this), l_targetLayer, l_pathFindingLayer);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -124,7 +124,7 @@ begin
     return \WaypointPathRunnableBase__uget_targetPathFindingLayer\(this);
     return 0;
 end function;
-impure function \WaypointPathRunnableBase__m_setUnitLayer_1__pO\(this : jl; p_unitLayer : jl) return jl is
+impure function \WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface\(this : jl; p_unitLayer : jl) return jl is
     variable l_unitLayer : jl;
     variable jdisc : jl;
 begin

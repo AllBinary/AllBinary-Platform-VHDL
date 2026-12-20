@@ -104,7 +104,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \CssElementView__uset_value\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_valueNode));
+        jdisc := \CssElementView__uset_value\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_valueNode));
         if (jexc /= 0) then
             exit;
         end if;
@@ -113,7 +113,7 @@ begin
             exit;
         end if;
         if (l_titleValueNode /= 0) then
-            jdisc := \CssElementView__uset_title\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_titleValueNode));
+            jdisc := \CssElementView__uset_title\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_titleValueNode));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -129,7 +129,7 @@ begin
             exit;
         end if;
         if (l_descriptionValueNode /= 0) then
-            jdisc := \CssElementView__uset_description\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_descriptionValueNode));
+            jdisc := \CssElementView__uset_description\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_descriptionValueNode));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -155,7 +155,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \CssElementView__uset_cssElementVector\(this, \CssElementsValidationFactory__s_getInstance_1__hO\(l_cssElementStyleNodeVector));
+        jdisc := \CssElementView__uset_cssElementVector\(this, \CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList\(l_cssElementStyleNodeVector));
         if (jexc /= 0) then
             exit;
         end if;
@@ -163,7 +163,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \CssElementView__uset_cssPropertyVector\(this, \CssPropertiesValidationFactory__s_getInstance_1__hO\(l_nodeList));
+        jdisc := \CssElementView__uset_cssPropertyVector\(this, \CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList\(l_nodeList));
         if (jexc /= 0) then
             exit;
         end if;
@@ -228,17 +228,17 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \CssElementView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CssElementView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable jdisc : jl;
     variable l_node : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73196 : boolean;
+    variable jfirst_N74494 : boolean;
     variable l_cssPropertyDomNodeInterface : jl;
     variable l_size2 : jl;
-    variable jfirst_N73438 : boolean;
+    variable jfirst_N74736 : boolean;
     variable l_cssElementDomNodeInterface : jl;
 begin
     l_document := p_document;
@@ -252,7 +252,7 @@ begin
             return 0;
         end if;
     end if;
-    l_node := \ModDomHelper__s_createNodeWithValueNodes_3__hOSO\(l_document, jgetf_NAME(\CssElementData__s_getInstance_0\), l_hashMap);
+    l_node := \ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, jgetf_NAME(\CssElementData__s_getInstance_0\), l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -261,12 +261,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73196 := true;
+    jfirst_N74494 := true;
     loop
-        if (not jfirst_N73196) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74494) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73196 := false;
+        jfirst_N74494 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -274,7 +274,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_cssPropertyDomNodeInterface, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_cssPropertyDomNodeInterface, l_document));
         if (jexc /= 0) then
             exit;
         end if;
@@ -287,12 +287,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73438 := true;
+    jfirst_N74736 := true;
     loop
-        if (not jfirst_N73438) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74736) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73438 := false;
+        jfirst_N74736 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -300,7 +300,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_cssElementDomNodeInterface, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_cssElementDomNodeInterface, l_document));
         if (jexc /= 0) then
             exit;
         end if;

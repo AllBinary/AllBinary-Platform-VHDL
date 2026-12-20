@@ -111,7 +111,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullPathFindingLayer__m_handleCost_1__pO\(this : jl; p_ownerLayer : jl) return jl is
+impure function \NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface\(this : jl; p_ownerLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable jdisc : jl;
 begin
@@ -140,7 +140,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullPathFindingLayer__m_setTarget_1__pO\(this : jl; p_targetGameLayer : jl) return jl is
+impure function \NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface\(this : jl; p_targetGameLayer : jl) return jl is
     variable l_targetGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -151,7 +151,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullPathFindingLayer__m_init_2__pOO\(this : jl; p_geographicMapCellHistory : jl; p_geographicMapCellPositionBasicArrayList : jl) return jl is
+impure function \NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList\(this : jl; p_geographicMapCellHistory : jl; p_geographicMapCellPositionBasicArrayList : jl) return jl is
     variable l_geographicMapCellHistory : jl;
     variable l_geographicMapCellPositionBasicArrayList : jl;
     variable jdisc : jl;
@@ -164,7 +164,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -175,7 +175,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO\(this : jl; p_pathsList : jl) return jl is
+impure function \NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList\(this : jl; p_pathsList : jl) return jl is
     variable l_pathsList : jl;
     variable jdisc : jl;
 begin
@@ -186,7 +186,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullPathFindingLayer__m_teleportTo_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -268,7 +268,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullPathFindingLayer__m_buildingChase_2__pOO\(this : jl; p_allbinaryLayer : jl; p_cellPosition : jl) return jl is
+impure function \NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition\(this : jl; p_allbinaryLayer : jl; p_cellPosition : jl) return jl is
     variable l_allbinaryLayer : jl;
     variable l_cellPosition : jl;
     variable jdisc : jl;

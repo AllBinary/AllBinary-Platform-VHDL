@@ -209,7 +209,7 @@ begin
             jfirst_N74146 := true;
             loop
                 if (not jfirst_N74146) then
-                    l_i := ji((l_i + 1));
+                    l_i := ji(l_i + 1);
                 end if;
                 jfirst_N74146 := false;
                 if (not (l_i < l_size)) then
@@ -220,11 +220,11 @@ begin
                     exit;
                 end if;
                 if jt(jnot(jm_isClosed_0(l_sqlConnection))) then
-                    jdisc := \jm_remove_1__hO\(l_connectionVector, l_sqlConnection);
+                    jdisc := \jm_remove_1__hO__xConnection\(l_connectionVector, l_sqlConnection);
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_put_2__hSO\(\SqlConnectionPool__uget_connectionHashMap\(this), l_url, l_connectionVector);
+                    jdisc := \jm_put_2__hSO__xString_BasicArrayList\(\SqlConnectionPool__uget_connectionHashMap\(this), l_url, l_connectionVector);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -291,7 +291,7 @@ begin
     return \DriverManager__s_getConnection_1__hS\(l_url);
     return 0;
 end function;
-impure function \SqlConnectionPool__m_add_2__pSO\(this : jl; p_url : jl; p_sqlConnection : jl) return jl is
+impure function \SqlConnectionPool__m_add_2__pSO__xString_Connection\(this : jl; p_url : jl; p_sqlConnection : jl) return jl is
     variable l_url : jl;
     variable l_sqlConnection : jl;
     variable l_connectionVector : jl;
@@ -311,7 +311,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_add_1__hO\(l_connectionVector, l_sqlConnection);
+            jdisc := \jm_add_1__hO__xConnection\(l_connectionVector, l_sqlConnection);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -326,11 +326,11 @@ begin
                     return 0;
                 end if;
             end if;
-            jdisc := \jm_add_1__hO\(l_connectionVector, l_sqlConnection);
+            jdisc := \jm_add_1__hO__xConnection\(l_connectionVector, l_sqlConnection);
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_put_2__hSO\(\SqlConnectionPool__uget_connectionHashMap\(this), l_url, l_connectionVector);
+            jdisc := \jm_put_2__hSO__xString_BasicArrayList\(\SqlConnectionPool__uget_connectionHashMap\(this), l_url, l_connectionVector);
             if (jexc /= 0) then
                 return 0;
             end if;

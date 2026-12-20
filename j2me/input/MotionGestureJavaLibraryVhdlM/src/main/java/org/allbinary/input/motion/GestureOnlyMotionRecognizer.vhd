@@ -69,7 +69,7 @@ begin
         return 0;
     end if;
     jdisc := \GestureOnlyMotionRecognizer__initFields\(this);
-    jdisc := \GestureOnlyMotionRecognizer__uset_id\(this, ji((\GestureOnlyMotionRecognizer__sset_index\(ji((\GestureOnlyMotionRecognizer__sget_index\ + 1))) - 1)));
+    jdisc := \GestureOnlyMotionRecognizer__uset_id\(this, ji(\GestureOnlyMotionRecognizer__sset_index\(ji(\GestureOnlyMotionRecognizer__sget_index\ + 1)) - 1));
     jdisc := \GestureOnlyMotionRecognizer__uset_motionGestureRecognizer\(this, \MotionGestureRecognizer__new_1\(\GestureOnlyMotionRecognizer__uget_id\(this)));
     if (jexc /= 0) then
         return 0;
@@ -112,7 +112,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_processPressedMotionEvent_3__hOII\(\GestureOnlyMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
+    jdisc := \jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int\(\GestureOnlyMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -142,7 +142,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_processReleasedMotionEvent_3__hOII\(\GestureOnlyMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
+    jdisc := \jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int\(\GestureOnlyMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -172,7 +172,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_processDraggedMotionEvent_3__hOII\(\GestureOnlyMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
+    jdisc := \jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int\(\GestureOnlyMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
     if (jexc /= 0) then
         return 0;
     end if;

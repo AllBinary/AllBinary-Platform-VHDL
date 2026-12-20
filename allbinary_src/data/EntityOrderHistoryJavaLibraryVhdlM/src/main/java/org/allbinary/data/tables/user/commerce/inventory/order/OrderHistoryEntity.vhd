@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OrderHistoryEntity__m_insert_2__pSO\(this : jl; p_userName : jl; p_order : jl) return jl is
+impure function \OrderHistoryEntity__m_insert_2__pSO__xString_Order\(this : jl; p_userName : jl; p_order : jl) return jl is
     variable l_userName : jl;
     variable l_order : jl;
     variable l_vector : jl;
@@ -121,7 +121,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_shippingCost := \jm_getCost_1__hO\(l_shippingInterface, l_order);
+        l_shippingCost := \jm_getCost_1__hO__xOrder\(l_shippingInterface, l_order);
         if (jexc /= 0) then
             exit;
         end if;
@@ -133,7 +133,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_taxRate := \jm_getTaxRate_2__hOO\(\jm_getInstance_2__hOO\(\TaxFactory__s_getInstance_0\, l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface);
+        l_taxRate := \jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface\(\jm_getInstance_2__hOO__xAbeClientInformationInterface_StoreFrontInterface\(\TaxFactory__s_getInstance_0\, l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -157,7 +157,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_multiply_1__hO\(l_tax, l_taxRate);
+        jdisc := \jm_multiply_1__hO__xFloat\(l_tax, l_taxRate);
         if (jexc /= 0) then
             exit;
         end if;
@@ -410,7 +410,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_insert_1__hO\(this, l_vector);
+        jdisc := \jm_insert_1__hO__xBasicArrayList\(this, l_vector);
         if (jexc /= 0) then
             exit;
         end if;
@@ -437,14 +437,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \OrderHistoryEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \OrderHistoryEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_values := p_values;
     loop
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -510,7 +510,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \AbSqlBean__m_updateWhere_3__hSSO\(this, \OrderData__sget_ID\, l_orderId, l_updateHashMap);
+        jdisc := \AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap\(this, \OrderData__sget_ID\, l_orderId, l_updateHashMap);
         if (jexc /= 0) then
             exit;
         end if;
@@ -563,7 +563,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_updateWhere_3__hSSO\(this, \OrderData__sget_ID\, l_orderId, l_updateHashMap);
+        jdisc := \AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap\(this, \OrderData__sget_ID\, l_orderId, l_updateHashMap);
         if (jexc /= 0) then
             exit;
         end if;
@@ -584,7 +584,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OrderHistoryEntity__m_getStoreOrders_1__pO\(this : jl; p_storeFrontInterface : jl) return jl is
+impure function \OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface\(this : jl; p_storeFrontInterface : jl) return jl is
     variable l_storeFrontInterface : jl;
     variable l_orderReviewVector : jl;
     variable l_whereHashMap : jl;
@@ -592,7 +592,7 @@ impure function \OrderHistoryEntity__m_getStoreOrders_1__pO\(this : jl; p_storeF
     variable l_orderHashMapVector : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N86272 : boolean;
+    variable jfirst_N86374 : boolean;
     variable l_orderReviewHashMap : jl;
     variable l_orderReview : jl;
 begin
@@ -609,7 +609,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_orderHashMapVector := \AbSqlBean__m_getRows_1__hO\(this, l_whereHashMap);
+    l_orderHashMapVector := \AbSqlBean__m_getRows_1__hO__xHashMap\(this, l_whereHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -618,12 +618,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N86272 := true;
+    jfirst_N86374 := true;
     loop
-        if (not jfirst_N86272) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N86374) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N86272 := false;
+        jfirst_N86374 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -635,7 +635,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_orderReviewVector, l_orderReview);
+        jdisc := \jm_add_1__hO__xOrderHistory\(l_orderReviewVector, l_orderReview);
         if (jexc /= 0) then
             exit;
         end if;
@@ -654,7 +654,7 @@ impure function \OrderHistoryEntity__m_getOrders_1__pS\(this : jl; p_userName : 
     variable l_orderHashMapVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N86814 : boolean;
+    variable jfirst_N86916 : boolean;
     variable l_orderReviewHashMap : jl;
     variable l_orderReview : jl;
 begin
@@ -671,7 +671,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_orderHashMapVector := \AbSqlBean__m_getRows_1__hO\(this, l_whereHashMap);
+    l_orderHashMapVector := \AbSqlBean__m_getRows_1__hO__xHashMap\(this, l_whereHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -680,12 +680,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N86814 := true;
+    jfirst_N86916 := true;
     loop
-        if (not jfirst_N86814) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N86916) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N86814 := false;
+        jfirst_N86916 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -697,7 +697,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_orderReviewVector, l_orderReview);
+        jdisc := \jm_add_1__hO__xOrderHistory\(l_orderReviewVector, l_orderReview);
         if (jexc /= 0) then
             exit;
         end if;
@@ -718,7 +718,7 @@ impure function \OrderHistoryEntity__m_getOrders_3__pSSS\(this : jl; p_status : 
     variable l_orderHashMapVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N87384 : boolean;
+    variable jfirst_N87486 : boolean;
     variable l_orderReviewHashMap : jl;
     variable l_orderReview : jl;
 begin
@@ -737,7 +737,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_orderHashMapVector := \AbSqlBean__m_getRowsWhereBetween_4__hOSSS\(this, l_whereHashMap, \OrderHistoryData__sget_ORDERDATE\, l_fromDate, l_toDate);
+    l_orderHashMapVector := \AbSqlBean__m_getRowsWhereBetween_4__hOSSS__xHashMap_String_String_String\(this, l_whereHashMap, \OrderHistoryData__sget_ORDERDATE\, l_fromDate, l_toDate);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -746,12 +746,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N87384 := true;
+    jfirst_N87486 := true;
     loop
-        if (not jfirst_N87384) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N87486) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N87384 := false;
+        jfirst_N87486 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -763,7 +763,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_orderReviewVector, l_orderReview);
+        jdisc := \jm_add_1__hO__xOrderHistory\(l_orderReviewVector, l_orderReview);
         if (jexc /= 0) then
             exit;
         end if;
@@ -781,7 +781,7 @@ impure function \OrderHistoryEntity__m_getOrders_2__pSS\(this : jl; p_fromDate :
     variable l_orderHashMapVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N87882 : boolean;
+    variable jfirst_N87984 : boolean;
     variable l_orderReviewHashMap : jl;
     variable l_orderReview : jl;
     variable jdisc : jl;
@@ -801,12 +801,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N87882 := true;
+    jfirst_N87984 := true;
     loop
-        if (not jfirst_N87882) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N87984) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N87882 := false;
+        jfirst_N87984 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -818,7 +818,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_orderReviewVector, l_orderReview);
+        jdisc := \jm_add_1__hO__xOrderHistory\(l_orderReviewVector, l_orderReview);
         if (jexc /= 0) then
             exit;
         end if;
@@ -845,7 +845,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_orderReviewHashMap := \AbSqlBean__m_getRow_1__hO\(this, l_whereHashMap);
+    l_orderReviewHashMap := \AbSqlBean__m_getRow_1__hO__xHashMap\(this, l_whereHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1206,7 +1206,7 @@ begin
     return \AbSqlBean__m_dropTable_0\(this);
     return 0;
 end function;
-impure function \OrderHistoryEntity__m_update_2__pOO\(this : jl; p_whereHashMap : jl; p_orderHashMap : jl) return jl is
+impure function \OrderHistoryEntity__m_update_2__pOO__xHashMap_HashMap\(this : jl; p_whereHashMap : jl; p_orderHashMap : jl) return jl is
     variable l_whereHashMap : jl;
     variable l_orderHashMap : jl;
     variable jdisc : jl;
@@ -1215,7 +1215,7 @@ begin
     l_whereHashMap := p_whereHashMap;
     l_orderHashMap := p_orderHashMap;
     loop
-        jdisc := \OrderHistoryEntity__u_updateWhere_2__hOO\(this, l_whereHashMap, l_orderHashMap);
+        jdisc := \OrderHistoryEntity__u_updateWhere_2__hOO__xHashMap_HashMap\(this, l_whereHashMap, l_orderHashMap);
         if (jexc /= 0) then
             exit;
         end if;

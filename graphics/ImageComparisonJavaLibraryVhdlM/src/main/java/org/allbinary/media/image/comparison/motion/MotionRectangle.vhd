@@ -41,11 +41,11 @@ begin
         return 0;
     end if;
     jdisc := \MotionRectangle__initFields\(this);
-    jdisc := \jm_setRectangle_1__hO\(this, l_rectangle);
+    jdisc := \jm_setRectangle_1__hO__xRectangle\(this, l_rectangle);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPixelDeltaVector_1__hO\(this, \BasicArrayListD__new_0\);
+    jdisc := \jm_setPixelDeltaVector_1__hO__xBasicArrayListD\(this, \BasicArrayListD__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -68,7 +68,7 @@ begin
     return \MotionRectangle__uget_rectangle\(this);
     return 0;
 end function;
-impure function \MotionRectangle__m_setRectangle_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \MotionRectangle__m_setRectangle_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
     variable jdisc : jl;
 begin
@@ -81,7 +81,7 @@ begin
     return \MotionRectangle__uget_pixelDeltaVector\(this);
     return 0;
 end function;
-impure function \MotionRectangle__m_setPixelDeltaVector_1__pO\(this : jl; p_pixelDeltaVector : jl) return jl is
+impure function \MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList\(this : jl; p_pixelDeltaVector : jl) return jl is
     variable l_pixelDeltaVector : jl;
     variable jdisc : jl;
 begin
@@ -97,7 +97,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPixelDeltaVector_1__hO\(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this)));
+    jdisc := \jm_setPixelDeltaVector_1__hO__xBasicArrayList\(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this)));
     if (jexc /= 0) then
         return 0;
     end if;

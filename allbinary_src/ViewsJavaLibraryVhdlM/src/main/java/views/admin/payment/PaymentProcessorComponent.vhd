@@ -81,7 +81,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, l_paymentProcessorInterface);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, l_paymentProcessorInterface);
     if (jexc /= 0) then
         return 0;
     end if;

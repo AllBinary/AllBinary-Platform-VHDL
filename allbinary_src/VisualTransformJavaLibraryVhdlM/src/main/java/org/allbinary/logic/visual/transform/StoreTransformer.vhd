@@ -42,7 +42,7 @@ begin
         return 0;
     end if;
     jdisc := \StoreTransformer__initFields\(this);
-    jdisc := \jm_setURIResolver_1__hO\(this, \StoreUriResolver__new_2\(jm_getTransformInfoInterface_0(this), jm_getURIResolver_0(this)));
+    jdisc := \jm_setURIResolver_1__hO__xURIResolver\(this, \StoreUriResolver__new_2\(jm_getTransformInfoInterface_0(this), jm_getURIResolver_0(this)));
     if (jexc /= 0) then
         return 0;
     end if;

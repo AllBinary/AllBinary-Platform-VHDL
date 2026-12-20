@@ -73,7 +73,7 @@ begin
     return \AllBinaryRenderer__sget_instance\;
     return 0;
 end function;
-impure function \AllBinaryRenderer__m_setRunnable_1__pO\(this : jl; p_runnable : jl) return jl is
+impure function \AllBinaryRenderer__m_setRunnable_1__pO__xRunnable\(this : jl; p_runnable : jl) return jl is
     variable l_runnable : jl;
 begin
     l_runnable := p_runnable;

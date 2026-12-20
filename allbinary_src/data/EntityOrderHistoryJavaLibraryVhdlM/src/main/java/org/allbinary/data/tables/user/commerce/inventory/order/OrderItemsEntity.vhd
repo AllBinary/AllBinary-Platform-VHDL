@@ -70,7 +70,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OrderItemsEntity__m_insert_2__pSO\(this : jl; p_userName : jl; p_order : jl) return jl is
+impure function \OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface\(this : jl; p_userName : jl; p_order : jl) return jl is
     variable l_userName : jl;
     variable l_order : jl;
     variable l_vector : jl;
@@ -82,7 +82,7 @@ impure function \OrderItemsEntity__m_insert_2__pSO\(this : jl; p_userName : jl; 
     variable l_itemsArray : jl;
     variable l_itemsSize : jl;
     variable l_i : jl;
-    variable jfirst_N79454 : boolean;
+    variable jfirst_N79556 : boolean;
     variable l_item : jl;
     variable l_itemInterface : jl;
     variable jdisc : jl;
@@ -121,12 +121,12 @@ begin
         end if;
         l_itemsSize := jr_alen(l_itemsArray);
         l_i := 0;
-        jfirst_N79454 := true;
+        jfirst_N79556 := true;
         loop
-            if (not jfirst_N79454) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N79556) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N79454 := false;
+            jfirst_N79556 := false;
             if (not (l_i < l_itemsSize)) then
                 exit;
             end if;
@@ -314,7 +314,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_insert_1__hO\(this, l_vector);
+            jdisc := \jm_insert_1__hO__xBasicArrayList\(this, l_vector);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -378,7 +378,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_updateWhere_2__hOO\(this, l_whereHashMap, l_updateHashMap);
+        jdisc := \AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap\(this, l_whereHashMap, l_updateHashMap);
         if (jexc /= 0) then
             exit;
         end if;
@@ -404,7 +404,7 @@ impure function \OrderItemsEntity__m_isEverythingShipped_1__pS\(this : jl; p_ord
     variable l_itemStatusVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N82294 : boolean;
+    variable jfirst_N82396 : boolean;
     variable l_status : jl;
     variable l_e : jl;
     variable jdisc : jl;
@@ -420,12 +420,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N82294 := true;
+        jfirst_N82396 := true;
         loop
-            if (not jfirst_N82294) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N82396) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N82294 := false;
+            jfirst_N82396 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -470,7 +470,7 @@ impure function \OrderItemsEntity__m_getBasketReview_1__pS\(this : jl; p_orderId
     variable l_itemsArray : jl;
     variable l_itemsSize : jl;
     variable l_i : jl;
-    variable jfirst_N83165 : boolean;
+    variable jfirst_N83267 : boolean;
     variable l_itemHashMap : jl;
     variable l_item : jl;
     variable l_e : jl;
@@ -489,7 +489,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_items := \AbSqlBean__m_getRows_1__hO\(this, l_keyValues);
+        l_items := \AbSqlBean__m_getRows_1__hO__xHashMap\(this, l_keyValues);
         if (jexc /= 0) then
             exit;
         end if;
@@ -508,12 +508,12 @@ begin
             end if;
             l_itemsSize := jr_alen(l_itemsArray);
             l_i := 0;
-            jfirst_N83165 := true;
+            jfirst_N83267 := true;
             loop
-                if (not jfirst_N83165) then
-                    l_i := ji((l_i + 1));
+                if (not jfirst_N83267) then
+                    l_i := ji(l_i + 1);
                 end if;
-                jfirst_N83165 := false;
+                jfirst_N83267 := false;
                 if (not (l_i < l_itemsSize)) then
                     exit;
                 end if;
@@ -557,7 +557,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_addItem_1__hO\(l_basketReview, l_item);
+                jdisc := \jm_addItem_1__hO__xItem\(l_basketReview, l_item);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -981,12 +981,12 @@ begin
     return \AbSqlBean__m_dropTable_0\(this);
     return 0;
 end function;
-impure function \OrderItemsEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \OrderItemsEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
 begin
     l_values := p_values;
-    jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+    jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -82,7 +82,7 @@ begin
     l_anyType := p_anyType;
     l_serviceName := p_serviceName;
     l_properties := p_properties;
-    l_serviceRegistration := \jm_registerService_3__hSOO\(l_bundleContext, l_serviceName, l_anyType, l_properties);
+    l_serviceRegistration := \jm_registerService_3__hSOO__xString_Any_ABHashtable\(l_bundleContext, l_serviceName, l_anyType, l_properties);
     if (jexc /= 0) then
         return 0;
     end if;

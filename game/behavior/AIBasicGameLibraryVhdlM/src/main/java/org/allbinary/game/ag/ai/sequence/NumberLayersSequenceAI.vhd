@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NumberLayersSequenceAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -75,7 +75,7 @@ begin
             end if;
         end if;
     end if;
-    jdisc := \SequenceAI__m_processAI_1__hO\(this, l_allBinaryLayerManager);
+    jdisc := \SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;

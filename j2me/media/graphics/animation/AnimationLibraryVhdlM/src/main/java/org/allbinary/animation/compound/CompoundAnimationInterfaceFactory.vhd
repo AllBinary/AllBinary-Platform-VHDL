@@ -77,7 +77,7 @@ begin
     jfirst_N67160 := true;
     loop
         if (not jfirst_N67160) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67160 := false;
         if (not (l_index < l_size)) then
@@ -91,7 +91,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_createAnimation_1__hA\(this, l_animationInterfaceArray);
+    return \jm_createAnimation_1__hA__xAnimationA\(this, l_animationInterfaceArray);
     return 0;
 end function;
 impure function \CompoundAnimationInterfaceFactory__m_createArray_1__pI\(this : jl; p_size : jl) return jl is
@@ -101,7 +101,7 @@ begin
     return jgetf_EMPTY_ARRAY(\NullAnimationFactory__s_getFactoryInstance_0\);
     return 0;
 end function;
-impure function \CompoundAnimationInterfaceFactory__m_createAnimation_1__pA\(this : jl; p_animationInterfaceArray : jl) return jl is
+impure function \CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA\(this : jl; p_animationInterfaceArray : jl) return jl is
     variable l_animationInterfaceArray : jl;
 begin
     l_animationInterfaceArray := p_animationInterfaceArray;
@@ -113,7 +113,7 @@ begin
     return \CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP\(this);
     return 0;
 end function;
-impure function \CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
     variable l_size : jl;
     variable l_index : jl;
@@ -126,13 +126,13 @@ begin
     jfirst_N67688 := true;
     loop
         if (not jfirst_N67688) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67688 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := \jm_setInitialScale_1__hO\(jr_aget(\CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP\(this), l_index), l_scaleProperties);
+        jdisc := \jm_setInitialScale_1__hO__xScaleProperties\(jr_aget(\CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP\(this), l_index), l_scaleProperties);
         if (jexc /= 0) then
             exit;
         end if;

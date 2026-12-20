@@ -152,14 +152,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \GlobalsValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GlobalsValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
     return 0;
     return 0;
 end function;
-impure function \GlobalsValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GlobalsValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable jdisc : jl;
@@ -169,7 +169,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(\StoreFrontView__new_1\(\GlobalsValidation__uget_storeFrontInterface\(this)), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(\StoreFrontView__new_1\(\GlobalsValidation__uget_storeFrontInterface\(this)), l_document));
     if (jexc /= 0) then
         return 0;
     end if;

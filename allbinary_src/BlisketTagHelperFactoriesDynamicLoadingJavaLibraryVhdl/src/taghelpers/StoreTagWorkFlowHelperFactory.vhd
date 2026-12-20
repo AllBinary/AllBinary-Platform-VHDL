@@ -82,13 +82,13 @@ begin
     end if;
     return this;
 end function;
-impure function \StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO\(this : jl; p_propertiesHashMap : jl; p_pageContext : jl) return jl is
+impure function \StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext\(this : jl; p_propertiesHashMap : jl; p_pageContext : jl) return jl is
     variable l_propertiesHashMap : jl;
     variable l_pageContext : jl;
 begin
     l_propertiesHashMap := p_propertiesHashMap;
     l_pageContext := p_pageContext;
-    return \HelperFactory__s_getInstance_4__hSSOO\(\StoreTagWorkFlowHelperFactory__uget_FACTORYNAME\(this), \StoreTagWorkFlowHelperFactory__uget_CLASSNAME\(this), l_propertiesHashMap, l_pageContext);
+    return \HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext\(\StoreTagWorkFlowHelperFactory__uget_FACTORYNAME\(this), \StoreTagWorkFlowHelperFactory__uget_CLASSNAME\(this), l_propertiesHashMap, l_pageContext);
     return 0;
 end function;
 

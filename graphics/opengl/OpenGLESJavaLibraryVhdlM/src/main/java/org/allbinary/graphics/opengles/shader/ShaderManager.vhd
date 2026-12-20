@@ -39,7 +39,7 @@ begin
     end if;
     \ShaderManager__sinit\ := 1;
     jdisc := \Object__clinit\;
-    \ShaderManager__sv_instance\ := \ShaderManager__new_2\(((-1)), ((-1)));
+    \ShaderManager__sv_instance\ := \ShaderManager__new_2\((-1), (-1));
     return 0;
 end function;
 impure function \ShaderManager__initFields\(this : jl) return jl is
@@ -94,7 +94,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ShaderManager__m_load_4__pOSAI\(this : jl; p_gl : jl; p_resource : jl; p_shaderAsStringArray : jl; p_shaderType : jl) return jl is
+impure function \ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int\(this : jl; p_gl : jl; p_resource : jl; p_shaderAsStringArray : jl; p_shaderType : jl) return jl is
     variable l_gl : jl;
     variable l_resource : jl;
     variable l_shaderAsStringArray : jl;
@@ -104,10 +104,10 @@ begin
     l_resource := p_resource;
     l_shaderAsStringArray := p_shaderAsStringArray;
     l_shaderType := p_shaderType;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
-impure function \ShaderManager__m_loadShader_4__pOSOI\(this : jl; p_gl : jl; p_resource : jl; p_stringList : jl; p_shaderType : jl) return jl is
+impure function \ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int\(this : jl; p_gl : jl; p_resource : jl; p_stringList : jl; p_shaderType : jl) return jl is
     variable l_gl : jl;
     variable l_resource : jl;
     variable l_stringList : jl;
@@ -117,7 +117,7 @@ begin
     l_resource := p_resource;
     l_stringList := p_stringList;
     l_shaderType := p_shaderType;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

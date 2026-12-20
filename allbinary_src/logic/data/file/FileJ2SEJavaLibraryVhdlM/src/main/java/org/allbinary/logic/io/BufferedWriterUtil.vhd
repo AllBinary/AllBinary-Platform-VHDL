@@ -149,13 +149,13 @@ begin
             end if;
         end if;
     end if;
-    jdisc := \jm_write_2__hOS\(this, l_abFile, l_data);
+    jdisc := \jm_write_2__hOS__xAbFile_String\(this, l_abFile, l_data);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BufferedWriterUtil__m_overwrite_2__pOS\(this : jl; p_abFile : jl; p_data : jl) return jl is
+impure function \BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String\(this : jl; p_abFile : jl; p_data : jl) return jl is
     variable l_abFile : jl;
     variable l_data : jl;
     variable jdisc : jl;
@@ -208,13 +208,13 @@ begin
             end if;
         end if;
     end if;
-    jdisc := \jm_write_2__hOS\(this, l_abFile, l_data);
+    jdisc := \jm_write_2__hOS__xAbFile_String\(this, l_abFile, l_data);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BufferedWriterUtil__m_write_2__pOS\(this : jl; p_abFile : jl; p_data : jl) return jl is
+impure function \BufferedWriterUtil__m_write_2__pOS__xAbFile_String\(this : jl; p_abFile : jl; p_data : jl) return jl is
     variable l_abFile : jl;
     variable l_data : jl;
     variable l_fileOut : jl;
@@ -222,7 +222,7 @@ impure function \BufferedWriterUtil__m_write_2__pOS\(this : jl; p_abFile : jl; p
 begin
     l_abFile := p_abFile;
     l_data := p_data;
-    l_fileOut := \BufferedWriter__new_1\(\FileWriter__new_1\(\AbFileNativeUtil__s_get_1__hO\(l_abFile)));
+    l_fileOut := \BufferedWriter__new_1\(\FileWriter__new_1\(\AbFileNativeUtil__s_get_1__hO__xAbFile\(l_abFile)));
     if (jexc /= 0) then
         return 0;
     end if;

@@ -86,7 +86,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \CreateUserFactory__s_getInstance_1__hO\(l_hashMap);
+    return \CreateUserFactory__s_getInstance_1__hO__xHashMap\(l_hashMap);
     return 0;
 end function;
 impure function \NewUserFactory__s_getInstance_2__pOO\(p_httpServletRequest : jl; p_propertiesHashMap : jl) return jl is
@@ -112,7 +112,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        return \CreateUserFactory__s_getInstance_1__hO\(l_requestHashMap);
+        return \CreateUserFactory__s_getInstance_1__hO__xHashMap\(l_requestHashMap);
     else
         jdisc := jthrow(\Exception__new_1\(jr_str("Null HashMap")));
         if (jexc /= 0) then

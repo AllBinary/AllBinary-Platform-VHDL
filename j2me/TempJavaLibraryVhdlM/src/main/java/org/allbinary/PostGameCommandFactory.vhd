@@ -76,7 +76,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PostGameCommandFactory__m_addCommands_1__pO\(this : jl; p_canvas : jl) return jl is
+impure function \PostGameCommandFactory__m_addCommands_1__pO__xCanvas\(this : jl; p_canvas : jl) return jl is
     variable l_canvas : jl;
 begin
     l_canvas := p_canvas;

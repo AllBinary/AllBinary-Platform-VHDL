@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLImageUtilBase__m_paint_3__pOOI\(this : jl; p_alphaBitmap : jl; p_originalBitmap : jl; p_index : jl) return jl is
+impure function \OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int\(this : jl; p_alphaBitmap : jl; p_originalBitmap : jl; p_index : jl) return jl is
     variable l_alphaBitmap : jl;
     variable l_originalBitmap : jl;
     variable l_index : jl;
@@ -66,7 +66,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLImageUtilBase__m_paint_4__pOOIO\(this : jl; p_colorBitmap : jl; p_originalBitmap : jl; p_alpha : jl; p_basicColor : jl) return jl is
+impure function \OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor\(this : jl; p_colorBitmap : jl; p_originalBitmap : jl; p_alpha : jl; p_basicColor : jl) return jl is
     variable l_colorBitmap : jl;
     variable l_originalBitmap : jl;
     variable l_alpha : jl;
@@ -94,7 +94,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLImageUtilBase__m_createImageFromInputStream_1__pO\(this : jl; p_inputStream : jl) return jl is
+impure function \OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream\(this : jl; p_inputStream : jl) return jl is
     variable l_inputStream : jl;
     variable jdisc : jl;
 begin

@@ -108,7 +108,7 @@ begin
     jfirst_N66717 := true;
     loop
         if (not jfirst_N66717) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66717 := false;
         if (not (l_index < l_size)) then

@@ -73,7 +73,7 @@ begin
     return \ModifierBaseProcessor__sget_instance\;
     return 0;
 end function;
-impure function \ModifierBaseProcessor__m_updateColor_5__pOOOIO\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_index : jl; p_basicColor : jl) return jl is
+impure function \ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_index : jl; p_basicColor : jl) return jl is
     variable l_imageModifierUtil : jl;
     variable l_originalImage : jl;
     variable l_imageToShow : jl;
@@ -87,7 +87,7 @@ begin
     l_basicColor := p_basicColor;
     return 0;
 end function;
-impure function \ModifierBaseProcessor__m_updateAlpha_5__pOOOII\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_index : jl; p_alpha : jl) return jl is
+impure function \ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_index : jl; p_alpha : jl) return jl is
     variable l_imageModifierUtil : jl;
     variable l_originalImage : jl;
     variable l_imageToShow : jl;

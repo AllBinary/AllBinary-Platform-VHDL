@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PathAnimation__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -92,7 +92,7 @@ impure function \PathAnimation__m_nextFrame_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \PathAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \PathAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -108,7 +108,7 @@ impure function \PathAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p
     variable l_point : jl;
     variable l_start : jl;
     variable l_index : jl;
-    variable jfirst_N76923 : boolean;
+    variable jfirst_N76938 : boolean;
     variable jdisc : jl;
     variable l_e : jl;
 begin
@@ -148,12 +148,12 @@ begin
                 l_point := 0;
                 l_start := ji((l_size - 2));
                 l_index := 0;
-                jfirst_N76923 := true;
+                jfirst_N76938 := true;
                 loop
-                    if (not jfirst_N76923) then
-                        l_index := ji((l_index + 1));
+                    if (not jfirst_N76938) then
+                        l_index := ji(l_index + 1);
                     end if;
-                    jfirst_N76923 := false;
+                    jfirst_N76938 := false;
                     if (not (l_index < ji((l_size - 1)))) then
                         exit;
                     end if;
@@ -166,7 +166,7 @@ begin
                         if (jexc /= 0) then
                             exit;
                         end if;
-                    elsif jt(\jm_isVisited_1__hO\(l_geographicMapCellHistory, l_geographicMapCellPosition)) then
+                    elsif jt(\jm_isVisited_1__hO__xGeographicMapCellPosition\(l_geographicMapCellHistory, l_geographicMapCellPosition)) then
                         jdisc := \jm_setBasicColorP_1__hO\(this, \PathAnimation__uget_endColor\(this));
                         if (jexc /= 0) then
                             exit;
@@ -201,7 +201,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_paint_4__hOOOO\(\PathAnimation__uget_linePathAnimation\(this), l_graphics, l_point, l_nextPoint, l_tiledLayer);
+                    jdisc := \jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer\(\PathAnimation__uget_linePathAnimation\(this), l_graphics, l_point, l_nextPoint, l_tiledLayer);
                     if (jexc /= 0) then
                         exit;
                     end if;

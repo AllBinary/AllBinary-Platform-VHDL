@@ -87,7 +87,7 @@ begin
     return \WebCommandProcessor__sget_instance\;
     return 0;
 end function;
-impure function \WebCommandProcessor__m_process_3__pOOO\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
+impure function \WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
     variable l_midletCommandListener : jl;
     variable l_command : jl;
     variable l_canvas : jl;

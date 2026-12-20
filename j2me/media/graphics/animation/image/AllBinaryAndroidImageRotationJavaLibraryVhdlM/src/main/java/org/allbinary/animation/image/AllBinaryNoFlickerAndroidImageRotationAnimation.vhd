@@ -84,7 +84,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages\(this), 1, \jm_createImage_1__hO\(\ImageCopyUtil__s_getInstance_0\, l_image));
+    jdisc := jr_aset(\AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages\(this), 1, \jm_createImage_1__hO__xImage\(\ImageCopyUtil__s_getInstance_0\, l_image));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,7 +102,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_changed : jl;
     variable jdisc : jl;
@@ -116,7 +116,7 @@ begin
         end if;
         l_changed := 1;
     end if;
-    jdisc := \ImageBaseRotationAnimation__m_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -132,12 +132,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_basicColor := p_basicColor;
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -197,7 +197,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setRotate_3__hDDD\(\AllBinaryNoFlickerAndroidImageRotationAnimation__uget_matrix\(this), jd2f(jl2d(ji((0 - \AllBinaryNoFlickerAndroidImageRotationAnimation__uget_increment\(this))))), jd2f(jl2d(\AllBinaryNoFlickerAndroidImageRotationAnimation__uget_halfWidth\(this))), jd2f(jl2d(\AllBinaryNoFlickerAndroidImageRotationAnimation__uget_halfHeight\(this))));
+    jdisc := \jm_setRotate_3__hDDD\(\AllBinaryNoFlickerAndroidImageRotationAnimation__uget_matrix\(this), jd2f(jl2d(ji(0 - \AllBinaryNoFlickerAndroidImageRotationAnimation__uget_increment\(this)))), jd2f(jl2d(\AllBinaryNoFlickerAndroidImageRotationAnimation__uget_halfWidth\(this))), jd2f(jl2d(\AllBinaryNoFlickerAndroidImageRotationAnimation__uget_halfHeight\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -267,7 +267,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

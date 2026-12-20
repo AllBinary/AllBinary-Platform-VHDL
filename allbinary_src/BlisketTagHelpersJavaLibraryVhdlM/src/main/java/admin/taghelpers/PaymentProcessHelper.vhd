@@ -44,7 +44,7 @@ begin
         return 0;
     end if;
     jdisc := \PaymentProcessHelper__initFields\(this);
-    l_transformInfoInterface := \TransformInfoHttpFactory__s_getInstance_2__hOO\(l_propertiesHashMap, l_pageContext);
+    l_transformInfoInterface := \TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext\(l_propertiesHashMap, l_pageContext);
     if (jexc /= 0) then
         return 0;
     end if;

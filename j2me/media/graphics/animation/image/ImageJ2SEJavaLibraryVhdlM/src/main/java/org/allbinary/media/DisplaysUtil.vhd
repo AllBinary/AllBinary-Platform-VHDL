@@ -92,7 +92,7 @@ impure function \DisplaysUtil__m_getScreenSizesAsRectangleArray_0\(this : jl) re
     variable l_size : jl;
     variable l_rectangleArray : jl;
     variable l_index : jl;
-    variable jfirst_N67116 : boolean;
+    variable jfirst_N67128 : boolean;
     variable jdisc : jl;
 begin
     l_graphicsEnvironment := \GraphicsEnvironment__s_getLocalGraphicsEnvironment_0\;
@@ -112,12 +112,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N67116 := true;
+    jfirst_N67128 := true;
     loop
-        if (not jfirst_N67116) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N67128) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N67116 := false;
+        jfirst_N67128 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

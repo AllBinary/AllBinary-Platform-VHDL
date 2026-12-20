@@ -59,7 +59,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HtmlMetaAttributeData__m_equals_1__pO\(this : jl; p_htmlMetaAttributeData : jl) return jl is
+impure function \HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData\(this : jl; p_htmlMetaAttributeData : jl) return jl is
     variable l_htmlMetaAttributeData : jl;
 begin
     l_htmlMetaAttributeData := p_htmlMetaAttributeData;

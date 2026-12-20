@@ -53,7 +53,7 @@ begin
     end if;
     jdisc := \VectorExplosionAnimationFactory__initFields\(this);
     jdisc := \VectorExplosionAnimationFactory__uset_animationBehaviorFactory\(this, l_animationBehaviorFactory);
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -71,7 +71,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
     variable l_vectorRotationAnimationInterface : jl;
     variable l_frame : jl;
@@ -95,7 +95,7 @@ begin
     return \VectorRotationAnimation__new_3\(l_points, jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(\VectorExplosionAnimationFactory__uget_animationBehaviorFactory\(this)));
     return 0;
 end function;
-impure function \VectorExplosionAnimationFactory__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin

@@ -66,14 +66,14 @@ begin
     end if;
     return this;
 end function;
-impure function \BaseSecretComposite__m_encrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \BaseSecretComposite__m_encrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
 begin
     l_array := p_array;
     return jgetf_NULL_BYTE_ARRAY(\NullUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \BaseSecretComposite__m_decrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \BaseSecretComposite__m_decrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
 begin
     l_array := p_array;

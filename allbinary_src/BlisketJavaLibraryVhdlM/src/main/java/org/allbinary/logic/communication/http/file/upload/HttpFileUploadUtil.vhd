@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HttpFileUploadUtil__m_isValid_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \HttpFileUploadUtil__m_isValid_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
@@ -89,7 +89,7 @@ begin
         if jisa(jclass(l_anyType), jcid_FileItem) then
             return 1;
         else
-            jdisc := jthrow(\Exception__new_1\(jr_concat(jr_str("Object Not Instance Of FileItem but is: "), \ClassUtil__s_viewAll_2__hOS\(l_anyType, jgetf_NEW_LINE(\CommonSeps__s_getInstance_0\)))));
+            jdisc := jthrow(\Exception__new_1\(jr_concat(jr_str("Object Not Instance Of FileItem but is: "), \ClassUtil__s_viewAll_2__hOS__xAny_String\(l_anyType, jgetf_NEW_LINE(\CommonSeps__s_getInstance_0\)))));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -98,7 +98,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \HttpFileUploadUtil__s_log_1__pO\(p_fileItem : jl) return jl is
+impure function \HttpFileUploadUtil__s_log_1__pO__xFileItemStream\(p_fileItem : jl) return jl is
     variable jdisc : jl;
     variable l_fileItem : jl;
     variable l_logUtil : jl;
@@ -179,7 +179,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HttpFileUploadUtil__s_log_1__pO\(p_fileItem : jl) return jl is
+impure function \HttpFileUploadUtil__s_log_1__pO__xFileItem\(p_fileItem : jl) return jl is
     variable jdisc : jl;
     variable l_fileItem : jl;
     variable l_logUtil : jl;

@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PathFindingNodeCostInfoFactory__m_create_5__pOOOLL\(this : jl; p_geographicMapInterface : jl; p_goingToGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl; p_costFromStart : jl; p_costToEnd : jl) return jl is
+impure function \PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long\(this : jl; p_geographicMapInterface : jl; p_goingToGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl; p_costFromStart : jl; p_costToEnd : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_goingToGeographicMapCellPosition : jl;
     variable l_geographicMapCellPosition : jl;
@@ -68,7 +68,7 @@ begin
     l_costToEnd := p_costToEnd;
     return 0;
 end function;
-impure function \PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO\(this : jl; p_geographicMapInterface : jl; p_comingFromGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_geographicMapInterface : jl; p_comingFromGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_comingFromGeographicMapCellPosition : jl;
     variable l_geographicMapCellPosition : jl;
@@ -80,11 +80,11 @@ begin
     l_geographicMapInterface := p_geographicMapInterface;
     l_comingFromGeographicMapCellPosition := p_comingFromGeographicMapCellPosition;
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_geographicMapCellType := \jm_getCellTypeAt_1__hO\(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
+    l_geographicMapCellType := \jm_getCellTypeAt_1__hO__xGeographicMapCellPosition\(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_geographicMapCellType2 := \jm_getCellTypeAt_1__hO\(l_geographicMapInterface, l_geographicMapCellPosition);
+    l_geographicMapCellType2 := \jm_getCellTypeAt_1__hO__xGeographicMapCellPosition\(l_geographicMapInterface, l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;

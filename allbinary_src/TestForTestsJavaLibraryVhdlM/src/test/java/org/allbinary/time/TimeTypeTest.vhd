@@ -68,16 +68,16 @@ begin
     return 0;
 end function;
 impure function \TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0\(this : jl) return jl is
-    variable jiterable_N67060 : jl;
-    variable jiterator_N67060 : jl;
+    variable jiterable_N67050 : jl;
+    variable jiterator_N67050 : jl;
     variable l_h : jl;
     variable l_util : jl;
     variable jdisc : jl;
 begin
-    jiterable_N67060 := jr_arrayOf(jl_vec'(0, 1, 2, 3, 4, 5));
-    jiterator_N67060 := jm_iterator_0(jiterable_N67060);
-    while ((jexc = 0) and (jm_hasNext_0(jiterator_N67060) /= 0)) loop
-        l_h := jm_next_0(jiterator_N67060);
+    jiterable_N67050 := jr_arrayOf(jl_vec'(0, 1, 2, 3, 4, 5));
+    jiterator_N67050 := jm_iterator_0(jiterable_N67050);
+    while ((jexc = 0) and (jm_hasNext_0(jiterator_N67050) /= 0)) loop
+        l_h := jm_next_0(jiterator_N67050);
         l_util := \TestableTimeTypeUtil__new_1\(l_h);
         if (jexc /= 0) then
             exit;
@@ -93,16 +93,16 @@ begin
     return 0;
 end function;
 impure function \TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0\(this : jl) return jl is
-    variable jiterable_N67282 : jl;
-    variable jiterator_N67282 : jl;
+    variable jiterable_N67272 : jl;
+    variable jiterator_N67272 : jl;
     variable l_h : jl;
     variable l_util : jl;
     variable jdisc : jl;
 begin
-    jiterable_N67282 := jr_arrayOf(jl_vec'(19, 20, 21, 22, 23));
-    jiterator_N67282 := jm_iterator_0(jiterable_N67282);
-    while ((jexc = 0) and (jm_hasNext_0(jiterator_N67282) /= 0)) loop
-        l_h := jm_next_0(jiterator_N67282);
+    jiterable_N67272 := jr_arrayOf(jl_vec'(19, 20, 21, 22, 23));
+    jiterator_N67272 := jm_iterator_0(jiterable_N67272);
+    while ((jexc = 0) and (jm_hasNext_0(jiterator_N67272) /= 0)) loop
+        l_h := jm_next_0(jiterator_N67272);
         l_util := \TestableTimeTypeUtil__new_1\(l_h);
         if (jexc /= 0) then
             exit;
@@ -118,16 +118,16 @@ begin
     return 0;
 end function;
 impure function \TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0\(this : jl) return jl is
-    variable jiterable_N67500 : jl;
-    variable jiterator_N67500 : jl;
+    variable jiterable_N67490 : jl;
+    variable jiterator_N67490 : jl;
     variable l_h : jl;
     variable l_util : jl;
     variable jdisc : jl;
 begin
-    jiterable_N67500 := jr_arrayOf(jl_vec'(6, 18));
-    jiterator_N67500 := jm_iterator_0(jiterable_N67500);
-    while ((jexc = 0) and (jm_hasNext_0(jiterator_N67500) /= 0)) loop
-        l_h := jm_next_0(jiterator_N67500);
+    jiterable_N67490 := jr_arrayOf(jl_vec'(6, 18));
+    jiterator_N67490 := jm_iterator_0(jiterable_N67490);
+    while ((jexc = 0) and (jm_hasNext_0(jiterator_N67490) /= 0)) loop
+        l_h := jm_next_0(jiterator_N67490);
         l_util := \TestableTimeTypeUtil__new_1\(l_h);
         if (jexc /= 0) then
             exit;
@@ -167,8 +167,8 @@ begin
 end function;
 impure function \TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0\(this : jl) return jl is
     variable l_util : jl;
-    variable jiterable_N67988 : jl;
-    variable jiterator_N67988 : jl;
+    variable jiterable_N67978 : jl;
+    variable jiterator_N67978 : jl;
     variable l_h : jl;
     variable l_millis : jl;
     variable jdisc : jl;
@@ -177,10 +177,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jiterable_N67988 := jr_arrayOf(jl_vec'(0, 6, 12, 18, 23));
-    jiterator_N67988 := jm_iterator_0(jiterable_N67988);
-    while ((jexc = 0) and (jm_hasNext_0(jiterator_N67988) /= 0)) loop
-        l_h := jm_next_0(jiterator_N67988);
+    jiterable_N67978 := jr_arrayOf(jl_vec'(0, 6, 12, 18, 23));
+    jiterator_N67978 := jm_iterator_0(jiterable_N67978);
+    while ((jexc = 0) and (jm_hasNext_0(jiterator_N67978) /= 0)) loop
+        l_h := jm_next_0(jiterator_N67978);
         l_millis := \TimeTypeTest__s_millisForHourLocal_1__hI\(l_h);
         if (jexc /= 0) then
             exit;
@@ -197,22 +197,22 @@ begin
 end function;
 impure function \TimeTypeTest__m_isNight_long_expected_ranges_0\(this : jl) return jl is
     variable l_util : jl;
-    variable jiterable_N68264 : jl;
-    variable jiterator_N68264 : jl;
+    variable jiterable_N68254 : jl;
+    variable jiterator_N68254 : jl;
     variable l_h : jl;
     variable l_millis : jl;
     variable jdisc : jl;
-    variable jiterable_N68480 : jl;
-    variable jiterator_N68480 : jl;
+    variable jiterable_N68470 : jl;
+    variable jiterator_N68470 : jl;
 begin
     l_util := \TimeTypeUtil__new_0\;
     if (jexc /= 0) then
         return 0;
     end if;
-    jiterable_N68264 := jr_arrayOf(jl_vec'(0, 1, 2, 3, 4, 5, 19, 20, 21, 22, 23));
-    jiterator_N68264 := jm_iterator_0(jiterable_N68264);
-    while ((jexc = 0) and (jm_hasNext_0(jiterator_N68264) /= 0)) loop
-        l_h := jm_next_0(jiterator_N68264);
+    jiterable_N68254 := jr_arrayOf(jl_vec'(0, 1, 2, 3, 4, 5, 19, 20, 21, 22, 23));
+    jiterator_N68254 := jm_iterator_0(jiterable_N68254);
+    while ((jexc = 0) and (jm_hasNext_0(jiterator_N68254) /= 0)) loop
+        l_h := jm_next_0(jiterator_N68254);
         l_millis := \TimeTypeTest__s_millisForHourLocal_1__hI\(l_h);
         if (jexc /= 0) then
             exit;
@@ -225,10 +225,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jiterable_N68480 := jr_arrayOf(jl_vec'(6, 7, 12, 18));
-    jiterator_N68480 := jm_iterator_0(jiterable_N68480);
-    while ((jexc = 0) and (jm_hasNext_0(jiterator_N68480) /= 0)) loop
-        l_h := jm_next_0(jiterator_N68480);
+    jiterable_N68470 := jr_arrayOf(jl_vec'(6, 7, 12, 18));
+    jiterator_N68470 := jm_iterator_0(jiterable_N68470);
+    while ((jexc = 0) and (jm_hasNext_0(jiterator_N68470) /= 0)) loop
+        l_h := jm_next_0(jiterator_N68470);
         l_millis := \TimeTypeTest__s_millisForHourLocal_1__hI\(l_h);
         if (jexc /= 0) then
             exit;
@@ -273,8 +273,8 @@ begin
 end function;
 impure function \TimeTypeTest__m_boundaries_day_for_long_based_api_0\(this : jl) return jl is
     variable l_util : jl;
-    variable jiterable_N69052 : jl;
-    variable jiterator_N69052 : jl;
+    variable jiterable_N69042 : jl;
+    variable jiterator_N69042 : jl;
     variable l_h : jl;
     variable l_millis : jl;
     variable jdisc : jl;
@@ -283,10 +283,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jiterable_N69052 := jr_arrayOf(jl_vec'(6, 18));
-    jiterator_N69052 := jm_iterator_0(jiterable_N69052);
-    while ((jexc = 0) and (jm_hasNext_0(jiterator_N69052) /= 0)) loop
-        l_h := jm_next_0(jiterator_N69052);
+    jiterable_N69042 := jr_arrayOf(jl_vec'(6, 18));
+    jiterator_N69042 := jm_iterator_0(jiterable_N69042);
+    while ((jexc = 0) and (jm_hasNext_0(jiterator_N69042) /= 0)) loop
+        l_h := jm_next_0(jiterator_N69042);
         l_millis := \TimeTypeTest__s_millisForHourLocal_1__hI\(l_h);
         if (jexc /= 0) then
             exit;
@@ -336,13 +336,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Assertions__s_assertSame_2__hOO\(l_a, l_b);
+    jdisc := \Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil\(l_a, l_b);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
--- jclass TestableTimeTypeUtil extends Object
+-- jclass TestableTimeTypeUtil extends TimeTypeUtil
 -- jfield TestableTimeTypeUtil hour
 -- jouter TestableTimeTypeUtil TimeTypeTest
 variable \TestableTimeTypeUtil__sinit\ : jl := 0;
@@ -353,41 +353,41 @@ begin
         return 0;
     end if;
     \TestableTimeTypeUtil__sinit\ := 1;
-    jdisc := \Object__clinit\;
+    jdisc := \TimeTypeUtil__clinit\;
     return 0;
 end function;
 impure function \TestableTimeTypeUtil__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \TimeTypeTest__init_1\(this : jl; p_hour : jl) return jl is
+impure function \TestableTimeTypeUtil__init_1\(this : jl; p_hour : jl) return jl is
     variable l_hour : jl;
     variable jdisc : jl;
 begin
     l_hour := p_hour;
-    jdisc := \Object__init_0\(this);
+    jdisc := \TimeTypeUtil__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \TimeTypeTest__initFields\(this);
-    jdisc := \TimeTypeTest__uset_hour\(this, l_hour);
+    jdisc := \TestableTimeTypeUtil__initFields\(this);
+    jdisc := \TestableTimeTypeUtil__uset_hour\(this, l_hour);
     return 0;
 end function;
-impure function \TimeTypeTest__new_1\(p_hour : jl) return jl is
+impure function \TestableTimeTypeUtil__new_1\(p_hour : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \TimeTypeTest__clinit\;
-    this := jnew(jcid_TimeTypeTest, jsize_TimeTypeTest);
-    jdisc := \TimeTypeTest__init_1\(this, p_hour);
+    jdisc := \TestableTimeTypeUtil__clinit\;
+    this := jnew(jcid_TestableTimeTypeUtil, jsize_TestableTimeTypeUtil);
+    jdisc := \TestableTimeTypeUtil__init_1\(this, p_hour);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \TimeTypeTest__m_getHourOfDay_0\(this : jl) return jl is
+impure function \TestableTimeTypeUtil__m_getHourOfDay_0\(this : jl) return jl is
 begin
-    return \TimeTypeTest__uget_hour\(this);
+    return \TestableTimeTypeUtil__uget_hour\(this);
     return 0;
 end function;
 

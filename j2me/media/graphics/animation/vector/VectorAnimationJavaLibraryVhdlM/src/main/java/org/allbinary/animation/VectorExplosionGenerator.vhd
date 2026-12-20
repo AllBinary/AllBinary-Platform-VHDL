@@ -92,7 +92,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VectorExplosionGenerator__m_createList_3__pOIO\(this : jl; p_list : jl; p_howMuch : jl; p_type : jl) return jl is
+impure function \VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType\(this : jl; p_list : jl; p_howMuch : jl; p_type : jl) return jl is
     variable l_list : jl;
     variable l_howMuch : jl;
     variable l_type : jl;
@@ -119,7 +119,7 @@ begin
     jfirst_N67412 := true;
     loop
         if (not jfirst_N67412) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67412 := false;
         if (not (l_index < l_size)) then
@@ -141,10 +141,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_createListFromPoints_4__hOAIO\(this, l_list, l_points, l_howMuch, l_type);
+    return \jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType\(this, l_list, l_points, l_howMuch, l_type);
     return 0;
 end function;
-impure function \VectorExplosionGenerator__m_getInstance_3__pAIO\(this : jl; p_points : jl; p_howMuch : jl; p_type : jl) return jl is
+impure function \VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType\(this : jl; p_points : jl; p_howMuch : jl; p_type : jl) return jl is
     variable l_points : jl;
     variable l_howMuch : jl;
     variable l_type : jl;
@@ -155,7 +155,7 @@ begin
     l_points := p_points;
     l_howMuch := p_howMuch;
     l_type := p_type;
-    l_pointsBasicArrayList := \jm_getInstanceStartFrame_4__hAIOZ\(this, l_points, l_howMuch, l_type, 1);
+    l_pointsBasicArrayList := \jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean\(this, l_points, l_howMuch, l_type, 1);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -163,14 +163,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_newPoints := \jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI\(\VectorExplosionGenerator__uget_vectorAnimationUtil\(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
+    l_newPoints := \jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int\(\VectorExplosionGenerator__uget_vectorAnimationUtil\(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
     if (jexc /= 0) then
         return 0;
     end if;
     return l_newPoints;
     return 0;
 end function;
-impure function \VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ\(this : jl; p_points : jl; p_howMuch : jl; p_type : jl; p_startFrame : jl) return jl is
+impure function \VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean\(this : jl; p_points : jl; p_howMuch : jl; p_type : jl; p_startFrame : jl) return jl is
     variable l_points : jl;
     variable l_howMuch : jl;
     variable l_type : jl;
@@ -191,7 +191,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_pointsBasicArrayList, \jm_createPointsBasicArrayList_1__hA\(this, l_points));
+        jdisc := \jm_add_1__hO\(l_pointsBasicArrayList, \jm_createPointsBasicArrayList_1__hA__xintAA\(this, l_points));
         if (jexc /= 0) then
             exit;
         end if;
@@ -203,15 +203,15 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_pointBasicArrayList := \jm_createListFromPoints_4__hOAIO\(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
+            l_pointBasicArrayList := \jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType\(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_pointsBasicArrayList, l_pointBasicArrayList);
+            jdisc := \jm_add_1__hO__xBasicArrayList\(l_pointsBasicArrayList, l_pointBasicArrayList);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_frameIndex := ji((l_frameIndex + 1));
+            l_frameIndex := ji(l_frameIndex + 1);
         end loop;
         if (jexc /= 0) then
             exit;
@@ -238,7 +238,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VectorExplosionGenerator__m_createListFromPoints_4__pOAIO\(this : jl; p_tempBasicArrayList : jl; p_points : jl; p_howMuch : jl; p_type : jl) return jl is
+impure function \VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType\(this : jl; p_tempBasicArrayList : jl; p_points : jl; p_howMuch : jl; p_type : jl) return jl is
     variable l_tempBasicArrayList : jl;
     variable l_points : jl;
     variable l_howMuch : jl;
@@ -271,7 +271,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
             if (l_index >= jr_alen(l_points)) then
                 exit;
             end if;
@@ -279,12 +279,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_sectionBasicArrayList := \RandomTranslation__s_getInstance_2__hOI\(l_sectionBasicArrayList, l_howMuch);
+        l_sectionBasicArrayList := \RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int\(l_sectionBasicArrayList, l_howMuch);
         if (jexc /= 0) then
             exit;
         end if;
         if (l_type = \VectorExplosionGenerator__uget_ROTATION\(this)) then
-            l_sectionBasicArrayList := \jm_getInstanceList_2__hOI\(\VectorExplosionGenerator__uget_randomRotationFactory\(this), l_sectionBasicArrayList, l_howMuch);
+            l_sectionBasicArrayList := \jm_getInstanceList_2__hOI__xBasicArrayList_int\(\VectorExplosionGenerator__uget_randomRotationFactory\(this), l_sectionBasicArrayList, l_howMuch);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -297,7 +297,7 @@ begin
         jfirst_N69374 := true;
         loop
             if (not jfirst_N69374) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N69374 := false;
             if (not (l_index2 < l_size)) then
@@ -318,7 +318,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
     end loop;
     if (jexc /= 0) then
@@ -327,7 +327,7 @@ begin
     return l_pointBasicArrayList;
     return 0;
 end function;
-impure function \VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA\(this : jl; p_points : jl) return jl is
+impure function \VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA\(this : jl; p_points : jl) return jl is
     variable l_points : jl;
     variable jdisc : jl;
     variable l_firstPointBasicArrayList : jl;
@@ -354,7 +354,7 @@ begin
     jfirst_N70022 := true;
     loop
         if (not jfirst_N70022) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70022 := false;
         if (not (l_index < jr_alen(l_points))) then

@@ -62,7 +62,7 @@ impure function \UpdateTaxValidationView__m_isValid_0\(this : jl) return jl is
     variable l_count : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N74074 : boolean;
+    variable jfirst_N75202 : boolean;
     variable l_aStreetAddress : jl;
 begin
     jdisc := \UpdateTaxValidationView__uset_streetAddress\(this, \StreetAddress__new_1\(jm_getRequest_0(this)));
@@ -93,12 +93,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N74074 := true;
+    jfirst_N75202 := true;
     loop
-        if (not jfirst_N74074) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75202) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74074 := false;
+        jfirst_N75202 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -107,7 +107,7 @@ begin
             exit;
         end if;
         if (\jm_compareTo_1__hS\(jm_getName_0(l_aStreetAddress), \ShippingAddressData__sget_TAX\) = 0) then
-            l_count := ji((l_count + 1));
+            l_count := ji(l_count + 1);
         end if;
     end loop;
     if (jexc /= 0) then
@@ -129,7 +129,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \UpdateTaxValidationView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UpdateTaxValidationView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

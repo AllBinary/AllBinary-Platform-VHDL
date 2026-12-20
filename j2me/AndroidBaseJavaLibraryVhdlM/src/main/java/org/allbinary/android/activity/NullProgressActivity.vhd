@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullProgressActivity__m_runOnUiThread_1__pO\(this : jl; p_action : jl) return jl is
+impure function \NullProgressActivity__m_runOnUiThread_1__pO__xRunnable\(this : jl; p_action : jl) return jl is
     variable l_action : jl;
 begin
     l_action := p_action;

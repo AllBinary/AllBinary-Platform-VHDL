@@ -68,7 +68,7 @@ begin
     end if;
     return this;
 end function;
-impure function \FlockingAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_maxDistance : jl;
     variable l_farAllbinaryLayer : jl;
@@ -78,7 +78,7 @@ impure function \FlockingAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManag
     variable l_allBinaryLayer : jl;
     variable l_ownerLayerInterface : jl;
     variable l_index : jl;
-    variable jfirst_N80771 : boolean;
+    variable jfirst_N80907 : boolean;
     variable l_distance : jl;
     variable jdisc : jl;
 begin
@@ -100,12 +100,12 @@ begin
     l_allBinaryLayer := 0;
     l_ownerLayerInterface := 0;
     l_index := 0;
-    jfirst_N80771 := true;
+    jfirst_N80907 := true;
     loop
-        if (not jfirst_N80771) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N80907) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N80771 := false;
+        jfirst_N80907 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -114,7 +114,7 @@ begin
             exit;
         end if;
         if (jm_getType_0(l_allBinaryLayer) /= \WeaponLayer__s_getStaticType_0\) then
-            l_distance := \jm_getXYDistance_1__hO\(this, l_allBinaryLayer);
+            l_distance := \jm_getXYDistance_1__hO__xAllBinaryLayer\(this, l_allBinaryLayer);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -161,7 +161,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \FlockingAI__m_getXYDistance_1__pO\(this : jl; p_allBinaryLayer : jl) return jl is
+impure function \FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer\(this : jl; p_allBinaryLayer : jl) return jl is
     variable l_allBinaryLayer : jl;
     variable l_ownerLayerInterface : jl;
     variable l_xTotalDistance : jl;

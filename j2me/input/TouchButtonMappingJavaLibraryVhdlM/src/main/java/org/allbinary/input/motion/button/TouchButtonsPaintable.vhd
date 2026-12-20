@@ -69,14 +69,14 @@ begin
     end if;
     return this;
 end function;
-impure function \TouchButtonsPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TouchButtonsPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_list : jl;
     variable jdisc : jl;
     variable l_touchButton : jl;
     variable l_index : jl;
-    variable jfirst_N68955 : boolean;
-    variable jfirst_N69114 : boolean;
+    variable jfirst_N68982 : boolean;
+    variable jfirst_N69141 : boolean;
 begin
     l_graphics := p_graphics;
     l_list := jm_getList_0(\TouchButtonsPaintable__uget_touchButtonFactory\(this));
@@ -89,9 +89,9 @@ begin
     end if;
     l_touchButton := 0;
     l_index := jm_size_0(l_list);
-    jfirst_N68955 := true;
+    jfirst_N68982 := true;
     loop
-        jfirst_N68955 := false;
+        jfirst_N68982 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -100,7 +100,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_paint_1__hO\(l_touchButton, l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(l_touchButton, l_graphics);
         if (jexc /= 0) then
             exit;
         end if;
@@ -109,9 +109,9 @@ begin
         return 0;
     end if;
     l_index := jm_size_0(l_list);
-    jfirst_N69114 := true;
+    jfirst_N69141 := true;
     loop
-        jfirst_N69114 := false;
+        jfirst_N69141 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -120,7 +120,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_paintHint_1__hO\(l_touchButton, l_graphics);
+        jdisc := \jm_paintHint_1__hO__xGraphics\(l_touchButton, l_graphics);
         if (jexc /= 0) then
             exit;
         end if;

@@ -39,7 +39,7 @@ begin
     end if;
     \GameKeyEvent__sinit\ := 1;
     jdisc := \AllBinaryEventObject__clinit\;
-    \GameKeyEvent__sv_NONE\ := \GameKeyEvent__new_6\(jgetf_NULL_OBJECT(\NullUtil__s_getInstance_0\), ((-1)), ((-1)), ((-1)), ((-1)), 0);
+    \GameKeyEvent__sv_NONE\ := \GameKeyEvent__new_6\(jgetf_NULL_OBJECT(\NullUtil__s_getInstance_0\), (-1), (-1), (-1), (-1), 0);
     return 0;
 end function;
 impure function \GameKeyEvent__initFields\(this : jl) return jl is
@@ -107,12 +107,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GameKeyEvent__m_init_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \GameKeyEvent__m_init_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
     l_anyType := p_anyType;
-    jdisc := \jm_setSource_1__hO\(this, l_anyType);
+    jdisc := \jm_setSource_1__hO__xAny\(this, l_anyType);
     if (jexc /= 0) then
         return 0;
     end if;

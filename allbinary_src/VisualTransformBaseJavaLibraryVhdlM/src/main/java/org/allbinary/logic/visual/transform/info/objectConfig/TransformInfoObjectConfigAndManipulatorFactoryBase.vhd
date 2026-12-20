@@ -57,7 +57,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_objectConfigFileAbPath : jl) return jl is
+impure function \TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_objectConfigFileAbPath : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable l_objectConfigFileAbPath : jl;
@@ -72,7 +72,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl) return jl is
+impure function \TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable jdisc : jl;
@@ -85,7 +85,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_document : jl) return jl is
+impure function \TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_document : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable l_document : jl;

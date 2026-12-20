@@ -213,7 +213,7 @@ impure function \ApplicationConfiguration__m_write_0\(this : jl) return jl is
     variable l_fileOutputStream : jl;
     variable l_dataOutputStream : jl;
     variable l_e : jl;
-    variable jsave_N73076 : jl;
+    variable jsave_N73196 : jl;
 begin
     l_closeable := \NullCloseable__sget_NULL_CLOSEABLE\;
     loop
@@ -281,21 +281,21 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N73076 := jexc;
+    jsave_N73196 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_closeable);
+    jdisc := \jm_close_1__hO__xCloseable\(\StreamUtil__s_getInstance_0\, l_closeable);
     if (jexc /= 0) then
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N73076;
+        jexc := jsave_N73196;
     end if;
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ApplicationConfiguration__m_update_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \ApplicationConfiguration__m_update_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable l_features : jl;
     variable jdisc : jl;
@@ -306,7 +306,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if jt(\jm_isFeature_1__hO\(l_features, l_gameFeature)) then
+        if jt(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature)) then
             if jt(jnot(jm_isFullscreen_0(this))) then
                 jdisc := \jm_setFullscreen_1__hZ\(this, 1);
                 if (jexc /= 0) then

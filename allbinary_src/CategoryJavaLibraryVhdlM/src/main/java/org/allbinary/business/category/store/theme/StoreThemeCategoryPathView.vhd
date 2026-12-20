@@ -54,20 +54,20 @@ begin
     end if;
     return this;
 end function;
-impure function \StoreThemeCategoryPathView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_storeThemeCategoryInterface : jl;
     variable l_themeArray : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N68781 : boolean;
+    variable jfirst_N69909 : boolean;
     variable l_themeValidation : jl;
     variable l_domNodeInterface : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_node := \CategoryView__m_toXmlNode_1__hO\(this, l_document);
+    l_node := \CategoryView__m_toXmlNode_1__hO__xDocument\(this, l_document);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -81,12 +81,12 @@ begin
     end if;
     l_size := jr_alen(l_themeArray);
     l_i := 0;
-    jfirst_N68781 := true;
+    jfirst_N69909 := true;
     loop
-        if (not jfirst_N68781) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N69909) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N68781 := false;
+        jfirst_N69909 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -98,7 +98,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_domNodeInterface, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_domNodeInterface, l_document));
         if (jexc /= 0) then
             exit;
         end if;

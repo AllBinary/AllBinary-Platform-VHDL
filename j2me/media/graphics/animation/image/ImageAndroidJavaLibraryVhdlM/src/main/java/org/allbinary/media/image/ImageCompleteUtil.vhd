@@ -73,7 +73,7 @@ begin
     return \ImageCompleteUtil__sget_instance\;
     return 0;
 end function;
-impure function \ImageCompleteUtil__m_waitForImage_2__pOS\(this : jl; p_image : jl; p_name : jl) return jl is
+impure function \ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String\(this : jl; p_image : jl; p_name : jl) return jl is
     variable l_image : jl;
     variable l_name : jl;
 begin

@@ -82,7 +82,7 @@ begin
     return \RaceTrackInfo__uget_id\(this);
     return 0;
 end function;
-impure function \RaceTrackInfo__m_setId_1__pO\(this : jl; p_id : jl) return jl is
+impure function \RaceTrackInfo__m_setId_1__pO__xInteger\(this : jl; p_id : jl) return jl is
     variable l_id : jl;
     variable jdisc : jl;
 begin
@@ -147,7 +147,7 @@ begin
     return \RaceTrackInfo__uget_foregroundBasicColor\(this);
     return 0;
 end function;
-impure function \RaceTrackInfo__m_setForegroundBasicColor_1__pO\(this : jl; p_foregroundBasicColor : jl) return jl is
+impure function \RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor\(this : jl; p_foregroundBasicColor : jl) return jl is
     variable l_foregroundBasicColor : jl;
     variable jdisc : jl;
 begin
@@ -160,7 +160,7 @@ begin
     return \RaceTrackInfo__uget_backgroundBasicColor\(this);
     return 0;
 end function;
-impure function \RaceTrackInfo__m_setBackgroundBasicColor_1__pO\(this : jl; p_backgroundBasicColor : jl) return jl is
+impure function \RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor\(this : jl; p_backgroundBasicColor : jl) return jl is
     variable l_backgroundBasicColor : jl;
     variable jdisc : jl;
 begin
@@ -173,7 +173,7 @@ begin
     return \RaceTrackInfo__uget_raceTrackFrictionProperties\(this);
     return 0;
 end function;
-impure function \RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO\(this : jl; p_raceTrackFrictionProperties : jl) return jl is
+impure function \RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties\(this : jl; p_raceTrackFrictionProperties : jl) return jl is
     variable l_raceTrackFrictionProperties : jl;
     variable jdisc : jl;
 begin

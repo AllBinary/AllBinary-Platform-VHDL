@@ -54,7 +54,7 @@ begin
         return 0;
     end if;
     jdisc := \HttpFilePermissions__initFields\(this);
-    jdisc := \HttpFilePermissions__uset_file\(this, \AbFile__s_createAbFileFromAbPath_1__hO\(\AbPath__new_2\(jm_toFileSystemString_0(l_fullPath), jgetf_FILE(\FileUploadData__s_getInstance_0\))));
+    jdisc := \HttpFilePermissions__uset_file\(this, \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(\AbPath__new_2\(jm_toFileSystemString_0(l_fullPath), jgetf_FILE(\FileUploadData__s_getInstance_0\))));
     if (jexc /= 0) then
         return 0;
     end if;

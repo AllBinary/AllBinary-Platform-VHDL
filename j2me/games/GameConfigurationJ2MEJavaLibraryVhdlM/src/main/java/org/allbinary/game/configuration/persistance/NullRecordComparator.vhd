@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullRecordComparator__m_compare_2__pAA\(this : jl; p_rec1 : jl; p_rec2 : jl) return jl is
+impure function \NullRecordComparator__m_compare_2__pAA__xbyteA_byteA\(this : jl; p_rec1 : jl; p_rec2 : jl) return jl is
     variable l_rec1 : jl;
     variable l_rec2 : jl;
 begin

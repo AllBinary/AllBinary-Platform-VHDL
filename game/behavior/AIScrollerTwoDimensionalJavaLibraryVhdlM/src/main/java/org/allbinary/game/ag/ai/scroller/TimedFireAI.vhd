@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TimedFireAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_timeFiredInterface : jl;
     variable jdisc : jl;

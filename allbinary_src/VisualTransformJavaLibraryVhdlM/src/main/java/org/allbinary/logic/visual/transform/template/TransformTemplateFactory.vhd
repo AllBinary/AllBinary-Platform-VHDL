@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformTemplateFactory__m_getInstance_4__pOSOO\(this : jl; p_abeClientInformation : jl; p_templateName : jl; p_propertiesHashMap : jl; p_pageContext : jl) return jl is
+impure function \TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface_String_HashMap_PageContext\(this : jl; p_abeClientInformation : jl; p_templateName : jl; p_propertiesHashMap : jl; p_pageContext : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_templateName : jl;
     variable l_propertiesHashMap : jl;
@@ -100,11 +100,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_transformInfoInterface := \jm_get_3__hSOO\(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext);
+        l_transformInfoInterface := \jm_get_3__hSOO__xString_HashMap_PageContext\(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext);
         if (jexc /= 0) then
             exit;
         end if;
-        return \jm_getInstance_2__hOO\(\TransformInfoObjectFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
+        return \jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface\(\TransformInfoObjectFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

@@ -39,10 +39,10 @@ impure function \ImageHealthGraphic__init_4\(this : jl; p_animationInterface : j
     variable jdisc : jl;
     variable l_imageCacheFactory : jl;
     variable l_numOfHealth : jl;
-    variable jfirst_N71179 : boolean;
-    variable jfirst_N71337 : boolean;
+    variable jfirst_N71206 : boolean;
+    variable jfirst_N71364 : boolean;
     variable l_index : jl;
-    variable jfirst_N71345 : boolean;
+    variable jfirst_N71372 : boolean;
 begin
     l_animationInterface := p_animationInterface;
     l_healthInterface := p_healthInterface;
@@ -62,12 +62,12 @@ begin
         return 0;
     end if;
     l_numOfHealth := 0;
-    jfirst_N71179 := true;
+    jfirst_N71206 := true;
     loop
-        if (not jfirst_N71179) then
-            l_numOfHealth := ji((l_numOfHealth + 1));
+        if (not jfirst_N71206) then
+            l_numOfHealth := ji(l_numOfHealth + 1);
         end if;
-        jfirst_N71179 := false;
+        jfirst_N71206 := false;
         if (not (l_numOfHealth <= \ImageHealthGraphic__uget_max\(this))) then
             exit;
         end if;
@@ -80,22 +80,22 @@ begin
         return 0;
     end if;
     l_numOfHealth := 0;
-    jfirst_N71337 := true;
+    jfirst_N71364 := true;
     loop
-        if (not jfirst_N71337) then
-            l_numOfHealth := ji((l_numOfHealth + 1));
+        if (not jfirst_N71364) then
+            l_numOfHealth := ji(l_numOfHealth + 1);
         end if;
-        jfirst_N71337 := false;
+        jfirst_N71364 := false;
         if (not (l_numOfHealth <= \ImageHealthGraphic__uget_max\(this))) then
             exit;
         end if;
         l_index := 0;
-        jfirst_N71345 := true;
+        jfirst_N71372 := true;
         loop
-            if (not jfirst_N71345) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71372) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71345 := false;
+            jfirst_N71372 := false;
             if (not (l_index < l_numOfHealth)) then
                 exit;
             end if;
@@ -125,7 +125,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageHealthGraphic__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ImageHealthGraphic__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin

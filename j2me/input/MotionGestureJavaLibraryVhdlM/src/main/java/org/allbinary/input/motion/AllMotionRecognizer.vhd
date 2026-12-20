@@ -78,7 +78,7 @@ begin
         return 0;
     end if;
     jdisc := \AllMotionRecognizer__initFields\(this);
-    jdisc := \AllMotionRecognizer__uset_id\(this, ji((\AllMotionRecognizer__sset_index\(ji((\AllMotionRecognizer__sget_index\ + 1))) - 1)));
+    jdisc := \AllMotionRecognizer__uset_id\(this, ji(\AllMotionRecognizer__sset_index\(ji(\AllMotionRecognizer__sget_index\ + 1)) - 1));
     jdisc := \AllMotionRecognizer__uset_motionGestureRecognizer\(this, \MotionGestureRecognizer__new_1\(\AllMotionRecognizer__uget_id\(this)));
     if (jexc /= 0) then
         return 0;
@@ -129,7 +129,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_processPressedMotionEvent_3__hOII\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
+        jdisc := \jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -163,7 +163,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_processReleasedMotionEvent_3__hOII\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
+        jdisc := \jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -204,7 +204,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_processDraggedMotionEvent_3__hOII\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
+        jdisc := \jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -238,7 +238,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_processMovedMotionEvent_3__hOII\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
+        jdisc := \jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -269,7 +269,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_processScrolledMotionEvent_3__hOII\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
+    jdisc := \jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int\(\AllMotionRecognizer__uget_motionGestureRecognizer\(this), l_point, l_deviceId, l_modifiers);
     if (jexc /= 0) then
         return 0;
     end if;

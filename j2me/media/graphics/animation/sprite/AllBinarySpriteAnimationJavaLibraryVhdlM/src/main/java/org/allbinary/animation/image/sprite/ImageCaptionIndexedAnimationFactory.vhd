@@ -144,7 +144,7 @@ begin
     return \CaptionIndexedAnimation__new_9\(l_animationInterface, l_movieIndexedAnimationInterface, l_player, \ImageCaptionIndexedAnimationFactory__uget_captionDx\(this), \ImageCaptionIndexedAnimationFactory__uget_captionDy\(this), \ImageCaptionIndexedAnimationFactory__uget_dx\(this), \ImageCaptionIndexedAnimationFactory__uget_dy\(this), \ImageCaptionIndexedAnimationFactory__uget_time\(this), jm_getOrCreateInstance_0(\ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory\(this)));
     return 0;
 end function;
-impure function \ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
     variable jdisc : jl;
 begin

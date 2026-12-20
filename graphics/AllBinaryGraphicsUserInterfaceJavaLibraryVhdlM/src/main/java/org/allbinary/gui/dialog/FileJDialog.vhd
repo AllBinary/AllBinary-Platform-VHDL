@@ -100,7 +100,7 @@ begin
     end if;
     return this;
 end function;
-impure function \FileJDialog__m_addFinishedListener_1__pO\(this : jl; p_finishedListenerInterface : jl) return jl is
+impure function \FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface\(this : jl; p_finishedListenerInterface : jl) return jl is
     variable l_finishedListenerInterface : jl;
     variable jdisc : jl;
 begin
@@ -120,7 +120,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\FileJDialog__uget_jFileChooser1\(this), \FileJDialog_1__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\FileJDialog__uget_jFileChooser1\(this), \FileJDialog_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -128,7 +128,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\FileJDialog__u_getContentPane_0\(this), l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\FileJDialog__u_getContentPane_0\(this), l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -146,7 +146,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \FileJDialog__m_jFileChooser1ActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_files : jl;
@@ -168,7 +168,7 @@ begin
     end if;
     if (jm_getActionCommand_0(l_evt) = jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this))) then
         if ((l_files /= 0) and (jr_alen(l_files) > 0)) then
-            jdisc := \jm_onFiles_1__hA\(\FileJDialog__uget_finishedListenerInterface\(this), l_files);
+            jdisc := \jm_onFiles_1__hA__xFileA\(\FileJDialog__uget_finishedListenerInterface\(this), l_files);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -182,7 +182,7 @@ impure function \FileJDialog__s_main_1__pA\(p_args : jl) return jl is
 begin
     jdisc := \FileJDialog__clinit\;
     l_args := p_args;
-    jdisc := \EventQueue__s_invokeLater_1__hO\(\FileJDialog_2__new_1\(0));
+    jdisc := \EventQueue__s_invokeLater_1__hO__xARunnable\(\FileJDialog_2__new_1\(0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -193,7 +193,7 @@ begin
     return \FileJDialog__uget_jFileChooser1\(this);
     return 0;
 end function;
-impure function \FileJDialog__m_setJFileChooser1_1__pO\(this : jl; p_jFileChooser1 : jl) return jl is
+impure function \FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser\(this : jl; p_jFileChooser1 : jl) return jl is
     variable l_jFileChooser1 : jl;
     variable jdisc : jl;
 begin
@@ -228,12 +228,12 @@ begin
     end if;
     return this;
 end function;
-impure function \FileJDialog_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \FileJDialog_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU\(this, l_evt);
+    jdisc := \FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

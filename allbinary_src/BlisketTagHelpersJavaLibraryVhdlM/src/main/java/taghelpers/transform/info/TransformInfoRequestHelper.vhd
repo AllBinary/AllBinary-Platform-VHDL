@@ -79,7 +79,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_1__hO\(\TransformInfoEntityBuilder__s_getInstance_0\, l_hashMapData);
+        jdisc := \jm_update_1__hO__xHashMap\(\TransformInfoEntityBuilder__s_getInstance_0\, l_hashMapData);
         if (jexc /= 0) then
             exit;
         end if;
@@ -122,7 +122,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_insert_1__hO\(\TransformInfoEntityBuilder__s_getInstance_0\, l_values);
+        jdisc := \jm_insert_1__hO__xBasicArrayList\(\TransformInfoEntityBuilder__s_getInstance_0\, l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -160,7 +160,7 @@ impure function \TransformInfoRequestHelper__m_delete_0\(this : jl) return jl is
 begin
     loop
         l_success := jr_str("Delete Successfully");
-        jdisc := \jm_delete_1__hO\(\TransformInfoEntityBuilder__s_getInstance_0\, jm_getKey_0(\TransformInfoRequestHelper__uget_transformInfoInterface\(this)));
+        jdisc := \jm_delete_1__hO__xString\(\TransformInfoEntityBuilder__s_getInstance_0\, jm_getKey_0(\TransformInfoRequestHelper__uget_transformInfoInterface\(this)));
         if (jexc /= 0) then
             exit;
         end if;

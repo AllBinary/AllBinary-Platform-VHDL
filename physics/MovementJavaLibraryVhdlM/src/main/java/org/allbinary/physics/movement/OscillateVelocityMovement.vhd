@@ -61,12 +61,12 @@ begin
     end if;
     return this;
 end function;
-impure function \OscillateVelocityMovement__m_process_1__pO\(this : jl; p_layer : jl) return jl is
+impure function \OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer\(this : jl; p_layer : jl) return jl is
     variable l_layer : jl;
     variable jdisc : jl;
 begin
     l_layer := p_layer;
-    jdisc := \BasicConstantVelocityMovement__m_process_1__hO\(this, l_layer);
+    jdisc := \BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer\(this, l_layer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -76,13 +76,13 @@ begin
         jdisc := \OscillateVelocityMovement__uset_oscillatePositive\(this, 0);
     end if;
     if jt(\OscillateVelocityMovement__uget_oscillatePositive\(this)) then
-        jdisc := \OscillateVelocityMovement__uset_oscillate\(this, ji((\OscillateVelocityMovement__uget_oscillate\(this) + 1)));
+        jdisc := \OscillateVelocityMovement__uset_oscillate\(this, ji(\OscillateVelocityMovement__uget_oscillate\(this) + 1));
         jdisc := \jm_addint_1__hI\(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000);
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        jdisc := \OscillateVelocityMovement__uset_oscillate\(this, ji((\OscillateVelocityMovement__uget_oscillate\(this) - 1)));
+        jdisc := \OscillateVelocityMovement__uset_oscillate\(this, ji(\OscillateVelocityMovement__uget_oscillate\(this) - 1));
         jdisc := \jm_subtractint_1__hI\(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000);
         if (jexc /= 0) then
             return 0;

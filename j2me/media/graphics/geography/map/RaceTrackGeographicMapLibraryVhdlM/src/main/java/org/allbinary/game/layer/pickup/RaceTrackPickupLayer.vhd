@@ -73,7 +73,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RaceTrackPickupLayer__m_setTiledLayer_1__pO\(this : jl; p_tiledLayer : jl) return jl is
+impure function \RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer\(this : jl; p_tiledLayer : jl) return jl is
     variable l_tiledLayer : jl;
     variable l_viewPosition : jl;
     variable jdisc : jl;
@@ -83,11 +83,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTiledLayer_1__hO\(l_viewPosition, l_tiledLayer);
+    jdisc := \jm_setTiledLayer_1__hO__xAllBinaryTiledLayer\(l_viewPosition, l_tiledLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListener_1__hO\(\RaceTrackPickupLayer__uget_viewPositionEventHandler\(this), this);
+    jdisc := \jm_addListener_1__hO__xAllBinaryLayer\(\RaceTrackPickupLayer__uget_viewPositionEventHandler\(this), this);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -60,7 +60,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_inputTypeString := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_actionNode);
+    l_inputTypeString := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_actionNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -69,7 +69,7 @@ begin
         return 0;
     end if;
     if (l_timeNode /= 0) then
-        l_delayString := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_timeNode);
+        l_delayString := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_timeNode);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -135,7 +135,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setInputRobotInterface_1__hU\(this, \jm_get_1__hO\(l_inputRobotFactory, jm_next_0(l_iterator)));
+    jdisc := \jm_setInputRobotInterface_1__hU\(this, \jm_get_1__hO__xString\(l_inputRobotFactory, jm_next_0(l_iterator)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -193,7 +193,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \BasicProfileActionScriptInput__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
 begin
@@ -205,7 +205,7 @@ begin
     return l_node;
     return 0;
 end function;
-impure function \BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO\(this : jl; p_inputRobotInterface : jl) return jl is
+impure function \BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface\(this : jl; p_inputRobotInterface : jl) return jl is
     variable l_inputRobotInterface : jl;
     variable jdisc : jl;
 begin

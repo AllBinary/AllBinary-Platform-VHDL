@@ -87,13 +87,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_raceTrackGeographicMapCellType : jl;
     variable l_raceTrackGeographicMapCellTypeFactory : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_raceTrackGeographicMapCellType := \jm_getCellTypeAt_1__hO\(\RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap\(this), l_geographicMapCellPosition);
+    l_raceTrackGeographicMapCellType := \jm_getCellTypeAt_1__hO__xGeographicMapCellPosition\(\RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap\(this), l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -104,7 +104,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \RaceTrackDropCellPositionGenerator__m_update_2__pOO\(this : jl; p_allBinaryGameLayerManager : jl; p_geographicMapInterface : jl) return jl is
+impure function \RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap\(this : jl; p_allBinaryGameLayerManager : jl; p_geographicMapInterface : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable l_geographicMapInterface : jl;
     variable jdisc : jl;
@@ -151,7 +151,7 @@ begin
     jfirst_N72918 := true;
     loop
         if (not jfirst_N72918) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N72918 := false;
         if (not (l_index > 0)) then
@@ -163,16 +163,16 @@ begin
         end if;
         l_total := 0;
         l_ahead := l_index;
-        while jt(\jm_isDropAllowedAt_1__hO\(this, \jm_get_1__hI\(l_trackedList, l_ahead))) loop
-            l_total := ji((l_total + 1));
+        while jt(\jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition\(this, \jm_get_1__hI\(l_trackedList, l_ahead))) loop
+            l_total := ji(l_total + 1);
             if (l_total > \RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY\(this)) then
-                jdisc := \jm_add_1__hO\(\RaceTrackDropCellPositionGenerator__uget_list\(this), l_geographicMapCellPosition);
+                jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(\RaceTrackDropCellPositionGenerator__uget_list\(this), l_geographicMapCellPosition);
                 if (jexc /= 0) then
                     exit;
                 end if;
                 exit;
             end if;
-            l_ahead := ji((l_ahead + 1));
+            l_ahead := ji(l_ahead + 1);
             if (l_ahead > l_lastIndex) then
                 exit;
             end if;
@@ -192,13 +192,13 @@ begin
     jfirst_N73353 := true;
     loop
         if (not jfirst_N73353) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N73353 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_drop_2__hOI\(this, l_allBinaryGameLayerManager, l_index);
+        jdisc := \jm_drop_2__hOI__xAllBinaryGameLayerManager_int\(this, l_allBinaryGameLayerManager, l_index);
         if (jexc /= 0) then
             exit;
         end if;
@@ -208,7 +208,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RaceTrackDropCellPositionGenerator__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_index : jl;
     variable jdisc : jl;
@@ -219,14 +219,14 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_drop_2__hOI\(this, l_allBinaryLayerManager, l_index);
+        jdisc := \jm_drop_2__hOI__xAllBinaryLayerManager_int\(this, l_allBinaryLayerManager, l_index);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \RaceTrackDropCellPositionGenerator__m_drop_2__pOI\(this : jl; p_allBinaryLayerManager : jl; p_index : jl) return jl is
+impure function \RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int\(this : jl; p_allBinaryLayerManager : jl; p_index : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_index : jl;
     variable jdisc : jl;

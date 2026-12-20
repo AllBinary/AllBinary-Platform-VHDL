@@ -71,7 +71,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_1__hO\(this, l_genericProfileActionsJPanel);
+    jdisc := \jm_init_1__hO__xGenericProfileActionsJPanel\(this, l_genericProfileActionsJPanel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -111,7 +111,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_1__hO\(this, l_genericProfileActionsJPanel);
+    jdisc := \jm_init_1__hO__xGenericProfileActionsJPanel\(this, l_genericProfileActionsJPanel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -151,11 +151,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_1__hO\(this, l_genericProfileActionsJPanel);
+    jdisc := \jm_init_1__hO__xGenericProfileActionsJPanel\(this, l_genericProfileActionsJPanel);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fileInit_1__hO\(this, l_fileInputStream);
+    jdisc := \jm_fileInit_1__hO__xFileInputStream\(this, l_fileInputStream);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -173,12 +173,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActions__m_init_1__pO\(this : jl; p_genericProfileActionsJPanel : jl) return jl is
+impure function \GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel\(this : jl; p_genericProfileActionsJPanel : jl) return jl is
     variable l_genericProfileActionsJPanel : jl;
     variable jdisc : jl;
 begin
     l_genericProfileActionsJPanel := p_genericProfileActionsJPanel;
-    jdisc := \jm_setGenericProfileActionsJPanel_1__hO\(this, l_genericProfileActionsJPanel);
+    jdisc := \jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel\(this, l_genericProfileActionsJPanel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -186,7 +186,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHashMap_1__hO\(this, \HashMap__new_0\);
+    jdisc := \jm_setHashMap_1__hO__xHashMap\(this, \HashMap__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -234,7 +234,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_fileInit_1__hO\(this, l_idFile);
+        jdisc := \jm_fileInit_1__hO__xFileInputStream\(this, l_idFile);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -246,7 +246,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActions__m_fileInit_1__pO\(this : jl; p_fileInputStream : jl) return jl is
+impure function \GenericProfileActions__m_fileInit_1__pO__xFileInputStream\(this : jl; p_fileInputStream : jl) return jl is
     variable l_fileInputStream : jl;
     variable l_bytes : jl;
     variable l_length : jl;
@@ -256,7 +256,7 @@ impure function \GenericProfileActions__m_fileInit_1__pO\(this : jl; p_fileInput
     variable l_nameNodeList : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N74138 : boolean;
+    variable jfirst_N75436 : boolean;
     variable l_node : jl;
     variable l_nodeList : jl;
 begin
@@ -265,7 +265,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_length := \jm_read_1__hA\(l_fileInputStream, l_bytes);
+    l_length := \jm_read_1__hA__xbyteA\(l_fileInputStream, l_bytes);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -290,12 +290,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N74138 := true;
+    jfirst_N75436 := true;
     loop
-        if (not jfirst_N74138) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75436) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74138 := false;
+        jfirst_N75436 := false;
         if (not (l_index < jm_getLength_0(l_nameNodeList))) then
             exit;
         end if;
@@ -308,7 +308,7 @@ begin
             exit;
         end if;
         if (l_nodeList /= 0) then
-            jdisc := \jm_initActions_1__hO\(this, l_nodeList);
+            jdisc := \jm_initActions_1__hO__xNodeList\(this, l_nodeList);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -332,22 +332,22 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActions__m_initActions_1__pO\(this : jl; p_nodeList : jl) return jl is
+impure function \GenericProfileActions__m_initActions_1__pO__xNodeList\(this : jl; p_nodeList : jl) return jl is
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N74570 : boolean;
+    variable jfirst_N75868 : boolean;
     variable l_actionNode : jl;
     variable l_genericConfigurationProfileAction : jl;
     variable jdisc : jl;
 begin
     l_nodeList := p_nodeList;
     l_index := 0;
-    jfirst_N74570 := true;
+    jfirst_N75868 := true;
     loop
-        if (not jfirst_N74570) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75868) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74570 := false;
+        jfirst_N75868 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -360,7 +360,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_put_2__hSO\(jm_getHashMap_0(this), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction);
+            jdisc := \jm_put_2__hSO__xString_GenericProfileAction\(jm_getHashMap_0(this), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -402,7 +402,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hSO\(jm_getHashMap_0(this), jm_getName_0(l_genericProfileAction), l_genericProfileAction);
+    jdisc := \jm_put_2__hSO__xString_GenericProfileAction\(jm_getHashMap_0(this), jm_getName_0(l_genericProfileAction), l_genericProfileAction);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -458,14 +458,14 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \GenericProfileActions__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GenericProfileActions__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_set : jl;
     variable l_actionNameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75904 : boolean;
+    variable jfirst_N77202 : boolean;
     variable l_nextActionName : jl;
     variable l_nextGenericProfileAction : jl;
     variable jdisc : jl;
@@ -485,12 +485,12 @@ begin
     end if;
     l_size := jr_alen(l_actionNameArray);
     l_index := 0;
-    jfirst_N75904 := true;
+    jfirst_N77202 := true;
     loop
-        if (not jfirst_N75904) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77202) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75904 := false;
+        jfirst_N77202 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -502,7 +502,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_nextGenericProfileAction, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_nextGenericProfileAction, l_document));
         if (jexc /= 0) then
             exit;
         end if;
@@ -522,11 +522,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \jm_toXmlNode_1__hO\(this, l_document);
+    l_node := \jm_toXmlNode_1__hO__xDocument\(this, l_document);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_document, l_node);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_document, l_node);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -538,7 +538,7 @@ begin
     return \GenericProfileActions__uget_genericProfileActionsJPanel\(this);
     return 0;
 end function;
-impure function \GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO\(this : jl; p_genericProfileActionsJPanel : jl) return jl is
+impure function \GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel\(this : jl; p_genericProfileActionsJPanel : jl) return jl is
     variable l_genericProfileActionsJPanel : jl;
     variable jdisc : jl;
 begin
@@ -551,7 +551,7 @@ begin
     return \GenericProfileActions__uget_hashMap\(this);
     return 0;
 end function;
-impure function \GenericProfileActions__m_setHashMap_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \GenericProfileActions__m_setHashMap_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
 begin

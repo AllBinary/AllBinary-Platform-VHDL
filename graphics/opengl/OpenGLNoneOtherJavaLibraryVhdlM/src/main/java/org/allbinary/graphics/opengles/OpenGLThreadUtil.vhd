@@ -59,7 +59,7 @@ begin
     return \OpenGLThreadUtil__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLThreadUtil__m_set_1__pO\(this : jl; p_glSurfaceView : jl) return jl is
+impure function \OpenGLThreadUtil__m_set_1__pO__xAny\(this : jl; p_glSurfaceView : jl) return jl is
     variable l_glSurfaceView : jl;
 begin
     l_glSurfaceView := p_glSurfaceView;

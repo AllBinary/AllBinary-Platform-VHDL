@@ -115,11 +115,11 @@ begin
         return 0;
     end if;
     if (l_cpu /= 0) then
-        jdisc := \jm_add_1__hO\(\LinuxHardware__uget_cpuInterfaceVector\(this), l_cpu);
+        jdisc := \jm_add_1__hO__xCpu\(\LinuxHardware__uget_cpuInterfaceVector\(this), l_cpu);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\LinuxHardware__uget_componentInterfaceVector\(this), l_cpu);
+        jdisc := \jm_add_1__hO__xCpu\(\LinuxHardware__uget_componentInterfaceVector\(this), l_cpu);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -153,7 +153,7 @@ begin
     l_filePath := p_filePath;
     l_lineNumberReader := 0;
     loop
-        jdisc := \jm_init_2__hOS\(this, l_lineNumberReader, l_filePath);
+        jdisc := \jm_init_2__hOS__xLineNumberReader_String\(this, l_lineNumberReader, l_filePath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -178,7 +178,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LinuxHardware__m_init_2__pOS\(this : jl; p_lineNumberReader : jl; p_filePath : jl) return jl is
+impure function \LinuxHardware__m_init_2__pOS__xLineNumberReader_String\(this : jl; p_lineNumberReader : jl; p_filePath : jl) return jl is
     variable l_lineNumberReader : jl;
     variable l_filePath : jl;
     variable jdisc : jl;
@@ -189,7 +189,7 @@ impure function \LinuxHardware__m_init_2__pOS\(this : jl; p_lineNumberReader : j
     variable l_componentData : jl;
     variable l_componentType : jl;
     variable l_componentInterface : jl;
-    variable jsave_N91296 : jl;
+    variable jsave_N91345 : jl;
 begin
     l_lineNumberReader := p_lineNumberReader;
     l_filePath := p_filePath;
@@ -347,7 +347,7 @@ begin
                     exit;
                 end if;
                 if (l_componentInterface /= 0) then
-                    jdisc := \jm_add_1__hO\(\LinuxHardware__uget_componentInterfaceVector\(this), l_componentInterface);
+                    jdisc := \jm_add_1__hO__xHardwareComponentInterface\(\LinuxHardware__uget_componentInterfaceVector\(this), l_componentInterface);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -370,7 +370,7 @@ begin
         end if;
         exit;
     end loop;
-    jsave_N91296 := jexc;
+    jsave_N91345 := jexc;
     jexc := 0;
     if (l_lineNumberReader /= 0) then
         jdisc := jm_close_0(l_lineNumberReader);
@@ -379,7 +379,7 @@ begin
         end if;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N91296;
+        jexc := jsave_N91345;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -474,7 +474,7 @@ impure function \LinuxHardware__m_toString_0\(this : jl) return jl is
     variable l_hardwareBuffer : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N94618 : boolean;
+    variable jfirst_N94667 : boolean;
     variable l_componentInterface : jl;
     variable jdisc : jl;
 begin
@@ -487,12 +487,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N94618 := true;
+    jfirst_N94667 := true;
     loop
-        if (not jfirst_N94618) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N94667) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N94618 := false;
+        jfirst_N94667 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -527,14 +527,14 @@ begin
     return jm_toString_0(l_hardwareBuffer);
     return 0;
 end function;
-impure function \LinuxHardware__m_compareTo_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \LinuxHardware__m_compareTo_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;
     return 1;
     return 0;
 end function;
-impure function \LinuxHardware__m_difference_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \LinuxHardware__m_difference_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;

@@ -73,7 +73,7 @@ begin
     return \ChangeColorProcessor__sget_instanceC\;
     return 0;
 end function;
-impure function \ChangeColorProcessor__m_updateColor_5__pOOOIO\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_index : jl; p_basicColor : jl) return jl is
+impure function \ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_index : jl; p_basicColor : jl) return jl is
     variable l_imageModifierUtil : jl;
     variable l_originalImage : jl;
     variable l_imageToShow : jl;
@@ -86,7 +86,7 @@ begin
     l_imageToShow := p_imageToShow;
     l_index := p_index;
     l_basicColor := p_basicColor;
-    jdisc := \jm_changeColor_4__hOOIO\(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor);
+    jdisc := \jm_changeColor_4__hOOIO__xImage_Image_int_BasicColor\(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;

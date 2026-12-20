@@ -59,16 +59,16 @@ begin
     end if;
     return this;
 end function;
-impure function \MainGameDemoStatePaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MainGameDemoStatePaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\MainGameDemoStatePaintable__uget_menuPaintableInterface\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\MainGameDemoStatePaintable__uget_menuPaintableInterface\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\MainGameDemoStatePaintable__uget_ownershipPaintableInterface\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\MainGameDemoStatePaintable__uget_ownershipPaintableInterface\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

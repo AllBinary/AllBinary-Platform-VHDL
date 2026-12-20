@@ -102,7 +102,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_onChangeRepaint_1__hO\(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
+        jdisc := \jm_onChangeRepaint_1__hO__xHighScoresCanvas\(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
         if (jexc /= 0) then
             exit;
         end if;

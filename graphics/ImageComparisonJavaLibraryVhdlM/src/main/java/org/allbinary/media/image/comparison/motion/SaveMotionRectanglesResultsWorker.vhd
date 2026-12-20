@@ -71,12 +71,12 @@ begin
     return \SaveMotionRectanglesResultsWorker__uget_motionRectanglesVector\(this);
     return 0;
 end function;
-impure function \SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO\(this : jl; p_motionRectanglesResultsEvent : jl) return jl is
+impure function \SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent\(this : jl; p_motionRectanglesResultsEvent : jl) return jl is
     variable l_motionRectanglesResultsEvent : jl;
     variable jdisc : jl;
 begin
     l_motionRectanglesResultsEvent := p_motionRectanglesResultsEvent;
-    jdisc := \jm_add_1__hO\(jm_getMotionRectanglesVector_0(this), l_motionRectanglesResultsEvent);
+    jdisc := \jm_add_1__hO__xMotionRectanglesResultsEvent\(jm_getMotionRectanglesVector_0(this), l_motionRectanglesResultsEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -86,12 +86,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \SaveMotionRectanglesResultsWorker__m_onEvent_1__pO\(this : jl; p_allBinaryEventObject : jl) return jl is
+impure function \SaveMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_allBinaryEventObject : jl) return jl is
     variable l_allBinaryEventObject : jl;
     variable jdisc : jl;
 begin
     l_allBinaryEventObject := p_allBinaryEventObject;
-    jdisc := \jm_onMotionRectanglesImageComparisonResultsEvent_1__hO\(this, l_allBinaryEventObject);
+    jdisc := \jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent\(this, l_allBinaryEventObject);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -146,7 +146,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_remove_1__hO\(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
+        jdisc := \jm_remove_1__hO__xMotionRectangles\(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
         if (jexc /= 0) then
             exit;
         end if;

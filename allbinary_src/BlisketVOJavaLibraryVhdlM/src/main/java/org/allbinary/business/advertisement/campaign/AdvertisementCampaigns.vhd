@@ -56,12 +56,12 @@ begin
     end if;
     return this;
 end function;
-impure function \AdvertisementCampaigns__m_add_1__pO\(this : jl; p_advertisementInterface : jl) return jl is
+impure function \AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface\(this : jl; p_advertisementInterface : jl) return jl is
     variable l_advertisementInterface : jl;
     variable jdisc : jl;
 begin
     l_advertisementInterface := p_advertisementInterface;
-    jdisc := \jm_add_1__hO\(\AdvertisementCampaigns__uget_advertisementsVector\(this), l_advertisementInterface);
+    jdisc := \jm_add_1__hO__xAdvertisementInterface\(\AdvertisementCampaigns__uget_advertisementsVector\(this), l_advertisementInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -84,7 +84,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \AdvertisementCampaigns__m_search_1__pO\(this : jl; p_advertisementSearchInterface : jl) return jl is
+impure function \AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface\(this : jl; p_advertisementSearchInterface : jl) return jl is
     variable l_advertisementSearchInterface : jl;
 begin
     l_advertisementSearchInterface := p_advertisementSearchInterface;

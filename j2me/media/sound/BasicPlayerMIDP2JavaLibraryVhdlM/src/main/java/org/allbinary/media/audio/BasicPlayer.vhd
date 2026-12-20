@@ -102,25 +102,25 @@ impure function \BasicPlayer__m_close_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \BasicPlayer__m_addPlayerListener_1__pO\(this : jl; p_playerListener : jl) return jl is
+impure function \BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener\(this : jl; p_playerListener : jl) return jl is
     variable l_playerListener : jl;
     variable jdisc : jl;
 begin
     l_playerListener := p_playerListener;
-    if jt(jnot(\jm_contains_1__hO\(\BasicPlayer__uget_listenersList\(this), l_playerListener))) then
-        jdisc := \jm_add_1__hO\(\BasicPlayer__uget_listenersList\(this), l_playerListener);
+    if jt(jnot(\jm_contains_1__hO__xPlayerListener\(\BasicPlayer__uget_listenersList\(this), l_playerListener))) then
+        jdisc := \jm_add_1__hO__xPlayerListener\(\BasicPlayer__uget_listenersList\(this), l_playerListener);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \BasicPlayer__m_removePlayerListener_1__pO\(this : jl; p_playerListener : jl) return jl is
+impure function \BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener\(this : jl; p_playerListener : jl) return jl is
     variable l_playerListener : jl;
     variable jdisc : jl;
 begin
     l_playerListener := p_playerListener;
-    jdisc := \jm_remove_1__hO\(\BasicPlayer__uget_listenersList\(this), l_playerListener);
+    jdisc := \jm_remove_1__hO__xPlayerListener\(\BasicPlayer__uget_listenersList\(this), l_playerListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -154,7 +154,7 @@ begin
     return \BasicPlayer__uget_timeBase\(this);
     return 0;
 end function;
-impure function \BasicPlayer__m_setTimeBase_1__pO\(this : jl; p_timeBase : jl) return jl is
+impure function \BasicPlayer__m_setTimeBase_1__pO__xTimeBase\(this : jl; p_timeBase : jl) return jl is
     variable l_timeBase : jl;
     variable jdisc : jl;
 begin

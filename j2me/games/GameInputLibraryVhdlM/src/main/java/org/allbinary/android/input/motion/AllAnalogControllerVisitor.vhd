@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllAnalogControllerVisitor__m_process_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_analogLocationInputProcessor : jl) return jl is
+impure function \AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor\(this : jl; p_allbinaryLayerManager : jl; p_analogLocationInputProcessor : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_analogLocationInputProcessor : jl;
     variable l_analogLocationInputList : jl;
@@ -71,7 +71,7 @@ begin
     jfirst_N68345 := true;
     loop
         if (not jfirst_N68345) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N68345 := false;
         if (not (l_index >= 0)) then
@@ -81,7 +81,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_process_2__hOO\(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
+        jdisc := \jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput\(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
         if (jexc /= 0) then
             exit;
         end if;

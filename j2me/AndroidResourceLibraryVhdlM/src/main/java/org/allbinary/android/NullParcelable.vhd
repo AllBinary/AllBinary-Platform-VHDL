@@ -75,7 +75,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullParcelable__m_writeToParcel_2__pOI\(this : jl; p_dest : jl; p_flags : jl) return jl is
+impure function \NullParcelable__m_writeToParcel_2__pOI__xParcel_int\(this : jl; p_dest : jl; p_flags : jl) return jl is
     variable l_dest : jl;
     variable l_flags : jl;
 begin

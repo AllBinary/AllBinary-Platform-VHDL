@@ -131,14 +131,14 @@ begin
     jfirst_N66891 := true;
     loop
         if (not jfirst_N66891) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66891 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
         if (\jm_charAt_1__hI\(l_string, l_index) = l_aChar) then
-            l_count := ji((l_count + 1));
+            l_count := ji(l_count + 1);
         end if;
     end loop;
     if (jexc /= 0) then
@@ -147,7 +147,7 @@ begin
     return l_count;
     return 0;
 end function;
-impure function \StringUtil__m_toString_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \StringUtil__m_toString_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;

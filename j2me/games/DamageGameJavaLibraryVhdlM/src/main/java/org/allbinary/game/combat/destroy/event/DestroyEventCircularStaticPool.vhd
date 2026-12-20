@@ -80,18 +80,18 @@ begin
     end if;
     return this;
 end function;
-impure function \DestroyEventCircularStaticPool__m_init_1__pO\(this : jl; p_combatGameCanvas : jl) return jl is
+impure function \DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas\(this : jl; p_combatGameCanvas : jl) return jl is
     variable l_combatGameCanvas : jl;
     variable jdisc : jl;
 begin
     l_combatGameCanvas := p_combatGameCanvas;
-    jdisc := \jm_initAllBinaryEventCircularPool_1__hO\(\DestroyEventCircularStaticPool__uget_EVENT_POOL\(this), \DestroyEventFactory__new_1\(l_combatGameCanvas));
+    jdisc := \jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory\(\DestroyEventCircularStaticPool__uget_EVENT_POOL\(this), \DestroyEventFactory__new_1\(l_combatGameCanvas));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable l_destroyedEvent : jl;
     variable jdisc : jl;
@@ -101,7 +101,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayerInterfaceForCircularStaticPool_1__hO\(l_destroyedEvent, l_layerInterface);
+    jdisc := \jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer\(l_destroyedEvent, l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;

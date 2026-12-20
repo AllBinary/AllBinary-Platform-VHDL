@@ -90,7 +90,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SelectionHudPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_commonButtons : jl;
     variable l_font : jl;
@@ -165,7 +165,7 @@ begin
     return \SelectionHudPaintable__uget_primitiveLongUtil\(this);
     return 0;
 end function;
-impure function \SelectionHudPaintable__m_setAnimationInterface_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
     variable jdisc : jl;
 begin
@@ -191,7 +191,7 @@ begin
     return \SelectionHudPaintable__uget_name\(this);
     return 0;
 end function;
-impure function \SelectionHudPaintable__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -244,12 +244,12 @@ begin
     return \SelectionHudPaintable__uget_x\(this);
     return 0;
 end function;
-impure function \SelectionHudPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \SelectionHudPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\SelectionHudPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\SelectionHudPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

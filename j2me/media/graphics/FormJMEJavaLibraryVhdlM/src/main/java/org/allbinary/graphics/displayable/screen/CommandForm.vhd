@@ -125,7 +125,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CommandForm__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \CommandForm__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
 begin
     l_cmdListener := p_cmdListener;
@@ -163,16 +163,16 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CommandForm__m_addCommand_1__pO\(this : jl; p_command : jl) return jl is
+impure function \CommandForm__m_addCommand_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
     variable jdisc : jl;
 begin
     l_command := p_command;
-    jdisc := \jm_push_1__hO\(\CommandForm__uget_commandStack\(this), l_command);
+    jdisc := \jm_push_1__hO__xCommand\(\CommandForm__uget_commandStack\(this), l_command);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Form__m_addCommand_1__hO\(this, l_command);
+    jdisc := \Form__m_addCommand_1__hO__xCommand\(this, l_command);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -181,7 +181,7 @@ end function;
 impure function \CommandForm__m_removeAllCommands_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77903 : boolean;
+    variable jfirst_N78666 : boolean;
     variable jdisc : jl;
 begin
     l_size := jm_size_0(\CommandForm__uget_commandStack\(this));
@@ -189,16 +189,16 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N77903 := true;
+    jfirst_N78666 := true;
     loop
-        if (not jfirst_N77903) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78666) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77903 := false;
+        jfirst_N78666 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := \Form__m_removeCommand_1__hO\(this, jm_pop_0(\CommandForm__uget_commandStack\(this)));
+        jdisc := \Form__m_removeCommand_1__hO__xCommand\(this, jm_pop_0(\CommandForm__uget_commandStack\(this)));
         if (jexc /= 0) then
             exit;
         end if;

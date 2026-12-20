@@ -74,7 +74,7 @@ begin
         return 0;
     end if;
     if (jm_getStoreName_0(this) = 0) then
-        jdisc := \jm_setStoreName_1__hO\(this, \jm_get_1__hU\(l_propertiesHashMap, jgetf_NAME(\StoreFrontData__s_getInstance_0\)));
+        jdisc := \jm_setStoreName_1__hO__xString\(this, \jm_get_1__hS\(l_propertiesHashMap, jgetf_NAME(\StoreFrontData__s_getInstance_0\)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -140,23 +140,23 @@ begin
     end if;
     return 0;
 end function;
-impure function \WeblisketSession__m_setRole_1__pO\(this : jl; p_aRole : jl) return jl is
+impure function \WeblisketSession__m_setRole_1__pO__xUserRole\(this : jl; p_aRole : jl) return jl is
     variable l_aRole : jl;
     variable jdisc : jl;
 begin
     l_aRole := p_aRole;
-    jdisc := \jm_setAttribute_2__hSO\(\WeblisketSession__uget_session\(this), jm_toString_0(\UserRoleData__sget_NAME\), l_aRole);
+    jdisc := \jm_setAttribute_2__hSO__xString_UserRole\(\WeblisketSession__uget_session\(this), jm_toString_0(\UserRoleData__sget_NAME\), l_aRole);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WeblisketSession__m_setAttempts_1__pO\(this : jl; p_value : jl) return jl is
+impure function \WeblisketSession__m_setAttempts_1__pO__xInteger\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
     l_value := p_value;
-    jdisc := \jm_setAttribute_2__hSO\(\WeblisketSession__uget_session\(this), \WeblisketSessionData__sget_ATTEMPTS\, l_value);
+    jdisc := \jm_setAttribute_2__hSO__xString_Integer\(\WeblisketSession__uget_session\(this), \WeblisketSessionData__sget_ATTEMPTS\, l_value);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -178,7 +178,7 @@ impure function \WeblisketSession__m_setStoreName_1__pS\(this : jl; p_value : jl
     variable jdisc : jl;
 begin
     l_value := p_value;
-    jdisc := \jm_setAttribute_2__hUS\(\WeblisketSession__uget_session\(this), jgetf_NAME(\StoreFrontData__s_getInstance_0\), l_value);
+    jdisc := \jm_setAttribute_2__hSS\(\WeblisketSession__uget_session\(this), jgetf_NAME(\StoreFrontData__s_getInstance_0\), l_value);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -221,7 +221,7 @@ begin
 end function;
 impure function \WeblisketSession__m_getStoreName_0\(this : jl) return jl is
 begin
-    return \jm_getAttribute_1__hU\(\WeblisketSession__uget_session\(this), jgetf_NAME(\StoreFrontData__s_getInstance_0\));
+    return \jm_getAttribute_1__hS\(\WeblisketSession__uget_session\(this), jgetf_NAME(\StoreFrontData__s_getInstance_0\));
     return 0;
 end function;
 impure function \WeblisketSession__m_getRole_0\(this : jl) return jl is
@@ -263,7 +263,7 @@ begin
                 return 0;
             end if;
         end if;
-        jdisc := \jm_setAttribute_2__hSO\(\WeblisketSession__uget_session\(this), l_basketName, l_orderInterface);
+        jdisc := \jm_setAttribute_2__hSO__xString_OrderInterface\(\WeblisketSession__uget_session\(this), l_basketName, l_orderInterface);
         if (jexc /= 0) then
             return 0;
         end if;

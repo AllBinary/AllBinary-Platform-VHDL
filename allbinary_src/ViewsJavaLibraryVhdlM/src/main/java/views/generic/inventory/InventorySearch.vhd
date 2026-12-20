@@ -92,7 +92,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_file := \jm_getFile_2__hSS\(\StaticPagesEntity__new_0\, jm_getName_0(l_storeFront), \jm_all_1__hO\(\Replace__new_2\(jr_str("-"), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), \jm_get_1__hS\(l_columnValueHashMap, jgetf_KEYWORDS(\InventorySearch__uget_basicItemData\(this)))));
+        l_file := \jm_getFile_2__hSS\(\StaticPagesEntity__new_0\, jm_getName_0(l_storeFront), \jm_all_1__hO__xString\(\Replace__new_2\(jr_str("-"), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), \jm_get_1__hS\(l_columnValueHashMap, jgetf_KEYWORDS(\InventorySearch__uget_basicItemData\(this)))));
         if (jexc /= 0) then
             exit;
         end if;
@@ -207,7 +207,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_search_3__hOOO\(l_inventorySearchUtil, l_abeClientInformation, \InventorySearch__uget_searchRequest\(this), l_vector);
+    return \jm_search_3__hOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList\(l_inventorySearchUtil, l_abeClientInformation, \InventorySearch__uget_searchRequest\(this), l_vector);
     return 0;
 end function;
 impure function \InventorySearch__m_getProduct_1__pS\(this : jl; p_product : jl) return jl is

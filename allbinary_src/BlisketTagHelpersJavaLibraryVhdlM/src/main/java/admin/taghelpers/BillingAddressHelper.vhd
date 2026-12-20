@@ -228,7 +228,7 @@ impure function \BillingAddressHelper__m_backup_0\(this : jl) return jl is
 begin
     loop
         l_success := jr_str("Backup Successful");
-        l_result := \jm_backupTable_1__hO\(\AbSqlTableUtil__s_getInstance_0\, \BillingAddressesEntity__new_1\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)));
+        l_result := \jm_backupTable_1__hO__xBillingAddressesEntity\(\AbSqlTableUtil__s_getInstance_0\, \BillingAddressesEntity__new_1\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -351,7 +351,7 @@ begin
             exit;
         end if;
         if (l_streetAddress /= 0) then
-            jdisc := \jm_add_1__hO\(\jm_getInstance_1__hS\(l_shippingAddressesEntityFactory, jm_getUserName_0(\BillingAddressHelper__uget_weblisketSession\(this))), l_streetAddress);
+            jdisc := \jm_add_1__hO__xStreetAddress\(\jm_getInstance_1__hS\(l_shippingAddressesEntityFactory, jm_getUserName_0(\BillingAddressHelper__uget_weblisketSession\(this))), l_streetAddress);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -386,7 +386,7 @@ impure function \BillingAddressHelper__m_delete_0\(this : jl) return jl is
 begin
     loop
         l_success := jr_str("Successfully Removed Billing Address");
-        jdisc := \jm_remove_1__hO\(\jm_getInstance_1__hS\(\BillingAddressesEntityFactory__s_getInstance_0\, jm_getUserName_0(\BillingAddressHelper__uget_weblisketSession\(this))), \Integer__new_1\(jm_getId_0(\BillingAddressHelper__uget_streetAddress\(this))));
+        jdisc := \jm_remove_1__hO__xInteger\(\jm_getInstance_1__hS\(\BillingAddressesEntityFactory__s_getInstance_0\, jm_getUserName_0(\BillingAddressHelper__uget_weblisketSession\(this))), \Integer__new_1\(jm_getId_0(\BillingAddressHelper__uget_streetAddress\(this))));
         if (jexc /= 0) then
             exit;
         end if;

@@ -80,7 +80,7 @@ impure function \ChoiceGroupImageUtil__m_init_0\(this : jl) return jl is
     variable l_preResourceImageUtil : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71876 : boolean;
+    variable jfirst_N71903 : boolean;
     variable jdisc : jl;
 begin
     l_features := \Features__s_getInstance_0\;
@@ -102,12 +102,12 @@ begin
         end if;
         l_size := jr_alen(l_imageArray);
         l_index := 0;
-        jfirst_N71876 := true;
+        jfirst_N71903 := true;
         loop
-            if (not jfirst_N71876) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71903) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71876 := false;
+            jfirst_N71903 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -119,14 +119,14 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_init_1__hA\(l_choiceGroupFactory, l_imageArray);
+        jdisc := \jm_init_1__hA__xImageA\(l_choiceGroupFactory, l_imageArray);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \ChoiceGroupImageUtil__m_update_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \ChoiceGroupImageUtil__m_update_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_features : jl;
     variable l_choiceGroupFactory : jl;
@@ -134,7 +134,7 @@ impure function \ChoiceGroupImageUtil__m_update_1__pO\(this : jl; p_gl : jl) ret
     variable l_preResourceImageUtil : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72379 : boolean;
+    variable jfirst_N72406 : boolean;
     variable jdisc : jl;
 begin
     l_gl := p_gl;
@@ -157,12 +157,12 @@ begin
         end if;
         l_size := jr_alen(l_imageArray);
         l_index := 0;
-        jfirst_N72379 := true;
+        jfirst_N72406 := true;
         loop
-            if (not jfirst_N72379) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72406) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N72379 := false;
+            jfirst_N72406 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -175,13 +175,13 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_init_1__hA\(l_choiceGroupFactory, l_imageArray);
+    jdisc := \jm_init_1__hA__xImageA\(l_choiceGroupFactory, l_imageArray);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ChoiceGroupImageUtil__m_update_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ChoiceGroupImageUtil__m_update_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_features : jl;
     variable l_choiceGroupFactory : jl;
@@ -189,7 +189,7 @@ impure function \ChoiceGroupImageUtil__m_update_1__pO\(this : jl; p_graphics : j
     variable l_preResourceImageUtil : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72885 : boolean;
+    variable jfirst_N72912 : boolean;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
@@ -212,12 +212,12 @@ begin
         end if;
         l_size := jr_alen(l_imageArray);
         l_index := 0;
-        jfirst_N72885 := true;
+        jfirst_N72912 := true;
         loop
-            if (not jfirst_N72885) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72912) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N72885 := false;
+            jfirst_N72912 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -230,7 +230,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_init_1__hA\(l_choiceGroupFactory, l_imageArray);
+    jdisc := \jm_init_1__hA__xImageA\(l_choiceGroupFactory, l_imageArray);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -79,7 +79,7 @@ begin
     return \LevelLayersFinder__sget_instance\;
     return 0;
 end function;
-impure function \LevelLayersFinder__m_get_1__pO\(this : jl; p_hashtable : jl) return jl is
+impure function \LevelLayersFinder__m_get_1__pO__xABHashtable\(this : jl; p_hashtable : jl) return jl is
     variable l_hashtable : jl;
     variable l_smallIntegerSingletonFactory : jl;
     variable l_list : jl;
@@ -105,12 +105,12 @@ begin
     l_layerHashtableCanBeNull := 0;
     l_integerCanBeNull := 0;
     l_cachedIntegerCanBeNull := 0;
-    while jt(\jm_hasMoreElements_1__hO\(\LevelLayersFinder__uget_enumerationUtil\(this), l_enumeration)) loop
-        l_layerHashtableCanBeNull := \jm_get_1__hO\(l_hashtable, \jm_nextElement_1__hO\(\LevelLayersFinder__uget_enumerationUtil\(this), l_enumeration));
+    while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\LevelLayersFinder__uget_enumerationUtil\(this), l_enumeration)) loop
+        l_layerHashtableCanBeNull := \jm_get_1__hO__xAny\(l_hashtable, \jm_nextElement_1__hO__xEnumeration\(\LevelLayersFinder__uget_enumerationUtil\(this), l_enumeration));
         if (jexc /= 0) then
             exit;
         end if;
-        l_integerCanBeNull := \jm_get_1__hO\(l_layerHashtableCanBeNull, \Layer__sget_ID\);
+        l_integerCanBeNull := \jm_get_1__hO__xAny\(l_layerHashtableCanBeNull, \Layer__sget_ID\);
         if (jexc /= 0) then
             exit;
         end if;
@@ -118,8 +118,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(jnot(\jm_contains_1__hO\(l_list, l_cachedIntegerCanBeNull))) then
-            jdisc := \jm_add_1__hO\(l_list, l_cachedIntegerCanBeNull);
+        if jt(jnot(\jm_contains_1__hO__xInteger\(l_list, l_cachedIntegerCanBeNull))) then
+            jdisc := \jm_add_1__hO__xInteger\(l_list, l_cachedIntegerCanBeNull);
             if (jexc /= 0) then
                 exit;
             end if;

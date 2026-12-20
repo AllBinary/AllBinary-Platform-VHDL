@@ -64,12 +64,12 @@ begin
     end if;
     return this;
 end function;
-impure function \LayerPlacer__m_processList_1__pO\(this : jl; p_list : jl) return jl is
+impure function \LayerPlacer__m_processList_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_layerPlacementInterface : jl;
     variable l_index : jl;
-    variable jfirst_N70008 : boolean;
+    variable jfirst_N70066 : boolean;
     variable jdisc : jl;
 begin
     l_list := p_list;
@@ -79,12 +79,12 @@ begin
     end if;
     l_layerPlacementInterface := 0;
     l_index := 0;
-    jfirst_N70008 := true;
+    jfirst_N70066 := true;
     loop
-        if (not jfirst_N70008) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70066) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70008 := false;
+        jfirst_N70066 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -92,7 +92,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_process_1__hO\(this, l_layerPlacementInterface);
+        jdisc := \jm_process_1__hO__xLayerPlacementInterface\(this, l_layerPlacementInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -102,7 +102,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerPlacer__m_process_1__pO\(this : jl; p_layerPlacementInterface : jl) return jl is
+impure function \LayerPlacer__m_process_1__pO__xLayerPlacementInterface\(this : jl; p_layerPlacementInterface : jl) return jl is
     variable l_layerPlacementInterface : jl;
     variable l_relativePoint : jl;
     variable l_layerInterfaceFactory : jl;
@@ -117,7 +117,7 @@ impure function \LayerPlacer__m_process_1__pO\(this : jl; p_layerPlacementInterf
     variable jdisc : jl;
 begin
     l_layerPlacementInterface := p_layerPlacementInterface;
-    l_relativePoint := \jm_getPoint_1__hO\(this, l_layerPlacementInterface);
+    l_relativePoint := \jm_getPoint_1__hO__xLayerPlacementInterface\(this, l_layerPlacementInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -139,12 +139,12 @@ begin
     l_y := 0;
     l_z := 0;
     l_layerInterface := 0;
-    while jt(\jm_hasMoreElements_1__hO\(\LayerPlacer__uget_enumerationUtil\(this), l_enumeration)) loop
-        l_point := \jm_nextElement_1__hO\(\LayerPlacer__uget_enumerationUtil\(this), l_enumeration);
+    while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\LayerPlacer__uget_enumerationUtil\(this), l_enumeration)) loop
+        l_point := \jm_nextElement_1__hO__xEnumeration\(\LayerPlacer__uget_enumerationUtil\(this), l_enumeration);
         if (jexc /= 0) then
             exit;
         end if;
-        l_layerHashtable := \jm_get_1__hO\(l_hashtable, l_point);
+        l_layerHashtable := \jm_get_1__hO__xGPoint\(l_hashtable, l_point);
         if (jexc /= 0) then
             exit;
         end if;
@@ -160,11 +160,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_layerInterface := \jm_getNexInstance_4__hOIII\(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
+        l_layerInterface := \jm_getNexInstance_4__hOIII__xABHashtable_int_int_int\(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_visit_1__hO\(\LayerPlacer__uget_layerInterfaceVisitor\(this), l_layerInterface);
+        jdisc := \jm_visit_1__hO__xAllBinaryLayer\(\LayerPlacer__uget_layerInterfaceVisitor\(this), l_layerInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -174,7 +174,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerPlacer__m_getPoint_1__pO\(this : jl; p_layerPlacementInterface : jl) return jl is
+impure function \LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface\(this : jl; p_layerPlacementInterface : jl) return jl is
     variable l_layerPlacementInterface : jl;
     variable l_pointFactory : jl;
     variable l_layerPlacementType : jl;
@@ -224,7 +224,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_y := ji((0 - l_height));
+        l_y := ji(0 - l_height);
         return \jm_createXY_2__hII\(l_pointFactory, l_x, l_y);
     else
         jdisc := jthrow(\Exception__new_1\(jr_str("PlacementType Not Recognized")));

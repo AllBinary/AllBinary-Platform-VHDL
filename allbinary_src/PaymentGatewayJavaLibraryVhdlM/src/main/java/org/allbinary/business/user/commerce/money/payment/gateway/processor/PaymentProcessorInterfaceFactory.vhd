@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentProcessorInterfaceFactory__m_getInstance_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable l_paymentTransactionInterface : jl;
     variable l_gatewayName : jl;
@@ -92,7 +92,7 @@ impure function \PaymentProcessorInterfaceFactory__m_getInstance_1__pO\(this : j
 begin
     l_transformInfoInterface := p_transformInfoInterface;
     loop
-        l_paymentTransactionInterface := \jm_getInstance_1__hO\(\PaymentTransactionInterfaceRequestFactory__s_getInstance_0\, l_transformInfoInterface);
+        l_paymentTransactionInterface := \jm_getInstance_1__hO__xTransformInfoInterface\(\PaymentTransactionInterfaceRequestFactory__s_getInstance_0\, l_transformInfoInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -109,7 +109,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            return \jm_getInstance_2__hOO\(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface);
+            return \jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface\(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface);
         end if;
         jdisc := jthrow(\Exception__new_1\(jr_str("Error Getting PaymentProcessorInterface")));
         if (jexc /= 0) then

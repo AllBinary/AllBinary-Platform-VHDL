@@ -135,7 +135,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \BooleanUtil__m_toStringFromBooleanArray_1__pA\(this : jl; p_booleanArray : jl) return jl is
+impure function \BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA\(this : jl; p_booleanArray : jl) return jl is
     variable l_booleanArray : jl;
     variable l_stringMaker : jl;
     variable l_size : jl;
@@ -153,7 +153,7 @@ begin
     jfirst_N67537 := true;
     loop
         if (not jfirst_N67537) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67537 := false;
         if (not (l_index < l_size)) then

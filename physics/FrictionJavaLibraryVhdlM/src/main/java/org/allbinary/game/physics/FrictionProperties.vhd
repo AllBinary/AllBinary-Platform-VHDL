@@ -52,14 +52,14 @@ begin
     end if;
     return this;
 end function;
-impure function \FrictionProperties__m_friction_2__pOI\(this : jl; p_velocityProperties : jl; p_nominator : jl) return jl is
+impure function \FrictionProperties__m_friction_2__pOI__xVelocityProperties_int\(this : jl; p_velocityProperties : jl; p_nominator : jl) return jl is
     variable l_velocityProperties : jl;
     variable l_nominator : jl;
     variable jdisc : jl;
 begin
     l_velocityProperties := p_velocityProperties;
     l_nominator := p_nominator;
-    jdisc := \jm_reduce_3__hOII\(\DragVelocityBehavior__sget_instance\, l_velocityProperties, l_nominator, \FrictionData__s_getFrictionDenominator_0\);
+    jdisc := \jm_reduce_3__hOII__xVelocityProperties_int_int\(\DragVelocityBehavior__sget_instance\, l_velocityProperties, l_nominator, \FrictionData__s_getFrictionDenominator_0\);
     if (jexc /= 0) then
         return 0;
     end if;

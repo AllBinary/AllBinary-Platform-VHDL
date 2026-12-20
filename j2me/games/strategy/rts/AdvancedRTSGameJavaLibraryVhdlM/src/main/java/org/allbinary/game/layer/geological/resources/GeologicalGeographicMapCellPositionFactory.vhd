@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII\(this : jl; p_geographicMapInterface : jl; p_i_column : jl; p_i_row : jl; p_columns : jl; p_rows : jl; p_width : jl; p_height : jl) return jl is
+impure function \GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int\(this : jl; p_geographicMapInterface : jl; p_i_column : jl; p_i_row : jl; p_columns : jl; p_rows : jl; p_width : jl; p_height : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_i_column : jl;
     variable l_i_row : jl;

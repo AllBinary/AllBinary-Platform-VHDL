@@ -61,7 +61,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_scrollSelectionForm := \RTSScrollSelectionFormFactory__s_getInstance_2__hSA\(l_label, l_items);
+        l_scrollSelectionForm := \RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA\(l_label, l_items);
         if (jexc /= 0) then
             exit;
         end if;
@@ -97,7 +97,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AdvancedRTSLayerFormFactory__m_getInstance_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
 begin
     l_rtsLayer := p_rtsLayer;

@@ -67,7 +67,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, jgetf_TEXT(\ErrorData__s_getInstance_0\), l_errorText));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, jgetf_TEXT(\ErrorData__s_getInstance_0\), l_errorText));
         if (jexc /= 0) then
             exit;
         end if;

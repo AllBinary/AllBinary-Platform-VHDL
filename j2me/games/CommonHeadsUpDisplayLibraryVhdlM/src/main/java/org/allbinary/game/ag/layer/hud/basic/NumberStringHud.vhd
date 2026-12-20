@@ -86,7 +86,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NumberStringHud__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \NumberStringHud__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -96,11 +96,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \NumberStringHud__uset_offset\(this, ji((\jm_stringWidth_1__hS\(l_font, \NumberStringHud__uget_prependString\(this)) + \MyFontProcessor__s_defaultCharWidth_1__hO\(l_font))));
+    jdisc := \NumberStringHud__uset_offset\(this, ji((\jm_stringWidth_1__hS\(l_font, \NumberStringHud__uget_prependString\(this)) + \MyFontProcessor__s_defaultCharWidth_1__hO__xFont\(l_font))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicHud__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \BasicHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -152,7 +152,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NumberStringHud__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \NumberStringHud__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -163,7 +163,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NumberStringHud__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -176,7 +176,7 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_process_1__hO\(\NumberStringHud__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\NumberStringHud__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -188,17 +188,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
+    jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray2, 0, l_len2, ji((l_x - \NumberStringHud__uget_offset\(this))), l_y, 0);
+    jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray2, 0, l_len2, ji((l_x - \NumberStringHud__uget_offset\(this))), l_y, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \NumberStringHud__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \NumberStringHud__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

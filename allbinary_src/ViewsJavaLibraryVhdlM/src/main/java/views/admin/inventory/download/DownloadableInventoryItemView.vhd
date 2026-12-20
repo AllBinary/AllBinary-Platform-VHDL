@@ -144,12 +144,12 @@ begin
         return 0;
     end if;
     if (\DownloadableInventoryItemView__uget_downloadableItem\(this) /= 0) then
-        jdisc := \jm_add_1__hO\(l_vector, \DownloadableItemView__new_1\(\DownloadableInventoryItemView__uget_downloadableItem\(this)));
+        jdisc := \jm_add_1__hO__xDownloadableItemView\(l_vector, \DownloadableItemView__new_1\(\DownloadableInventoryItemView__uget_downloadableItem\(this)));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \BasicItemView__new_2\(\DownloadableInventoryItemView__uget_itemInterface\(this), l_vector));
+    jdisc := \jm_addDomNodeInterface_1__hO__xBasicItemView\(this, \BasicItemView__new_2\(\DownloadableInventoryItemView__uget_itemInterface\(this), l_vector));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -186,7 +186,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DownloadableInventoryItemView__m_processFile_1__pO\(this : jl; p_fileItem : jl) return jl is
+impure function \DownloadableInventoryItemView__m_processFile_1__pO__xFileItem\(this : jl; p_fileItem : jl) return jl is
     variable l_fileItem : jl;
     variable l_fileName : jl;
     variable l_fullPath : jl;
@@ -245,13 +245,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_write_2__hOO\(\FileUtil__s_getInstance_0\, \ByteArrayInputStream__new_1\(l_byteArray), l_file);
+    jdisc := \jm_write_2__hOO__xByteArrayInputStream_AbFile\(\FileUtil__s_getInstance_0\, \ByteArrayInputStream__new_1\(l_byteArray), l_file);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \DownloadableInventoryItemView__m_unzip_1__pO\(this : jl; p_fileItem : jl) return jl is
+impure function \DownloadableInventoryItemView__m_unzip_1__pO__xFileItem\(this : jl; p_fileItem : jl) return jl is
     variable l_fileItem : jl;
     variable l_fileName : jl;
     variable l_fullPath : jl;
@@ -292,7 +292,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_unzip_3__hSOS\(\ZipFileUtil__s_getInstance_0\, l_fullPath, l_file, l_fileName);
+    jdisc := \jm_unzip_3__hSOS__xString_AbFile_String\(\ZipFileUtil__s_getInstance_0\, l_fullPath, l_file, l_fileName);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -351,7 +351,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \DownloadableInventoryItemView__m_setRequestHashMap_1__pO\(this : jl; p_requestHashMap : jl) return jl is
+impure function \DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap\(this : jl; p_requestHashMap : jl) return jl is
     variable l_requestHashMap : jl;
     variable jdisc : jl;
 begin

@@ -79,7 +79,7 @@ begin
     return \LayerCoveringCellPositionsUtil__sget_instance\;
     return 0;
 end function;
-impure function \LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO\(this : jl; p_geographicMapInterface : jl; p_layerInterface : jl; p_x : jl; p_y : jl; p_reusableList : jl) return jl is
+impure function \LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList\(this : jl; p_geographicMapInterface : jl; p_layerInterface : jl; p_x : jl; p_y : jl; p_reusableList : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_layerInterface : jl;
     variable l_x : jl;
@@ -96,10 +96,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getAll_4__hOOOO\(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
+    return \jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList\(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
     return 0;
 end function;
-impure function \LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO\(this : jl; p_geographicMapInterface : jl; p_topLeftGeographicMapCellPosition : jl; p_layerInterface : jl; p_reusableList : jl) return jl is
+impure function \LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList\(this : jl; p_geographicMapInterface : jl; p_topLeftGeographicMapCellPosition : jl; p_layerInterface : jl; p_reusableList : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_topLeftGeographicMapCellPosition : jl;
     variable l_layerInterface : jl;
@@ -130,7 +130,7 @@ begin
     if (l_rows = 0) then
         l_rows := 1;
     end if;
-    return \jm_getAll_5__hOOIIO\(\LayerCoveringCellPositionsUtil__uget_cellPositionsUtil\(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
+    return \jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList\(\LayerCoveringCellPositionsUtil__uget_cellPositionsUtil\(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
     return 0;
 end function;
 

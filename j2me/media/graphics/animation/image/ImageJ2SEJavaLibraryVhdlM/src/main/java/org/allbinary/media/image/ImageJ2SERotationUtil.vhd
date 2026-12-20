@@ -88,16 +88,16 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageJ2SERotationUtil__m_getRotatedImage_2__pOI\(this : jl; p_bufferedImage : jl; p_totalAngle : jl) return jl is
+impure function \ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int\(this : jl; p_bufferedImage : jl; p_totalAngle : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_totalAngle : jl;
 begin
     l_bufferedImage := p_bufferedImage;
     l_totalAngle := p_totalAngle;
-    return \jm_getRotatedImageRadians_2__hOD\(this, l_bufferedImage, jd((jf(jd((jf(\ImageJ2SERotationUtil__uget_TWO_PIE\(this)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))));
+    return \jm_getRotatedImageRadians_2__hOD__xImage_double\(this, l_bufferedImage, jd((jf(jd((jf(\ImageJ2SERotationUtil__uget_TWO_PIE\(this)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))));
     return 0;
 end function;
-impure function \ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD\(this : jl; p_bufferedImage : jl; p_radians : jl) return jl is
+impure function \ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double\(this : jl; p_bufferedImage : jl; p_radians : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_radians : jl;
     variable l_newBufferedImage : jl;
@@ -111,7 +111,7 @@ begin
     return \jm_drawRotatedImageRadians_4__hOOUD\(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians);
     return 0;
 end function;
-impure function \ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD\(this : jl; p_bufferedImage : jl; p_newBufferedImage : jl; p_g : jl; p_radians : jl) return jl is
+impure function \ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double\(this : jl; p_bufferedImage : jl; p_newBufferedImage : jl; p_g : jl; p_radians : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newBufferedImage : jl;
     variable l_g : jl;
@@ -137,7 +137,7 @@ begin
     return l_newBufferedImage;
     return 0;
 end function;
-impure function \ImageJ2SERotationUtil__m_rotateImage_3__pOOI\(this : jl; p_bufferedImage : jl; p_newBufferedImage : jl; p_totalAngle : jl) return jl is
+impure function \ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int\(this : jl; p_bufferedImage : jl; p_newBufferedImage : jl; p_totalAngle : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newBufferedImage : jl;
     variable l_totalAngle : jl;
@@ -159,10 +159,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_drawRotatedImageRadians_4__hOOOD\(this, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(\ImageJ2SERotationUtil__uget_TWO_PIE\(this)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))));
+    return \jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double\(this, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(\ImageJ2SERotationUtil__uget_TWO_PIE\(this)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))));
     return 0;
 end function;
-impure function \ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI\(this : jl; p_bufferedImage : jl; p_newBufferedImage : jl; p_totalAngle : jl) return jl is
+impure function \ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int\(this : jl; p_bufferedImage : jl; p_newBufferedImage : jl; p_totalAngle : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newBufferedImage : jl;
     variable l_totalAngle : jl;
@@ -175,10 +175,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_drawRotatedImageRadians_4__hOOOD\(this, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(\ImageJ2SERotationUtil__uget_TWO_PIE\(this)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))));
+    return \jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double\(this, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(\ImageJ2SERotationUtil__uget_TWO_PIE\(this)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))));
     return 0;
 end function;
-impure function \ImageJ2SERotationUtil__m_getRotatedImages_3__pOII\(this : jl; p_bufferedImage : jl; p_numberOfFrames : jl; p_totalAngle : jl) return jl is
+impure function \ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int\(this : jl; p_bufferedImage : jl; p_numberOfFrames : jl; p_totalAngle : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_numberOfFrames : jl;
     variable l_totalAngle : jl;
@@ -186,7 +186,7 @@ impure function \ImageJ2SERotationUtil__m_getRotatedImages_3__pOII\(this : jl; p
     variable l_arc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72905 : boolean;
+    variable jfirst_N72932 : boolean;
     variable l_radians : jl;
     variable jdisc : jl;
 begin
@@ -200,17 +200,17 @@ begin
     l_arc := jd((jf(jd((jf((\ImageJ2SERotationUtil__uget_TWO_PIE\(this))) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0))));
     l_size := jr_alen(l_bufferedImageArray);
     l_index := 0;
-    jfirst_N72905 := true;
+    jfirst_N72932 := true;
     loop
-        if (not jfirst_N72905) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72932) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72905 := false;
+        jfirst_N72932 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
         l_radians := jd((jf((jd((jf(l_arc) / jf(jl2d(l_size)))))) * jf(jl2d(l_index))));
-        jdisc := jr_aset(l_bufferedImageArray, l_index, \jm_getRotatedImageRadians_2__hOD\(this, l_bufferedImage, l_radians));
+        jdisc := jr_aset(l_bufferedImageArray, l_index, \jm_getRotatedImageRadians_2__hOD__xImage_double\(this, l_bufferedImage, l_radians));
         if (jexc /= 0) then
             exit;
         end if;
@@ -221,7 +221,7 @@ begin
     return l_bufferedImageArray;
     return 0;
 end function;
-impure function \ImageJ2SERotationUtil__m_createSpriteImage_1__pA\(this : jl; p_bufferedImageArray : jl) return jl is
+impure function \ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA\(this : jl; p_bufferedImageArray : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_columns : jl;
     variable l_rows : jl;
@@ -233,7 +233,7 @@ impure function \ImageJ2SERotationUtil__m_createSpriteImage_1__pA\(this : jl; p_
     variable l_rowIndex : jl;
     variable l_nextBufferedImage : jl;
     variable l_index : jl;
-    variable jfirst_N73792 : boolean;
+    variable jfirst_N73819 : boolean;
     variable jdisc : jl;
 begin
     l_bufferedImageArray := p_bufferedImageArray;
@@ -245,7 +245,7 @@ begin
     end if;
     l_rows := (jidiv(l_size, l_columns));
     if (jirem(l_size, l_columns) /= 0) then
-        l_rows := ji((l_rows + 1));
+        l_rows := ji(l_rows + 1);
     end if;
     l_firstBufferedImage := jr_aget(l_bufferedImageArray, 0);
     if (jexc /= 0) then
@@ -263,17 +263,17 @@ begin
     l_rowIndex := 0;
     l_nextBufferedImage := 0;
     l_index := 0;
-    jfirst_N73792 := true;
+    jfirst_N73819 := true;
     loop
-        if (not jfirst_N73792) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73819) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73792 := false;
+        jfirst_N73819 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
         if ((jidiv(l_index, 9) /= 0) and (jirem(l_index, 9) = 0)) then
-            l_rowIndex := ji((l_rowIndex + 1));
+            l_rowIndex := ji(l_rowIndex + 1);
             l_columnIndex := 0;
         end if;
         l_nextBufferedImage := jr_aget(l_bufferedImageArray, l_index);
@@ -284,7 +284,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_columnIndex := ji((l_columnIndex + 1));
+        l_columnIndex := ji(l_columnIndex + 1);
     end loop;
     if (jexc /= 0) then
         return 0;

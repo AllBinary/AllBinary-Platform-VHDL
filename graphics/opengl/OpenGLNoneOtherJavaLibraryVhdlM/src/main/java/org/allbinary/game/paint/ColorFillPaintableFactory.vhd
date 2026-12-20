@@ -73,7 +73,7 @@ begin
     return \ColorFillPaintableFactory__sget_instance\;
     return 0;
 end function;
-impure function \ColorFillPaintableFactory__m_getInstance_2__pOZ\(this : jl; p_basicColor : jl; p_forThreedCanvas : jl) return jl is
+impure function \ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean\(this : jl; p_basicColor : jl; p_forThreedCanvas : jl) return jl is
     variable l_basicColor : jl;
     variable l_forThreedCanvas : jl;
     variable l_operatingSystem : jl;

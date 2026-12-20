@@ -64,7 +64,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_initCommands_1__hO\(this, l_commandListener);
+    jdisc := \jm_initCommands_1__hO__xCommandListener\(this, l_commandListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -126,7 +126,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameDifficultyOptions__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \GameDifficultyOptions__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable l_gameCommandsFactory : jl;
     variable jdisc : jl;
@@ -144,7 +144,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -167,7 +167,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameDifficultyOptions__m_add_3__pOSI\(this : jl; p_list : jl; p_name : jl; p_option : jl) return jl is
+impure function \GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int\(this : jl; p_list : jl; p_name : jl; p_option : jl) return jl is
     variable l_list : jl;
     variable l_name : jl;
     variable l_option : jl;
@@ -177,7 +177,7 @@ begin
     l_list := p_list;
     l_name := p_name;
     l_option := p_option;
-    l_choiceGroup := \jm_getChoiceGroup_3__hOSI\(this, l_list, l_name, l_option);
+    l_choiceGroup := \jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int\(this, l_list, l_name, l_option);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -193,7 +193,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameDifficultyOptions__m_getChoiceGroup_3__pOSI\(this : jl; p_list : jl; p_name : jl; p_option : jl) return jl is
+impure function \GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int\(this : jl; p_list : jl; p_name : jl; p_option : jl) return jl is
     variable l_list : jl;
     variable l_name : jl;
     variable l_option : jl;
@@ -203,7 +203,7 @@ impure function \GameDifficultyOptions__m_getChoiceGroup_3__pOSI\(this : jl; p_l
     variable l_size : jl;
     variable l_anyType : jl;
     variable l_index : jl;
-    variable jfirst_N80069 : boolean;
+    variable jfirst_N80178 : boolean;
     variable jdisc : jl;
 begin
     l_list := p_list;
@@ -221,12 +221,12 @@ begin
     end if;
     l_anyType := 0;
     l_index := 0;
-    jfirst_N80069 := true;
+    jfirst_N80178 := true;
     loop
-        if (not jfirst_N80069) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N80178) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N80069 := false;
+        jfirst_N80178 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

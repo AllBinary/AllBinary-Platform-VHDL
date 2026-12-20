@@ -75,8 +75,8 @@ end function;
 impure function \ImageCacheBase__init_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N74824 : boolean;
-    variable jfirst_N74966 : boolean;
+    variable jfirst_N74894 : boolean;
+    variable jfirst_N75036 : boolean;
 begin
     jdisc := \Object__init_0\(this);
     if (jexc /= 0) then
@@ -84,12 +84,12 @@ begin
     end if;
     jdisc := \ImageCacheBase__initFields\(this);
     l_index := ji((jr_alen(\ImageCacheBase__uget_listOfList\(this)) - 1));
-    jfirst_N74824 := true;
+    jfirst_N74894 := true;
     loop
-        if (not jfirst_N74824) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N74894) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N74824 := false;
+        jfirst_N74894 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -102,12 +102,12 @@ begin
         return 0;
     end if;
     l_index := ji((jr_alen(\ImageCacheBase__uget_availableListOfList\(this)) - 1));
-    jfirst_N74966 := true;
+    jfirst_N75036 := true;
     loop
-        if (not jfirst_N74966) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N75036) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N74966 := false;
+        jfirst_N75036 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -133,12 +133,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageCacheBase__m_getImage_1__pO\(this : jl; p_resourceId : jl) return jl is
+impure function \ImageCacheBase__m_getImage_1__pO__xAny\(this : jl; p_resourceId : jl) return jl is
     variable l_resourceId : jl;
     variable l_imageCanBeNull : jl;
 begin
     l_resourceId := p_resourceId;
-    l_imageCanBeNull := \jm_get_1__hO\(\ImageCacheBase__uget_hashtable\(this), l_resourceId);
+    l_imageCanBeNull := \jm_get_1__hO__xAny\(\ImageCacheBase__uget_hashtable\(this), l_resourceId);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -150,16 +150,16 @@ begin
 end function;
 impure function \ImageCacheBase__m_releaseAll_0\(this : jl) return jl is
     variable l_index : jl;
-    variable jfirst_N75322 : boolean;
+    variable jfirst_N75392 : boolean;
     variable jdisc : jl;
 begin
     l_index := ji((jr_alen(\ImageCacheBase__uget_listOfList\(this)) - 1));
-    jfirst_N75322 := true;
+    jfirst_N75392 := true;
     loop
-        if (not jfirst_N75322) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N75392) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N75322 := false;
+        jfirst_N75392 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -187,19 +187,19 @@ impure function \ImageCacheBase__m_getIndexWH_2__pII\(this : jl; p_width : jl; p
     variable l_foundIndex : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75701 : boolean;
+    variable jfirst_N75771 : boolean;
 begin
     l_width := p_width;
     l_height := p_height;
-    l_foundIndex := ((-1));
+    l_foundIndex := (-1);
     l_size := jr_alen(\ImageCacheBase__uget_widths\(this));
     l_index := 0;
-    jfirst_N75701 := true;
+    jfirst_N75771 := true;
     loop
-        if (not jfirst_N75701) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75771) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75701 := false;
+        jfirst_N75771 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -223,7 +223,7 @@ begin
     l_foundIndex := p_foundIndex;
     l_width := p_width;
     l_height := p_height;
-    if (l_foundIndex /= ((-1))) then
+    if (l_foundIndex /= (-1)) then
         if (jm_size_0(jr_aget(\ImageCacheBase__uget_availableListOfList\(this), l_foundIndex)) > 0) then
             l_list := jr_aget(\ImageCacheBase__uget_availableListOfList\(this), l_foundIndex);
             if (jexc /= 0) then
@@ -250,7 +250,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageCacheBase__m_getWithKey_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ImageCacheBase__m_getWithKey_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable jdisc : jl;
 begin
@@ -272,19 +272,19 @@ begin
     return \jm_createImage_3__hSII\(\ImageCacheBase__uget_imageFactory\(this), l_caller, l_width, l_height);
     return 0;
 end function;
-impure function \ImageCacheBase__m_createImageFromInputStream_2__pOO\(this : jl; p_key : jl; p_inputStream : jl) return jl is
+impure function \ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream\(this : jl; p_key : jl; p_inputStream : jl) return jl is
     variable l_key : jl;
     variable l_inputStream : jl;
 begin
     l_key := p_key;
     l_inputStream := p_inputStream;
-    return \jm_createImageFromInputStream_2__hOO\(\ImageCacheBase__uget_imageFactory\(this), l_key, l_inputStream);
+    return \jm_createImageFromInputStream_2__hOO__xAny_InputStream\(\ImageCacheBase__uget_imageFactory\(this), l_key, l_inputStream);
     return 0;
 end function;
 impure function \ImageCacheBase__m_toString_0\(this : jl) return jl is
     variable l_stringBuffer : jl;
     variable l_index : jl;
-    variable jfirst_N76842 : boolean;
+    variable jfirst_N76912 : boolean;
     variable l_width : jl;
     variable l_height : jl;
     variable l_total : jl;
@@ -296,12 +296,12 @@ begin
         return 0;
     end if;
     l_index := ji((\ImageCacheBase__uget_nextIndex\(this) - 1));
-    jfirst_N76842 := true;
+    jfirst_N76912 := true;
     loop
-        if (not jfirst_N76842) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N76912) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N76842 := false;
+        jfirst_N76912 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -369,7 +369,7 @@ begin
     return \ImageCacheBase__uget_hashtable\(this);
     return 0;
 end function;
-impure function \ImageCacheBase__m_init_1__pO\(this : jl; p_image : jl) return jl is
+impure function \ImageCacheBase__m_init_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
 begin
     l_image := p_image;

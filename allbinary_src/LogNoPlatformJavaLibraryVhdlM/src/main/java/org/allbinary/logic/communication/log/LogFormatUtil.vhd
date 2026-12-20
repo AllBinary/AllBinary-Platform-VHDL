@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LogFormatUtil__m_get_4__pSSSO\(this : jl; p_className : jl; p_functionName : jl; p_specialMessage : jl; p_exception : jl) return jl is
+impure function \LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any\(this : jl; p_className : jl; p_functionName : jl; p_specialMessage : jl; p_exception : jl) return jl is
     variable l_className : jl;
     variable l_functionName : jl;
     variable l_specialMessage : jl;
@@ -106,7 +106,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LogFormatUtil__m_getO_1__pO\(this : jl; p_exception : jl) return jl is
+impure function \LogFormatUtil__m_getO_1__pO__xAny\(this : jl; p_exception : jl) return jl is
     variable l_exception : jl;
     variable jdisc : jl;
 begin

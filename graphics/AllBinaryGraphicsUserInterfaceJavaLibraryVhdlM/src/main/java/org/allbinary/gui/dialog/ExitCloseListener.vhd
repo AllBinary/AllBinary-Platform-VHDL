@@ -55,7 +55,7 @@ end function;
 impure function \ExitCloseListener__m_onClose_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \System__s_exit_1__hI\(((-1)));
+    jdisc := \System__s_exit_1__hI\((-1));
     if (jexc /= 0) then
         return 0;
     end if;

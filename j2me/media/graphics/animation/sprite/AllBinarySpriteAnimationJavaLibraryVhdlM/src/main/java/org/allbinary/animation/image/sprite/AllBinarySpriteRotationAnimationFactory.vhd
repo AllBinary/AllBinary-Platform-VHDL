@@ -68,7 +68,7 @@ begin
     jdisc := \AllBinarySpriteRotationAnimationFactory__clinit\;
     l_image := p_image;
     l_animationBehaviorFactory := p_animationBehaviorFactory;
-    return \AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO\(l_image, 0, 0, l_animationBehaviorFactory);
+    return \AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory\(l_image, 0, 0, l_animationBehaviorFactory);
     return 0;
 end function;
 impure function \AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO\(p_image : jl; p_dx : jl; p_dy : jl; p_animationBehaviorFactory : jl) return jl is
@@ -205,8 +205,8 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jsetf_dx(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((jgetf_dx(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)) + jidiv(ji((0 - jgetf_width(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)))), 5))));
-    jdisc := jsetf_dy(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((jgetf_dy(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)) + jidiv(ji((0 - jgetf_height(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)))), 5))));
+    jdisc := jsetf_dx(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((jgetf_dx(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)) + jidiv(ji(0 - jgetf_width(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this))), 5))));
+    jdisc := jsetf_dy(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((jgetf_dy(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)) + jidiv(ji(0 - jgetf_height(\AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this))), 5))));
     return 0;
 end function;
 impure function \AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI\(this : jl; p_instanceId : jl) return jl is
@@ -225,7 +225,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
 begin
     l_animationInterface := p_animationInterface;

@@ -69,24 +69,24 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
     variable jdisc : jl;
 begin
     l_motionGestureEvent := p_motionGestureEvent;
-    jdisc := \jm_add_1__hO\(\BasicMenuInputProcessor__uget_motionGestureEventList\(this), l_motionGestureEvent);
+    jdisc := \jm_add_1__hO__xMotionGestureEvent\(\BasicMenuInputProcessor__uget_motionGestureEventList\(this), l_motionGestureEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
 begin
     l_motionGestureEvent := p_motionGestureEvent;
     return 0;
 end function;
-impure function \BasicMenuInputProcessor__m_setCanvas_1__pO\(this : jl; p_canvas : jl) return jl is
+impure function \BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas\(this : jl; p_canvas : jl) return jl is
     variable l_canvas : jl;
     variable jdisc : jl;
 begin
@@ -101,7 +101,7 @@ begin
 end function;
 impure function \BasicMenuInputProcessor__m_processInputList_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

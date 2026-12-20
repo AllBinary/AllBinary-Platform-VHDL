@@ -75,13 +75,13 @@ begin
         jfirst_N66640 := true;
         loop
             if (not jfirst_N66640) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N66640 := false;
             if (not (l_index >= \BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths\(this))) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(\BasicGeographicMapExtractedPathsCacheFactory__uget_list\(this), \BasicArrayListS__new_1\(l_maxPaths));
+            jdisc := \jm_add_1__hO__xBasicArrayListS\(\BasicGeographicMapExtractedPathsCacheFactory__uget_list\(this), \BasicArrayListS__new_1\(l_maxPaths));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -103,7 +103,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_index : jl;
     variable jfirst_N67035 : boolean;
@@ -114,13 +114,13 @@ begin
     jfirst_N67035 := true;
     loop
         if (not jfirst_N67035) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N67035 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_release_1__hO\(\BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0\, \jm_get_1__hI\(l_list, l_index));
+        jdisc := \jm_release_1__hO__xBasicArrayList\(\BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0\, \jm_get_1__hI\(l_list, l_index));
         if (jexc /= 0) then
             exit;
         end if;
@@ -132,7 +132,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\BasicGeographicMapExtractedPathsCacheFactory__uget_list\(this), l_list);
+    jdisc := \jm_add_1__hO__xBasicArrayList\(\BasicGeographicMapExtractedPathsCacheFactory__uget_list\(this), l_list);
     if (jexc /= 0) then
         return 0;
     end if;

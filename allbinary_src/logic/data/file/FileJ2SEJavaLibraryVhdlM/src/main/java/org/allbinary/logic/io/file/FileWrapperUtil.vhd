@@ -70,7 +70,7 @@ begin
         jfirst_N67319 := true;
         loop
             if (not jfirst_N67319) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N67319 := false;
             if (not (l_index >= 0)) then

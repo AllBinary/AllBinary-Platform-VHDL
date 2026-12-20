@@ -118,7 +118,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_position_2__hOI\(this, l_buffer, 0);
+    jdisc := \jm_position_2__hOI__xFloatBuffer_int\(this, l_buffer, 0);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -166,14 +166,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_position_2__hOI\(this, l_buffer, 0);
+    jdisc := \jm_position_2__hOI__xFloatBuffer_int\(this, l_buffer, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_buffer;
     return 0;
 end function;
-impure function \GLUtil__m_makeFloatBuffer_1__pO\(this : jl; p_byteBuffer : jl) return jl is
+impure function \GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer\(this : jl; p_byteBuffer : jl) return jl is
     variable l_byteBuffer : jl;
     variable l_b : jl;
     variable jdisc : jl;
@@ -197,7 +197,7 @@ begin
     l_unsigned := 0;
     l_v := 0;
     while jt(jm_hasRemaining_0(l_byteBuffer)) loop
-        l_unsigned := (jr_band((ji(jm_get_0(l_byteBuffer))), 255));
+        l_unsigned := jr_band((ji(jm_get_0(l_byteBuffer))), 255);
         if (jexc /= 0) then
             exit;
         end if;
@@ -210,14 +210,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_position_2__hOI\(this, l_buffer, 0);
+    jdisc := \jm_position_2__hOI__xFloatBuffer_int\(this, l_buffer, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_buffer;
     return 0;
 end function;
-impure function \GLUtil__m_position_2__pOI\(this : jl; p_buffer : jl; p_newPosition : jl) return jl is
+impure function \GLUtil__m_position_2__pOI__xBuffer_int\(this : jl; p_buffer : jl; p_newPosition : jl) return jl is
     variable l_buffer : jl;
     variable l_newPosition : jl;
 begin
@@ -226,7 +226,7 @@ begin
     return \jm_position_1__hI\(l_buffer, l_newPosition);
     return 0;
 end function;
-impure function \GLUtil__m_rotateUVs_4__pADDD\(this : jl; p_uvs : jl; p_angleDegrees : jl; p_pivotU : jl; p_pivotV : jl) return jl is
+impure function \GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float\(this : jl; p_uvs : jl; p_angleDegrees : jl; p_pivotU : jl; p_pivotV : jl) return jl is
     variable l_uvs : jl;
     variable l_angleDegrees : jl;
     variable l_pivotU : jl;

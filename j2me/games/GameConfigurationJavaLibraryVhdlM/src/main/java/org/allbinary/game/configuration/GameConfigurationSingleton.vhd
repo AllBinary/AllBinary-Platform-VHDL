@@ -95,12 +95,12 @@ begin
     return \GameConfigurationSingleton__uget_list\(this);
     return 0;
 end function;
-impure function \GameConfigurationSingleton__m_add_1__pO\(this : jl; p_gameConfiguration : jl) return jl is
+impure function \GameConfigurationSingleton__m_add_1__pO__xGameConfiguration\(this : jl; p_gameConfiguration : jl) return jl is
     variable l_gameConfiguration : jl;
     variable jdisc : jl;
 begin
     l_gameConfiguration := p_gameConfiguration;
-    jdisc := \jm_add_1__hO\(\GameConfigurationSingleton__uget_list\(this), l_gameConfiguration);
+    jdisc := \jm_add_1__hO__xGameConfiguration\(\GameConfigurationSingleton__uget_list\(this), l_gameConfiguration);
     if (jexc /= 0) then
         return 0;
     end if;

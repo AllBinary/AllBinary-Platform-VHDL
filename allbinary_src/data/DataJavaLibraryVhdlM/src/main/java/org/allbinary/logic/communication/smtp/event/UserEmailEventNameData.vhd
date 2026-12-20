@@ -458,7 +458,7 @@ impure function \UserEmailEventNameData__m_initNextId_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     jdisc := \UserEmailEventNameData__uset_eventNameId\(this, \UserEmailEventNameData__sget_nextId\);
-    jdisc := \UserEmailEventNameData__sset_nextId\(ji((\UserEmailEventNameData__sget_nextId\ + 1)));
+    jdisc := \UserEmailEventNameData__sset_nextId\(ji(\UserEmailEventNameData__sget_nextId\ + 1));
     return 0;
 end function;
 impure function \UserEmailEventNameData__m_isEvent_1__pS\(this : jl; p_userEmailEventNameString : jl) return jl is

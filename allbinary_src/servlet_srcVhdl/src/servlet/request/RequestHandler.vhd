@@ -57,12 +57,12 @@ begin
     end if;
     return this;
 end function;
-impure function \RequestHandler__m_init_1__pO\(this : jl; p_config : jl) return jl is
+impure function \RequestHandler__m_init_1__pO__xServletConfig\(this : jl; p_config : jl) return jl is
     variable l_config : jl;
     variable jdisc : jl;
 begin
     l_config := p_config;
-    jdisc := \HttpServlet__m_init_1__hO\(this, l_config);
+    jdisc := \HttpServlet__m_init_1__hO__xServletConfig\(this, l_config);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -72,7 +72,7 @@ impure function \RequestHandler__m_destroy_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \RequestHandler__m_processRequest_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable jdisc : jl;
@@ -143,27 +143,27 @@ begin
     end if;
     return 0;
 end function;
-impure function \RequestHandler__m_doGet_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable jdisc : jl;
 begin
     l_request := p_request;
     l_response := p_response;
-    jdisc := \jm_processRequest_2__hOO\(this, l_request, l_response);
+    jdisc := \jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse\(this, l_request, l_response);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \RequestHandler__m_doPost_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable jdisc : jl;
 begin
     l_request := p_request;
     l_response := p_response;
-    jdisc := \jm_processRequest_2__hOO\(this, l_request, l_response);
+    jdisc := \jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse\(this, l_request, l_response);
     if (jexc /= 0) then
         return 0;
     end if;

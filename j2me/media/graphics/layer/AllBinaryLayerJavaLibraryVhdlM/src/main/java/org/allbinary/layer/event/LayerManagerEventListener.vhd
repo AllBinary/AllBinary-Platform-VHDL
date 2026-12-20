@@ -51,19 +51,19 @@ begin
     end if;
     return this;
 end function;
-impure function \LayerManagerEventListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
 begin
     l_eventObject := p_eventObject;
     return 0;
 end function;
-impure function \LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO\(this : jl; p_layerManagerEvent : jl) return jl is
+impure function \LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent\(this : jl; p_layerManagerEvent : jl) return jl is
     variable l_layerManagerEvent : jl;
 begin
     l_layerManagerEvent := p_layerManagerEvent;
     return 0;
 end function;
-impure function \LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO\(this : jl; p_layerManagerEvent : jl) return jl is
+impure function \LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent\(this : jl; p_layerManagerEvent : jl) return jl is
     variable l_layerManagerEvent : jl;
 begin
     l_layerManagerEvent := p_layerManagerEvent;

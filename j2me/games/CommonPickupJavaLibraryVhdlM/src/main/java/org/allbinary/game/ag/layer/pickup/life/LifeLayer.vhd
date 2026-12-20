@@ -52,13 +52,13 @@ begin
     end if;
     return this;
 end function;
-impure function \LifeLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LifeLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \LifeLayer__m_visit_1__pO\(this : jl; p_lifeInterface : jl) return jl is
+impure function \LifeLayer__m_visit_1__pO__xLife\(this : jl; p_lifeInterface : jl) return jl is
     variable l_lifeInterface : jl;
     variable jdisc : jl;
 begin

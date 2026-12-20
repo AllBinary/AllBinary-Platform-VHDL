@@ -58,18 +58,18 @@ begin
     end if;
     return this;
 end function;
-impure function \GameAdState__m_onVirtualKeyboardEvent_1__pO\(this : jl; p_virtualKeyboardEvent : jl) return jl is
+impure function \GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent\(this : jl; p_virtualKeyboardEvent : jl) return jl is
     variable l_virtualKeyboardEvent : jl;
 begin
     l_virtualKeyboardEvent := p_virtualKeyboardEvent;
     return 0;
 end function;
-impure function \GameAdState__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GameAdState__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
     l_eventObject := p_eventObject;
-    jdisc := \GameAdStateBase__m_onEvent_1__hO\(this, l_eventObject);
+    jdisc := \GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject\(this, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;

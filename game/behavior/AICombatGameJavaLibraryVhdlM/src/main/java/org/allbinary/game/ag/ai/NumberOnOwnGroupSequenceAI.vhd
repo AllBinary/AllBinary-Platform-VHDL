@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NumberOnOwnGroupSequenceAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_layerInterface : jl;
     variable l_index : jl;
@@ -79,7 +79,7 @@ begin
         return 0;
     end if;
     if (jr_alen(\NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam\(this)) > l_index) then
-        l_size := \jm_getGroupSizeFromInterface_1__hO\(\GroupLayerManagerListener__s_getInstance_0\, l_layerInterface);
+        l_size := \jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer\(\GroupLayerManagerListener__s_getInstance_0\, l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -90,7 +90,7 @@ begin
             end if;
         end if;
     end if;
-    jdisc := \SequenceAI__m_processAI_1__hO\(this, l_allBinaryLayerManager);
+    jdisc := \SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -72,7 +72,7 @@ begin
     return jr_newArray(0);
     return 0;
 end function;
-impure function \AdConfiguration__m_process_1__pO\(this : jl; p_gameState : jl) return jl is
+impure function \AdConfiguration__m_process_1__pO__xGameState\(this : jl; p_gameState : jl) return jl is
     variable l_gameState : jl;
 begin
     l_gameState := p_gameState;

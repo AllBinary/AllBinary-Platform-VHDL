@@ -70,7 +70,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SearchRequest__m_setStoreFront_1__pO\(this : jl; p_storeFront : jl) return jl is
+impure function \SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface\(this : jl; p_storeFront : jl) return jl is
     variable l_storeFront : jl;
     variable jdisc : jl;
 begin
@@ -78,7 +78,7 @@ begin
     jdisc := \SearchRequest__uset_storeFront\(this, l_storeFront);
     return 0;
 end function;
-impure function \SearchRequest__m_setParams_1__pO\(this : jl; p_searchParams : jl) return jl is
+impure function \SearchRequest__m_setParams_1__pO__xSearchParams\(this : jl; p_searchParams : jl) return jl is
     variable l_searchParams : jl;
     variable jdisc : jl;
 begin
@@ -135,7 +135,7 @@ begin
     return \SearchRequest__uget_contentType\(this);
     return 0;
 end function;
-impure function \SearchRequest__m_getFileBaseNameNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \SearchRequest__m_getFileBaseNameNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

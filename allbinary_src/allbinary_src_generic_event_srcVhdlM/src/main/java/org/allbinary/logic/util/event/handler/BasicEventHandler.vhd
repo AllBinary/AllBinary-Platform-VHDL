@@ -111,7 +111,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_eventListenerInterface));
+            jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xEventListenerInterface\(\StringUtil__s_getInstance_0\, l_eventListenerInterface));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -132,7 +132,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -149,55 +149,55 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicEventHandler__m_addListenerSingleThreaded_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    if jt(jnot(\jm_contains_1__hO\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface))) then
-        jdisc := \jm_add_1__hO\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
+    if jt(jnot(\jm_contains_1__hO__xEventListenerInterface\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface))) then
+        jdisc := \jm_add_1__hO__xEventListenerInterface\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \BasicEventHandler__m_addListenerInterface_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    if jt(jnot(\jm_contains_1__hO\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface))) then
-        jdisc := \jm_add_1__hO\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
+    if jt(jnot(\jm_contains_1__hO__xEventListenerInterface\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface))) then
+        jdisc := \jm_add_1__hO__xEventListenerInterface\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \BasicEventHandler__m_removeListenerSingleThreaded_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xEventListenerInterface\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicEventHandler__m_removeListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xEventListenerInterface\(\BasicEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicEventHandler__m_fireEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable l_index : jl;
     variable l_eventListenerInterface : jl;
@@ -214,7 +214,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_process_2__hOO\(this, l_eventObject, l_eventListenerInterface);
+            jdisc := \jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface\(this, l_eventObject, l_eventListenerInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -235,21 +235,21 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicEventHandler__m_process_2__pOO\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
+impure function \BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventObject : jl;
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_onEvent_1__hO\(l_eventListenerInterface, l_eventObject);
+    jdisc := \jm_onEvent_1__hO__xAllBinaryEventObject\(l_eventListenerInterface, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;

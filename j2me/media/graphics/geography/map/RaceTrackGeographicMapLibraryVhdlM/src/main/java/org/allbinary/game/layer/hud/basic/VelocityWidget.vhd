@@ -94,7 +94,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VelocityWidget__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \VelocityWidget__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -108,15 +108,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicHud__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \BasicHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \VelocityWidget__uset_offset\(this, ji((\MyFontProcessor__s_defaultStringWidth_2__hOI\(l_font, jm_getMaxDigits_0(\VelocityWidget__uget_primitiveLongUtil\(this))) + \MyFontProcessor__s_defaultStringWidth_2__hOI\(l_font, 2))));
+    jdisc := \VelocityWidget__uset_offset\(this, ji((\MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int\(l_font, jm_getMaxDigits_0(\VelocityWidget__uget_primitiveLongUtil\(this))) + \MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int\(l_font, 2))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \VelocityWidget__uset_offset2\(this, ji((ji((\VelocityWidget__uget_offset\(this) - \MyFontProcessor__s_defaultStringWidth_2__hOI\(l_font, \VelocityWidget__uget_totalDigits\(this)))) - \MyFontProcessor__s_defaultStringWidth_2__hOI\(l_font, 2))));
+    jdisc := \VelocityWidget__uset_offset2\(this, ji((ji((\VelocityWidget__uget_offset\(this) - \MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int\(l_font, \VelocityWidget__uget_totalDigits\(this)))) - \MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int\(l_font, 2))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -180,7 +180,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VelocityWidget__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \VelocityWidget__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin

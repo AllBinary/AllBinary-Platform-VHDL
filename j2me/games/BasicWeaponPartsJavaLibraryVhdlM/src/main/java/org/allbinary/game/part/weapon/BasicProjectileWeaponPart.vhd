@@ -77,7 +77,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicProjectileWeaponPart__m_processScore_5__pOIIOO\(this : jl; p_allbinaryLayerManager : jl; p_angle : jl; p_otherAngle : jl; p_weaponProperties : jl; p_scoreableInterface : jl) return jl is
+impure function \BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface\(this : jl; p_allbinaryLayerManager : jl; p_angle : jl; p_otherAngle : jl; p_weaponProperties : jl; p_scoreableInterface : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;

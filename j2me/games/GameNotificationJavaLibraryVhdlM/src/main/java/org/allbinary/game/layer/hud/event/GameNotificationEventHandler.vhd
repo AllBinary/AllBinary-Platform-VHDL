@@ -91,7 +91,7 @@ begin
         return 0;
     end if;
     if (l_eventListenerInterface /= \NullEventListener__sget_NULL_EVENT_LISTENER\) then
-        jdisc := \jm_addListenerInterface_1__hO\(this, l_eventListenerInterface);
+        jdisc := \jm_addListenerInterface_1__hO__xEventListenerInterface\(this, l_eventListenerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -105,7 +105,7 @@ begin
     return \GameNotificationEventHandler__sget_instance\;
     return 0;
 end function;
-impure function \GameNotificationEventHandler__m_process_2__pOO\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
+impure function \GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventObject : jl;
     variable l_eventListenerInterface : jl;
     variable l_gameNotificationListenerInterface : jl;
@@ -117,7 +117,7 @@ begin
         return 0;
     end if;
     l_gameNotificationListenerInterface := l_eventListenerInterface;
-    jdisc := \jm_onGameNotificationEvent_1__hO\(l_gameNotificationListenerInterface, l_eventObject);
+    jdisc := \jm_onGameNotificationEvent_1__hO__xGameNotificationEvent\(l_gameNotificationListenerInterface, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;

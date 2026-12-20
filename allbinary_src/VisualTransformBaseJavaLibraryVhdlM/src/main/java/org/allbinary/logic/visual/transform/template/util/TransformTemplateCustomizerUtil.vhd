@@ -128,43 +128,43 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => jr_concat(l_viewName, l_SPACE))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => jr_concat(l_viewName, l_SPACE))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => jr_concat(l_storeName, l_SPACE))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => jr_concat(l_storeName, l_SPACE))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME\(this))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME\(this))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY\(this))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY\(this))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY\(this))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY\(this))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_NEW\(this))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_NEW\(this))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT\(this))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT\(this))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE\(this))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE\(this))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT\(this))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT\(this))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hAA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE\(this))), l_ONE_EMPTY_STRING_ARRAY);
+    jdisc := \jm_put_2__hAA__xStringA_StringA\(l_hashMap, jr_arrayOf(jl_vec'(0 => \TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE\(this))), l_ONE_EMPTY_STRING_ARRAY);
     if (jexc /= 0) then
         return 0;
     end if;

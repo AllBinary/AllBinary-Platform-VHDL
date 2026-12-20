@@ -97,7 +97,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_hashtable));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xABHashtable\(\StringUtil__s_getInstance_0\, l_hashtable));
     if (jexc /= 0) then
         return 0;
     end if;

@@ -73,7 +73,7 @@ begin
     return \ABSystemWrapper__sget_instance\;
     return 0;
 end function;
-impure function \ABSystemWrapper__m_arraycopy_5__pOIOII\(this : jl; p_src : jl; p_srcPos : jl; p_dest : jl; p_destPos : jl; p_length : jl) return jl is
+impure function \ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int\(this : jl; p_src : jl; p_srcPos : jl; p_dest : jl; p_destPos : jl; p_length : jl) return jl is
     variable l_src : jl;
     variable l_srcPos : jl;
     variable l_dest : jl;

@@ -84,7 +84,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_setWaypointPathsList_1__hU\(l_waypointBehavior, \jm_getPathsListRunnable_1__hO\(jm_getWaypoint_0(jm_getWaypointBehavior_0(\WaypointPathRunnable__uget_targetPathFindingLayer\(this))), l_geographicMapCellPosition));
+        jdisc := \jm_setWaypointPathsList_1__hU\(l_waypointBehavior, \jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition\(jm_getWaypoint_0(jm_getWaypointBehavior_0(\WaypointPathRunnable__uget_targetPathFindingLayer\(this))), l_geographicMapCellPosition));
         if (jexc /= 0) then
             exit;
         end if;

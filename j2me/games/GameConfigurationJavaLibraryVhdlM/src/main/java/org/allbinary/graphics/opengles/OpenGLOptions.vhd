@@ -71,7 +71,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_2__hSO\(\GameFeatureChoiceGroups__s_getMultipleInstance_0\, jr_str("OpenGL (Complete Restart)"), l_openGLMultipleList);
+        jdisc := \jm_add_2__hSO__xString_BasicArrayList\(\GameFeatureChoiceGroups__s_getMultipleInstance_0\, jr_str("OpenGL (Complete Restart)"), l_openGLMultipleList);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -87,7 +87,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_2__hSO\(\GameFeatureChoiceGroups__s_getExclusiveInstance_0\, jr_str("OpenGL Version Selector"), l_openGLVersionSelectorMultipleList);
+        jdisc := \jm_add_2__hSO__xString_BasicArrayList\(\GameFeatureChoiceGroups__s_getExclusiveInstance_0\, jr_str("OpenGL Version Selector"), l_openGLVersionSelectorMultipleList);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -103,7 +103,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_2__hSO\(\GameFeatureChoiceGroups__s_getExclusiveInstance_0\, jr_str("OpenGL Image Color RGBA"), l_openGLImageColorMultipleList);
+        jdisc := \jm_add_2__hSO__xString_BasicArrayList\(\GameFeatureChoiceGroups__s_getExclusiveInstance_0\, jr_str("OpenGL Image Color RGBA"), l_openGLImageColorMultipleList);
         if (jexc /= 0) then
             return 0;
         end if;

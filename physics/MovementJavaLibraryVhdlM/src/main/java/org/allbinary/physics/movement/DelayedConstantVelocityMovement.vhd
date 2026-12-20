@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DelayedConstantVelocityMovement__m_init_3__pOII\(this : jl; p_speedBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int\(this : jl; p_speedBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_speedBasicDecimal : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -72,13 +72,13 @@ begin
     l_otherAngle := p_otherAngle;
     return 0;
 end function;
-impure function \DelayedConstantVelocityMovement__m_process_1__pO\(this : jl; p_layer : jl) return jl is
+impure function \DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer\(this : jl; p_layer : jl) return jl is
     variable l_layer : jl;
     variable jdisc : jl;
 begin
     l_layer := p_layer;
     if jt(\jm_isTime_1__hL\(\DelayedConstantVelocityMovement__uget_timeDelayHelper\(this), jgetf_startTime(\GameTickTimeDelayHelperFactory__s_getInstance_0\))) then
-        jdisc := \BasicConstantVelocityMovement__m_process_1__hO\(this, l_layer);
+        jdisc := \BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer\(this, l_layer);
         if (jexc /= 0) then
             return 0;
         end if;

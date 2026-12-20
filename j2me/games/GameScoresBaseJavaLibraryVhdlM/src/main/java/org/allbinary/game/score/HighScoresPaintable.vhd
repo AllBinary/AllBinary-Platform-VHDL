@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoresPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -94,7 +94,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresPaintable__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable l_colorChangeEvent : jl;
     variable jdisc : jl;
@@ -107,7 +107,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \HighScoresPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_width : jl;
@@ -126,7 +126,7 @@ impure function \HighScoresPaintable__m_paint_1__pO\(this : jl; p_graphics : jl)
     variable l_nextScoreWidth : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\HighScoresPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\HighScoresPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -195,7 +195,7 @@ begin
         if (l_nextScoreWidth > l_largestSecondColumnWidth) then
             l_largestSecondColumnWidth := l_nextScoreWidth;
         end if;
-        l_vectorIndex := ji((l_vectorIndex + 1));
+        l_vectorIndex := ji(l_vectorIndex + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -214,15 +214,15 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
-        l_vectorIndex := ji((l_vectorIndex + 1));
+        l_index := ji(l_index + 1);
+        l_vectorIndex := ji(l_vectorIndex + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \HighScoresPaintable__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -235,7 +235,7 @@ begin
     return \HighScoresPaintable__uget_basicColor\(this);
     return 0;
 end function;
-impure function \HighScoresPaintable__m_setHighScores_1__pO\(this : jl; p_highScores : jl) return jl is
+impure function \HighScoresPaintable__m_setHighScores_1__pO__xHighScores\(this : jl; p_highScores : jl) return jl is
     variable l_highScores : jl;
     variable jdisc : jl;
 begin

@@ -92,7 +92,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaintableForm__m_init_2__pOO\(this : jl; p_rectangle : jl; p_formType : jl) return jl is
+impure function \PaintableForm__m_init_2__pOO__xRectangle_FormType\(this : jl; p_rectangle : jl; p_formType : jl) return jl is
     variable l_rectangle : jl;
     variable l_formType : jl;
     variable jdisc : jl;

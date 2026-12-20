@@ -108,7 +108,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\AllBinaryJ2SEImageRotationAnimation__uget_twoImages\(this), 1, \jm_createImageForRotation_1__hO\(\ImageCopyUtil__s_getInstance_0\, l_image));
+    jdisc := jr_aset(\AllBinaryJ2SEImageRotationAnimation__uget_twoImages\(this), 1, \jm_createImageForRotation_1__hO__xImage\(\ImageCopyUtil__s_getInstance_0\, l_image));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -126,7 +126,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_changed : jl;
     variable jdisc : jl;
@@ -136,7 +136,7 @@ begin
     if ((jm_getBasicColorP_0(this) = 0) or (jm_intValue_0(jm_getBasicColorP_0(this)) /= jm_intValue_0(l_basicColor))) then
         l_changed := 1;
     end if;
-    jdisc := \ImageBaseRotationAnimation__m_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -152,7 +152,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_changed : jl;
     variable jdisc : jl;
@@ -162,7 +162,7 @@ begin
     if ((jm_getChangeBasicColor_0(this) = 0) or (jm_intValue_0(jm_getChangeBasicColor_0(this)) /= jm_intValue_0(l_basicColor))) then
         l_changed := 1;
     end if;
-    jdisc := \ImageBaseRotationAnimation__m_changeBasicColor_1__hO\(this, l_basicColor);
+    jdisc := \ImageBaseRotationAnimation__m_changeBasicColor_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -326,7 +326,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -346,9 +346,9 @@ impure function \AllBinaryJ2SEImageRotationAnimation__m_close_0\(this : jl) retu
     variable l_disposalUtil : jl;
     variable l_size2 : jl;
     variable l_index : jl;
-    variable jfirst_N77868 : boolean;
+    variable jfirst_N77895 : boolean;
     variable l_size : jl;
-    variable jfirst_N78037 : boolean;
+    variable jfirst_N78064 : boolean;
 begin
     jdisc := \ImageBaseRotationAnimation__m_close_0\(this);
     if (jexc /= 0) then
@@ -360,12 +360,12 @@ begin
     end if;
     l_size2 := jr_alen(\AllBinaryJ2SEImageRotationAnimation__uget_twoImages\(this));
     l_index := 0;
-    jfirst_N77868 := true;
+    jfirst_N77895 := true;
     loop
-        if (not jfirst_N77868) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77895) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77868 := false;
+        jfirst_N77895 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -379,12 +379,12 @@ begin
     end if;
     l_size := jr_alen(\AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray\(this));
     l_index := 0;
-    jfirst_N78037 := true;
+    jfirst_N78064 := true;
     loop
-        if (not jfirst_N78037) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78064) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78037 := false;
+        jfirst_N78064 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -411,9 +411,9 @@ impure function \AllBinaryJ2SEImageRotationAnimation__m_finalize_0\(this : jl) r
     variable l_disposalUtil : jl;
     variable l_size2 : jl;
     variable l_index : jl;
-    variable jfirst_N78386 : boolean;
+    variable jfirst_N78413 : boolean;
     variable l_size : jl;
-    variable jfirst_N78555 : boolean;
+    variable jfirst_N78582 : boolean;
 begin
     jdisc := \ImageBaseRotationAnimation__m_finalize_0\(this);
     if (jexc /= 0) then
@@ -425,12 +425,12 @@ begin
     end if;
     l_size2 := jr_alen(\AllBinaryJ2SEImageRotationAnimation__uget_twoImages\(this));
     l_index := 0;
-    jfirst_N78386 := true;
+    jfirst_N78413 := true;
     loop
-        if (not jfirst_N78386) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78413) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78386 := false;
+        jfirst_N78413 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -444,12 +444,12 @@ begin
     end if;
     l_size := jr_alen(\AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray\(this));
     l_index := 0;
-    jfirst_N78555 := true;
+    jfirst_N78582 := true;
     loop
-        if (not jfirst_N78555) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78582) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78555 := false;
+        jfirst_N78582 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

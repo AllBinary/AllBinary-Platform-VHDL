@@ -65,7 +65,7 @@ begin
     return \BufferedImageUtil2__sget_instance\;
     return 0;
 end function;
-impure function \BufferedImageUtil2__m_createSpriteImage_1__pA\(this : jl; p_bufferedImageArray : jl) return jl is
+impure function \BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA\(this : jl; p_bufferedImageArray : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_columns : jl;
     variable l_max : jl;
@@ -87,7 +87,7 @@ begin
     end if;
     l_rows := (jidiv(jr_alen(l_bufferedImageArray), l_columns));
     if (jirem(jr_alen(l_bufferedImageArray), l_columns) /= 0) then
-        l_rows := ji((l_rows + 1));
+        l_rows := ji(l_rows + 1);
     end if;
     l_bufferedImage := \jm_create_2__hUU\(\BufferedImageUtil2__uget_imageUtil\(this), ji((\jm_getWidth_1__hN\(jr_aget(l_bufferedImageArray, 0), 0) * l_columns)), ji((\jm_getHeight_1__hN\(jr_aget(l_bufferedImageArray, 0), 0) * l_rows)));
     if (jexc /= 0) then
@@ -103,21 +103,21 @@ begin
     jfirst_N68820 := true;
     loop
         if (not jfirst_N68820) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68820 := false;
         if (not (l_index < jr_alen(l_bufferedImageArray))) then
             exit;
         end if;
         if ((jidiv(l_index, l_max) /= 0) and (jirem(l_index, l_max) = 0)) then
-            l_rowIndex := ji((l_rowIndex + 1));
+            l_rowIndex := ji(l_rowIndex + 1);
             l_columnIndex := 0;
         end if;
         jdisc := \jm_drawImage_6__hOUUUUN\(l_g, jr_aget(l_bufferedImageArray, l_index), ji((\jm_getWidth_1__hN\(jr_aget(l_bufferedImageArray, l_index), 0) * l_columnIndex)), ji((\jm_getHeight_1__hN\(jr_aget(l_bufferedImageArray, l_index), 0) * l_rowIndex)), \jm_getWidth_1__hN\(jr_aget(l_bufferedImageArray, l_index), 0), \jm_getHeight_1__hN\(jr_aget(l_bufferedImageArray, l_index), 0), 0);
         if (jexc /= 0) then
             exit;
         end if;
-        l_columnIndex := ji((l_columnIndex + 1));
+        l_columnIndex := ji(l_columnIndex + 1);
     end loop;
     if (jexc /= 0) then
         return 0;

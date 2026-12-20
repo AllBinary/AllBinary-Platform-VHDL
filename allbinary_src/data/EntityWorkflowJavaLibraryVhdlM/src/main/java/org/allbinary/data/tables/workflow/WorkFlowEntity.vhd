@@ -78,14 +78,14 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkFlowEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \WorkFlowEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_values := p_values;
     loop
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -134,7 +134,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_deleteWhere_1__hO\(this, l_keysAndValues);
+        jdisc := \AbSqlBean__m_deleteWhere_1__hO__xHashMap\(this, l_keysAndValues);
         if (jexc /= 0) then
             exit;
         end if;
@@ -184,7 +184,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_hashMap := \AbSqlBean__m_getRow_1__hO\(this, l_keysAndValues);
+        l_hashMap := \AbSqlBean__m_getRow_1__hO__xHashMap\(this, l_keysAndValues);
         if (jexc /= 0) then
             exit;
         end if;
@@ -249,7 +249,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_hashMapVector := \AbSqlBean__m_getRows_1__hO\(this, l_keysAndValues);
+        l_hashMapVector := \AbSqlBean__m_getRows_1__hO__xHashMap\(this, l_keysAndValues);
         if (jexc /= 0) then
             exit;
         end if;
@@ -261,7 +261,7 @@ begin
         jfirst_N75882 := true;
         loop
             if (not jfirst_N75882) then
-                l_i := ji((l_i + 1));
+                l_i := ji(l_i + 1);
             end if;
             jfirst_N75882 := false;
             if (not (l_i < l_size)) then
@@ -272,7 +272,7 @@ begin
                 exit;
             end if;
             if (l_workFlowHashMap /= 0) then
-                jdisc := \jm_add_1__hU\(l_workFlowsVector, \jm_getInstance_2__hOO\(\DbWorkFlowFactory__s_getInstance_0\, \WorkFlowEntity__uget_abeClientInformation\(this), l_workFlowHashMap));
+                jdisc := \jm_add_1__hU\(l_workFlowsVector, \jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap\(\DbWorkFlowFactory__s_getInstance_0\, \WorkFlowEntity__uget_abeClientInformation\(this), l_workFlowHashMap));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -300,7 +300,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkFlowEntity__m_update_1__pO\(this : jl; p_updatedValues : jl) return jl is
+impure function \WorkFlowEntity__m_update_1__pO__xHashMap\(this : jl; p_updatedValues : jl) return jl is
     variable l_updatedValues : jl;
     variable l_wherekeysAndValues : jl;
     variable jdisc : jl;
@@ -312,15 +312,15 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hSO\(l_wherekeysAndValues, jgetf_NAME(\WorkFlowData__s_getInstance_0\), \jm_get_1__hS\(l_updatedValues, jgetf_NAME(\WorkFlowData__s_getInstance_0\)));
+        jdisc := \jm_put_2__hSO__xString_String\(l_wherekeysAndValues, jgetf_NAME(\WorkFlowData__s_getInstance_0\), \jm_get_1__hS\(l_updatedValues, jgetf_NAME(\WorkFlowData__s_getInstance_0\)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hSO\(l_wherekeysAndValues, jgetf_NAME(\StoreFrontData__s_getInstance_0\), \jm_get_1__hS\(l_updatedValues, jgetf_NAME(\StoreFrontData__s_getInstance_0\)));
+        jdisc := \jm_put_2__hSO__xString_String\(l_wherekeysAndValues, jgetf_NAME(\StoreFrontData__s_getInstance_0\), \jm_get_1__hS\(l_updatedValues, jgetf_NAME(\StoreFrontData__s_getInstance_0\)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_updateWhere_2__hOO\(this, l_wherekeysAndValues, l_updatedValues);
+        jdisc := \AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap\(this, l_wherekeysAndValues, l_updatedValues);
         if (jexc /= 0) then
             exit;
         end if;

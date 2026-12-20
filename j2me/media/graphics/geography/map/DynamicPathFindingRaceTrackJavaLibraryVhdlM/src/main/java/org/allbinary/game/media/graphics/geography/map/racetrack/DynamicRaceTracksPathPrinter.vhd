@@ -57,7 +57,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI\(this : jl; p_raceTrackGeographicMapInterfaceFactoryInterface : jl; p_pathFindingInfo : jl; p_size : jl) return jl is
+impure function \DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int\(this : jl; p_raceTrackGeographicMapInterfaceFactoryInterface : jl; p_pathFindingInfo : jl; p_size : jl) return jl is
     variable l_raceTrackGeographicMapInterfaceFactoryInterface : jl;
     variable l_pathFindingInfo : jl;
     variable l_size : jl;
@@ -77,7 +77,7 @@ begin
         jfirst_N70585 := true;
         loop
             if (not jfirst_N70585) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N70585 := false;
             if (not (l_index < l_size)) then
@@ -95,7 +95,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_printPaths_1__hO\(this, l_list);
+            jdisc := \jm_printPaths_1__hO__xBasicArrayList\(this, l_list);
             if (jexc /= 0) then
                 exit;
             end if;

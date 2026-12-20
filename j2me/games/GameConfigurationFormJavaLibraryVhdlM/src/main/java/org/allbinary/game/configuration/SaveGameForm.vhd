@@ -106,7 +106,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_initCommands_1__hO\(this, l_commandListener);
+    jdisc := \jm_initCommands_1__hO__xCommandListener\(this, l_commandListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -124,7 +124,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SaveGameForm__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \SaveGameForm__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable l_gameCommandsFactory : jl;
     variable jdisc : jl;
@@ -146,7 +146,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;

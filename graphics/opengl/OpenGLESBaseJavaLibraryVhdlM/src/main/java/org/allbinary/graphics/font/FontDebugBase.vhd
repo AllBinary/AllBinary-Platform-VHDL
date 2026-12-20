@@ -65,7 +65,7 @@ begin
     return \FontDebugBase__sget_instanceBase\;
     return 0;
 end function;
-impure function \FontDebugBase__m_debugMetrics_4__pODOO\(this : jl; p_currentFont : jl; p_convertedTextSize : jl; p_displayMetrics : jl; p_stringBuffer : jl) return jl is
+impure function \FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker\(this : jl; p_currentFont : jl; p_convertedTextSize : jl; p_displayMetrics : jl; p_stringBuffer : jl) return jl is
     variable l_currentFont : jl;
     variable l_convertedTextSize : jl;
     variable l_displayMetrics : jl;
@@ -77,7 +77,7 @@ begin
     l_stringBuffer := p_stringBuffer;
     return 0;
 end function;
-impure function \FontDebugBase__m_debugDpi_2__pIO\(this : jl; p_densityDpi : jl; p_stringBuffer : jl) return jl is
+impure function \FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker\(this : jl; p_densityDpi : jl; p_stringBuffer : jl) return jl is
     variable l_densityDpi : jl;
     variable l_stringBuffer : jl;
 begin
@@ -85,7 +85,7 @@ begin
     l_stringBuffer := p_stringBuffer;
     return 0;
 end function;
-impure function \FontDebugBase__m_debugDimension_4__pODIO\(this : jl; p_currentFont : jl; p_convertedTextSize : jl; p_longestDimensionTotalPixels : jl; p_stringBuffer : jl) return jl is
+impure function \FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker\(this : jl; p_currentFont : jl; p_convertedTextSize : jl; p_longestDimensionTotalPixels : jl; p_stringBuffer : jl) return jl is
     variable l_currentFont : jl;
     variable l_convertedTextSize : jl;
     variable l_longestDimensionTotalPixels : jl;

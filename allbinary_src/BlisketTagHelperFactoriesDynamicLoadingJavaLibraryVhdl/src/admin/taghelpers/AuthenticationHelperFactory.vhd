@@ -82,22 +82,22 @@ begin
     end if;
     return this;
 end function;
-impure function \AuthenticationHelperFactory__m_getInstance_2__pOO\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
+impure function \AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
     variable l_hashMap : jl;
     variable l_pageContext : jl;
 begin
     l_hashMap := p_hashMap;
     l_pageContext := p_pageContext;
-    return \HelperFactory__s_getInstance_4__hSSOO\(\AuthenticationHelperFactory__uget_FACTORYNAME\(this), \AuthenticationHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_pageContext);
+    return \HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext\(\AuthenticationHelperFactory__uget_FACTORYNAME\(this), \AuthenticationHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_pageContext);
     return 0;
 end function;
-impure function \AuthenticationHelperFactory__m_getInstance_2__pOO\(this : jl; p_hashMap : jl; p_httpServletRequest : jl) return jl is
+impure function \AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest\(this : jl; p_hashMap : jl; p_httpServletRequest : jl) return jl is
     variable l_hashMap : jl;
     variable l_httpServletRequest : jl;
 begin
     l_hashMap := p_hashMap;
     l_httpServletRequest := p_httpServletRequest;
-    return \HelperFactory__s_getInstance_4__hSSOO\(\AuthenticationHelperFactory__uget_FACTORYNAME\(this), \AuthenticationHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_httpServletRequest);
+    return \HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_HttpServletRequest\(\AuthenticationHelperFactory__uget_FACTORYNAME\(this), \AuthenticationHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_httpServletRequest);
     return 0;
 end function;
 

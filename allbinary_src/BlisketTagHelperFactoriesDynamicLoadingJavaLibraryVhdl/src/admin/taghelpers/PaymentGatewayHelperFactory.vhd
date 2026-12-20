@@ -82,13 +82,13 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentGatewayHelperFactory__m_getInstance_2__pOO\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
+impure function \PaymentGatewayHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
     variable l_hashMap : jl;
     variable l_pageContext : jl;
 begin
     l_hashMap := p_hashMap;
     l_pageContext := p_pageContext;
-    return \HelperFactory__s_getInstance_4__hSSOO\(\PaymentGatewayHelperFactory__uget_FACTORYNAME\(this), \PaymentGatewayHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_pageContext);
+    return \HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext\(\PaymentGatewayHelperFactory__uget_FACTORYNAME\(this), \PaymentGatewayHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_pageContext);
     return 0;
 end function;
 

@@ -92,11 +92,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_FILEABPATH);
+    l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_FILEABPATH);
     if (jexc /= 0) then
         return 0;
     end if;
-    return \AbFileInputStream__s_createFromAbFile_1__hO\(l_file);
+    return \AbFileInputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
     return 0;
 end function;
 impure function \FileStreamFactory__m_getFileOutputStreamInstance_2__pSS\(this : jl; p_path : jl; p_fileName : jl) return jl is
@@ -112,7 +112,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_FILEABPATH);
+    l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_FILEABPATH);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -126,7 +126,7 @@ begin
             return 0;
         end if;
     end if;
-    return \AbFileOutputStream__s_createFromAbFile_1__hO\(l_file);
+    return \AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
     return 0;
 end function;
 impure function \FileStreamFactory__m_delete_2__pSS\(this : jl; p_path : jl; p_fileName : jl) return jl is
@@ -142,7 +142,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_FILEABPATH);
+    l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_FILEABPATH);
     if (jexc /= 0) then
         return 0;
     end if;

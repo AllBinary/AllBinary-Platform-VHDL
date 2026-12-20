@@ -41,7 +41,7 @@ begin
         return 0;
     end if;
     jdisc := \InputAutomationModuleService__initFields\(this);
-    jdisc := \jm_setInputAutomationModuleInterfaceArray_1__hA\(this, l_inputAutomationModuleInterfaceArray);
+    jdisc := \jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA\(this, l_inputAutomationModuleInterfaceArray);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -64,7 +64,7 @@ begin
     return \InputAutomationModuleService__uget_inputAutomationModuleInterfaceArray\(this);
     return 0;
 end function;
-impure function \InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA\(this : jl; p_inputAutomationModuleInterfaceArray : jl) return jl is
+impure function \InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA\(this : jl; p_inputAutomationModuleInterfaceArray : jl) return jl is
     variable l_inputAutomationModuleInterfaceArray : jl;
     variable jdisc : jl;
 begin

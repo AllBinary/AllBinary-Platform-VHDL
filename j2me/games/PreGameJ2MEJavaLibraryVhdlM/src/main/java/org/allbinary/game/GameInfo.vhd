@@ -53,7 +53,7 @@ begin
     end if;
     \GameInfo__sinit\ := 1;
     jdisc := \Object__clinit\;
-    \GameInfo__sv_NONE\ := \GameInfo__new_5\(jgetf_NONE(\GameTypeFactory__s_getInstance_0\), \GameMode__sget_NONE\, jgetf_PLAYER_TYPE_ONE(\PlayerTypesFactory__s_getInstance_0\), ((-1)), ((-1)));
+    \GameInfo__sv_NONE\ := \GameInfo__new_5\(jgetf_NONE(\GameTypeFactory__s_getInstance_0\), \GameMode__sget_NONE\, jgetf_PLAYER_TYPE_ONE(\PlayerTypesFactory__s_getInstance_0\), (-1), (-1));
     \GameInfo__sv_LEVEL_NAME\ := jr_str("LEVEL");
     return 0;
 end function;
@@ -171,7 +171,7 @@ impure function \GameInfo__m_nextGameLevel_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (jm_getCurrentLevel_0(this) < jm_getHighestLevel_0(this)) then
-        jdisc := \GameInfo__uset_currentLevel\(this, ji((\GameInfo__uget_currentLevel\(this) + 1)));
+        jdisc := \GameInfo__uset_currentLevel\(this, ji(\GameInfo__uget_currentLevel\(this) + 1));
     end if;
     jdisc := \jm_putF_3__hSOS\(\GameInfo__uget_logUtil\(this), jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_NEXT(\CommonLabels__s_getInstance_0\)), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), \GameInfo__uget_NEW_LEVEL\(this)), jm_getCurrentLevel_0(this))), this, \GameInfo__uget_NEXT_GAME_LEVEL\(this));
     if (jexc /= 0) then
@@ -183,7 +183,7 @@ impure function \GameInfo__m_previousGameLevel_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (jm_getCurrentLevel_0(this) > 1) then
-        jdisc := \GameInfo__uset_currentLevel\(this, ji((\GameInfo__uget_currentLevel\(this) - 1)));
+        jdisc := \GameInfo__uset_currentLevel\(this, ji(\GameInfo__uget_currentLevel\(this) - 1));
     end if;
     return 0;
 end function;

@@ -79,7 +79,7 @@ begin
     return \DisposalUtil__sget_instance\;
     return 0;
 end function;
-impure function \DisposalUtil__m_disposeImage_1__pO\(this : jl; p_image : jl) return jl is
+impure function \DisposalUtil__m_disposeImage_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable l_mutableImage : jl;
     variable jdisc : jl;
@@ -90,7 +90,7 @@ begin
     end if;
     if jt(jm_isMutable_0(l_image)) then
         l_mutableImage := l_image;
-        jdisc := \jm_disposeResource_1__hO\(this, jm_getImage_0(l_mutableImage));
+        jdisc := \jm_disposeResource_1__hO__xResource\(this, jm_getImage_0(l_mutableImage));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -98,7 +98,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DisposalUtil__m_disposeResource_1__pO\(this : jl; p_resource : jl) return jl is
+impure function \DisposalUtil__m_disposeResource_1__pO__xResource\(this : jl; p_resource : jl) return jl is
     variable l_resource : jl;
     variable jdisc : jl;
 begin

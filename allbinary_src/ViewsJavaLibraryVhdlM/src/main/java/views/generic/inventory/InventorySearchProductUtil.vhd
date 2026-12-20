@@ -87,7 +87,7 @@ begin
     return \InventorySearchProductUtil__sget_instance\;
     return 0;
 end function;
-impure function \InventorySearchProductUtil__m_getProduct_3__pOOS\(this : jl; p_abeClientInformation : jl; p_searchRequest : jl; p_product : jl) return jl is
+impure function \InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String\(this : jl; p_abeClientInformation : jl; p_searchRequest : jl; p_product : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_searchRequest : jl;
     variable l_product : jl;
@@ -112,7 +112,7 @@ begin
             exit;
         end if;
         if (l_itemInterface /= 0) then
-            l_viewDocumentInterface := \TransformStoreDocumentFactory__s_getInstance_1__hO\(l_searchRequest);
+            l_viewDocumentInterface := \TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest\(l_searchRequest);
             if (jexc /= 0) then
                 exit;
             end if;

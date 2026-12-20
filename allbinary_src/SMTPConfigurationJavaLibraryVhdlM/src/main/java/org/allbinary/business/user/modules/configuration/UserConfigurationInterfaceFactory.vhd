@@ -67,7 +67,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UserConfigurationInterfaceFactory__s_getInstance_1__pO\(p_document : jl) return jl is
+impure function \UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument\(p_document : jl) return jl is
     variable jdisc : jl;
     variable l_document : jl;
     variable l_configurationNode : jl;
@@ -81,7 +81,7 @@ begin
     return jm_getUserConfigurationInterface_0(\UserConfigurationView__new_1\(l_configurationNode));
     return 0;
 end function;
-impure function \UserConfigurationInterfaceFactory__s_getInstance_1__pO\(p_userRole : jl) return jl is
+impure function \UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole\(p_userRole : jl) return jl is
     variable jdisc : jl;
     variable l_userRole : jl;
     variable l_abPath : jl;
@@ -94,7 +94,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_documentString := \jm_get_1__hO\(\CryptFileReader__new_2\(\UserConfigurationData__sget_UNCRYPTED_EXTENSION\, \UserConfigurationData__sget_ENCRYPTED_EXTENSION\), l_abPath);
+    l_documentString := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(\UserConfigurationData__sget_UNCRYPTED_EXTENSION\, \UserConfigurationData__sget_ENCRYPTED_EXTENSION\), l_abPath);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,7 +102,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \UserConfigurationInterfaceFactory__s_getInstance_1__hO\(l_document);
+    return \UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument\(l_document);
     return 0;
 end function;
 impure function \UserConfigurationInterfaceFactory__s_getInstance_0\ return jl is

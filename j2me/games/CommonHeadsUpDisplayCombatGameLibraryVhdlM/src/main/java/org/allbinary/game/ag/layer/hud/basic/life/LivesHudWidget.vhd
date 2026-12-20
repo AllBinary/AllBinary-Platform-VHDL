@@ -77,7 +77,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LivesHudWidget__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LivesHudWidget__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_maxLives : jl;
@@ -85,7 +85,7 @@ impure function \LivesHudWidget__m_updateMeasurement_1__pO\(this : jl; p_graphic
     variable jfirst_N69809 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \BasicHud__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \BasicHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -97,7 +97,7 @@ begin
     jfirst_N69809 := true;
     loop
         if (not jfirst_N69809) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69809 := false;
         if (not (l_index < l_maxLives)) then
@@ -113,12 +113,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \LivesHudWidget__m_onDisplayChangeEvent_1__pO\(this : jl; p_displayChangeEvent : jl) return jl is
+impure function \LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent\(this : jl; p_displayChangeEvent : jl) return jl is
     variable l_displayChangeEvent : jl;
     variable jdisc : jl;
 begin
     l_displayChangeEvent := p_displayChangeEvent;
-    jdisc := \BasicHud__m_onDisplayChangeEvent_1__hO\(this, l_displayChangeEvent);
+    jdisc := \BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent\(this, l_displayChangeEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -137,14 +137,14 @@ begin
     jdisc := \LivesHudWidget__uset_myFontProcessor\(this, \LivesHudWidget__uget_updateMyFontProcessor\(this));
     return 0;
 end function;
-impure function \LivesHudWidget__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LivesHudWidget__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_index : jl;
     variable jfirst_N70275 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\LivesHudWidget__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\LivesHudWidget__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,7 +156,7 @@ begin
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(\LivesHudWidget__uget_animationInterface\(this), l_graphics, jr_aget(\LivesHudWidget__uget_xArray\(this), l_index), jm_getY_0(this));
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\LivesHudWidget__uget_animationInterface\(this), l_graphics, jr_aget(\LivesHudWidget__uget_xArray\(this), l_index), jm_getY_0(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -166,7 +166,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LivesHudWidget__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LivesHudWidget__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

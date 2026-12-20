@@ -92,7 +92,7 @@ impure function \TestingInputSingleton__m_initInputProcessors_0\(this : jl) retu
 begin
     return 0;
 end function;
-impure function \TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO\(this : jl; p_aTestInputInterface : jl) return jl is
+impure function \TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface\(this : jl; p_aTestInputInterface : jl) return jl is
     variable l_aTestInputInterface : jl;
     variable l_testInputInterface : jl;
     variable jdisc : jl;
@@ -130,14 +130,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \TestingInputSingleton__m_processInputList_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_list : jl) return jl is
+impure function \TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList\(this : jl; p_allbinaryLayerManager : jl; p_list : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_list : jl;
     variable l_key : jl;
     variable l_gameKeyEvent : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79115 : boolean;
+    variable jfirst_N79235 : boolean;
     variable jdisc : jl;
 begin
     l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -149,12 +149,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N79115 := true;
+    jfirst_N79235 := true;
     loop
-        if (not jfirst_N79115) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79235) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79115 := false;
+        jfirst_N79235 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -176,7 +176,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TestingInputSingleton__m_processInput_1__pO\(this : jl; p_allbinaryLayerManager : jl) return jl is
+impure function \TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_allbinaryLayerManager : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -191,12 +191,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \TestingInputSingleton__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TestingInputSingleton__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\TestingInputSingleton__uget_testInputPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\TestingInputSingleton__uget_testInputPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -235,7 +235,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TestingInputSingleton_1__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
@@ -276,7 +276,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TestingInputSingleton_2__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
@@ -317,7 +317,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TestingInputSingleton_3__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
@@ -358,7 +358,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TestingInputSingleton_4__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
@@ -399,7 +399,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TestingInputSingleton_5__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
@@ -440,7 +440,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TestingInputSingleton_6__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;

@@ -71,7 +71,7 @@ end function;
 impure function \StoreFrontStatisticsComponent__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \StoreFrontStatisticsComponent__uget_domNodeInterface\(this));
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, \StoreFrontStatisticsComponent__uget_domNodeInterface\(this));
     if (jexc /= 0) then
         return 0;
     end if;

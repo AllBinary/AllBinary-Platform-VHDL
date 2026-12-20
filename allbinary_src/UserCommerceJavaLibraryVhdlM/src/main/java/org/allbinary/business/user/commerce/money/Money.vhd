@@ -157,7 +157,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Money__m_add_1__pO\(this : jl; p_moreMoney : jl) return jl is
+impure function \Money__m_add_1__pO__xMoney\(this : jl; p_moreMoney : jl) return jl is
     variable l_moreMoney : jl;
     variable jdisc : jl;
 begin
@@ -190,7 +190,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Money__m_multiply_1__pO\(this : jl; p_multiplier : jl) return jl is
+impure function \Money__m_multiply_1__pO__xFloat\(this : jl; p_multiplier : jl) return jl is
     variable l_multiplier : jl;
     variable jdisc : jl;
 begin

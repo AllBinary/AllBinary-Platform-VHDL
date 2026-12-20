@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StringComparator__m_compare_2__pOO\(this : jl; p_anyType : jl; p_object2 : jl) return jl is
+impure function \StringComparator__m_compare_2__pOO__xAny_Any\(this : jl; p_anyType : jl; p_object2 : jl) return jl is
     variable l_anyType : jl;
     variable l_object2 : jl;
     variable l_string : jl;

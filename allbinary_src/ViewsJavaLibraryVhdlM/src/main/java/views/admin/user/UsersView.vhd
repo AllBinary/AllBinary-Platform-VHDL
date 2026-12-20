@@ -60,12 +60,12 @@ begin
     end if;
     return this;
 end function;
-impure function \UsersView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UsersView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_usersNode : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73486 : boolean;
+    variable jfirst_N73431 : boolean;
     variable l_userInterface : jl;
     variable l_node : jl;
     variable jdisc : jl;
@@ -82,12 +82,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N73486 := true;
+        jfirst_N73431 := true;
         loop
-            if (not jfirst_N73486) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N73431) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N73486 := false;
+            jfirst_N73431 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -96,11 +96,11 @@ begin
                 exit;
             end if;
             if (l_userInterface /= 0) then
-                l_node := \jm_toXmlNode_1__hO\(\UserDomNode__new_1\(l_userInterface), l_document);
+                l_node := \jm_toXmlNode_1__hO__xDocument\(\UserDomNode__new_1\(l_userInterface), l_document);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hO\(l_usersNode, l_node);
+                jdisc := \jm_appendChild_1__hO__xNode\(l_usersNode, l_node);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -136,7 +136,7 @@ end function;
 impure function \UsersView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

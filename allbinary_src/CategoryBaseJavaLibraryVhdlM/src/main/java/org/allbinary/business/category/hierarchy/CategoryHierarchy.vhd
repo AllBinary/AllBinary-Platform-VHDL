@@ -44,11 +44,11 @@ begin
     end if;
     jdisc := \CategoryHierarchy__initFields\(this);
     jdisc := \CategoryHierarchy__uset_level\(this, 0);
-    jdisc := \jm_setRoot_1__hO\(this, l_rootCategoryInterface);
+    jdisc := \jm_setRoot_1__hO__xCategoryInterface\(this, l_rootCategoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setParent_1__hO\(this, l_parentCategoryInterface);
+    jdisc := \jm_setParent_1__hO__xCategoryInterface\(this, l_parentCategoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -81,11 +81,11 @@ begin
     end if;
     jdisc := \CategoryHierarchy__initFields\(this);
     jdisc := \CategoryHierarchy__uset_level\(this, l_level);
-    jdisc := \jm_setRoot_1__hO\(this, l_rootCategoryInterface);
+    jdisc := \jm_setRoot_1__hO__xCategoryInterface\(this, l_rootCategoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setParent_1__hO\(this, l_parentCategoryInterface);
+    jdisc := \jm_setParent_1__hO__xCategoryInterface\(this, l_parentCategoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
         return 0;
     end if;
     jdisc := \CategoryHierarchy__initFields\(this);
-    l_levelString := \jm_getNonNull_1__hO\(\StringUtil__s_getInstance_0\, \jm_get_1__hS\(l_categoryPropertiesHashMap, jgetf_LEVEL(\CategoryData__s_getInstance_0\)));
+    l_levelString := \jm_getNonNull_1__hO__xString\(\StringUtil__s_getInstance_0\, \jm_get_1__hS\(l_categoryPropertiesHashMap, jgetf_LEVEL(\CategoryData__s_getInstance_0\)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -126,11 +126,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setRoot_1__hO\(this, l_rootCategoryInterface);
+    jdisc := \jm_setRoot_1__hO__xCategoryInterface\(this, l_rootCategoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setParent_1__hO\(this, l_parentCategoryInterface);
+    jdisc := \jm_setParent_1__hO__xCategoryInterface\(this, l_parentCategoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -166,7 +166,7 @@ begin
     jdisc := \CategoryHierarchy__uset_level\(this, l_level);
     return 0;
 end function;
-impure function \CategoryHierarchy__m_setParent_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \CategoryHierarchy__m_setParent_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable jdisc : jl;
 begin
@@ -174,7 +174,7 @@ begin
     jdisc := \CategoryHierarchy__uset_parentCategoryInterface\(this, l_categoryInterface);
     return 0;
 end function;
-impure function \CategoryHierarchy__m_setRoot_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable jdisc : jl;
 begin

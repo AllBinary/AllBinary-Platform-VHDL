@@ -79,7 +79,7 @@ impure function \TitleBodyValidation__init_1\(this : jl; p_document : jl) return
     variable jdisc : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N70790 : boolean;
+    variable jfirst_N71918 : boolean;
     variable l_aBodyNode : jl;
     variable l_aBodyValueNode : jl;
     variable l_titleNode : jl;
@@ -101,12 +101,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70790 := true;
+    jfirst_N71918 := true;
     loop
-        if (not jfirst_N70790) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71918) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70790 := false;
+        jfirst_N71918 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -118,7 +118,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \TitleBodyValidation__uset_body\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_aBodyValueNode));
+        jdisc := \TitleBodyValidation__uset_body\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_aBodyValueNode));
         if (jexc /= 0) then
             exit;
         end if;
@@ -172,7 +172,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_getFormData_1__hO\(this, l_hashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -190,7 +190,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TitleBodyValidation__m_getFormData_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \TitleBodyValidation__m_getFormData_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
 begin
@@ -299,14 +299,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \TitleBodyValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
     return 0;
     return 0;
 end function;
-impure function \TitleBodyValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \TitleBodyValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable jdisc : jl;
     variable l_node : jl;
@@ -318,11 +318,11 @@ begin
             return 0;
         end if;
     end if;
-    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, jgetf_NAME(\BodyData__s_getInstance_0\), \TitleBodyValidation__uget_body\(this));
+    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, jgetf_NAME(\BodyData__s_getInstance_0\), \TitleBodyValidation__uget_body\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(\TitleBodyValidation__uget_titleValidation\(this), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(\TitleBodyValidation__uget_titleValidation\(this), l_document));
     if (jexc /= 0) then
         return 0;
     end if;

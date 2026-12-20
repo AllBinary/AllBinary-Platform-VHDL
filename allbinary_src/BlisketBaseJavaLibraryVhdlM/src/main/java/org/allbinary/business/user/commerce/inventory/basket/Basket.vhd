@@ -165,7 +165,7 @@ begin
         jfirst_N73207 := true;
         loop
             if (not jfirst_N73207) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N73207 := false;
             if (not (l_index < l_size)) then
@@ -272,7 +272,7 @@ begin
         jfirst_N74283 := true;
         loop
             if (not jfirst_N74283) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N74283 := false;
             if (not (l_index < l_size)) then

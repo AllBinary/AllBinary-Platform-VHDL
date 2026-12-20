@@ -68,17 +68,17 @@ begin
     end if;
     return this;
 end function;
-impure function \CustomizersView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CustomizersView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_unsortedCustomizerViewVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73153 : boolean;
+    variable jfirst_N74451 : boolean;
     variable l_viewName : jl;
     variable jdisc : jl;
     variable l_objectArray : jl;
-    variable jfirst_N73675 : boolean;
+    variable jfirst_N74973 : boolean;
     variable l_viewNameNode : jl;
     variable l_e : jl;
 begin
@@ -97,12 +97,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N73153 := true;
+        jfirst_N74451 := true;
         loop
-            if (not jfirst_N73153) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N74451) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N73153 := false;
+            jfirst_N74451 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -124,17 +124,17 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \Arrays__s_sort_2__hAO\(l_objectArray, \StringComparator__new_0\);
+        jdisc := \Arrays__s_sort_2__hAO__xAnyA_StringComparator\(l_objectArray, \StringComparator__new_0\);
         if (jexc /= 0) then
             exit;
         end if;
         l_index := 0;
-        jfirst_N73675 := true;
+        jfirst_N74973 := true;
         loop
-            if (not jfirst_N73675) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N74973) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N73675 := false;
+            jfirst_N74973 := false;
             if (not (l_index < jr_alen(l_objectArray))) then
                 exit;
             end if;
@@ -142,11 +142,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_viewNameNode := \ModDomHelper__s_createNameValueNodes_4__hOSSS\(l_document, \TransformTemplateCustomizerData__sget_NAME\, l_viewName, \jm_getPageNameHack_2__hSS\(\TransformTemplateCustomizerUtil__s_getInstance_0\, l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this))));
+            l_viewNameNode := \ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String\(l_document, \TransformTemplateCustomizerData__sget_NAME\, l_viewName, \jm_getPageNameHack_2__hSS\(\TransformTemplateCustomizerUtil__s_getInstance_0\, l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this))));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hO\(l_node, l_viewNameNode);
+            jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_viewNameNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -176,7 +176,7 @@ end function;
 impure function \CustomizersView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

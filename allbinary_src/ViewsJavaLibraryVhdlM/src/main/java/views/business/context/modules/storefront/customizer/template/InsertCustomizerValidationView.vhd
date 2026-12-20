@@ -83,7 +83,7 @@ impure function \InsertCustomizerValidationView__m_isValid_0\(this : jl) return 
     variable l_size : jl;
     variable l_stringBuffer : jl;
     variable l_index : jl;
-    variable jfirst_N73667 : boolean;
+    variable jfirst_N74795 : boolean;
     variable l_transformInfo : jl;
     variable l_transformInfoName : jl;
     variable l_componentInterface : jl;
@@ -145,12 +145,12 @@ begin
                 end if;
             end if;
             l_index := 0;
-            jfirst_N73667 := true;
+            jfirst_N74795 := true;
             loop
-                if (not jfirst_N73667) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N74795) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N73667 := false;
+                jfirst_N74795 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -305,7 +305,7 @@ begin
                         exit;
                     end if;
                 end if;
-                jdisc := \jm_setObjectConfigInterface_1__hO\(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig);
+                jdisc := \jm_setObjectConfigInterface_1__hO__xInsertTemplateCustomizerTransformInfoObjectConfig\(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -313,7 +313,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_update_1__hO\(\TransformInfoEntityBuilder__s_getInstance_0\, l_updatedTransformInfoHashMap);
+                jdisc := \jm_update_1__hO__xHashMap\(\TransformInfoEntityBuilder__s_getInstance_0\, l_updatedTransformInfoHashMap);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -379,7 +379,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \InsertCustomizerValidationView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

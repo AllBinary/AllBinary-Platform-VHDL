@@ -75,7 +75,7 @@ begin
     jfirst_N66921 := true;
     loop
         if (not jfirst_N66921) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66921 := false;
         if (not (l_index < jr_alen(l_keyArray))) then
@@ -89,7 +89,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_keyChar := \KeyStrokeMap__s_getChar_1__hO\(l_keyStroke);
+        l_keyChar := \KeyStrokeMap__s_getChar_1__hO__xKeyStroke\(l_keyStroke);
         if (jexc /= 0) then
             exit;
         end if;

@@ -118,7 +118,7 @@ begin
     return \BasicUserRole__uget_sessionInactivityTimeout\(this);
     return 0;
 end function;
-impure function \BasicUserRole__m_equals_1__pO\(this : jl; p_basicUserRole : jl) return jl is
+impure function \BasicUserRole__m_equals_1__pO__xBasicUserRole\(this : jl; p_basicUserRole : jl) return jl is
     variable l_basicUserRole : jl;
 begin
     l_basicUserRole := p_basicUserRole;

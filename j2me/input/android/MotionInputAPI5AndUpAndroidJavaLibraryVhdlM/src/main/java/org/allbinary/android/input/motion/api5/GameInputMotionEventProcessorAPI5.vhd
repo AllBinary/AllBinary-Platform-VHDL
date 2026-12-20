@@ -92,7 +92,7 @@ begin
     jfirst_N69629 := true;
     loop
         if (not jfirst_N69629) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69629 := false;
         if (not (l_index < l_size)) then
@@ -138,7 +138,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameInputMotionEventProcessorAPI5__m_process_1__pO\(this : jl; p_motionEvent : jl) return jl is
+impure function \GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent\(this : jl; p_motionEvent : jl) return jl is
     variable l_motionEvent : jl;
     variable l_action : jl;
     variable l_total : jl;
@@ -180,7 +180,7 @@ begin
             jfirst_N71572 := true;
             loop
                 if (not jfirst_N71572) then
-                    l_pointerIndex := ji((l_pointerIndex - 1));
+                    l_pointerIndex := ji(l_pointerIndex - 1);
                 end if;
                 jfirst_N71572 := false;
                 if (not (l_pointerIndex >= 0)) then
@@ -217,7 +217,7 @@ begin
             jfirst_N70985 := true;
             loop
                 if (not jfirst_N70985) then
-                    l_pointerIndex := ji((l_pointerIndex - 1));
+                    l_pointerIndex := ji(l_pointerIndex - 1);
                 end if;
                 jfirst_N70985 := false;
                 if (not (l_pointerIndex >= 0)) then
@@ -254,7 +254,7 @@ begin
             jfirst_N70406 := true;
             loop
                 if (not jfirst_N70406) then
-                    l_pointerIndex := ji((l_pointerIndex - 1));
+                    l_pointerIndex := ji(l_pointerIndex - 1);
                 end if;
                 jfirst_N70406 := false;
                 if (not (l_pointerIndex >= 0)) then

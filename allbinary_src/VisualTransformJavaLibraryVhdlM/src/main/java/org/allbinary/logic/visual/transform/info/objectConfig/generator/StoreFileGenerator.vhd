@@ -85,7 +85,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_fileName := \jm_get_1__hU\(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(\InputOutputTypeData__s_getInstance_0\));
+    l_fileName := \jm_get_1__hS\(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(\InputOutputTypeData__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;

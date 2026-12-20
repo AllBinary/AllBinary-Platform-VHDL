@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoThirdPartyStore__m_authorize_1__pO\(this : jl; p_clientInformationInterface : jl) return jl is
+impure function \NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface\(this : jl; p_clientInformationInterface : jl) return jl is
     variable l_clientInformationInterface : jl;
     variable jdisc : jl;
 begin

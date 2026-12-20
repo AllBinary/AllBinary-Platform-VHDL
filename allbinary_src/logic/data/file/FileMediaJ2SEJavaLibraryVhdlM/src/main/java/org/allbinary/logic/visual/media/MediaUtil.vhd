@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MediaUtil__m_saveImageFile_6__pOSSOII\(this : jl; p_originalImageFile : jl; p_newImageFileName : jl; p_category : jl; p_mediaData : jl; p_newWidth : jl; p_newHeight : jl) return jl is
+impure function \MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int\(this : jl; p_originalImageFile : jl; p_newImageFileName : jl; p_category : jl; p_mediaData : jl; p_newWidth : jl; p_newHeight : jl) return jl is
     variable l_originalImageFile : jl;
     variable l_newImageFileName : jl;
     variable l_category : jl;
@@ -95,7 +95,7 @@ begin
             return 0;
         end if;
     end if;
-    l_bufferedImage := \ImageIOUtil__s_read_1__hO\(l_originalImageFile);
+    l_bufferedImage := \ImageIOUtil__s_read_1__hO__xAbFile\(l_originalImageFile);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -106,7 +106,7 @@ begin
         end if;
     end if;
     if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_VIEW(\LogConfigTypeFactory__s_getInstance_0\))) then
-        l_hashMap := \jm_getImageBufferPropertyHashMap_1__hO\(this, l_bufferedImage);
+        l_hashMap := \jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage\(this, l_bufferedImage);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -127,11 +127,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_newBufferedImage := \jm_createBufferedImageForSave_3__hOII\(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight);
+    l_newBufferedImage := \jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int\(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_isWritten := \ImageIOUtil__s_write_3__hOSO\(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile);
+    l_isWritten := \ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile\(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -245,7 +245,7 @@ begin
         jfirst_N73765 := true;
         loop
             if (not jfirst_N73765) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N73765 := false;
             if (not (l_index < jr_alen(l_propertyStringArray))) then

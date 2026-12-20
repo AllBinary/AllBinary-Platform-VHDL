@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoPropertiesFactory__m_getInstance_1__pO\(this : jl; p_node : jl) return jl is
+impure function \TransformInfoPropertiesFactory__m_getInstance_1__pO__xNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable l_transformInfoChildNodeList : jl;
     variable l_transformInfoData : jl;
@@ -127,46 +127,46 @@ begin
             return 0;
         end if;
     end if;
-    l_labelNode := \DomSearchHelper__s_getNodeNoThrow_2__hSO\(jgetf_LABEL(l_transformInfoData), l_transformInfoChildNodeList);
+    l_labelNode := \DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList\(jgetf_LABEL(l_transformInfoData), l_transformInfoChildNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_label := \DomNodeHelper__s_getTextNodesValue_1__hO\(l_labelNode);
+    l_label := \DomNodeHelper__s_getTextNodesValue_1__hO__xNode\(l_labelNode);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_label = 0) then
         l_label := l_name;
     end if;
-    l_descriptionNode := \DomSearchHelper__s_getNode_2__hSO\(jgetf_DESCRIPTION(l_transformInfoData), l_transformInfoChildNodeList);
+    l_descriptionNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(jgetf_DESCRIPTION(l_transformInfoData), l_transformInfoChildNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_description := \DomNodeHelper__s_getTextNodesValue_1__hO\(l_descriptionNode);
+    l_description := \DomNodeHelper__s_getTextNodesValue_1__hO__xNode\(l_descriptionNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectFileNode := \DomSearchHelper__s_getNode_2__hSO\(jgetf_OBJECTFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
+    l_objectFileNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(jgetf_OBJECTFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectFileName := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_objectFileNode);
+    l_objectFileName := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_objectFileNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectConfigFileNode := \DomSearchHelper__s_getNode_2__hSO\(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
+    l_objectConfigFileNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectConfigFileName := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_objectConfigFileNode);
+    l_objectConfigFileName := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_objectConfigFileNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_templateFileNode := \DomSearchHelper__s_getNode_2__hSO\(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
+    l_templateFileNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_templateFileName := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_templateFileNode);
+    l_templateFileName := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_templateFileNode);
     if (jexc /= 0) then
         return 0;
     end if;

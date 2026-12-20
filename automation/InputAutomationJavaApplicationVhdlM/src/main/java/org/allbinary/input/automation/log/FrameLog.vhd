@@ -121,7 +121,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \FrameLog__m_addActions_1__pO\(this : jl; p_vectorOfStrings : jl) return jl is
+impure function \FrameLog__m_addActions_1__pO__xBasicArrayList\(this : jl; p_vectorOfStrings : jl) return jl is
     variable l_vectorOfStrings : jl;
     variable l_size : jl;
     variable l_index : jl;
@@ -137,13 +137,13 @@ begin
     jfirst_N67990 := true;
     loop
         if (not jfirst_N67990) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67990 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := \jm_addAction_1__hO\(this, \jm_get_1__hI\(l_vectorOfStrings, l_index));
+        jdisc := \jm_addAction_1__hO__xString\(this, \jm_get_1__hI\(l_vectorOfStrings, l_index));
         if (jexc /= 0) then
             exit;
         end if;

@@ -49,11 +49,11 @@ begin
     end if;
     jdisc := \MotionRectangles__initFields\(this);
     jdisc := \MotionRectangles__uset_name\(this, l_name);
-    jdisc := \jm_setImageComparisonResult_1__hO\(this, l_imageComparisonResult);
+    jdisc := \jm_setImageComparisonResult_1__hO__xImageComparisonResult\(this, l_imageComparisonResult);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVector_1__hO\(this, \BasicArrayListD__new_0\);
+    jdisc := \jm_setVector_1__hO__xBasicArrayListD\(this, \BasicArrayListD__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -76,7 +76,7 @@ begin
     return \MotionRectangles__uget_rectangleVector\(this);
     return 0;
 end function;
-impure function \MotionRectangles__m_setVector_1__pO\(this : jl; p_rectangleVector : jl) return jl is
+impure function \MotionRectangles__m_setVector_1__pO__xBasicArrayList\(this : jl; p_rectangleVector : jl) return jl is
     variable l_rectangleVector : jl;
     variable jdisc : jl;
 begin
@@ -94,7 +94,7 @@ begin
     return \MotionRectangles__uget_imageComparisonResult\(this);
     return 0;
 end function;
-impure function \MotionRectangles__m_setImageComparisonResult_1__pO\(this : jl; p_imageComparisonResult : jl) return jl is
+impure function \MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult\(this : jl; p_imageComparisonResult : jl) return jl is
     variable l_imageComparisonResult : jl;
     variable jdisc : jl;
 begin

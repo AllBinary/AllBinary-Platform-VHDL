@@ -87,14 +87,14 @@ begin
     l_itemNum := p_itemNum;
     return 0;
 end function;
-impure function \ABCustomForm__m_append_1__pO\(this : jl; p_item : jl) return jl is
+impure function \ABCustomForm__m_append_1__pO__xABCustomItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
 begin
     l_item := p_item;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
-impure function \ABCustomForm__m_insert_2__pIO\(this : jl; p_itemNum : jl; p_item : jl) return jl is
+impure function \ABCustomForm__m_insert_2__pIO__xint_ABCustomItem\(this : jl; p_itemNum : jl; p_item : jl) return jl is
     variable l_itemNum : jl;
     variable l_item : jl;
 begin
@@ -102,7 +102,7 @@ begin
     l_item := p_item;
     return 0;
 end function;
-impure function \ABCustomForm__m_set_2__pIO\(this : jl; p_itemNum : jl; p_item : jl) return jl is
+impure function \ABCustomForm__m_set_2__pIO__xint_ABCustomItem\(this : jl; p_itemNum : jl; p_item : jl) return jl is
     variable l_itemNum : jl;
     variable l_item : jl;
 begin
@@ -126,7 +126,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ABCustomForm__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ABCustomForm__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

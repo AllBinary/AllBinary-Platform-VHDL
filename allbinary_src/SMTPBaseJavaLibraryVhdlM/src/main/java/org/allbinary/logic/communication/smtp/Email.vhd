@@ -223,7 +223,7 @@ impure function \Email__m_init_7__pSSSSSSS\(this : jl; p_from : jl; p_to : jl; p
     variable l_htmlAttachment : jl;
     variable l_contentBase : jl;
     variable l_stringValidationUtil : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N74040 : jl;
     variable l_mimeBodyParts : jl;
     variable jdisc : jl;
     variable l_internetHeaders : jl;
@@ -243,11 +243,11 @@ begin
             exit;
         end if;
         if jt(jnot(\jm_isEmpty_1__hS\(l_stringValidationUtil, l_htmlAttachment))) then
-            jtmp1 := 2;
+            jtmp_N74040 := 2;
         else
-            jtmp1 := 1;
+            jtmp_N74040 := 1;
         end if;
-        l_mimeBodyParts := jr_newArray(jtmp1);
+        l_mimeBodyParts := jr_newArray(jtmp_N74040);
         if (jexc /= 0) then
             exit;
         end if;
@@ -308,7 +308,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Email__m_init_8__pSOAAAASA\(this : jl; p_server : jl; p_authenticator : jl; p_addresses_from : jl; p_addresses_to : jl; p_addresses_cc : jl; p_addresses_bcc : jl; p_subject : jl; p_mimeBodyParts : jl) return jl is
+impure function \Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA\(this : jl; p_server : jl; p_authenticator : jl; p_addresses_from : jl; p_addresses_to : jl; p_addresses_cc : jl; p_addresses_bcc : jl; p_subject : jl; p_mimeBodyParts : jl) return jl is
     variable l_server : jl;
     variable l_authenticator : jl;
     variable l_addresses_from : jl;
@@ -324,7 +324,7 @@ impure function \Email__m_init_8__pSOAAAASA\(this : jl; p_server : jl; p_authent
     variable l_printStream : jl;
     variable l_mimeMultipart : jl;
     variable l_i : jl;
-    variable jfirst_N76035 : boolean;
+    variable jfirst_N76150 : boolean;
 begin
     l_server := p_server;
     l_authenticator := p_authenticator;
@@ -401,7 +401,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setDebugOut_1__hO\(l_session, l_printStream);
+        jdisc := \jm_setDebugOut_1__hO__xPrintStream\(l_session, l_printStream);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -410,19 +410,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addFrom_1__hA\(\Email__uget_msg\(this), l_addresses_from);
+    jdisc := \jm_addFrom_1__hA__xInternetAddressA\(\Email__uget_msg\(this), l_addresses_from);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setRecipients_2__hSA\(\Email__uget_msg\(this), jgetf_TO(\Message__sget_RecipientType\), l_addresses_to);
+    jdisc := \jm_setRecipients_2__hSA__xString_InternetAddressA\(\Email__uget_msg\(this), jgetf_TO(\Message__sget_RecipientType\), l_addresses_to);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setRecipients_2__hSA\(\Email__uget_msg\(this), jgetf_CC(\Message__sget_RecipientType\), l_addresses_cc);
+    jdisc := \jm_setRecipients_2__hSA__xString_InternetAddressA\(\Email__uget_msg\(this), jgetf_CC(\Message__sget_RecipientType\), l_addresses_cc);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setRecipients_2__hSA\(\Email__uget_msg\(this), jgetf_BCC(\Message__sget_RecipientType\), l_addresses_bcc);
+    jdisc := \jm_setRecipients_2__hSA__xString_InternetAddressA\(\Email__uget_msg\(this), jgetf_BCC(\Message__sget_RecipientType\), l_addresses_bcc);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -435,12 +435,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N76035 := true;
+    jfirst_N76150 := true;
     loop
-        if (not jfirst_N76035) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N76150) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N76035 := false;
+        jfirst_N76150 := false;
         if (not (l_i < jr_alen(l_mimeBodyParts))) then
             exit;
         end if;
@@ -452,7 +452,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setContent_1__hO\(\Email__uget_msg\(this), l_mimeMultipart);
+    jdisc := \jm_setContent_1__hO__xMimeMultipart\(\Email__uget_msg\(this), l_mimeMultipart);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -482,12 +482,12 @@ impure function \Email__m_toHashMap_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_addresses : jl;
     variable l_index : jl;
-    variable jfirst_N76853 : boolean;
-    variable jfirst_N77092 : boolean;
-    variable jfirst_N77331 : boolean;
-    variable jfirst_N77570 : boolean;
+    variable jfirst_N76968 : boolean;
+    variable jfirst_N77207 : boolean;
+    variable jfirst_N77446 : boolean;
+    variable jfirst_N77685 : boolean;
     variable l_mimeMultipart : jl;
-    variable jfirst_N77859 : boolean;
+    variable jfirst_N77974 : boolean;
     variable l_content : jl;
     variable l_e : jl;
 begin
@@ -496,7 +496,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hSO\(l_hashMap, \EmailData__sget_SERVER\, \jm_get_1__hS\(\Email__uget_properties\(this), \Email__sget_SMTP_HOST\));
+        jdisc := \jm_put_2__hSO__xString_String\(l_hashMap, \EmailData__sget_SERVER\, \jm_get_1__hS\(\Email__uget_properties\(this), \Email__sget_SMTP_HOST\));
         if (jexc /= 0) then
             exit;
         end if;
@@ -506,12 +506,12 @@ begin
         end if;
         if (l_addresses /= 0) then
             l_index := 0;
-            jfirst_N76853 := true;
+            jfirst_N76968 := true;
             loop
-                if (not jfirst_N76853) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N76968) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N76853 := false;
+                jfirst_N76968 := false;
                 if (not (l_index < jr_alen(l_addresses))) then
                     exit;
                 end if;
@@ -530,12 +530,12 @@ begin
         end if;
         if (l_addresses /= 0) then
             l_index := 0;
-            jfirst_N77092 := true;
+            jfirst_N77207 := true;
             loop
-                if (not jfirst_N77092) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N77207) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N77092 := false;
+                jfirst_N77207 := false;
                 if (not (l_index < jr_alen(l_addresses))) then
                     exit;
                 end if;
@@ -554,12 +554,12 @@ begin
         end if;
         if (l_addresses /= 0) then
             l_index := 0;
-            jfirst_N77331 := true;
+            jfirst_N77446 := true;
             loop
-                if (not jfirst_N77331) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N77446) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N77331 := false;
+                jfirst_N77446 := false;
                 if (not (l_index < jr_alen(l_addresses))) then
                     exit;
                 end if;
@@ -578,12 +578,12 @@ begin
         end if;
         if (l_addresses /= 0) then
             l_index := 0;
-            jfirst_N77570 := true;
+            jfirst_N77685 := true;
             loop
-                if (not jfirst_N77570) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N77685) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N77570 := false;
+                jfirst_N77685 := false;
                 if (not (l_index < jr_alen(l_addresses))) then
                     exit;
                 end if;
@@ -606,12 +606,12 @@ begin
         end if;
         if (l_mimeMultipart /= 0) then
             l_index := 0;
-            jfirst_N77859 := true;
+            jfirst_N77974 := true;
             loop
-                if (not jfirst_N77859) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N77974) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N77859 := false;
+                jfirst_N77974 := false;
                 if (not (l_index < jm_getCount_0(l_mimeMultipart))) then
                     exit;
                 end if;
@@ -650,7 +650,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Email__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \Email__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
 begin

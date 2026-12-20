@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RectangleLayerBounds__m_visit_1__pO\(this : jl; p_boundsVisitorInterface : jl) return jl is
+impure function \RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface\(this : jl; p_boundsVisitorInterface : jl) return jl is
     variable l_boundsVisitorInterface : jl;
     variable jdisc : jl;
 begin

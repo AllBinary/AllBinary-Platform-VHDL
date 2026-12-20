@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TrackballGameInputMotionEventProcessor__m_process_1__pO\(this : jl; p_motionEvent : jl) return jl is
+impure function \TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent\(this : jl; p_motionEvent : jl) return jl is
     variable l_motionEvent : jl;
     variable l_x : jl;
     variable l_y : jl;

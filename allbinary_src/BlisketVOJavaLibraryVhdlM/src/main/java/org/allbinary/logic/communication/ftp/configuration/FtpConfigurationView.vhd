@@ -46,7 +46,7 @@ begin
         return 0;
     end if;
     jdisc := \FtpConfigurationView__initFields\(this);
-    jdisc := \jm_setFtpConfigurationInterface_1__hO\(this, \FtpConfiguration__new_0\);
+    jdisc := \jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface\(this, \FtpConfiguration__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -54,7 +54,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_server := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\FtpConfigurationData__sget_SERVER\, l_chileNodeList);
+    l_server := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\FtpConfigurationData__sget_SERVER\, l_chileNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -62,7 +62,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_userName := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\FtpConfigurationData__sget_USERNAME\, l_chileNodeList);
+    l_userName := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\FtpConfigurationData__sget_USERNAME\, l_chileNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -70,7 +70,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_password := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\FtpConfigurationData__sget_PASSWORD\, l_chileNodeList);
+    l_password := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\FtpConfigurationData__sget_PASSWORD\, l_chileNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,7 +78,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_path := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\FtpConfigurationData__sget_PATH\, l_chileNodeList);
+    l_path := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\FtpConfigurationData__sget_PATH\, l_chileNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -110,7 +110,7 @@ begin
         return 0;
     end if;
     jdisc := \FtpConfigurationView__initFields\(this);
-    jdisc := \jm_setFtpConfigurationInterface_1__hO\(this, l_ftpConfigurationInterface);
+    jdisc := \jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface\(this, l_ftpConfigurationInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -128,7 +128,7 @@ begin
     end if;
     return this;
 end function;
-impure function \FtpConfigurationView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \FtpConfigurationView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_ftpConfigurationMapping : jl;
     variable l_hashMap : jl;
@@ -143,7 +143,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, \FtpConfigurationData__sget_NAME\, l_hashMap);
+    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, \FtpConfigurationData__sget_NAME\, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -155,7 +155,7 @@ begin
     return \FtpConfigurationView__uget_ftpConfigurationInterface\(this);
     return 0;
 end function;
-impure function \FtpConfigurationView__m_setFtpConfigurationInterface_1__pO\(this : jl; p_ftpConfigurationInterface : jl) return jl is
+impure function \FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface\(this : jl; p_ftpConfigurationInterface : jl) return jl is
     variable l_ftpConfigurationInterface : jl;
     variable jdisc : jl;
 begin

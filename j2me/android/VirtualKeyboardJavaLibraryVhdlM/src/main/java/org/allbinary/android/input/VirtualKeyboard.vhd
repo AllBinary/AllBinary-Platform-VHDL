@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VirtualKeyboard__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \VirtualKeyboard__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -77,7 +77,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO\(this : jl; p_virtualKeyboardEvent : jl) return jl is
+impure function \VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent\(this : jl; p_virtualKeyboardEvent : jl) return jl is
     variable l_virtualKeyboardEvent : jl;
 begin
     l_virtualKeyboardEvent := p_virtualKeyboardEvent;

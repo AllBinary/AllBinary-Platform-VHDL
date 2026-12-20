@@ -54,7 +54,7 @@ begin
     l_keyCode := p_keyCode;
     return 0;
 end function;
-impure function \ABTextItem__m_paintUnselected_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -84,7 +84,7 @@ begin
     return \CustomCustomItem__m_getLabel_0\(this);
     return 0;
 end function;
-impure function \ABTextItem__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \ABTextItem__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -93,7 +93,7 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \CustomCustomItem__m_paintXY_3__hOII\(this, l_graphics, l_x, l_y);
+    jdisc := \CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int\(this, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;

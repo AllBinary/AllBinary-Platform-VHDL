@@ -198,24 +198,24 @@ begin
     return \Layer__m_isVisible_0\(this);
     return 0;
 end function;
-impure function \AllBinaryLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \Layer__m_paint_1__hO\(this, l_graphics);
+    jdisc := \Layer__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AllBinaryLayer__m_onChangeEvent_1__pO\(this : jl; p_layerManagerEvent : jl) return jl is
+impure function \AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent\(this : jl; p_layerManagerEvent : jl) return jl is
     variable l_layerManagerEvent : jl;
 begin
     l_layerManagerEvent := p_layerManagerEvent;
     return 0;
 end function;
-impure function \AllBinaryLayer__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryLayer__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
@@ -277,7 +277,7 @@ begin
     return \AllBinaryLayer__uget_viewPosition\(this);
     return 0;
 end function;
-impure function \AllBinaryLayer__m_setViewPosition_1__pO\(this : jl; p_viewPosition : jl) return jl is
+impure function \AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase\(this : jl; p_viewPosition : jl) return jl is
     variable l_viewPosition : jl;
     variable jdisc : jl;
 begin
@@ -317,15 +317,15 @@ begin
 end function;
 impure function \AllBinaryLayer__m_getType_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \AllBinaryLayer__m_getMultiPlayerType_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
-impure function \AllBinaryLayer__m_toStringAppend_1__pO\(this : jl; p_stringBuffer : jl) return jl is
+impure function \AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker\(this : jl; p_stringBuffer : jl) return jl is
     variable l_stringBuffer : jl;
     variable l_commonSeps : jl;
     variable l_positionStrings : jl;
@@ -431,7 +431,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_toStringAppend_1__hO\(this, l_stringBuffer);
+    jdisc := \jm_toStringAppend_1__hO__xStringMaker\(this, l_stringBuffer);
     if (jexc /= 0) then
         return 0;
     end if;

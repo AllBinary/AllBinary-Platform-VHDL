@@ -77,7 +77,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CustomTextAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -87,7 +87,7 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_process_1__hO\(\CustomTextAnimation__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\CustomTextAnimation__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -99,11 +99,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \TextAnimation__m_paintXYNoUpdate_3__hOII\(this, l_graphics, l_x, l_y);
+    jdisc := \TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int\(this, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_2__hOO\(\CustomTextAnimation__uget_fontDebugFactory\(this), l_existingFont, l_graphics);
+    jdisc := \jm_setFont_2__hOO__xFont_Graphics\(\CustomTextAnimation__uget_fontDebugFactory\(this), l_existingFont, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -129,14 +129,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \CustomTextAnimation__m_setTextWithOnMeasure_2__pSO\(this : jl; p_text : jl; p_textChangeListener : jl) return jl is
+impure function \CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener\(this : jl; p_text : jl; p_textChangeListener : jl) return jl is
     variable l_text : jl;
     variable l_textChangeListener : jl;
     variable jdisc : jl;
 begin
     l_text := p_text;
     l_textChangeListener := p_textChangeListener;
-    jdisc := \TextAnimation__m_setTextWithOnMeasure_2__hSO\(this, l_text, l_textChangeListener);
+    jdisc := \TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener\(this, l_text, l_textChangeListener);
     if (jexc /= 0) then
         return 0;
     end if;

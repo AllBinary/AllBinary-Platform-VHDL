@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CollidableNeverCollideBehavior__m_isCollision_2__pOO\(this : jl; p_ownerLayer : jl; p_allbinaryCollidableLayer : jl) return jl is
+impure function \CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_allbinaryCollidableLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_allbinaryCollidableLayer : jl;
 begin
@@ -63,7 +63,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CollidableNeverCollideBehavior__m_collide_2__pOO\(this : jl; p_ownerLayer : jl; p_allbinaryCollidableLayer : jl) return jl is
+impure function \CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_allbinaryCollidableLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_allbinaryCollidableLayer : jl;
 begin
@@ -71,7 +71,7 @@ begin
     l_allbinaryCollidableLayer := p_allbinaryCollidableLayer;
     return 0;
 end function;
-impure function \CollidableNeverCollideBehavior__m_collideInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
 begin
@@ -79,7 +79,7 @@ begin
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
     return 0;
 end function;
-impure function \CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
 begin

@@ -149,7 +149,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameKeyEventFactory__m_getInstanceForKey_2__pOI\(this : jl; p_anyType : jl; p_key : jl) return jl is
+impure function \GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int\(this : jl; p_anyType : jl; p_key : jl) return jl is
     variable l_anyType : jl;
     variable l_key : jl;
     variable l_gameKeyEvent : jl;
@@ -163,7 +163,7 @@ begin
     return l_gameKeyEvent;
     return 0;
 end function;
-impure function \GameKeyEventFactory__m_getInstanceForInput_2__pOO\(this : jl; p_anyType : jl; p_input : jl) return jl is
+impure function \GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input\(this : jl; p_anyType : jl; p_input : jl) return jl is
     variable l_anyType : jl;
     variable l_input : jl;
     variable l_gameKeyEvent : jl;

@@ -151,12 +151,12 @@ begin
     jdisc := \GenericProfileDataWorkerType__uset_name\(this, l_name);
     return 0;
 end function;
-impure function \GenericProfileDataWorkerType__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
 begin
     l_document := p_document;
-    l_node := \ModDomHelper__s_createTextNode_3__hOSS\(l_document, \GenericProfileDataWorkerData__sget_NAME\, \GenericProfileDataWorkerType__uget_name\(this));
+    l_node := \ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String\(l_document, \GenericProfileDataWorkerData__sget_NAME\, \GenericProfileDataWorkerType__uget_name\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -175,7 +175,7 @@ impure function \GenericProfileDataWorkerType__s_getInstance_1__pO\(p_node : jl)
 begin
     jdisc := \GenericProfileDataWorkerType__clinit\;
     l_node := p_node;
-    l_name := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_node);
+    l_name := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_node);
     if (jexc /= 0) then
         return 0;
     end if;

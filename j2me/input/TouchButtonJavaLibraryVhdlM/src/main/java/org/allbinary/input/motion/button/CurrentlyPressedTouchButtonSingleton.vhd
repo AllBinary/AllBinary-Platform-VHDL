@@ -92,11 +92,11 @@ begin
     return \jm_removeAt_1__hI\(\CurrentlyPressedTouchButtonSingleton__uget_list\(this), l_index);
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingleton__m_remove_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    return \jm_remove_1__hO\(\CurrentlyPressedTouchButtonSingleton__uget_list\(this), l_touchButtonInput);
+    return \jm_remove_1__hO__xTouchButtonInput\(\CurrentlyPressedTouchButtonSingleton__uget_list\(this), l_touchButtonInput);
     return 0;
 end function;
 impure function \CurrentlyPressedTouchButtonSingleton__m_get_1__pI\(this : jl; p_index : jl) return jl is
@@ -106,19 +106,19 @@ begin
     return jr_aget(jgetf_objectArray(\CurrentlyPressedTouchButtonSingleton__uget_list\(this)), l_index);
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingleton__m_contains_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    return \jm_contains_1__hO\(\CurrentlyPressedTouchButtonSingleton__uget_list\(this), l_touchButtonInput);
+    return \jm_contains_1__hO__xTouchButtonInput\(\CurrentlyPressedTouchButtonSingleton__uget_list\(this), l_touchButtonInput);
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingleton__m_add_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
     variable jdisc : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    jdisc := \jm_add_1__hO\(\CurrentlyPressedTouchButtonSingleton__uget_list\(this), l_touchButtonInput);
+    jdisc := \jm_add_1__hO__xTouchButtonInput\(\CurrentlyPressedTouchButtonSingleton__uget_list\(this), l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;

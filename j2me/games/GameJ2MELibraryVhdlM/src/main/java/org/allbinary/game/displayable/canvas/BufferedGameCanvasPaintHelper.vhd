@@ -118,7 +118,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BufferedGameCanvasPaintHelper__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin

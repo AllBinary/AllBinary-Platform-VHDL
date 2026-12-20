@@ -92,7 +92,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SmallBasicColorCacheFactory__m_add_1__pO\(this : jl; p_basicDefaultColor : jl) return jl is
+impure function \SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor\(this : jl; p_basicDefaultColor : jl) return jl is
     variable l_basicDefaultColor : jl;
     variable jdisc : jl;
 begin
@@ -105,7 +105,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \SmallBasicColorCacheFactory__uset_colorIndex\(this, ji((\SmallBasicColorCacheFactory__uget_colorIndex\(this) + 1)));
+    jdisc := \SmallBasicColorCacheFactory__uset_colorIndex\(this, ji(\SmallBasicColorCacheFactory__uget_colorIndex\(this) + 1));
     return 0;
 end function;
 impure function \SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI\(this : jl; p_colorAsInt : jl) return jl is
@@ -122,7 +122,7 @@ begin
     jfirst_N66862 := true;
     loop
         if (not jfirst_N66862) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66862 := false;
         if (not (l_index < \SmallBasicColorCacheFactory__uget_SIZE\(this))) then
@@ -136,11 +136,11 @@ begin
         return 0;
     end if;
     l_ALPHA_MASK := ji(4278190080);
-    l_basicColor := \jm_createInstanceAN_3__hIIS\(\BasicColorFactory__s_getInstance_0\, (jr_band(l_colorAsInt, l_ALPHA_MASK)), (jr_band(l_colorAsInt, 16777215)), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
+    l_basicColor := \jm_createInstanceAN_3__hIIS\(\BasicColorFactory__s_getInstance_0\, jr_band(l_colorAsInt, l_ALPHA_MASK), jr_band(l_colorAsInt, 16777215), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(this, l_basicColor);
+    jdisc := \jm_add_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -60,7 +60,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_override_1__hO\(this, l_propertiesHashMap);
+    jdisc := \jm_override_1__hO__xHashMap\(this, l_propertiesHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -106,7 +106,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_override_1__hO\(this, l_propertiesHashMap);
+    jdisc := \jm_override_1__hO__xHashMap\(this, l_propertiesHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -148,7 +148,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_set_1__hO\(this, l_databaseHashMap);
+    jdisc := \jm_set_1__hO__xHashMap\(this, l_databaseHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -188,7 +188,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_set_1__hO\(this, l_propertiesHashMap);
+    jdisc := \jm_set_1__hO__xHashMap\(this, l_propertiesHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -234,7 +234,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoHttp__m_set_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \TransformInfoHttp__m_set_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
     variable l_transformInfoData : jl;
@@ -252,19 +252,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setName_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_NAME(l_transformInfoData)));
+    jdisc := \jm_setName_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_NAME(l_transformInfoData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setStoreName_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_NAME(\StoreFrontData__s_getInstance_0\)));
+    jdisc := \jm_setStoreName_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_NAME(\StoreFrontData__s_getInstance_0\)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setObjectFile_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)));
+    jdisc := \jm_setObjectFile_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setObject_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_OBJECT(l_transformInfoData)));
+    jdisc := \jm_setObject_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_OBJECT(l_transformInfoData)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -287,25 +287,25 @@ begin
             return 0;
         end if;
     end if;
-    if jt(jnot(\jm_isEmpty_1__hO\(l_stringValidationUtil, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))))) then
-        jdisc := \jm_setObjectConfigFile_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)));
+    if jt(jnot(\jm_isEmpty_1__hO__xString\(l_stringValidationUtil, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))))) then
+        jdisc := \jm_setObjectConfigFile_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    jdisc := \jm_setTemplateFile_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)));
+    jdisc := \jm_setTemplateFile_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTemplate_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)));
+    jdisc := \jm_setTemplate_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setDataFile_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)));
+    jdisc := \jm_setDataFile_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setData_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_DATA(l_transformInfoData)));
+    jdisc := \jm_setData_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_DATA(l_transformInfoData)));
     if (jexc /= 0) then
         return 0;
     end if;

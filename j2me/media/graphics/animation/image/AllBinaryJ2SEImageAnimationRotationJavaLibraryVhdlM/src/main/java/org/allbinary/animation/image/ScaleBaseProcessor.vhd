@@ -73,7 +73,7 @@ begin
     return \ScaleBaseProcessor__sget_instance\;
     return 0;
 end function;
-impure function \ScaleBaseProcessor__m_update_8__pOAAIDDDD\(this : jl; p_originalImage : jl; p_originalImageArray : jl; p_imageToShowArray : jl; p_index : jl; p_scaleX : jl; p_scaleY : jl; p_maxScaleX : jl; p_maxScaleY : jl) return jl is
+impure function \ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float\(this : jl; p_originalImage : jl; p_originalImageArray : jl; p_imageToShowArray : jl; p_index : jl; p_scaleX : jl; p_scaleY : jl; p_maxScaleX : jl; p_maxScaleY : jl) return jl is
     variable l_originalImage : jl;
     variable l_originalImageArray : jl;
     variable l_imageToShowArray : jl;

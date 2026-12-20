@@ -73,7 +73,7 @@ begin
     return \DecalAnimationInterfaceFactory__sget_instance\;
     return 0;
 end function;
-impure function \DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO\(this : jl; p_basicGameResources : jl; p_basicColor : jl) return jl is
+impure function \DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor\(this : jl; p_basicGameResources : jl; p_basicColor : jl) return jl is
     variable l_basicGameResources : jl;
     variable l_basicColor : jl;
     variable l_animationInterfaceFactoryInterface : jl;

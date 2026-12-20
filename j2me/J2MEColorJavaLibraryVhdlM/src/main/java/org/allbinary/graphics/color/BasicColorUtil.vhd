@@ -106,9 +106,9 @@ begin
             l_value := \BasicColorUtil__uget_ALPHA\(this);
         end if;
     end if;
-    l_value := (jr_bor((jishl(l_red, 16)), l_value));
-    l_value := (jr_bor((jishl(l_green, 8)), l_value));
-    l_value := (jr_bor(l_blue, l_value));
+    l_value := jr_bor((jishl(l_red, 16)), l_value);
+    l_value := jr_bor((jishl(l_green, 8)), l_value);
+    l_value := jr_bor(l_blue, l_value);
     return l_value;
     return 0;
 end function;
@@ -122,7 +122,7 @@ begin
     l_r := p_r;
     l_g := p_g;
     l_b := p_b;
-    return ji((ji((ji((((jr_band((jishl(l_alphaValue, 24)), \BasicColorUtil__uget_ALPHA\(this)))) + ((jr_band((jishl(l_r, 16)), 16711680))))) + ((jr_band((jishl(l_g, 8)), 65280))))) + ((jr_band(l_b, 255)))));
+    return ji((ji((ji(((jr_band((jishl(l_alphaValue, 24)), \BasicColorUtil__uget_ALPHA\(this))) + (jr_band((jishl(l_r, 16)), 16711680)))) + (jr_band((jishl(l_g, 8)), 65280)))) + (jr_band(l_b, 255))));
     return 0;
 end function;
 impure function \BasicColorUtil__m_get_2__pII\(this : jl; p_alphaValue : jl; p_color : jl) return jl is
@@ -131,14 +131,14 @@ impure function \BasicColorUtil__m_get_2__pII\(this : jl; p_alphaValue : jl; p_c
 begin
     l_alphaValue := p_alphaValue;
     l_color := p_color;
-    return ji((((jr_band((jishl(l_alphaValue, 24)), \BasicColorUtil__uget_ALPHA\(this)))) + l_color));
+    return ji(((jr_band((jishl(l_alphaValue, 24)), \BasicColorUtil__uget_ALPHA\(this))) + l_color));
     return 0;
 end function;
 impure function \BasicColorUtil__m_invert_1__pI\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
 begin
     l_color := p_color;
-    return (jr_bor((ji((16777215 - l_color))), \BasicColorUtil__uget_ALPHA\(this)));
+    return jr_bor((ji((16777215 - l_color))), \BasicColorUtil__uget_ALPHA\(this));
     return 0;
 end function;
 

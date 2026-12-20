@@ -99,7 +99,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI\(this : jl; p_imageCache : jl; p_level : jl) return jl is
+impure function \BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int\(this : jl; p_imageCache : jl; p_level : jl) return jl is
     variable l_imageCache : jl;
     variable l_level : jl;
 begin
@@ -107,20 +107,20 @@ begin
     l_level := p_level;
     return 0;
 end function;
-impure function \BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO\(this : jl; p_resource : jl; p_animationInterfaceFactoryInterface : jl) return jl is
+impure function \BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface\(this : jl; p_resource : jl; p_animationInterfaceFactoryInterface : jl) return jl is
     variable l_resource : jl;
     variable l_animationInterfaceFactoryInterface : jl;
     variable jdisc : jl;
 begin
     l_resource := p_resource;
     l_animationInterfaceFactoryInterface := p_animationInterfaceFactoryInterface;
-    if jt(\jm_containsKey_1__hO\(\BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable\(this), l_resource)) then
+    if jt(\jm_containsKey_1__hO__xAny\(\BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable\(this), l_resource)) then
         jdisc := jthrow(\Exception__new_1\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Resource Already Created: ")), l_resource))));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    jdisc := \jm_put_2__hSO\(\BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable\(this), l_resource, l_animationInterfaceFactoryInterface);
+    jdisc := \jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface\(\BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable\(this), l_resource, l_animationInterfaceFactoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,14 +156,14 @@ begin
     return l_rectangleCanBeNull;
     return 0;
 end function;
-impure function \BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO\(this : jl; p_resource : jl; p_rectangle : jl) return jl is
+impure function \BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle\(this : jl; p_resource : jl; p_rectangle : jl) return jl is
     variable l_resource : jl;
     variable l_rectangle : jl;
     variable jdisc : jl;
 begin
     l_resource := p_resource;
     l_rectangle := p_rectangle;
-    jdisc := \jm_put_2__hSO\(\BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable\(this), l_resource, l_rectangle);
+    jdisc := \jm_put_2__hSO__xString_Rectangle\(\BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable\(this), l_resource, l_rectangle);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -187,14 +187,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA\(this : jl; p_resource : jl; p_rectangleArrayOfArrays : jl) return jl is
+impure function \BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA\(this : jl; p_resource : jl; p_rectangleArrayOfArrays : jl) return jl is
     variable l_resource : jl;
     variable l_rectangleArrayOfArrays : jl;
     variable jdisc : jl;
 begin
     l_resource := p_resource;
     l_rectangleArrayOfArrays := p_rectangleArrayOfArrays;
-    jdisc := \jm_put_2__hSA\(\BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable\(this), l_resource, l_rectangleArrayOfArrays);
+    jdisc := \jm_put_2__hSA__xString_RectangleAA\(\BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable\(this), l_resource, l_rectangleArrayOfArrays);
     if (jexc /= 0) then
         return 0;
     end if;

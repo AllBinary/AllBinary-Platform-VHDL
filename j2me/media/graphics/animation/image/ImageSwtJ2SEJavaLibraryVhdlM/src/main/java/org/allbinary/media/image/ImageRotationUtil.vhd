@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageRotationUtil__m_rotateImage_3__pOOI\(this : jl; p_originalImage : jl; p_image : jl; p_totalAngle : jl) return jl is
+impure function \ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int\(this : jl; p_originalImage : jl; p_image : jl; p_totalAngle : jl) return jl is
     variable l_originalImage : jl;
     variable l_image : jl;
     variable l_totalAngle : jl;
@@ -102,7 +102,7 @@ begin
     l_originalImage2 := l_originalImage;
     if jt(\jm_isFeature_1__hU\(\ImageRotationUtil__uget_features\(this), jgetf_OPENGL(\OpenGLFeatureFactory__s_getInstance_0\))) then
         if (jm_getType_0(l_image) >= \OpenGLESImage__sget_TYPE\) then
-            l_openGLESImage := \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO\(l_image);
+            l_openGLESImage := \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage\(l_image);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -131,7 +131,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_rotateImage_4__hOOOI\(\ImageRotationUtil__uget_imageSwtRotationUtil\(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
+        jdisc := \jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int\(\ImageRotationUtil__uget_imageSwtRotationUtil\(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -143,7 +143,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageRotationUtil__m_createRotatedImage_2__pOI\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
+impure function \ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
     variable l_originalImage : jl;
     variable l_rotationInDegrees : jl;
 begin

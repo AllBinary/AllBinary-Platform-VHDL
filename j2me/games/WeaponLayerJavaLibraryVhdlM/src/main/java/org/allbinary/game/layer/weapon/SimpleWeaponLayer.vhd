@@ -61,7 +61,7 @@ begin
         return 0;
     end if;
     jdisc := \SimpleWeaponLayer__initFields\(this);
-    jdisc := \jm_setCollidableInferface_1__hO\(this, \CollidableWeaponBehavior__new_1\(1));
+    jdisc := \jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior\(this, \CollidableWeaponBehavior__new_1\(1));
     if (jexc /= 0) then
         return 0;
     end if;

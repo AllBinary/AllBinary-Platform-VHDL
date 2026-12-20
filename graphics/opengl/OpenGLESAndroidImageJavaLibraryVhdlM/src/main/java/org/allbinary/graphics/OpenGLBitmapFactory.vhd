@@ -65,7 +65,7 @@ begin
     return \OpenGLBitmapFactory__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLBitmapFactory__m_createBitmap_3__pIIO\(this : jl; p_width : jl; p_height : jl; p_config : jl) return jl is
+impure function \OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig\(this : jl; p_width : jl; p_height : jl; p_config : jl) return jl is
     variable l_width : jl;
     variable l_height : jl;
     variable l_config : jl;
@@ -76,14 +76,14 @@ begin
     return \OpenGLBitmap__new_1\(\Bitmap__s_createBitmap_3__hIIU\(l_width, l_height, jgetf_bitmapConfig(l_config)));
     return 0;
 end function;
-impure function \OpenGLBitmapFactory__m_decodeStream_1__pO\(this : jl; p_inputStream : jl) return jl is
+impure function \OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream\(this : jl; p_inputStream : jl) return jl is
     variable l_inputStream : jl;
 begin
     l_inputStream := p_inputStream;
-    return \OpenGLBitmap__new_1\(\BitmapFactory__s_decodeStream_1__hO\(l_inputStream));
+    return \OpenGLBitmap__new_1\(\BitmapFactory__s_decodeStream_1__hO__xInputStream\(l_inputStream));
     return 0;
 end function;
-impure function \OpenGLBitmapFactory__m_createBitmap_1__pO\(this : jl; p_image : jl) return jl is
+impure function \OpenGLBitmapFactory__m_createBitmap_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
 begin
     l_image := p_image;

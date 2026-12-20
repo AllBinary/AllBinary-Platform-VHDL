@@ -83,7 +83,7 @@ begin
     return \NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE\;
     return 0;
 end function;
-impure function \DemoGameMidlet__m_createGameCanvasRunnable_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -123,7 +123,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_runTask_1__hO\(\PrimaryThreadPool__s_getInstance_0\, \DemoRunnable__new_1\(this));
+    jdisc := \jm_runTask_1__hO__xDemoRunnable\(\PrimaryThreadPool__s_getInstance_0\, \DemoRunnable__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,7 +156,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_runTask_1__hO\(\PrimaryThreadPool__s_getInstance_0\, \CreateGameRunnable__new_2\(this, l_hashtable));
+    jdisc := \jm_runTask_1__hO__xCreateGameRunnable\(\PrimaryThreadPool__s_getInstance_0\, \CreateGameRunnable__new_2\(this, l_hashtable));
     if (jexc /= 0) then
         return 0;
     end if;

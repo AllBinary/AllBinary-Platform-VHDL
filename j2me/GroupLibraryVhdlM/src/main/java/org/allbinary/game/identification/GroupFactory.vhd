@@ -99,7 +99,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GroupFactory__uset_index\(this, ji((\GroupFactory__uget_index\(this) + 1)));
+    jdisc := \GroupFactory__uset_index\(this, ji(\GroupFactory__uget_index\(this) + 1));
     return l_group;
     return 0;
 end function;
@@ -120,7 +120,7 @@ begin
     return l_group;
     return 0;
 end function;
-impure function \GroupFactory__m_init_2__pIA\(this : jl; p_groups : jl; p_nameArray : jl) return jl is
+impure function \GroupFactory__m_init_2__pIA__xshort_StringA\(this : jl; p_groups : jl; p_nameArray : jl) return jl is
     variable l_groups : jl;
     variable l_nameArray : jl;
     variable l_stringMaker : jl;
@@ -168,11 +168,11 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_add_1__hO\(\GroupFactory__uget_list\(this), \Group__new_2\(l_name, jr_i16((ji((l_size + 3))))));
+        jdisc := \jm_add_1__hO__xGroup\(\GroupFactory__uget_list\(this), \Group__new_2\(l_name, jr_i16((ji((l_size + 3))))));
         if (jexc /= 0) then
             exit;
         end if;
-        l_size := ji((l_size + 1));
+        l_size := ji(l_size + 1);
     end loop;
     if (jexc /= 0) then
         return 0;

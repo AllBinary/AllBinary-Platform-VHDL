@@ -60,7 +60,7 @@ begin
     jdisc := \NoLicense__clinit\;
     l_classLoader := p_classLoader;
     l_pathString := p_pathString;
-    jdisc := \Globals__s_init_2__hOS\(l_classLoader, l_pathString);
+    jdisc := \Globals__s_init_2__hOS__xClassLoader_String\(l_classLoader, l_pathString);
     if (jexc /= 0) then
         return 0;
     end if;

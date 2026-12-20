@@ -91,7 +91,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScrollCurrentSelectionForm__m_init_2__pOO\(this : jl; p_rectangle : jl; p_formType : jl) return jl is
+impure function \ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType\(this : jl; p_rectangle : jl; p_formType : jl) return jl is
     variable l_rectangle : jl;
     variable l_formType : jl;
     variable jdisc : jl;
@@ -99,7 +99,7 @@ impure function \ScrollCurrentSelectionForm__m_init_2__pOO\(this : jl; p_rectang
 begin
     l_rectangle := p_rectangle;
     l_formType := p_formType;
-    jdisc := \ScrollSelectionForm__m_init_2__hOO\(this, l_rectangle, l_formType);
+    jdisc := \ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType\(this, l_rectangle, l_formType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -144,7 +144,7 @@ begin
     jdisc := \ScrollCurrentSelectionForm__uset_myFontProcessor\(this, \ScrollCurrentSelectionForm__uget_updateMyFontProcessor\(this));
     return 0;
 end function;
-impure function \ScrollCurrentSelectionForm__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -170,7 +170,7 @@ impure function \ScrollCurrentSelectionForm__m_processHorizontalForm_0\(this : j
     variable l_totalWidth : jl;
     variable l_item : jl;
     variable l_index : jl;
-    variable jfirst_N75084 : boolean;
+    variable jfirst_N75104 : boolean;
     variable jdisc : jl;
     variable l_maxTitleHeight : jl;
 begin
@@ -181,12 +181,12 @@ begin
     l_totalWidth := 0;
     l_item := 0;
     l_index := 0;
-    jfirst_N75084 := true;
+    jfirst_N75104 := true;
     loop
-        if (not jfirst_N75084) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75104) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75084 := false;
+        jfirst_N75104 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -223,7 +223,7 @@ impure function \ScrollCurrentSelectionForm__m_processVerticalForm_0\(this : jl)
     variable l_size : jl;
     variable l_item2 : jl;
     variable l_index : jl;
-    variable jfirst_N75641 : boolean;
+    variable jfirst_N75661 : boolean;
     variable jdisc : jl;
     variable l_maxTitleHeight : jl;
 begin
@@ -234,12 +234,12 @@ begin
     end if;
     l_item2 := 0;
     l_index := 0;
-    jfirst_N75641 := true;
+    jfirst_N75661 := true;
     loop
-        if (not jfirst_N75641) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75661) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75641 := false;
+        jfirst_N75661 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -281,7 +281,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_dx : jl;
@@ -291,10 +291,10 @@ begin
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    return \jm_getDiffX_1__hO\(this, l_item);
+    return \jm_getDiffX_1__hO__xABCustomItem\(this, l_item);
     return 0;
 end function;
-impure function \ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_dx : jl;
@@ -307,7 +307,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_dx : jl;
@@ -317,10 +317,10 @@ begin
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    return ji((\jm_getDiffX_1__hO\(this, l_item) + \ScrollCurrentSelectionForm__uget_halfBorder\(this)));
+    return ji((\jm_getDiffX_1__hO__xABCustomItem\(this, l_item) + \ScrollCurrentSelectionForm__uget_halfBorder\(this)));
     return 0;
 end function;
-impure function \ScrollCurrentSelectionForm__m_getDiffX_1__pO\(this : jl; p_item : jl) return jl is
+impure function \ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
 begin
     l_item := p_item;
@@ -337,7 +337,7 @@ begin
     return \ScrollCurrentSelectionForm__uget_dy\(this);
     return 0;
 end function;
-impure function \ScrollCurrentSelectionForm__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_delta : jl;
@@ -347,7 +347,7 @@ impure function \ScrollCurrentSelectionForm__m_paint_1__pO\(this : jl; p_graphic
     variable l_formTypeFactory : jl;
     variable l_item : jl;
     variable l_index : jl;
-    variable jfirst_N77097 : boolean;
+    variable jfirst_N77117 : boolean;
     variable l_diffX : jl;
     variable l_e : jl;
 begin
@@ -376,12 +376,12 @@ begin
         end if;
         l_item := 0;
         l_index := 0;
-        jfirst_N77097 := true;
+        jfirst_N77117 := true;
         loop
-            if (not jfirst_N77097) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N77117) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N77097 := false;
+            jfirst_N77117 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -389,25 +389,25 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_diffX := \jm_getDx_4__hIOII\(\ScrollCurrentSelectionForm__uget_preItemIndexDx\(this), l_index, l_item, \ScrollCurrentSelectionForm__uget_dx\(this), \ScrollCurrentSelectionForm__uget_dy\(this));
+            l_diffX := \jm_getDx_4__hIOII__xint_ABCustomItem_int_int\(\ScrollCurrentSelectionForm__uget_preItemIndexDx\(this), l_index, l_item, \ScrollCurrentSelectionForm__uget_dx\(this), \ScrollCurrentSelectionForm__uget_dy\(this));
             if (jexc /= 0) then
                 exit;
             end if;
             if (l_index = jm_getSelectedIndex_0(this)) then
-                l_delta := \jm_paintItem_5__hOIOII\(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
+                l_delta := \jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_paint_4__hOIII\(\ScrollCurrentSelectionForm__uget_paintable\(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
+                jdisc := \jm_paint_4__hOIII__xGraphics_int_int_int\(\ScrollCurrentSelectionForm__uget_paintable\(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
                 if (jexc /= 0) then
                     exit;
                 end if;
             else
-                l_delta := \jm_paintUnselectedItem_5__hOIOII\(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
+                l_delta := \jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_paint_4__hOIII\(\ScrollCurrentSelectionForm__uget_paintable\(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
+                jdisc := \jm_paint_4__hOIII__xGraphics_int_int_int\(\ScrollCurrentSelectionForm__uget_paintable\(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
                 if (jexc /= 0) then
                     exit;
                 end if;

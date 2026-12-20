@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicPathFinderBase__m_searchTotalPath_3__pOOI\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_totalPaths : jl) return jl is
+impure function \GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_totalPaths : jl) return jl is
     variable l_startPathFindingNodeList : jl;
     variable l_endPathFindingNodeList : jl;
     variable l_totalPaths : jl;
@@ -87,7 +87,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_totalPaths : jl; p_multipassState : jl) return jl is
+impure function \GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_totalPaths : jl; p_multipassState : jl) return jl is
     variable l_startPathFindingNodeList : jl;
     variable l_endPathFindingNodeList : jl;
     variable l_totalPaths : jl;

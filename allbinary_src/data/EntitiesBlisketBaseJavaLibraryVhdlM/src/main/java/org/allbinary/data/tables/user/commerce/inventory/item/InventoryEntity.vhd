@@ -70,14 +70,14 @@ begin
     end if;
     return this;
 end function;
-impure function \InventoryEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \InventoryEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_values := p_values;
     loop
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -138,7 +138,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InventoryEntity__m_getItems_1__pO\(this : jl; p_storeFrontInterface : jl) return jl is
+impure function \InventoryEntity__m_getItems_1__pO__xStoreFrontInterface\(this : jl; p_storeFrontInterface : jl) return jl is
     variable l_storeFrontInterface : jl;
     variable jdisc : jl;
     variable l_itemVector : jl;
@@ -165,7 +165,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_itemHashMapVector := \AbSqlBean__m_getRows_1__hO\(this, l_keysAndValues);
+    l_itemHashMapVector := \AbSqlBean__m_getRows_1__hO__xHashMap\(this, l_keysAndValues);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -177,7 +177,7 @@ begin
     jfirst_N76006 := true;
     loop
         if (not jfirst_N76006) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N76006 := false;
         if (not (l_i < l_size)) then
@@ -193,7 +193,7 @@ begin
                 exit;
             end if;
             if (jt(jnot(\jm_isEmpty_1__hS\(\StringValidationUtil__s_getInstance_0\, l_category))) and jt(\jm_startsWith_1__hS\(l_category, jm_getCategoryPath_0(l_storeFrontInterface)))) then
-                jdisc := \jm_add_1__hO\(l_itemVector, \BasicItem__new_1\(l_itemHashMap));
+                jdisc := \jm_add_1__hO__xBasicItem\(l_itemVector, \BasicItem__new_1\(l_itemHashMap));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -221,7 +221,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_itemHashMap := \AbSqlBean__m_getRow_1__hO\(this, l_keysAndValues);
+    l_itemHashMap := \AbSqlBean__m_getRow_1__hO__xHashMap\(this, l_keysAndValues);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -511,12 +511,12 @@ begin
     return \AbSqlBean__m_createTable_1__hO\(this, jm_createTableStatement_0(this));
     return 0;
 end function;
-impure function \InventoryEntity__m_update_1__pO\(this : jl; p_updatedValues : jl) return jl is
+impure function \InventoryEntity__m_update_1__pO__xHashMap\(this : jl; p_updatedValues : jl) return jl is
     variable l_updatedValues : jl;
     variable jdisc : jl;
 begin
     l_updatedValues := p_updatedValues;
-    jdisc := \AbSqlBean__m_updateWhere_3__hSOO\(this, jgetf_ID(\InventoryEntity__uget_basicItemData\(this)), \jm_get_1__hS\(l_updatedValues, jgetf_ID(\InventoryEntity__uget_basicItemData\(this))), l_updatedValues);
+    jdisc := \AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap\(this, jgetf_ID(\InventoryEntity__uget_basicItemData\(this)), \jm_get_1__hS\(l_updatedValues, jgetf_ID(\InventoryEntity__uget_basicItemData\(this))), l_updatedValues);
     if (jexc /= 0) then
         return 0;
     end if;

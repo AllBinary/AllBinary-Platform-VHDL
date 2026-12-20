@@ -62,14 +62,14 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
-    return \jm_visit_1__hO\(this, l_anyType);
+    return \jm_visit_1__hO__xOSGIServiceInterface\(this, l_anyType);
     return 0;
 end function;
-impure function \InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO\(this : jl; p_osgiServiceInterface : jl) return jl is
+impure function \InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface\(this : jl; p_osgiServiceInterface : jl) return jl is
     variable l_osgiServiceInterface : jl;
     variable l_inputAutomationModuleService : jl;
     variable l_inputAutomationModuleInterfaceArray : jl;
@@ -89,7 +89,7 @@ begin
         jfirst_N68828 := true;
         loop
             if (not jfirst_N68828) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N68828 := false;
             if (not (l_index < jr_alen(l_inputAutomationModuleInterfaceArray))) then

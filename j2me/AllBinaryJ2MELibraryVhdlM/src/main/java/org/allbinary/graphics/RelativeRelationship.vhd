@@ -105,7 +105,7 @@ begin
     return \RelativeRelationship__uget_typesAllowedList\(this);
     return 0;
 end function;
-impure function \RelativeRelationship__m_setTypesAllowedList_1__pO\(this : jl; p_typesAllowedList : jl) return jl is
+impure function \RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList\(this : jl; p_typesAllowedList : jl) return jl is
     variable l_typesAllowedList : jl;
     variable jdisc : jl;
 begin

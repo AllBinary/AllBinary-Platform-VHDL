@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicArrayList__m_addAt_2__pIO\(this : jl; p_index : jl; p_element : jl) return jl is
+impure function \BasicArrayList__m_addAt_2__pIO__xint_Any\(this : jl; p_index : jl; p_element : jl) return jl is
     variable l_index : jl;
     variable l_element : jl;
     variable l_stringBuffer : jl;
@@ -112,10 +112,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicArrayList__uset_currentIndex\(this, ji((\BasicArrayList__uget_currentIndex\(this) + 1)));
+    jdisc := \BasicArrayList__uset_currentIndex\(this, ji(\BasicArrayList__uget_currentIndex\(this) + 1));
     return 0;
 end function;
-impure function \BasicArrayList__m_add_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \BasicArrayList__m_add_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
@@ -124,7 +124,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), ji((\BasicArrayList__uset_currentIndex\(this, ji((\BasicArrayList__uget_currentIndex\(this) + 1))) - 1)), l_anyType);
+    jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), ji(\BasicArrayList__uset_currentIndex\(this, ji(\BasicArrayList__uget_currentIndex\(this) + 1)) - 1), l_anyType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -176,14 +176,14 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), \BasicArrayList__uset_currentIndex\(this, ji((\BasicArrayList__uget_currentIndex\(this) - 1))), 0);
+    jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), \BasicArrayList__uset_currentIndex\(this, ji(\BasicArrayList__uget_currentIndex\(this) - 1)), 0);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_oldValue;
     return 0;
 end function;
-impure function \BasicArrayList__m_remove_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \BasicArrayList__m_remove_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_index : jl;
     variable jfirst_N69308 : boolean;
@@ -197,7 +197,7 @@ begin
         jfirst_N69308 := true;
         loop
             if (not jfirst_N69308) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N69308 := false;
             if (not (l_index < \BasicArrayList__uget_currentIndex\(this))) then
@@ -211,7 +211,7 @@ begin
                         exit;
                     end if;
                 end if;
-                jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), \BasicArrayList__uset_currentIndex\(this, ji((\BasicArrayList__uget_currentIndex\(this) - 1))), 0);
+                jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), \BasicArrayList__uset_currentIndex\(this, ji(\BasicArrayList__uget_currentIndex\(this) - 1)), 0);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -226,7 +226,7 @@ begin
         jfirst_N68906 := true;
         loop
             if (not jfirst_N68906) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N68906 := false;
             if (not (l_index < \BasicArrayList__uget_currentIndex\(this))) then
@@ -240,7 +240,7 @@ begin
                         exit;
                     end if;
                 end if;
-                jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), \BasicArrayList__uset_currentIndex\(this, ji((\BasicArrayList__uget_currentIndex\(this) - 1))), 0);
+                jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), \BasicArrayList__uset_currentIndex\(this, ji(\BasicArrayList__uget_currentIndex\(this) - 1)), 0);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -254,7 +254,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \BasicArrayList__m_removeAll2_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicArrayList__m_removeAll2_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_result : jl;
     variable l_size : jl;
@@ -271,7 +271,7 @@ begin
     jfirst_N69795 := true;
     loop
         if (not jfirst_N69795) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69795 := false;
         if (not (l_index < l_size)) then
@@ -288,7 +288,7 @@ begin
     return l_result;
     return 0;
 end function;
-impure function \BasicArrayList__m_addAll2_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicArrayList__m_addAll2_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable jdisc : jl;
     variable l_listSize : jl;
@@ -305,13 +305,13 @@ begin
     jfirst_N70110 := true;
     loop
         if (not jfirst_N70110) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70110 := false;
         if (not (l_index < l_listSize)) then
             exit;
         end if;
-        jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), ji((\BasicArrayList__uset_currentIndex\(this, ji((\BasicArrayList__uget_currentIndex\(this) + 1))) - 1)), jr_aget(jgetf_objectArray(l_list), l_index));
+        jdisc := jr_aset(\BasicArrayList__uget_objectArray\(this), ji(\BasicArrayList__uset_currentIndex\(this, ji(\BasicArrayList__uget_currentIndex\(this) + 1)) - 1), jr_aget(jgetf_objectArray(l_list), l_index));
         if (jexc /= 0) then
             exit;
         end if;
@@ -322,7 +322,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \BasicArrayList__m_addAllList_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicArrayList__m_addAllList_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_newObjectArray : jl;
 begin
@@ -331,10 +331,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_addAll_1__hA\(this, l_newObjectArray);
+    return \jm_addAll_1__hA__xAnyA\(this, l_newObjectArray);
     return 0;
 end function;
-impure function \BasicArrayList__m_addAll_1__pA\(this : jl; p_newObjectArray : jl) return jl is
+impure function \BasicArrayList__m_addAll_1__pA__xAnyA\(this : jl; p_newObjectArray : jl) return jl is
     variable l_newObjectArray : jl;
     variable l_numSize : jl;
     variable jdisc : jl;
@@ -386,7 +386,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicArrayList__m_indexOf_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \BasicArrayList__m_indexOf_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_i : jl;
     variable jfirst_N71421 : boolean;
@@ -398,7 +398,7 @@ begin
         jfirst_N71421 := true;
         loop
             if (not jfirst_N71421) then
-                l_i := ji((l_i + 1));
+                l_i := ji(l_i + 1);
             end if;
             jfirst_N71421 := false;
             if (not (l_i < \BasicArrayList__uget_currentIndex\(this))) then
@@ -416,7 +416,7 @@ begin
         jfirst_N71272 := true;
         loop
             if (not jfirst_N71272) then
-                l_i := ji((l_i + 1));
+                l_i := ji(l_i + 1);
             end if;
             jfirst_N71272 := false;
             if (not (l_i < \BasicArrayList__uget_currentIndex\(this))) then
@@ -430,10 +430,10 @@ begin
             return 0;
         end if;
     end if;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
-impure function \BasicArrayList__m_lastIndexOf_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \BasicArrayList__m_lastIndexOf_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_i : jl;
     variable jfirst_N71814 : boolean;
@@ -445,7 +445,7 @@ begin
         jfirst_N71814 := true;
         loop
             if (not jfirst_N71814) then
-                l_i := ji((l_i - 1));
+                l_i := ji(l_i - 1);
             end if;
             jfirst_N71814 := false;
             if (not (l_i >= 0)) then
@@ -463,7 +463,7 @@ begin
         jfirst_N71656 := true;
         loop
             if (not jfirst_N71656) then
-                l_i := ji((l_i - 1));
+                l_i := ji(l_i - 1);
             end if;
             jfirst_N71656 := false;
             if (not (l_i >= 0)) then
@@ -477,7 +477,7 @@ begin
             return 0;
         end if;
     end if;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \BasicArrayList__m_get_1__pI\(this : jl; p_index : jl) return jl is
@@ -515,7 +515,7 @@ begin
     return jr_aget(\BasicArrayList__uget_objectArray\(this), l_index);
     return 0;
 end function;
-impure function \BasicArrayList__m_set_2__pIO\(this : jl; p_index : jl; p_element : jl) return jl is
+impure function \BasicArrayList__m_set_2__pIO__xint_Any\(this : jl; p_index : jl; p_element : jl) return jl is
     variable l_index : jl;
     variable l_element : jl;
     variable l_stringBuffer : jl;
@@ -570,7 +570,7 @@ begin
     jfirst_N72856 := true;
     loop
         if (not jfirst_N72856) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N72856 := false;
         if (not (l_i < \BasicArrayList__uget_currentIndex\(this))) then
@@ -597,11 +597,11 @@ begin
     return jb((\BasicArrayList__uget_currentIndex\(this) = 0));
     return 0;
 end function;
-impure function \BasicArrayList__m_contains_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \BasicArrayList__m_contains_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
-    return jb((\jm_indexOf_1__hO\(this, l_anyType) >= 0));
+    return jb((\jm_indexOf_1__hO__xAny\(this, l_anyType) >= 0));
     return 0;
 end function;
 impure function \BasicArrayList__m_toArray_0\(this : jl) return jl is
@@ -609,7 +609,7 @@ begin
     return \jm_copyOf_2__hAI\(\BasicArrayList__uget_arrayUtil\(this), \BasicArrayList__uget_objectArray\(this), \BasicArrayList__uget_currentIndex\(this));
     return 0;
 end function;
-impure function \BasicArrayList__m_toArrayType_1__pA\(this : jl; p_objectArray : jl) return jl is
+impure function \BasicArrayList__m_toArrayType_1__pA__xAnyA\(this : jl; p_objectArray : jl) return jl is
     variable l_objectArray : jl;
     variable jdisc : jl;
 begin
@@ -651,7 +651,7 @@ begin
     jfirst_N73795 := true;
     loop
         if (not jfirst_N73795) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N73795 := false;
         if (not (l_index < l_size)) then
@@ -661,7 +661,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_list, l_anyType);
+        jdisc := \jm_add_1__hO__xAny\(l_list, l_anyType);
         if (jexc /= 0) then
             exit;
         end if;
@@ -691,7 +691,7 @@ begin
     jfirst_N74097 := true;
     loop
         if (not jfirst_N74097) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N74097 := false;
         if (not (l_index < \BasicArrayList__uget_currentIndex\(this))) then

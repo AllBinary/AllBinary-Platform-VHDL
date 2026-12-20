@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MultiPlayerGameFeatureFactory__m_addCommands_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_gameCommandsFactory : jl;
     variable l_canvas : jl;

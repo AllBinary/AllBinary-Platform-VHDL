@@ -63,12 +63,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \WaypointBase__m_setAllBinaryGameLayerManager_1__hO\(this, l_allBinaryGameLayerManager);
+    jdisc := \WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(this, l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,7 +78,7 @@ impure function \MultipassNoCacheWaypoint__m_releaseCachedPaths_0\(this : jl) re
 begin
     return 0;
 end function;
-impure function \MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_startGeographicMapCellPosition : jl;
     variable l_endGeographicMapCellPosition : jl;
@@ -93,7 +93,7 @@ impure function \MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO\(this : jl
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     l_startGeographicMapCellPosition := l_geographicMapCellPosition;
-    l_endGeographicMapCellPosition := \jm_getEndGeographicMapCellPosition_1__hO\(this, l_startGeographicMapCellPosition);
+    l_endGeographicMapCellPosition := \jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition\(this, l_startGeographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -140,14 +140,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_pathFindingInfo := \jm_getInstancePathFindingInfo_2__hOA\(\PathFindingInfoFactory__s_getInstance_0\, l_raceTrackGeographicMap, l_customMapArray);
+    l_pathFindingInfo := \jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA\(\PathFindingInfoFactory__s_getInstance_0\, l_raceTrackGeographicMap, l_customMapArray);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_pathFindingInfo;
     return 0;
 end function;
-impure function \MultipassNoCacheWaypoint__m_getPathsList_3__pOOO\(this : jl; p_geographicMapCellPosition : jl; p_pathFindingInfo : jl; p_multipassState : jl) return jl is
+impure function \MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState\(this : jl; p_geographicMapCellPosition : jl; p_pathFindingInfo : jl; p_multipassState : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_pathFindingInfo : jl;
     variable l_multipassState : jl;
@@ -174,7 +174,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_list := \jm_createN_4__hOOIO\(\PathGenerator__s_getInstance_0\, l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState);
+        l_list := \jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState\(\PathGenerator__s_getInstance_0\, l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState);
         if (jexc /= 0) then
             exit;
         end if;
@@ -208,30 +208,30 @@ begin
     end if;
     return 0;
 end function;
-impure function \MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO\(this : jl; p_startGeographicMapCellPosition : jl) return jl is
+impure function \MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_startGeographicMapCellPosition : jl) return jl is
     variable l_startGeographicMapCellPosition : jl;
     variable l_endList : jl;
     variable l_endGeographicMapCellPosition : jl;
     variable l_index : jl;
-    variable jfirst_N82012 : boolean;
+    variable jfirst_N82027 : boolean;
 begin
     l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
     l_endList := jm_getEndGeographicMapCellPositionList_0(\MultipassNoCacheWaypoint__uget_ownerLayer\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_endGeographicMapCellPosition := \jm_getRandom_1__hO\(\BasicArrayListUtil__s_getInstance_0\, l_endList);
+    l_endGeographicMapCellPosition := \jm_getRandom_1__hO__xBasicArrayList\(\BasicArrayListUtil__s_getInstance_0\, l_endList);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
         l_index := ji((jm_size_0(l_endList) - 1));
-        jfirst_N82012 := true;
+        jfirst_N82027 := true;
         loop
-            if (not jfirst_N82012) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N82027) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N82012 := false;
+            jfirst_N82027 := false;
             if (not (l_index >= 0)) then
                 exit;
             end if;
@@ -250,7 +250,7 @@ begin
     return l_endGeographicMapCellPosition;
     return 0;
 end function;
-impure function \MultipassNoCacheWaypoint__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -261,7 +261,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO\(this : jl; p_event : jl) return jl is
+impure function \MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
 begin
     l_event := p_event;
@@ -276,7 +276,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MultipassNoCacheWaypoint__m_visit_1__pO\(this : jl; p_unitLayer : jl) return jl is
+impure function \MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface\(this : jl; p_unitLayer : jl) return jl is
     variable l_unitLayer : jl;
     variable l_size : jl;
     variable l_unitWaypointBehavior : jl;
@@ -302,7 +302,7 @@ begin
                 exit;
             end if;
             if jt(jm_isDestroyed_0(l_rtsLayer)) then
-                jdisc := \jm_remove_1__hO\(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+                jdisc := \jm_remove_1__hO__xCollidableDestroyableDamageableLayer\(jm_getConnectedWaypointList_0(this), l_rtsLayer);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -311,7 +311,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_insertWaypoint_2__hIO\(l_unitWaypointBehavior, 0, l_rtsLayer);
+                jdisc := \jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer\(l_unitWaypointBehavior, 0, l_rtsLayer);
                 if (jexc /= 0) then
                     exit;
                 end if;

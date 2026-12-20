@@ -70,7 +70,7 @@ begin
     return jgetf_NOT_IMPLEMENTED(\TransformInfoBasic__uget_commonStrings\(this));
     return 0;
 end function;
-impure function \TransformInfoBasic__m_override_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \TransformInfoBasic__m_override_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
 begin
     l_hashMap := p_hashMap;
@@ -96,7 +96,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \TransformInfoBasic__m_setObjectConfigInterface_1__pO\(this : jl; p_transformInfoObjectConfigInterface : jl) return jl is
+impure function \TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface\(this : jl; p_transformInfoObjectConfigInterface : jl) return jl is
     variable l_transformInfoObjectConfigInterface : jl;
 begin
     l_transformInfoObjectConfigInterface := p_transformInfoObjectConfigInterface;
@@ -154,7 +154,7 @@ begin
     l_value := p_value;
     return 0;
 end function;
-impure function \TransformInfoBasic__m_setObject_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \TransformInfoBasic__m_setObject_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;

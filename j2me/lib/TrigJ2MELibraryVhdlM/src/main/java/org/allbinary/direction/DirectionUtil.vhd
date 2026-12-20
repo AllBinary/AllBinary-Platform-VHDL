@@ -126,14 +126,14 @@ begin
     end if;
     return this;
 end function;
-impure function \DirectionUtil__m_getAngle_1__pO\(this : jl; p_direction : jl) return jl is
+impure function \DirectionUtil__m_getAngle_1__pO__xDirection\(this : jl; p_direction : jl) return jl is
     variable l_direction : jl;
 begin
     l_direction := p_direction;
     return jr_aget(\DirectionUtil__uget_directionArray2\(this), jm_getValue_0(l_direction));
     return 0;
 end function;
-impure function \DirectionUtil__m_getFrameAngle_1__pO\(this : jl; p_direction : jl) return jl is
+impure function \DirectionUtil__m_getFrameAngle_1__pO__xDirection\(this : jl; p_direction : jl) return jl is
     variable l_direction : jl;
 begin
     l_direction := p_direction;

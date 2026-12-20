@@ -78,7 +78,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \LockedUtil__m_isLockedFeature_1__pO\(this : jl; p_lockableFeatrue : jl) return jl is
+impure function \LockedUtil__m_isLockedFeature_1__pO__xLockableFeature\(this : jl; p_lockableFeatrue : jl) return jl is
     variable l_lockableFeatrue : jl;
 begin
     l_lockableFeatrue := p_lockableFeatrue;

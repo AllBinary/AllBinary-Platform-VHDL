@@ -83,7 +83,7 @@ begin
     return \RandomRotationFactory__sget_instance\;
     return 0;
 end function;
-impure function \RandomRotationFactory__m_getInstanceList_2__pOI\(this : jl; p_vector : jl; p_howMuch : jl) return jl is
+impure function \RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int\(this : jl; p_vector : jl; p_howMuch : jl) return jl is
     variable l_vector : jl;
     variable l_howMuch : jl;
     variable l_graphicsPipe : jl;

@@ -80,13 +80,13 @@ begin
     end if;
     return this;
 end function;
-impure function \DestroyedEventHandler__m_addListener_1__pO\(this : jl; p_collidableDestroyableDamageableLayer : jl) return jl is
+impure function \DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer\(this : jl; p_collidableDestroyableDamageableLayer : jl) return jl is
     variable l_collidableDestroyableDamageableLayer : jl;
     variable jdisc : jl;
 begin
     l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer;
-    if jt(jnot(\jm_contains_1__hO\(\DestroyedEventHandler__uget_list\(this), l_collidableDestroyableDamageableLayer))) then
-        jdisc := \jm_add_1__hO\(\DestroyedEventHandler__uget_list\(this), l_collidableDestroyableDamageableLayer);
+    if jt(jnot(\jm_contains_1__hO__xCollidableDestroyableDamageableLayer\(\DestroyedEventHandler__uget_list\(this), l_collidableDestroyableDamageableLayer))) then
+        jdisc := \jm_add_1__hO__xCollidableDestroyableDamageableLayer\(\DestroyedEventHandler__uget_list\(this), l_collidableDestroyableDamageableLayer);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -106,34 +106,34 @@ begin
     end if;
     return 0;
 end function;
-impure function \DestroyedEventHandler__m_removeListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\DestroyedEventHandler__uget_list\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xEventListenerInterface\(\DestroyedEventHandler__uget_list\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_removeListener_1__hO\(this, l_eventListenerInterface);
+    jdisc := \BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface\(this, l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \DestroyedEventHandler__m_fireEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable l_index : jl;
-    variable jfirst_N74330 : boolean;
+    variable jfirst_N74345 : boolean;
     variable l_collidableDestroyableDamageableLayer : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_eventObject := p_eventObject;
     l_index := jm_size_0(\DestroyedEventHandler__uget_list\(this));
-    jfirst_N74330 := true;
+    jfirst_N74345 := true;
     loop
-        jfirst_N74330 := false;
+        jfirst_N74345 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -143,7 +143,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_onDestroyed_1__hO\(l_collidableDestroyableDamageableLayer, l_eventObject);
+            jdisc := \jm_onDestroyed_1__hO__xDestroyedEvent\(l_collidableDestroyableDamageableLayer, l_eventObject);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -164,13 +164,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_fireEvent_1__hO\(this, l_eventObject);
+    jdisc := \BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject\(this, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \DestroyedEventHandler__m_process_2__pOO\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
+impure function \DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventObject : jl;
     variable l_eventListenerInterface : jl;
     variable l_destroyedEventListenerInterface : jl;
@@ -179,7 +179,7 @@ begin
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_destroyedEventListenerInterface := l_eventListenerInterface;
-    jdisc := \jm_onDestroyed_1__hO\(l_destroyedEventListenerInterface, l_eventObject);
+    jdisc := \jm_onDestroyed_1__hO__xDestroyedEvent\(l_destroyedEventListenerInterface, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;

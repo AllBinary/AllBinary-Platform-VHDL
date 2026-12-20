@@ -74,7 +74,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTiledLayer_1__hO\(l_viewPosition, l_tiledLayer);
+    jdisc := \jm_setTiledLayer_1__hO__xAllBinaryTiledLayer\(l_viewPosition, l_tiledLayer);
     if (jexc /= 0) then
         return 0;
     end if;

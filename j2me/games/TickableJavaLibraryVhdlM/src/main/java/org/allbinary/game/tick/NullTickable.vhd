@@ -79,7 +79,7 @@ begin
     return \NullTickable__sget_SINGLETON\;
     return 0;
 end function;
-impure function \NullTickable__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \NullTickable__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;

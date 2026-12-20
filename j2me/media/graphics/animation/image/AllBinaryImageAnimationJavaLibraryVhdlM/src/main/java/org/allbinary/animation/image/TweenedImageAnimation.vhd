@@ -120,7 +120,7 @@ begin
     return \TweenedImageAnimation__uget_totalFrames\(this);
     return 0;
 end function;
-impure function \TweenedImageAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \TweenedImageAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -131,7 +131,7 @@ begin
     return \PrimitiveIntUtil__s_getArrayInstance_0\;
     return 0;
 end function;
-impure function \TweenedImageAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

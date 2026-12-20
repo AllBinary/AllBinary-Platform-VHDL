@@ -138,7 +138,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_isValid_1__hO\(\HttpFileUploadUtil__s_getInstance_0\, l_imageFileItemObject)) then
+    if jt(\jm_isValid_1__hO__xAny\(\HttpFileUploadUtil__s_getInstance_0\, l_imageFileItemObject)) then
         l_fileItem := l_imageFileItemObject;
         if ((l_fileItem /= 0) and (jm_getSize_0(l_fileItem) > 1)) then
             jdisc := \InventoryItemView__uset_imageFileName\(this, \jm_generateFileName_1__hS\(\HttpRequestUtil__s_getInstance_0\, jm_getName_0(l_fileItem)));
@@ -200,7 +200,7 @@ impure function \InventoryItemView__m_addDomNodeInterfaces_0\(this : jl) return 
     variable l_downloadableItem : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N76517 : boolean;
+    variable jfirst_N76619 : boolean;
     variable jdisc : jl;
 begin
     l_vector := \BasicArrayListD__new_0\;
@@ -213,12 +213,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N76517 := true;
+    jfirst_N76619 := true;
     loop
-        if (not jfirst_N76517) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N76619) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N76517 := false;
+        jfirst_N76619 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -226,7 +226,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_vector, \DownloadableItemView__new_1\(l_downloadableItem));
+        jdisc := \jm_add_1__hO__xDownloadableItemView\(l_vector, \DownloadableItemView__new_1\(l_downloadableItem));
         if (jexc /= 0) then
             exit;
         end if;
@@ -234,7 +234,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \BasicItemView__new_2\(\InventoryItemView__uget_itemInterface\(this), l_vector));
+    jdisc := \jm_addDomNodeInterface_1__hO__xBasicItemView\(this, \BasicItemView__new_2\(\InventoryItemView__uget_itemInterface\(this), l_vector));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -281,7 +281,7 @@ impure function \InventoryItemView__m_processImageFiles_0\(this : jl) return jl 
     variable l_fieldNameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77216 : boolean;
+    variable jfirst_N77318 : boolean;
     variable l_fieldName : jl;
     variable l_storeFrontInterface : jl;
     variable l_inventoryUploadMediaUtil : jl;
@@ -298,12 +298,12 @@ begin
     end if;
     l_size := jr_alen(l_fieldNameArray);
     l_index := 0;
-    jfirst_N77216 := true;
+    jfirst_N77318 := true;
     loop
-        if (not jfirst_N77216) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77318) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77216 := false;
+        jfirst_N77318 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -335,7 +335,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InventoryItemView__m_setRequestHashMap_1__pO\(this : jl; p_requestHashMap : jl) return jl is
+impure function \InventoryItemView__m_setRequestHashMap_1__pO__xHashMap\(this : jl; p_requestHashMap : jl) return jl is
     variable l_requestHashMap : jl;
     variable jdisc : jl;
 begin

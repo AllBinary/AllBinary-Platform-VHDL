@@ -97,16 +97,16 @@ begin
 end function;
 impure function \WeaponLayerArrayLayerCircularStaticPool__m_init_0\(this : jl) return jl is
     variable l_index : jl;
-    variable jfirst_N72117 : boolean;
+    variable jfirst_N72132 : boolean;
     variable jdisc : jl;
 begin
     l_index := 0;
-    jfirst_N72117 := true;
+    jfirst_N72132 := true;
     loop
-        if (not jfirst_N72117) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72132) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72117 := false;
+        jfirst_N72132 := false;
         if (not (l_index < \WeaponLayerArrayLayerCircularStaticPool__uget_MAX\(this))) then
             exit;
         end if;

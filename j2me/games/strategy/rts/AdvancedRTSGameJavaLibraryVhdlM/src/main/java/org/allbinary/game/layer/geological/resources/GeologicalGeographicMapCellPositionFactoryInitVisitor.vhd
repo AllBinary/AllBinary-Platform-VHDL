@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO\(this : jl; p_tiledLayer : jl; p_cellPosition : jl) return jl is
+impure function \GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition\(this : jl; p_tiledLayer : jl; p_cellPosition : jl) return jl is
     variable l_tiledLayer : jl;
     variable l_cellPosition : jl;
     variable l_geologicalGeographicMapCellPosition : jl;

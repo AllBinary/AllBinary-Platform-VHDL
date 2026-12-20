@@ -52,12 +52,12 @@ begin
     end if;
     return this;
 end function;
-impure function \CssPropertiesValidationFactory__s_getInstance_1__pO\(p_nodeList : jl) return jl is
+impure function \CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList\(p_nodeList : jl) return jl is
     variable jdisc : jl;
     variable l_nodeList : jl;
     variable l_propertiesVector : jl;
     variable l_index : jl;
-    variable jfirst_N68124 : boolean;
+    variable jfirst_N69422 : boolean;
     variable l_node : jl;
     variable l_cssPropertyValidationInterface : jl;
 begin
@@ -68,12 +68,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N68124 := true;
+    jfirst_N69422 := true;
     loop
-        if (not jfirst_N68124) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69422) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68124 := false;
+        jfirst_N69422 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -82,11 +82,11 @@ begin
             exit;
         end if;
         if (\jm_compareTo_1__hS\(jm_getNodeName_0(l_node), jgetf_NAME(\CssPropertyData__s_getInstance_0\)) = 0) then
-            l_cssPropertyValidationInterface := \CssPropertyValidationFactory__s_getInstance_1__hO\(l_node);
+            l_cssPropertyValidationInterface := \CssPropertyValidationFactory__s_getInstance_1__hO__xNode\(l_node);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_propertiesVector, l_cssPropertyValidationInterface);
+            jdisc := \jm_add_1__hO__xValidationInterface\(l_propertiesVector, l_cssPropertyValidationInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -98,7 +98,7 @@ begin
     return l_propertiesVector;
     return 0;
 end function;
-impure function \CssPropertiesValidationFactory__s_getInstance_1__pO\(p_hashMap : jl) return jl is
+impure function \CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap\(p_hashMap : jl) return jl is
     variable jdisc : jl;
     variable l_hashMap : jl;
     variable l_styles : jl;

@@ -56,7 +56,7 @@ begin
     l_angleInfo := p_angleInfo;
     l_totalAngle := p_totalAngle;
     l_animationBehavior := p_animationBehavior;
-    return \AdjustedImageArrayRotationAnimation__new_6\(l_imageArray, l_angleInfo, l_totalAngle, ji((0 - (jishr(jm_getWidth_0(jr_aget(l_imageArray, 0)), 2)))), ji((0 - (jishr(jm_getHeight_0(jr_aget(l_imageArray, 0)), 2)))), l_animationBehavior);
+    return \AdjustedImageArrayRotationAnimation__new_6\(l_imageArray, l_angleInfo, l_totalAngle, ji(0 - (jishr(jm_getWidth_0(jr_aget(l_imageArray, 0)), 2))), ji(0 - (jishr(jm_getHeight_0(jr_aget(l_imageArray, 0)), 2))), l_animationBehavior);
     return 0;
 end function;
 impure function \AdjustedImageArrayRotationAnimation__init_6\(this : jl; p_imageArray : jl; p_angleInfo : jl; p_totalAngle : jl; p_dx : jl; p_dy : jl; p_animationBehavior : jl) return jl is
@@ -114,7 +114,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -123,7 +123,7 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \ImageArrayRotationAnimation__m_paintXY_3__hOII\(this, l_graphics, ji((l_x + \AdjustedImageArrayRotationAnimation__uget_dx\(this))), ji((l_y + \AdjustedImageArrayRotationAnimation__uget_dy\(this))));
+    jdisc := \ImageArrayRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int\(this, l_graphics, ji((l_x + \AdjustedImageArrayRotationAnimation__uget_dx\(this))), ji((l_y + \AdjustedImageArrayRotationAnimation__uget_dy\(this))));
     if (jexc /= 0) then
         return 0;
     end if;

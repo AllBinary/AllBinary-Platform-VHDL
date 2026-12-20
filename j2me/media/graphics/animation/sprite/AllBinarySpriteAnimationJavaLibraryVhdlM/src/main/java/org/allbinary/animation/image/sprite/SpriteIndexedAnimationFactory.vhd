@@ -144,8 +144,8 @@ end function;
 impure function \SpriteIndexedAnimationFactory__m_initHWH_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := jsetf_dx(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((0 - (jishr(jgetf_width(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), 2)))));
-    jdisc := jsetf_dy(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((0 - (jishr(jgetf_height(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), 2)))));
+    jdisc := jsetf_dx(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji(0 - (jishr(jgetf_width(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), 2))));
+    jdisc := jsetf_dy(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji(0 - (jishr(jgetf_height(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), 2))));
     if jt(\AndroidUtil__s_isAndroid_0\) then
         jdisc := jsetf_dx(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((jgetf_dx(\SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)) + 3)));
     end if;
@@ -167,7 +167,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
 begin
     l_animationInterface := p_animationInterface;

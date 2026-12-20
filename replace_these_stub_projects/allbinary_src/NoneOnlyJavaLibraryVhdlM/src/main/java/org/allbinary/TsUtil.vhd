@@ -73,14 +73,14 @@ begin
     return \TsUtil__sget_instance\;
     return 0;
 end function;
-impure function \TsUtil__m_hashCode_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \TsUtil__m_hashCode_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
     return jm_hashCode_0(l_anyType);
     return 0;
 end function;
-impure function \TsUtil__m_waitFor_2__pOL\(this : jl; p_any : jl; p_timeoutMillis : jl) return jl is
+impure function \TsUtil__m_waitFor_2__pOL__xAny_long\(this : jl; p_any : jl; p_timeoutMillis : jl) return jl is
     variable l_any : jl;
     variable l_timeoutMillis : jl;
     variable l_anyType : jl;
@@ -95,7 +95,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TsUtil__m_getRecord_2__pOI\(this : jl; p_anyType : jl; p_recordId : jl) return jl is
+impure function \TsUtil__m_getRecord_2__pOI__xAny_int\(this : jl; p_anyType : jl; p_recordId : jl) return jl is
     variable l_anyType : jl;
     variable l_recordId : jl;
 begin
@@ -122,13 +122,13 @@ begin
     return \jm_equalsIgnoreCase_1__hS\(l_a, l_b);
     return 0;
 end function;
-impure function \TsUtil__m_equalsNotstring_2__pOO\(this : jl; p_anyType : jl; p_object2 : jl) return jl is
+impure function \TsUtil__m_equalsNotstring_2__pOO__xAny_Any\(this : jl; p_anyType : jl; p_object2 : jl) return jl is
     variable l_anyType : jl;
     variable l_object2 : jl;
 begin
     l_anyType := p_anyType;
     l_object2 := p_object2;
-    return \jm_equals_1__hO\(l_anyType, l_object2);
+    return \jm_equals_1__hO__xAny\(l_anyType, l_object2);
     return 0;
 end function;
 impure function \TsUtil__m_toNumberFromChar_1__pC\(this : jl; p_value : jl) return jl is
@@ -152,14 +152,14 @@ begin
     return jm_getBytes_0(l_string);
     return 0;
 end function;
-impure function \TsUtil__m_isItemListener_1__pO\(this : jl; p_owner : jl) return jl is
+impure function \TsUtil__m_isItemListener_1__pO__xAny\(this : jl; p_owner : jl) return jl is
     variable l_owner : jl;
 begin
     l_owner := p_owner;
     return 0;
     return 0;
 end function;
-impure function \TsUtil__m_printAvailableMethods_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \TsUtil__m_printAvailableMethods_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;

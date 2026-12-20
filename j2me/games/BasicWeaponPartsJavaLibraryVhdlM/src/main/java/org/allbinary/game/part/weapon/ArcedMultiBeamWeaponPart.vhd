@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO\(this : jl; p_allbinaryLayerManager : jl; p_angle : jl; p_otherAngle : jl; p_weaponProperties : jl; p_scoreableInterface : jl) return jl is
+impure function \ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface\(this : jl; p_allbinaryLayerManager : jl; p_angle : jl; p_otherAngle : jl; p_weaponProperties : jl; p_scoreableInterface : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -85,7 +85,7 @@ impure function \ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO\(this : jl; 
     variable l_next : jl;
     variable l_weaponLayer : jl;
     variable l_index : jl;
-    variable jfirst_N73847 : boolean;
+    variable jfirst_N73862 : boolean;
     variable jdisc : jl;
 begin
     l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -98,12 +98,12 @@ begin
     l_next := 0;
     l_weaponLayer := 0;
     l_index := 0;
-    jfirst_N73847 := true;
+    jfirst_N73862 := true;
     loop
-        if (not jfirst_N73847) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73862) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73847 := false;
+        jfirst_N73862 := false;
         if (not (l_index < \ArcedMultiBeamWeaponPart__uget_total\(this))) then
             exit;
         end if;

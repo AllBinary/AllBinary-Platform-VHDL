@@ -80,7 +80,7 @@ begin
     l_specialMessage := p_specialMessage;
     l_anyType := p_anyType;
     l_functionName := p_functionName;
-    l_className := \PreLogUtil__s_getClassName_1__hO\(l_anyType);
+    l_className := \PreLogUtil__s_getClassName_1__hO__xAny\(l_anyType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -90,7 +90,7 @@ begin
             return 0;
         end if;
     end if;
-    l_className := jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, l_className), jgetf_FORWARD_SLASH(\CommonSeps__s_getInstance_0\)), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_anyType)));
+    l_className := jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, l_className), jgetf_FORWARD_SLASH(\CommonSeps__s_getInstance_0\)), \jm_toString_1__hO__xAny\(\StringUtil__s_getInstance_0\, l_anyType)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
     l_anyType := p_anyType;
     l_functionName := p_functionName;
     l_exception := p_exception;
-    l_className := \PreLogUtil__s_getClassName_1__hO\(l_anyType);
+    l_className := \PreLogUtil__s_getClassName_1__hO__xAny\(l_anyType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -128,15 +128,15 @@ begin
             return 0;
         end if;
     end if;
-    l_className := jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, l_className), jgetf_FORWARD_SLASH(\CommonSeps__s_getInstance_0\)), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_anyType)));
+    l_className := jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, l_className), jgetf_FORWARD_SLASH(\CommonSeps__s_getInstance_0\)), \jm_toString_1__hO__xAny\(\StringUtil__s_getInstance_0\, l_anyType)));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_message := \jm_get_4__hSSSO\(\LogFormatUtil__s_getInstance_0\, l_className, l_functionName, l_specialMessage, l_exception);
+    l_message := \jm_get_4__hSSSO__xString_String_String_Any\(\LogFormatUtil__s_getInstance_0\, l_className, l_functionName, l_specialMessage, l_exception);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_error_2__hSO\(jm_log_0(\PlayN__s_getInstance_0\), jr_concat(\PreLogUtil__sget_LOG_SUCCESS\, l_message), l_exception);
+    jdisc := \jm_error_2__hSO__xString_Throwable\(jm_log_0(\PlayN__s_getInstance_0\), jr_concat(\PreLogUtil__sget_LOG_SUCCESS\, l_message), l_exception);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -176,11 +176,11 @@ begin
     l_className := p_className;
     l_functionName := p_functionName;
     l_exception := p_exception;
-    l_message := \jm_get_4__hSSSO\(\LogFormatUtil__s_getInstance_0\, l_className, l_functionName, l_specialMessage, l_exception);
+    l_message := \jm_get_4__hSSSO__xString_String_String_Any\(\LogFormatUtil__s_getInstance_0\, l_className, l_functionName, l_specialMessage, l_exception);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_error_2__hSO\(jm_log_0(\PlayN__s_getInstance_0\), jr_concat(\PreLogUtil__sget_LOG_SUCCESS\, l_message), l_exception);
+    jdisc := \jm_error_2__hSO__xString_Throwable\(jm_log_0(\PlayN__s_getInstance_0\), jr_concat(\PreLogUtil__sget_LOG_SUCCESS\, l_message), l_exception);
     if (jexc /= 0) then
         return 0;
     end if;

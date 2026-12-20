@@ -79,7 +79,7 @@ begin
     return \BasicGeographicMapUtil__sget_instance\;
     return 0;
 end function;
-impure function \BasicGeographicMapUtil__m_getBorderingRow_2__pIO\(this : jl; p_direction : jl; p_oldGeographicMapCellPosition : jl) return jl is
+impure function \BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition\(this : jl; p_direction : jl; p_oldGeographicMapCellPosition : jl) return jl is
     variable l_direction : jl;
     variable l_oldGeographicMapCellPosition : jl;
     variable l_LOCATION_CHANGE : jl;
@@ -114,7 +114,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMapUtil__m_getBorderingColumn_2__pIO\(this : jl; p_direction : jl; p_oldGeographicMapCellPosition : jl) return jl is
+impure function \BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition\(this : jl; p_direction : jl; p_oldGeographicMapCellPosition : jl) return jl is
     variable l_direction : jl;
     variable l_oldGeographicMapCellPosition : jl;
     variable l_LOCATION_CHANGE : jl;
@@ -149,7 +149,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMapUtil__m_isSameCellPosition_2__pOO\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
+impure function \BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
     variable l_fromGeographicMapCellPosition : jl;
     variable l_toGeographicMapCellPosition : jl;
     variable l_fromColumn : jl;
@@ -182,7 +182,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA\(this : jl; p_geographicMapInterfaceArray : jl) return jl is
+impure function \BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA\(this : jl; p_geographicMapInterfaceArray : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_tiledLayerArray : jl;
 begin
@@ -191,10 +191,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getAllBinaryTiledLayerArray_3__hAAI\(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0);
+    return \jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int\(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0);
     return 0;
 end function;
-impure function \BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI\(this : jl; p_geographicMapInterfaceArray : jl; p_tiledLayerArray : jl; p_startIndex : jl) return jl is
+impure function \BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int\(this : jl; p_geographicMapInterfaceArray : jl; p_tiledLayerArray : jl; p_startIndex : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_tiledLayerArray : jl;
     variable l_startIndex : jl;
@@ -203,8 +203,8 @@ impure function \BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI\(
     variable l_count : jl;
     variable l_index : jl;
     variable jfirst_N70989 : boolean;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N71044 : jl;
+    variable jtmp_N71057 : jl;
     variable jdisc : jl;
 begin
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
@@ -225,10 +225,10 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jtmp2 := l_tiledLayerArray;
-        jtmp1 := l_count;
+        jtmp_N71044 := l_count;
         l_count := ji(l_count + 1);
-        jdisc := jr_aset(jtmp2, jtmp1, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface));
+        jtmp_N71057 := l_tiledLayerArray;
+        jdisc := jr_aset(jtmp_N71057, jtmp_N71044, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface));
         if (jexc /= 0) then
             exit;
         end if;
@@ -239,7 +239,7 @@ begin
     return l_tiledLayerArray;
     return 0;
 end function;
-impure function \BasicGeographicMapUtil__m_move_3__pAII\(this : jl; p_geographicMapInterfaceArray : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int\(this : jl; p_geographicMapInterfaceArray : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_dx : jl;
     variable l_dy : jl;
@@ -276,7 +276,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMapUtil__m_setPosition_3__pAII\(this : jl; p_geographicMapInterfaceArray : jl; p_x : jl; p_y : jl) return jl is
+impure function \BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int\(this : jl; p_geographicMapInterfaceArray : jl; p_x : jl; p_y : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_x : jl;
     variable l_y : jl;

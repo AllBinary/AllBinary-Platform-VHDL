@@ -68,7 +68,7 @@ begin
     jfirst_N66068 := true;
     loop
         if (not jfirst_N66068) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66068 := false;
         if (not (l_index < jr_alen(l_floats))) then

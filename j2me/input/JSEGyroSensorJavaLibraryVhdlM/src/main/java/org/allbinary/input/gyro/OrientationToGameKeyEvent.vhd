@@ -69,7 +69,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO\(this : jl; p_allBinaryGyroSensor : jl) return jl is
+impure function \OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor\(this : jl; p_allBinaryGyroSensor : jl) return jl is
     variable l_allBinaryGyroSensor : jl;
     variable jdisc : jl;
 begin
@@ -86,7 +86,7 @@ impure function \OrientationToGameKeyEvent__m_process_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII\(this : jl; p_orientation : jl; p_yaw : jl; p_pitch : jl; p_roll : jl) return jl is
+impure function \OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int\(this : jl; p_orientation : jl; p_yaw : jl; p_pitch : jl; p_roll : jl) return jl is
     variable l_orientation : jl;
     variable l_yaw : jl;
     variable l_pitch : jl;

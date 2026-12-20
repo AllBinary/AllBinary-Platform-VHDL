@@ -44,7 +44,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LimitCommandsVisitor__uset_isNotSmallDisplay\(this, jb(((jt(jm_isPortrait_0(l_displayInfo)) and (jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_WIDTH(\ScreenInfo__s_getInstance_0\))) or (jt(jnot(jm_isPortrait_0(l_displayInfo))) and (jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_HEIGHT(\ScreenInfo__s_getInstance_0\))))));
+    jdisc := \LimitCommandsVisitor__uset_isNotSmallDisplay\(this, jb((((jt(jm_isPortrait_0(l_displayInfo)) and (jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_WIDTH(\ScreenInfo__s_getInstance_0\)))) or ((jt(jnot(jm_isPortrait_0(l_displayInfo))) and (jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_HEIGHT(\ScreenInfo__s_getInstance_0\)))))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LimitCommandsVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \LimitCommandsVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_command : jl;
     variable l_booleanFactory : jl;

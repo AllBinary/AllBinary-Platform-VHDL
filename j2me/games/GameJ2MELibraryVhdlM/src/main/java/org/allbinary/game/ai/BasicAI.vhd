@@ -72,7 +72,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicAI__uset_lastKey\(this, ((-1)));
+    jdisc := \BasicAI__uset_lastKey\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -106,7 +106,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \BasicAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -122,7 +122,7 @@ impure function \BasicAI__m_processKeyAI_1__pI\(this : jl; p_key : jl) return jl
     variable jdisc : jl;
 begin
     l_key := p_key;
-    if (l_key /= ((-1))) then
+    if (l_key /= (-1)) then
         jdisc := \jm_add_1__hU\(\BasicAI__uget_gameInput\(this), \jm_getInstanceForKey_2__hOI\(\BasicAI__uget_gameKeyEventFactory\(this), this, l_key));
         if (jexc /= 0) then
             return 0;

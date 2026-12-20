@@ -71,7 +71,7 @@ begin
     return \Sound__uget_player\(this);
     return 0;
 end function;
-impure function \Sound__m_setPlayerP_1__pO\(this : jl; p_player : jl) return jl is
+impure function \Sound__m_setPlayerP_1__pO__xPlayer\(this : jl; p_player : jl) return jl is
     variable l_player : jl;
     variable jdisc : jl;
 begin
@@ -85,7 +85,7 @@ begin
 end function;
 impure function \Sound__m_getDuration_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \Sound__m_run_0\(this : jl) return jl is

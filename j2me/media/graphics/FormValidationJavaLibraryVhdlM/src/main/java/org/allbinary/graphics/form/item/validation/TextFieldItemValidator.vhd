@@ -84,7 +84,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (((l_textLength = 0) and jt(\TextFieldItemValidator__uget_allowOnEmpty\(this))) or ((l_textLength > \TextFieldItemValidator__uget_min\(this)) and (l_textLength < \TextFieldItemValidator__uget_max\(this)))) then
+    if ((((l_textLength = 0) and jt(\TextFieldItemValidator__uget_allowOnEmpty\(this)))) or ((l_textLength > \TextFieldItemValidator__uget_min\(this)) and (l_textLength < \TextFieldItemValidator__uget_max\(this)))) then
     else
         if (l_textLength < \TextFieldItemValidator__uget_min\(this)) then
             l_result := jgetf_FALSE(l_booleanFactory);

@@ -121,7 +121,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \URLGLOBALS__s_init_1__hO\(l_urlGlobals);
+        jdisc := \URLGLOBALS__s_init_1__hO__xAppUrlGlobals\(l_urlGlobals);
         if (jexc /= 0) then
             exit;
         end if;

@@ -103,12 +103,12 @@ begin
     return \jm_getRandom_1__hO\(\DropLayerFactory__uget_basicArrayListUtil\(this), \DropLayerFactory__uget_list\(this));
     return 0;
 end function;
-impure function \DropLayerFactory__m_add_1__pO\(this : jl; p_layerInterfaceFactoryInterface : jl) return jl is
+impure function \DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface\(this : jl; p_layerInterfaceFactoryInterface : jl) return jl is
     variable l_layerInterfaceFactoryInterface : jl;
     variable jdisc : jl;
 begin
     l_layerInterfaceFactoryInterface := p_layerInterfaceFactoryInterface;
-    jdisc := \jm_add_1__hO\(\DropLayerFactory__uget_list\(this), l_layerInterfaceFactoryInterface);
+    jdisc := \jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface\(\DropLayerFactory__uget_list\(this), l_layerInterfaceFactoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;

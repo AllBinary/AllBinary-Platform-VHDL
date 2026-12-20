@@ -88,13 +88,13 @@ begin
     end if;
     return this;
 end function;
-impure function \UpKeyEventHandlerBase__m_addListener_1__pO\(this : jl; p_playerGameInput : jl) return jl is
+impure function \UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput\(this : jl; p_playerGameInput : jl) return jl is
     variable l_playerGameInput : jl;
     variable jdisc : jl;
 begin
     l_playerGameInput := p_playerGameInput;
-    if jt(jnot(\jm_contains_1__hO\(\UpKeyEventHandlerBase__uget_list\(this), l_playerGameInput))) then
-        jdisc := \jm_add_1__hO\(\UpKeyEventHandlerBase__uget_list\(this), l_playerGameInput);
+    if jt(jnot(\jm_contains_1__hO__xPlayerGameInput\(\UpKeyEventHandlerBase__uget_list\(this), l_playerGameInput))) then
+        jdisc := \jm_add_1__hO__xPlayerGameInput\(\UpKeyEventHandlerBase__uget_list\(this), l_playerGameInput);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -114,37 +114,37 @@ begin
     end if;
     return 0;
 end function;
-impure function \UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\UpKeyEventHandlerBase__uget_list\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xEventListenerInterface\(\UpKeyEventHandlerBase__uget_list\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_removeListenerSingleThreaded_1__hO\(this, l_eventListenerInterface);
+    jdisc := \BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface\(this, l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UpKeyEventHandlerBase__m_removeListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\UpKeyEventHandlerBase__uget_list\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xEventListenerInterface\(\UpKeyEventHandlerBase__uget_list\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_removeListener_1__hO\(this, l_eventListenerInterface);
+    jdisc := \BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface\(this, l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UpKeyEventHandlerBase__m_fireEventForInteger_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable l_index : jl;
     variable jfirst_N68218 : boolean;
@@ -167,7 +167,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_onUpKeyEvent_1__hO\(l_playerGameInput, l_eventObject);
+            jdisc := \jm_onUpKeyEvent_1__hO__xInteger\(l_playerGameInput, l_eventObject);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -196,7 +196,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_processForInteger_2__hOO\(this, l_eventObject, l_eventListenerInterface);
+            jdisc := \jm_processForInteger_2__hOO__xInteger_EventListenerInterface\(this, l_eventObject, l_eventListenerInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -213,14 +213,14 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UpKeyEventHandlerBase__m_processForInteger_2__pOO\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
+impure function \UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventObject : jl;
     variable l_eventListenerInterface : jl;
     variable l_upKeyEventListenerInterface : jl;
@@ -229,7 +229,7 @@ begin
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_upKeyEventListenerInterface := l_eventListenerInterface;
-    jdisc := \jm_onUpKeyEvent_1__hO\(l_upKeyEventListenerInterface, l_eventObject);
+    jdisc := \jm_onUpKeyEvent_1__hO__xInteger\(l_upKeyEventListenerInterface, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -263,7 +263,7 @@ begin
     jfirst_N69328 := true;
     loop
         if (not jfirst_N69328) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69328 := false;
         if (not (l_index < jm_size_0(\UpKeyEventHandlerBase__uget_list\(this)))) then

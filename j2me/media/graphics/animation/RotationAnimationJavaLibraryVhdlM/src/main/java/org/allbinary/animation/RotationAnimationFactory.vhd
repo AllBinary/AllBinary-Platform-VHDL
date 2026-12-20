@@ -78,14 +78,14 @@ begin
     return \NullRotationAnimation__s_createTotalAngle_3__hUIU\(\AngleInfo__s_getInstance_1__hI\(\RotationAnimationFactory__uget_angleIncrement\(this)), \RotationAnimationFactory__uget_totalAngle\(this), \AnimationBehavior__s_getInstance_0\);
     return 0;
 end function;
-impure function \RotationAnimationFactory__m_getInstanceAnimation_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
 begin
     l_animationInterface := p_animationInterface;
     return \NullRotationAnimation__s_createTotalAngle_3__hUIU\(\AngleInfo__s_getInstance_1__hI\(\RotationAnimationFactory__uget_angleIncrement\(this)), \RotationAnimationFactory__uget_totalAngle\(this), \AnimationBehavior__s_getInstance_0\);
     return 0;
 end function;
-impure function \RotationAnimationFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \RotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

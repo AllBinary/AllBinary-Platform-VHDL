@@ -92,11 +92,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_constructor := \jm_getConstructor_1__hA\(l_myClass, l_classes);
+    l_constructor := \jm_getConstructor_1__hA__xClassA\(l_myClass, l_classes);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \NativeLibraryHelperWrapper__uset_anyType\(this, \jm_newInstance_1__hA\(l_constructor, l_params));
+    jdisc := \NativeLibraryHelperWrapper__uset_anyType\(this, \jm_newInstance_1__hA__xAnyA\(l_constructor, l_params));
     if (jexc /= 0) then
         return 0;
     end if;

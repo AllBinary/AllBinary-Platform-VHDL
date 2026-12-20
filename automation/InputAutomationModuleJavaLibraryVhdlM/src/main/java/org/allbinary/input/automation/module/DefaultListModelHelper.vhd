@@ -80,7 +80,7 @@ begin
     jfirst_N67593 := true;
     loop
         if (not jfirst_N67593) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67593 := false;
         if (not (l_index < l_size)) then

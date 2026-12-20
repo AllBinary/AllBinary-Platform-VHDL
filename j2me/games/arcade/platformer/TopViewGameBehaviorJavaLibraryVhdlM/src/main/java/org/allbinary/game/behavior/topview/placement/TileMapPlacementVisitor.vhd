@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TileMapPlacementVisitor__m_visit_2__pOA\(this : jl; p_lastMap : jl; p_mapData : jl) return jl is
+impure function \TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA\(this : jl; p_lastMap : jl; p_mapData : jl) return jl is
     variable l_lastMap : jl;
     variable l_mapData : jl;
 begin

@@ -101,7 +101,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_hideSoftInputFromWindow_2__hOI\(l_inputMethodManager, l_token, 0);
+        jdisc := \jm_hideSoftInputFromWindow_2__hOI__xIBinder_int\(l_inputMethodManager, l_token, 0);
         if (jexc /= 0) then
             exit;
         end if;

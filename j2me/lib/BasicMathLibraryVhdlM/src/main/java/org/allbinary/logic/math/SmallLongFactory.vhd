@@ -96,7 +96,7 @@ begin
     jfirst_N66454 := true;
     loop
         if (not jfirst_N66454) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N66454 := false;
         if (not (l_index >= \SmallLongFactory__uget_lastMin\(this))) then
@@ -114,13 +114,13 @@ begin
     jfirst_N66615 := true;
     loop
         if (not jfirst_N66615) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N66615 := false;
         if (not (l_index >= \SmallLongFactory__uget_lastNegativeMin\(this))) then
             exit;
         end if;
-        jdisc := jr_aset(\SmallLongFactory__uget_INTEGER_ARRAY\(this), l_index, \Long__new_1\(ji((0 - l_index))));
+        jdisc := jr_aset(\SmallLongFactory__uget_INTEGER_ARRAY\(this), l_index, \Long__new_1\(ji(0 - l_index)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -149,7 +149,7 @@ begin
             jfirst_N67075 := true;
             loop
                 if (not jfirst_N67075) then
-                    l_index := ji((l_index - 1));
+                    l_index := ji(l_index - 1);
                 end if;
                 jfirst_N67075 := false;
                 if (not (l_index >= \SmallLongFactory__uget_lastMin\(this))) then
@@ -167,13 +167,13 @@ begin
             jfirst_N67239 := true;
             loop
                 if (not jfirst_N67239) then
-                    l_index := ji((l_index - 1));
+                    l_index := ji(l_index - 1);
                 end if;
                 jfirst_N67239 := false;
                 if (not (l_index >= \SmallLongFactory__uget_lastNegativeMin\(this))) then
                     exit;
                 end if;
-                jdisc := jr_aset(\SmallLongFactory__uget_INTEGER_ARRAY\(this), l_index, \Long__new_1\(ji((0 - l_index))));
+                jdisc := jr_aset(\SmallLongFactory__uget_INTEGER_ARRAY\(this), l_index, \Long__new_1\(ji(0 - l_index)));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -214,7 +214,7 @@ impure function \SmallLongFactory__m_getInstanceNoThrow_1__pL\(this : jl; p_inde
 begin
     l_index := p_index;
     if (jladd(l_index, \SmallLongFactory__uget_NEGATIVE_MAX\(this)) > ji((jr_alen(\SmallLongFactory__uget_INTEGER_ARRAY\(this)) - 1))) then
-        return jr_aget(\SmallLongFactory__uget_INTEGER_ARRAY\(this), ji((((-1)) + \SmallLongFactory__uget_NEGATIVE_MAX\(this))));
+        return jr_aget(\SmallLongFactory__uget_INTEGER_ARRAY\(this), ji(((-1) + \SmallLongFactory__uget_NEGATIVE_MAX\(this))));
     end if;
     return jr_aget(\SmallLongFactory__uget_INTEGER_ARRAY\(this), ji(((ji(l_index)) + \SmallLongFactory__uget_NEGATIVE_MAX\(this))));
     return 0;

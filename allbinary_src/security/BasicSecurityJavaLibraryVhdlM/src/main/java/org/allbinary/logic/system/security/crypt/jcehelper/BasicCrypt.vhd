@@ -90,14 +90,14 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicCrypt__m_encrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \BasicCrypt__m_encrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable l_e : jl;
     variable jdisc : jl;
 begin
     l_array := p_array;
     loop
-        return \jm_mutilate_1__hA\(this, l_array);
+        return \jm_mutilate_1__hA__xbyteA\(this, l_array);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -114,14 +114,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicCrypt__m_decrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \BasicCrypt__m_decrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable l_e : jl;
     variable jdisc : jl;
 begin
     l_array := p_array;
     loop
-        return \jm_mutilate_1__hA\(this, l_array);
+        return \jm_mutilate_1__hA__xbyteA\(this, l_array);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -138,7 +138,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicCrypt__m_mutilate_1__pA\(this : jl; p_array : jl) return jl is
+impure function \BasicCrypt__m_mutilate_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable l_value : jl;
     variable l_index : jl;
@@ -150,7 +150,7 @@ begin
     jfirst_N67760 := true;
     loop
         if (not jfirst_N67760) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67760 := false;
         if (not (l_index < jr_alen(\BasicCrypt__uget_key\(this)))) then
@@ -160,7 +160,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_array := \jm_xor_2__hAI\(\BasicCrypt__uget_byteUtil\(this), l_array, l_value);
+        l_array := \jm_xor_2__hAI__xbyteA_byte\(\BasicCrypt__uget_byteUtil\(this), l_array, l_value);
         if (jexc /= 0) then
             exit;
         end if;

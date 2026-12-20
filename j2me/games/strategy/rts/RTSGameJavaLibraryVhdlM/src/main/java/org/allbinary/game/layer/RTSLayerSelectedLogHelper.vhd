@@ -91,7 +91,7 @@ begin
     return \RTSLayerSelectedLogHelper__sget_instanceC\;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_pathsList : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_pathsList : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_pathsList : jl;
     variable l_stringBuffer : jl;
@@ -123,7 +123,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_pathsList));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xBasicArrayList\(\StringUtil__s_getInstance_0\, l_pathsList));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -133,7 +133,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_nextUnvisitedPathGeographicMapCellPosition : jl; p_dx : jl; p_dy : jl; p_reason : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_nextUnvisitedPathGeographicMapCellPosition : jl; p_dx : jl; p_dy : jl; p_reason : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_nextUnvisitedPathGeographicMapCellPosition : jl;
     variable l_dx : jl;
@@ -159,7 +159,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_nextUnvisitedPathGeographicMapCellPosition));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xGeographicMapCellPosition\(\StringUtil__s_getInstance_0\, l_nextUnvisitedPathGeographicMapCellPosition));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -197,7 +197,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_dx : jl; p_dy : jl; p_angleInfo : jl; p_angle : jl; p_movementAngle : jl; p_evading : jl; p_targetAngle : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_dx : jl; p_dy : jl; p_angleInfo : jl; p_angle : jl; p_movementAngle : jl; p_evading : jl; p_targetAngle : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_dx : jl;
     variable l_dy : jl;
@@ -302,7 +302,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_doneMoving_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -313,7 +313,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_closeEnough_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -324,7 +324,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_movingLeft_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -335,7 +335,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_movingRight_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -346,7 +346,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_movingUp_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -357,7 +357,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_movingDown_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -368,7 +368,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -379,7 +379,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_evade_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -390,7 +390,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_rotateLeft_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -401,7 +401,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_rotateRight_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -412,7 +412,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_handle_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_movementAngle : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_movementAngle : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_movementAngle : jl;
     variable jdisc : jl;
@@ -425,7 +425,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_noRotation_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -436,7 +436,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_geographicMapCellHistory : jl; p_currentGeographicMapCellPosition : jl; p_pathList : jl) return jl is
+impure function \RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_geographicMapCellHistory : jl; p_currentGeographicMapCellPosition : jl; p_pathList : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_geographicMapCellHistory : jl;
     variable l_currentGeographicMapCellPosition : jl;
@@ -452,7 +452,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(\RTSLayerSelectedLogHelper__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), \jm_toString_1__hO\(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(" - trying to move but not on path: ")), \jm_toString_1__hO\(l_stringUtil, l_pathList))), this, jr_str("turnTo"));
+    jdisc := \jm_putF_3__hSOS\(\RTSLayerSelectedLogHelper__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), \jm_toString_1__hO__xGeographicMapCellPosition\(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(" - trying to move but not on path: ")), \jm_toString_1__hO__xBasicArrayList\(l_stringUtil, l_pathList))), this, jr_str("turnTo"));
     if (jexc /= 0) then
         return 0;
     end if;

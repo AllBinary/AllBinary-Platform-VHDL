@@ -49,15 +49,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_server := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\EmailServerConfigurationData__sget_SERVER\, l_childNodeList);
+    l_server := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\EmailServerConfigurationData__sget_SERVER\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_accountName := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\EmailServerConfigurationData__sget_ACCOUNT\, l_childNodeList);
+    l_accountName := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\EmailServerConfigurationData__sget_ACCOUNT\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_password := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\EmailServerConfigurationData__sget_PASSWORD\, l_childNodeList);
+    l_password := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\EmailServerConfigurationData__sget_PASSWORD\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -109,7 +109,7 @@ begin
     return \EmailServerConfigurationView__uget_emailServerConfigurationInterface\(this);
     return 0;
 end function;
-impure function \EmailServerConfigurationView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_emailConfigurationMapping : jl;
     variable l_hashMap : jl;
@@ -124,7 +124,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \ModDomHelper__s_createNodeWithValueNodes_3__hOSO\(l_document, \EmailServerConfigurationData__sget_NAME\, l_hashMap);
+    l_node := \ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, \EmailServerConfigurationData__sget_NAME\, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;

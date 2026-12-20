@@ -41,7 +41,7 @@ begin
         return 0;
     end if;
     jdisc := \Item__initFields\(this);
-    jdisc := \jm_setData_1__hO\(this, l_itemHashMap);
+    jdisc := \jm_setData_1__hO__xHashMap\(this, l_itemHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -94,7 +94,7 @@ begin
     end if;
     return this;
 end function;
-impure function \Item__m_setData_1__pO\(this : jl; p_itemHashMap : jl) return jl is
+impure function \Item__m_setData_1__pO__xHashMap\(this : jl; p_itemHashMap : jl) return jl is
     variable l_itemHashMap : jl;
     variable jdisc : jl;
 begin
@@ -181,7 +181,7 @@ begin
     jdisc := \Item__uset_shippingCost\(this, l_value);
     return 0;
 end function;
-impure function \Item__m_setShippingAddress_1__pO\(this : jl; p_value : jl) return jl is
+impure function \Item__m_setShippingAddress_1__pO__xStreetAddress\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin

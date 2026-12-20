@@ -100,7 +100,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageSwtRotationUtil__m_getRotatedImage_2__pOI\(this : jl; p_bufferedImage : jl; p_totalAngle : jl) return jl is
+impure function \ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int\(this : jl; p_bufferedImage : jl; p_totalAngle : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_totalAngle : jl;
     variable jdisc : jl;
@@ -117,7 +117,7 @@ begin
     return l_bufferedImage;
     return 0;
 end function;
-impure function \ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD\(this : jl; p_bufferedImage : jl; p_newBufferedImage : jl; p_gc : jl; p_angle : jl) return jl is
+impure function \ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float\(this : jl; p_bufferedImage : jl; p_newBufferedImage : jl; p_gc : jl; p_angle : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newBufferedImage : jl;
     variable l_gc : jl;
@@ -138,7 +138,7 @@ begin
     return l_bufferedImage;
     return 0;
 end function;
-impure function \ImageSwtRotationUtil__m_rotateImage_4__pOOOI\(this : jl; p_originalSwtImage : jl; p_newSwtImage : jl; p_gc : jl; p_totalAngle : jl) return jl is
+impure function \ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int\(this : jl; p_originalSwtImage : jl; p_newSwtImage : jl; p_gc : jl; p_totalAngle : jl) return jl is
     variable l_originalSwtImage : jl;
     variable l_newSwtImage : jl;
     variable l_gc : jl;
@@ -148,10 +148,10 @@ begin
     l_newSwtImage := p_newSwtImage;
     l_gc := p_gc;
     l_totalAngle := p_totalAngle;
-    return \jm_getRotatedImage2_4__hOOOI\(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
+    return \jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int\(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
     return 0;
 end function;
-impure function \ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI\(this : jl; p_bufferedImage : jl; p_newSwtImage : jl; p_gc : jl; p_totalAngle : jl) return jl is
+impure function \ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int\(this : jl; p_bufferedImage : jl; p_newSwtImage : jl; p_gc : jl; p_totalAngle : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newSwtImage : jl;
     variable l_gc : jl;
@@ -161,10 +161,10 @@ begin
     l_newSwtImage := p_newSwtImage;
     l_gc := p_gc;
     l_totalAngle := p_totalAngle;
-    return \jm_getRotatedImage2_4__hOOOI\(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
+    return \jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int\(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
     return 0;
 end function;
-impure function \ImageSwtRotationUtil__m_getRotatedImages_3__pOII\(this : jl; p_bufferedImage : jl; p_numberOfFrames : jl; p_totalAngle : jl) return jl is
+impure function \ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int\(this : jl; p_bufferedImage : jl; p_numberOfFrames : jl; p_totalAngle : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_numberOfFrames : jl;
     variable l_totalAngle : jl;
@@ -172,7 +172,7 @@ impure function \ImageSwtRotationUtil__m_getRotatedImages_3__pOII\(this : jl; p_
     variable l_angle : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N76485 : boolean;
+    variable jfirst_N76648 : boolean;
     variable jdisc : jl;
 begin
     l_bufferedImage := p_bufferedImage;
@@ -185,17 +185,17 @@ begin
     l_angle := 0;
     l_size := jr_alen(l_bufferedImageArray);
     l_index := 0;
-    jfirst_N76485 := true;
+    jfirst_N76648 := true;
     loop
-        if (not jfirst_N76485) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N76648) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N76485 := false;
+        jfirst_N76648 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
         l_angle := ji(((jidiv(l_totalAngle, l_size)) * l_index));
-        jdisc := jr_aset(l_bufferedImageArray, l_index, \jm_getRotatedImage_2__hOI\(this, l_bufferedImage, l_angle));
+        jdisc := jr_aset(l_bufferedImageArray, l_index, \jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int\(this, l_bufferedImage, l_angle));
         if (jexc /= 0) then
             exit;
         end if;
@@ -206,7 +206,7 @@ begin
     return l_bufferedImageArray;
     return 0;
 end function;
-impure function \ImageSwtRotationUtil__m_createSpriteImage_1__pA\(this : jl; p_bufferedImageArray : jl) return jl is
+impure function \ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA\(this : jl; p_bufferedImageArray : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_columns : jl;
     variable l_rows : jl;
@@ -220,7 +220,7 @@ impure function \ImageSwtRotationUtil__m_createSpriteImage_1__pA\(this : jl; p_b
     variable l_rowIndex : jl;
     variable l_nextBufferedImage : jl;
     variable l_index : jl;
-    variable jfirst_N77475 : boolean;
+    variable jfirst_N77638 : boolean;
 begin
     l_bufferedImageArray := p_bufferedImageArray;
     l_columns := 9;
@@ -231,7 +231,7 @@ begin
     end if;
     l_rows := (jidiv(l_size, l_columns));
     if (jirem(l_size, l_columns) /= 0) then
-        l_rows := ji((l_rows + 1));
+        l_rows := ji(l_rows + 1);
     end if;
     l_firstBufferedImage := jr_aget(l_bufferedImageArray, 0);
     if (jexc /= 0) then
@@ -261,17 +261,17 @@ begin
     l_rowIndex := 0;
     l_nextBufferedImage := 0;
     l_index := 0;
-    jfirst_N77475 := true;
+    jfirst_N77638 := true;
     loop
-        if (not jfirst_N77475) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77638) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77475 := false;
+        jfirst_N77638 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
         if ((jidiv(l_index, 9) /= 0) and (jirem(l_index, 9) = 0)) then
-            l_rowIndex := ji((l_rowIndex + 1));
+            l_rowIndex := ji(l_rowIndex + 1);
             l_columnIndex := 0;
         end if;
         l_nextBufferedImage := jr_aget(l_bufferedImageArray, l_index);
@@ -286,7 +286,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_columnIndex := ji((l_columnIndex + 1));
+        l_columnIndex := ji(l_columnIndex + 1);
     end loop;
     if (jexc /= 0) then
         return 0;

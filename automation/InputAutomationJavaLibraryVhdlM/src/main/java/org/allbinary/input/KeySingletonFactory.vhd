@@ -51,7 +51,7 @@ impure function \KeySingletonFactory__clinit\ return jl is
     variable l_commonStrings : jl;
     variable l_STATIC_BLOCK : jl;
     variable l_index : jl;
-    variable jfirst_N72130 : boolean;
+    variable jfirst_N72173 : boolean;
     variable l_keyAsString : jl;
     variable l_e : jl;
 begin
@@ -73,12 +73,12 @@ begin
     l_STATIC_BLOCK := jr_str("Static Block");
     loop
         l_index := 0;
-        jfirst_N72130 := true;
+        jfirst_N72173 := true;
         loop
-            if (not jfirst_N72130) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72173) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N72130 := false;
+            jfirst_N72173 := false;
             if (not (l_index < jr_alen(\KeySingletonFactory__uget_keyArray\(0)))) then
                 exit;
             end if;

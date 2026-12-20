@@ -39,19 +39,19 @@ begin
         return 0;
     end if;
     jdisc := \ImageColorResults__initFields\(this);
-    jdisc := \jm_setColorRange_1__hO\(this, \ColorRange__new_0\);
+    jdisc := \jm_setColorRange_1__hO__xColorRange\(this, \ColorRange__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMaxRed_1__hI\(jm_getColorRange_0(this), ((-1)));
+    jdisc := \jm_setMaxRed_1__hI\(jm_getColorRange_0(this), (-1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMaxGreen_1__hI\(jm_getColorRange_0(this), ((-1)));
+    jdisc := \jm_setMaxGreen_1__hI\(jm_getColorRange_0(this), (-1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMaxBlue_1__hI\(jm_getColorRange_0(this), ((-1)));
+    jdisc := \jm_setMaxBlue_1__hI\(jm_getColorRange_0(this), (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -67,7 +67,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setColorAverage_1__hO\(this, \ColorAverage__new_0\);
+    jdisc := \jm_setColorAverage_1__hO__xColorAverage\(this, \ColorAverage__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -90,7 +90,7 @@ begin
     return \ImageColorResults__uget_colorRange\(this);
     return 0;
 end function;
-impure function \ImageColorResults__m_setColorRange_1__pO\(this : jl; p_colorRange : jl) return jl is
+impure function \ImageColorResults__m_setColorRange_1__pO__xColorRange\(this : jl; p_colorRange : jl) return jl is
     variable l_colorRange : jl;
     variable jdisc : jl;
 begin
@@ -103,7 +103,7 @@ begin
     return \ImageColorResults__uget_colorAverage\(this);
     return 0;
 end function;
-impure function \ImageColorResults__m_setColorAverage_1__pO\(this : jl; p_colorAverage : jl) return jl is
+impure function \ImageColorResults__m_setColorAverage_1__pO__xColorAverage\(this : jl; p_colorAverage : jl) return jl is
     variable l_colorAverage : jl;
     variable jdisc : jl;
 begin

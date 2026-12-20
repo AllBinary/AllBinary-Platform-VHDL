@@ -99,7 +99,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TouchButtonsPaintableComposite__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -110,7 +110,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO\(this : jl; p_completeMotionGestureInputEvent : jl) return jl is
+impure function \TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent\(this : jl; p_completeMotionGestureInputEvent : jl) return jl is
     variable l_completeMotionGestureInputEvent : jl;
     variable jdisc : jl;
     variable l_touchMotionGestureFactory : jl;
@@ -161,11 +161,11 @@ begin
             return 0;
         end if;
         jdisc := \TouchButtonsPaintableComposite__uset_released\(this, 0);
-        jdisc := \jm_putF_3__hSOS\(\TouchButtonsPaintableComposite__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("GameKey: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_gameKey)), jr_str(" MotionGestureInput: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_motionGestureInput))), this, \TouchButtonsPaintableComposite__uget_METHOD_NAME\(this));
+        jdisc := \jm_putF_3__hSOS\(\TouchButtonsPaintableComposite__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("GameKey: ")), \jm_toString_1__hO__xGameKey\(\StringUtil__s_getInstance_0\, l_gameKey)), jr_str(" MotionGestureInput: ")), \jm_toString_1__hO__xMotionGestureInput\(\StringUtil__s_getInstance_0\, l_motionGestureInput))), this, \TouchButtonsPaintableComposite__uget_METHOD_NAME\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_processInputMapping_2__hOO\(\TouchButtonsPaintableComposite__uget_inputMappingInterface\(this), l_gameKey, l_motionGestureInput);
+        jdisc := \jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput\(\TouchButtonsPaintableComposite__uget_inputMappingInterface\(this), l_gameKey, l_motionGestureInput);
         if (jexc /= 0) then
             exit;
         end if;

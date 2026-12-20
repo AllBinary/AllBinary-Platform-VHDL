@@ -67,7 +67,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII\(this : jl; p_graphics : jl; p_frame : jl; p_x : jl; p_y : jl) return jl is
+impure function \AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_frame : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_frame : jl;
     variable l_x : jl;
@@ -86,13 +86,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \SpriteIndexedAnimation__m_paint_1__hO\(this, l_graphics);
+    jdisc := \SpriteIndexedAnimation__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII\(this : jl; p_g : jl; p_x : jl; p_y : jl) return jl is
+impure function \AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_g : jl; p_x : jl; p_y : jl) return jl is
     variable l_g : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -105,13 +105,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \SpriteIndexedAnimation__m_paint_1__hO\(this, l_g);
+    jdisc := \SpriteIndexedAnimation__m_paint_1__hO__xGraphics\(this, l_g);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdjustedSpriteIndexedAnimation__m_paint_1__pO\(this : jl; p_g : jl) return jl is
+impure function \AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics\(this : jl; p_g : jl) return jl is
     variable l_g : jl;
     variable jdisc : jl;
 begin
@@ -120,7 +120,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \SpriteIndexedAnimation__m_paint_1__hO\(this, l_g);
+    jdisc := \SpriteIndexedAnimation__m_paint_1__hO__xGraphics\(this, l_g);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SingleAnalogControllerVisitor__m_process_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_analogLocationInputProcessor : jl) return jl is
+impure function \SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor\(this : jl; p_allbinaryLayerManager : jl; p_analogLocationInputProcessor : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_analogLocationInputProcessor : jl;
     variable l_analogLocationInput : jl;
@@ -68,7 +68,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_process_2__hOO\(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
+    jdisc := \jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput\(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
     if (jexc /= 0) then
         return 0;
     end if;

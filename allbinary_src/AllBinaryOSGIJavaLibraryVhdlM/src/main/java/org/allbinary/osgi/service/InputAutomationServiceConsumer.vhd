@@ -62,11 +62,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBundleContext_1__hO\(this, l_bundleContext);
+    jdisc := \jm_setBundleContext_1__hO__xBundleContext\(this, l_bundleContext);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setOsgiServiceVisitorInterface_1__hO\(this, l_osgiServiceVisitorInterface);
+    jdisc := \jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface\(this, l_osgiServiceVisitorInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -113,7 +113,7 @@ begin
     jfirst_N68744 := true;
     loop
         if (not jfirst_N68744) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68744 := false;
         if (not (l_index < l_size)) then
@@ -123,7 +123,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(jnot(\jm_visit_1__hO\(\InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0\(this), l_osgiServiceInterface))) then
+        if jt(jnot(\jm_visit_1__hO__xOSGIServiceInterface\(\InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0\(this), l_osgiServiceInterface))) then
             jdisc := jthrow(\Exception__new_1\(jr_concat(jr_str("Unable to process service: "), jr_strOf(l_osgiServiceInterface))));
             if (jexc /= 0) then
                 exit;
@@ -145,7 +145,7 @@ begin
     return \InputAutomationServiceConsumer__uget_bundleContext\(this);
     return 0;
 end function;
-impure function \InputAutomationServiceConsumer__m_setBundleContext_1__pO\(this : jl; p_aBundleContext : jl) return jl is
+impure function \InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext\(this : jl; p_aBundleContext : jl) return jl is
     variable l_aBundleContext : jl;
     variable jdisc : jl;
 begin
@@ -171,7 +171,7 @@ begin
     return \InputAutomationServiceConsumer__uget_osgiServiceVisitorInterface\(this);
     return 0;
 end function;
-impure function \InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO\(this : jl; p_osgiServiceVisitorInterface : jl) return jl is
+impure function \InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface\(this : jl; p_osgiServiceVisitorInterface : jl) return jl is
     variable l_osgiServiceVisitorInterface : jl;
     variable jdisc : jl;
 begin

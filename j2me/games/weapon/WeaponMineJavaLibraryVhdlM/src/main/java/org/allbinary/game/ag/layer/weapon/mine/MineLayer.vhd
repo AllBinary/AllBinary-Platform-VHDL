@@ -56,7 +56,7 @@ impure function \MineLayer__init_1\(this : jl; p_viewPosition : jl) return jl is
     variable jdisc : jl;
 begin
     l_viewPosition := p_viewPosition;
-    jdisc := \SimpleWeaponLayer__init_8\(this, \MineLayer__sget_NAME\, \RemoteInfo__sget_REMOTE_INFO\, ((-1)), jm_getMovmentInstance_0(\NoMovementFactory__s_getInstance_0\), \jm_getInstance_1__hI\(\jm_get_1__hS\(\FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0\, jgetf_RESOURCE(\MineWeaponResources__s_getInstance_0\)), 0), \SimpleWeaponLayer__s_createDestroyed_0\, \Rectangle__new_3\(jgetf_ZERO_ZERO(\PointFactory__s_getInstance_0\), 10, 10), l_viewPosition);
+    jdisc := \SimpleWeaponLayer__init_8\(this, \MineLayer__sget_NAME\, \RemoteInfo__sget_REMOTE_INFO\, (-1), jm_getMovmentInstance_0(\NoMovementFactory__s_getInstance_0\), \jm_getInstance_1__hI\(\jm_get_1__hS\(\FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0\, jgetf_RESOURCE(\MineWeaponResources__s_getInstance_0\)), 0), \SimpleWeaponLayer__s_createDestroyed_0\, \Rectangle__new_3\(jgetf_ZERO_ZERO(\PointFactory__s_getInstance_0\), 10, 10), l_viewPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -88,7 +88,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListener_1__hO\(\MineLayer__uget_viewPositionEventHandler\(this), this);
+    jdisc := \jm_addListener_1__hO__xAllBinaryLayer\(\MineLayer__uget_viewPositionEventHandler\(this), this);
     if (jexc /= 0) then
         return 0;
     end if;

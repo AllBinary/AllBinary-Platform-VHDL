@@ -68,7 +68,7 @@ begin
     jdisc := \MultipartRequestParamForwardTag__uset_command\(this, l_command);
     return 0;
 end function;
-impure function \MultipartRequestParamForwardTag__m_setParamVector_1__pO\(this : jl; p_paramVector : jl) return jl is
+impure function \MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList\(this : jl; p_paramVector : jl) return jl is
     variable l_paramVector : jl;
     variable jdisc : jl;
 begin
@@ -96,7 +96,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hSO\(l_hashMap, \AbTagData__sget_PARENT\, l_parentTag);
+        jdisc := \jm_put_2__hSO__xString_HelperTag\(l_hashMap, \AbTagData__sget_PARENT\, l_parentTag);
         if (jexc /= 0) then
             exit;
         end if;

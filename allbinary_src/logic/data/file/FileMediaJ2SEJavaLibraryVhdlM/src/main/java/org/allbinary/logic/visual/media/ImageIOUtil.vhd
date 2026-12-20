@@ -43,7 +43,7 @@ impure function \ImageIOUtil__s_read_1__pO\(p_file : jl) return jl is
 begin
     jdisc := \ImageIOUtil__clinit\;
     l_file := p_file;
-    return \ImageIO__s_read_1__hU\(\AbFileNativeUtil__s_get_1__hO\(l_file));
+    return \ImageIO__s_read_1__hU\(\AbFileNativeUtil__s_get_1__hO__xAbFile\(l_file));
     return 0;
 end function;
 impure function \ImageIOUtil__s_write_3__pOSO\(p_renderedImage : jl; p_name : jl; p_file : jl) return jl is
@@ -56,7 +56,7 @@ begin
     l_renderedImage := p_renderedImage;
     l_name := p_name;
     l_file := p_file;
-    return \ImageIO__s_write_3__hOSU\(l_renderedImage, l_name, \AbFileNativeUtil__s_get_1__hO\(l_file));
+    return \ImageIO__s_write_3__hOSU\(l_renderedImage, l_name, \AbFileNativeUtil__s_get_1__hO__xAbFile\(l_file));
     return 0;
 end function;
 

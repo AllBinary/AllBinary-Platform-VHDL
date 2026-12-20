@@ -112,7 +112,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameKeyEventHandler__m_addListenerForPlayer_2__pOI\(this : jl; p_eventListenerInterface : jl; p_playerInputId : jl) return jl is
+impure function \GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int\(this : jl; p_eventListenerInterface : jl; p_playerInputId : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable l_playerInputId : jl;
     variable jdisc : jl;
@@ -123,21 +123,21 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListenerSingleThreaded_1__hO\(\GameKeyEventHandler__uget_pressGameKeyEventHandler\(this), l_eventListenerInterface);
+    jdisc := \jm_addListenerSingleThreaded_1__hO__xEventListenerInterface\(\GameKeyEventHandler__uget_pressGameKeyEventHandler\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListenerSingleThreaded_1__hO\(\jm_getInstanceForPlayer_1__hI\(\GameKeyEventHandler__uget_upGameKeyEventHandler\(this), l_playerInputId), l_eventListenerInterface);
+    jdisc := \jm_addListenerSingleThreaded_1__hO__xEventListenerInterface\(\jm_getInstanceForPlayer_1__hI\(\GameKeyEventHandler__uget_upGameKeyEventHandler\(this), l_playerInputId), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListenerSingleThreaded_1__hO\(\jm_getInstanceForPlayer_1__hI\(\GameKeyEventHandler__uget_downGameKeyEventHandler\(this), l_playerInputId), l_eventListenerInterface);
+    jdisc := \jm_addListenerSingleThreaded_1__hO__xEventListenerInterface\(\jm_getInstanceForPlayer_1__hI\(\GameKeyEventHandler__uget_downGameKeyEventHandler\(this), l_playerInputId), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameKeyEventHandler__m_addListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
@@ -146,21 +146,21 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListenerSingleThreaded_1__hO\(\GameKeyEventHandler__uget_pressGameKeyEventHandler\(this), l_eventListenerInterface);
+    jdisc := \jm_addListenerSingleThreaded_1__hO__xEventListenerInterface\(\GameKeyEventHandler__uget_pressGameKeyEventHandler\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListenerSingleThreaded_1__hO\(\GameKeyEventHandler__uget_upGameKeyEventHandler\(this), l_eventListenerInterface);
+    jdisc := \jm_addListenerSingleThreaded_1__hO__xEventListenerInterface\(\GameKeyEventHandler__uget_upGameKeyEventHandler\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListenerSingleThreaded_1__hO\(\GameKeyEventHandler__uget_downGameKeyEventHandler\(this), l_eventListenerInterface);
+    jdisc := \jm_addListenerSingleThreaded_1__hO__xEventListenerInterface\(\GameKeyEventHandler__uget_downGameKeyEventHandler\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameKeyEventHandler__m_removeListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
@@ -169,15 +169,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removeListenerSingleThreaded_1__hO\(\GameKeyEventHandler__uget_pressGameKeyEventHandler\(this), l_eventListenerInterface);
+    jdisc := \jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface\(\GameKeyEventHandler__uget_pressGameKeyEventHandler\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removeListenerSingleThreaded_1__hO\(\GameKeyEventHandler__uget_upGameKeyEventHandler\(this), l_eventListenerInterface);
+    jdisc := \jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface\(\GameKeyEventHandler__uget_upGameKeyEventHandler\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removeListenerSingleThreaded_1__hO\(\GameKeyEventHandler__uget_downGameKeyEventHandler\(this), l_eventListenerInterface);
+    jdisc := \jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface\(\GameKeyEventHandler__uget_downGameKeyEventHandler\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;

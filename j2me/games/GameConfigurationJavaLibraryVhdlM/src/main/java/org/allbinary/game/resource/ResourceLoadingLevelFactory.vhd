@@ -65,7 +65,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ResourceLoadingLevelFactory__uset_LOAD_ALL\(this, \ResourceLoadingLevel__new_2\(jr_str("Load All"), ((-1))));
+    jdisc := \ResourceLoadingLevelFactory__uset_LOAD_ALL\(this, \ResourceLoadingLevel__new_2\(jr_str("Load All"), (-1)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -113,7 +113,7 @@ begin
     jfirst_N66737 := true;
     loop
         if (not jfirst_N66737) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66737 := false;
         if (not (l_index < jr_alen(\ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY\(this)))) then

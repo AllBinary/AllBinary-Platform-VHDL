@@ -95,7 +95,7 @@ begin
     return \AnimationFactorySpriteScaleUtil__sget_instance\;
     return 0;
 end function;
-impure function \AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII\(this : jl; p_image : jl; p_width : jl; p_height : jl; p_scaleWidth : jl; p_scaleHeight : jl) return jl is
+impure function \AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int\(this : jl; p_image : jl; p_width : jl; p_height : jl; p_scaleWidth : jl; p_scaleHeight : jl) return jl is
     variable l_image : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -127,17 +127,17 @@ begin
     if ((l_scaleWidth /= 0) and (l_scaleHeight /= 0)) then
         l_scaleX := jd2f(jd((jf((jd2f(jl2d(l_scaleWidth)))) / jf((jd2f(jl2d(l_width)))))));
         l_scaleY := jd2f(jd((jf((jd2f(jl2d(l_scaleHeight)))) / jf((jd2f(jl2d(l_height)))))));
-        if (((jf(l_scaleX) = jf(jd(1.0))) and (jf(l_scaleY) = jf(jd(1.0)))) or ((jf(l_scaleX) = jf(jd(0.0))) or (jf(l_scaleY) = jf(jd(0.0))))) then
-            l_scaledImage := \jm_addImage_1__hO\(\AnimationFactorySpriteScaleUtil__uget_openGLUtil\(this), l_image);
+        if ((((jf(l_scaleX) = jf(jd(1.0))) and (jf(l_scaleY) = jf(jd(1.0))))) or (((jf(l_scaleX) = jf(jd(0.0))) or (jf(l_scaleY) = jf(jd(0.0)))))) then
+            l_scaledImage := \jm_addImage_1__hO__xImage\(\AnimationFactorySpriteScaleUtil__uget_openGLUtil\(this), l_image);
             if (jexc /= 0) then
                 return 0;
             end if;
-            l_sprite := \jm_createSprite_3__hOII\(l_spriteFactory, l_scaledImage, l_width, l_height);
+            l_sprite := \jm_createSprite_3__hOII__xImage_int_int\(l_spriteFactory, l_scaledImage, l_width, l_height);
             if (jexc /= 0) then
                 return 0;
             end if;
         else
-            if jt(\jm_isCustomScaling_1__hO\(\AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil\(this), l_image)) then
+            if jt(\jm_isCustomScaling_1__hO__xImage\(\AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil\(this), l_image)) then
                 l_width2 := \jm_round_1__hD\(\AnimationFactorySpriteScaleUtil__uget_j2seMath\(this), jd2f(jd((jf(jd2f(jl2d((l_scaleWidth)))) - jf(jd(0.5))))));
                 if (jexc /= 0) then
                     return 0;
@@ -163,17 +163,17 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            l_sprite := \jm_createSprite_3__hOII\(l_spriteFactory, l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY)))))));
+            l_sprite := \jm_createSprite_3__hOII__xImage_int_int\(l_spriteFactory, l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY)))))));
             if (jexc /= 0) then
                 return 0;
             end if;
         end if;
     else
-        l_scaledImage := \jm_addImage_1__hO\(\AnimationFactorySpriteScaleUtil__uget_openGLUtil\(this), l_image);
+        l_scaledImage := \jm_addImage_1__hO__xImage\(\AnimationFactorySpriteScaleUtil__uget_openGLUtil\(this), l_image);
         if (jexc /= 0) then
             return 0;
         end if;
-        l_sprite := \jm_createSprite_3__hOII\(l_spriteFactory, l_scaledImage, l_width, l_height);
+        l_sprite := \jm_createSprite_3__hOII__xImage_int_int\(l_spriteFactory, l_scaledImage, l_width, l_height);
         if (jexc /= 0) then
             return 0;
         end if;

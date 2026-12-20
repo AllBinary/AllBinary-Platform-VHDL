@@ -51,14 +51,14 @@ begin
     end if;
     return this;
 end function;
-impure function \NoCrypt__m_encrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \NoCrypt__m_encrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
 begin
     l_array := p_array;
     return l_array;
     return 0;
 end function;
-impure function \NoCrypt__m_decrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \NoCrypt__m_decrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
 begin
     l_array := p_array;

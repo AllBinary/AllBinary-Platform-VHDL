@@ -55,7 +55,7 @@ impure function \SetLicenseInitInfo__init_1\(this : jl; p_options : jl) return j
     variable l_options : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N68804 : boolean;
+    variable jfirst_N70439 : boolean;
 begin
     l_options := p_options;
     jdisc := \Object__init_0\(this);
@@ -68,12 +68,12 @@ begin
         return 0;
     end if;
     l_index := 1;
-    jfirst_N68804 := true;
+    jfirst_N70439 := true;
     loop
-        if (not jfirst_N68804) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70439) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68804 := false;
+        jfirst_N70439 := false;
         if (not (l_index < jr_alen(l_options))) then
             exit;
         end if;
@@ -113,7 +113,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO\(this : jl; p_licenceServerVector : jl) return jl is
+impure function \SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList\(this : jl; p_licenceServerVector : jl) return jl is
     variable l_licenceServerVector : jl;
     variable jdisc : jl;
     variable l_licenseInitInfo : jl;
@@ -163,7 +163,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_write_1__hO\(\LicenseInitInfoUtil__s_getInstance_0\, l_licenseInitInfo);
+        jdisc := \jm_write_1__hO__xLicenseInitInfo\(\LicenseInitInfoUtil__s_getInstance_0\, l_licenseInitInfo);
         if (jexc /= 0) then
             exit;
         end if;
@@ -201,7 +201,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_createNewLicenseInitInfo_1__hO\(l_initInfo, \BasicArrayListD__new_0\);
+    jdisc := \jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD\(l_initInfo, \BasicArrayListD__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

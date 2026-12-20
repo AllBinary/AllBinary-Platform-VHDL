@@ -91,7 +91,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setDefaultValue_1__hO\(this, l_defaultValue);
+    jdisc := \jm_setDefaultValue_1__hO__xInteger\(this, l_defaultValue);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -99,11 +99,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinValue_1__hO\(this, l_minValue);
+    jdisc := \jm_setMinValue_1__hO__xInteger\(this, l_minValue);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMaxValue_1__hO\(this, l_maxValue);
+    jdisc := \jm_setMaxValue_1__hO__xInteger\(this, l_maxValue);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -125,7 +125,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameConfiguration__m_setValue_1__pO\(this : jl; p_value : jl) return jl is
+impure function \GameConfiguration__m_setValue_1__pO__xInteger\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable l_oldValue : jl;
     variable jdisc : jl;
@@ -134,7 +134,7 @@ begin
     if (\GameConfiguration__uget_value\(this) /= l_value) then
         l_oldValue := \GameConfiguration__uget_value\(this);
         jdisc := \GameConfiguration__uset_value\(this, l_value);
-        jdisc := \jm_fireEvent_1__hO\(\GameFeatureEventHandler__s_getInstance_0\, \GameFeatureEvent__new_2\(this, jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \GameConfiguration__uget_name\(this)), jr_str(" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(" to ")), jm_intValue_0(\GameConfiguration__uget_value\(this))))));
+        jdisc := \jm_fireEvent_1__hO__xGameFeatureEvent\(\GameFeatureEventHandler__s_getInstance_0\, \GameFeatureEvent__new_2\(this, jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \GameConfiguration__uget_name\(this)), jr_str(" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(" to ")), jm_intValue_0(\GameConfiguration__uget_value\(this))))));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -146,7 +146,7 @@ begin
     return \GameConfiguration__uget_value\(this);
     return 0;
 end function;
-impure function \GameConfiguration__m_setMaxValue_1__pO\(this : jl; p_maxValue : jl) return jl is
+impure function \GameConfiguration__m_setMaxValue_1__pO__xInteger\(this : jl; p_maxValue : jl) return jl is
     variable l_maxValue : jl;
     variable jdisc : jl;
 begin
@@ -159,7 +159,7 @@ begin
     return \GameConfiguration__uget_maxValue\(this);
     return 0;
 end function;
-impure function \GameConfiguration__m_setMinValue_1__pO\(this : jl; p_minValue : jl) return jl is
+impure function \GameConfiguration__m_setMinValue_1__pO__xInteger\(this : jl; p_minValue : jl) return jl is
     variable l_minValue : jl;
     variable jdisc : jl;
 begin
@@ -185,7 +185,7 @@ begin
     return \GameConfiguration__uget_name\(this);
     return 0;
 end function;
-impure function \GameConfiguration__m_setDefaultValue_1__pO\(this : jl; p_defaultValue : jl) return jl is
+impure function \GameConfiguration__m_setDefaultValue_1__pO__xInteger\(this : jl; p_defaultValue : jl) return jl is
     variable l_defaultValue : jl;
     variable jdisc : jl;
 begin
@@ -266,7 +266,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \GameConfiguration__m_setModifiable_1__pO\(this : jl; p_modifiable : jl) return jl is
+impure function \GameConfiguration__m_setModifiable_1__pO__xBoolean\(this : jl; p_modifiable : jl) return jl is
     variable l_modifiable : jl;
     variable jdisc : jl;
 begin

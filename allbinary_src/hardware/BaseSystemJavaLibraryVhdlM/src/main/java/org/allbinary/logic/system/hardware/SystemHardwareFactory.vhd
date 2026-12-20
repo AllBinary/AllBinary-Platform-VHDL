@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SystemHardwareFactory__m_getInstance_1__pO\(this : jl; p_operatingSystemInterface : jl) return jl is
+impure function \SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem\(this : jl; p_operatingSystemInterface : jl) return jl is
     variable l_operatingSystemInterface : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -96,7 +96,7 @@ begin
     l_operatingSystemInterface := p_operatingSystemInterface;
     loop
         if (\SystemHardwareFactory__uget_hardwareInterface\(this) = \NoHardware__s_getInstance_0\) then
-            jdisc := \SystemHardwareFactory__uset_hardwareInterface\(this, \jm_getInstance_1__hO\(\HardwareFactory__s_getInstance_0\, l_operatingSystemInterface));
+            jdisc := \SystemHardwareFactory__uset_hardwareInterface\(this, \jm_getInstance_1__hO__xGenericOperatingSystem\(\HardwareFactory__s_getInstance_0\, l_operatingSystemInterface));
             if (jexc /= 0) then
                 exit;
             end if;

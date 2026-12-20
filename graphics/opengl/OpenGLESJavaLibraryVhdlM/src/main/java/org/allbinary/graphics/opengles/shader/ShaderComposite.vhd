@@ -134,7 +134,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ShaderComposite__m_init_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \ShaderComposite__m_init_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable jdisc : jl;
 begin

@@ -84,7 +84,7 @@ begin
     return \InputAutomationServiceFactory__sget_inputAutomationServiceFactory\;
     return 0;
 end function;
-impure function \InputAutomationServiceFactory__m_getService_2__pOO\(this : jl; p_bundle : jl; p_registration : jl) return jl is
+impure function \InputAutomationServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration\(this : jl; p_bundle : jl; p_registration : jl) return jl is
     variable l_bundle : jl;
     variable l_registration : jl;
     variable jdisc : jl;
@@ -98,7 +98,7 @@ begin
     return \InputAutomationJFrame__s_getInstance_0\;
     return 0;
 end function;
-impure function \InputAutomationServiceFactory__m_ungetService_3__pOOO\(this : jl; p_bundle : jl; p_registration : jl; p_service : jl) return jl is
+impure function \InputAutomationServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any\(this : jl; p_bundle : jl; p_registration : jl; p_service : jl) return jl is
     variable l_bundle : jl;
     variable l_registration : jl;
     variable l_service : jl;

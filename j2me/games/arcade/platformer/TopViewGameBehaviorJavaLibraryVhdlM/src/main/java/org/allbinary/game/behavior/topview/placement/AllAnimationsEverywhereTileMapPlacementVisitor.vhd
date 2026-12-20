@@ -51,15 +51,15 @@ begin
     end if;
     return this;
 end function;
-impure function \AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA\(this : jl; p_lastMap : jl; p_mapData : jl) return jl is
+impure function \AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA\(this : jl; p_lastMap : jl; p_mapData : jl) return jl is
     variable l_lastMap : jl;
     variable l_mapData : jl;
     variable l_size : jl;
     variable l_size2 : jl;
     variable l_index : jl;
-    variable jfirst_N67621 : boolean;
+    variable jfirst_N67648 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N67629 : boolean;
+    variable jfirst_N67656 : boolean;
     variable jdisc : jl;
 begin
     l_lastMap := p_lastMap;
@@ -70,22 +70,22 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N67621 := true;
+    jfirst_N67648 := true;
     loop
-        if (not jfirst_N67621) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N67648) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N67621 := false;
+        jfirst_N67648 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
         l_index2 := 0;
-        jfirst_N67629 := true;
+        jfirst_N67656 := true;
         loop
-            if (not jfirst_N67629) then
+            if (not jfirst_N67656) then
                 l_index2 := ji((l_index2 + 7));
             end if;
-            jfirst_N67629 := false;
+            jfirst_N67656 := false;
             if (not (l_index2 < l_size2)) then
                 exit;
             end if;

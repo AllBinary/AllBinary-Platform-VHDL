@@ -106,14 +106,14 @@ begin
     return \NullAnimationFactory__uget_NULL_ANIMATION\(this);
     return 0;
 end function;
-impure function \NullAnimationFactory__m_getInstanceAnimation_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
 begin
     l_animationInterface := p_animationInterface;
     return \NullAnimationFactory__uget_NULL_ANIMATION\(this);
     return 0;
 end function;
-impure function \NullAnimationFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;
@@ -146,7 +146,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullAnimationFactory_1__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

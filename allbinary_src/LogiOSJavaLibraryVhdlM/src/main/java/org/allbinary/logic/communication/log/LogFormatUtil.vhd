@@ -128,7 +128,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LogFormatUtil__m_get_4__pSSSO\(this : jl; p_className : jl; p_functionName : jl; p_specialMessage : jl; p_exception : jl) return jl is
+impure function \LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any\(this : jl; p_className : jl; p_functionName : jl; p_specialMessage : jl; p_exception : jl) return jl is
     variable l_className : jl;
     variable l_functionName : jl;
     variable l_specialMessage : jl;
@@ -144,7 +144,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jm_append_1(l_stringBuffer, jr_strOf(\jm_getO_1__hO\(this, l_exception)));
+    jdisc := jm_append_1(l_stringBuffer, jr_strOf(\jm_getO_1__hO__xAny\(this, l_exception)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -234,7 +234,7 @@ begin
     return l_stringBuffer;
     return 0;
 end function;
-impure function \LogFormatUtil__m_getO_1__pO\(this : jl; p_exception : jl) return jl is
+impure function \LogFormatUtil__m_getO_1__pO__xAny\(this : jl; p_exception : jl) return jl is
     variable l_exception : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
@@ -270,7 +270,7 @@ begin
             return 0;
         end if;
         if (l_exception /= jgetf_NULL_OBJECT(\LogFormatUtil__uget_nullUtil\(this))) then
-            jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_getStackTrace_1__hO\(\LogFormatUtil__uget_exceptionUtil\(this), l_exception));
+            jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_getStackTrace_1__hO__xThrowable\(\LogFormatUtil__uget_exceptionUtil\(this), l_exception));
             if (jexc /= 0) then
                 return 0;
             end if;

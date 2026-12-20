@@ -115,7 +115,7 @@ begin
     return \CollidableCompositeLayer__uget_collidableInferface\(this);
     return 0;
 end function;
-impure function \CollidableCompositeLayer__m_setCollidableInferface_1__pO\(this : jl; p_collidableInferface : jl) return jl is
+impure function \CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior\(this : jl; p_collidableInferface : jl) return jl is
     variable l_collidableInferface : jl;
     variable jdisc : jl;
 begin
@@ -128,7 +128,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \CollidableCompositeLayer__m_toStringAppend_1__pO\(this : jl; p_stringBuffer : jl) return jl is
+impure function \CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker\(this : jl; p_stringBuffer : jl) return jl is
     variable l_stringBuffer : jl;
     variable l_commonSeps : jl;
     variable jdisc : jl;
@@ -138,7 +138,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AllBinaryGameLayer__m_toStringAppend_1__hO\(this, l_stringBuffer);
+    jdisc := \AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker\(this, l_stringBuffer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -160,7 +160,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_toStringAppend_1__hO\(this, l_stringBuffer);
+    jdisc := \jm_toStringAppend_1__hO__xStringMaker\(this, l_stringBuffer);
     if (jexc /= 0) then
         return 0;
     end if;

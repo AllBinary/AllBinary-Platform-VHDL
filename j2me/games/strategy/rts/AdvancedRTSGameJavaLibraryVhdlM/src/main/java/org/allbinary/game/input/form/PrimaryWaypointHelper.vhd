@@ -85,7 +85,7 @@ begin
     return \PrimaryWaypointHelper__uget_waypointLayer\(this);
     return 0;
 end function;
-impure function \PrimaryWaypointHelper__m_setWaypointLayer_1__pO\(this : jl; p_waypointLayer : jl) return jl is
+impure function \PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer\(this : jl; p_waypointLayer : jl) return jl is
     variable l_waypointLayer : jl;
     variable jdisc : jl;
 begin

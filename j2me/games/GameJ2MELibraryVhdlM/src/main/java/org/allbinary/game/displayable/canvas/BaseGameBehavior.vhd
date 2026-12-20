@@ -87,7 +87,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_pause_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable l_features : jl;
     variable l_currentDisplayableFactory : jl;
@@ -110,7 +110,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_unPause_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable l_currentDisplayableFactory : jl;
     variable jdisc : jl;
@@ -125,14 +125,14 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setDisplayable_1__hO\(l_currentDisplayableFactory, l_allBinaryGameCanvas);
+        jdisc := \jm_setDisplayable_1__hO__xAllBinaryGameCanvas\(l_currentDisplayableFactory, l_allBinaryGameCanvas);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_updateTouch_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -143,7 +143,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_updateScreenButtonPaintable_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -154,7 +154,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_setGameState_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -165,7 +165,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -176,7 +176,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_updateEndGameProcessor_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -187,7 +187,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_buildGame_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -198,7 +198,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_run_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -209,7 +209,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameBehavior__m_setHighScore_6__pOOSLZZ\(this : jl; p_abeClientInformation : jl; p_allBinaryGameCanvas : jl; p_name : jl; p_score : jl; p_autoSubmit : jl; p_isLast : jl) return jl is
+impure function \BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean\(this : jl; p_abeClientInformation : jl; p_allBinaryGameCanvas : jl; p_name : jl; p_score : jl; p_autoSubmit : jl; p_isLast : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_allBinaryGameCanvas : jl;
     variable l_name : jl;
@@ -224,7 +224,7 @@ begin
     l_score := p_score;
     l_autoSubmit := p_autoSubmit;
     l_isLast := p_isLast;
-    jdisc := \jm_setHighScore2_5__hOSLZZ\(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast);
+    jdisc := \jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean\(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast);
     if (jexc /= 0) then
         return 0;
     end if;

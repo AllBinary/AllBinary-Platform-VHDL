@@ -94,7 +94,7 @@ begin
     l_SIZE_FIVE := l_SMALL;
     l_SIZE_SIX := l_SMALL;
     l_SIZE := jr_arrayOf(jl_vec'(l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX));
-    jdisc := \BasicGameResources__m_init_2__hSA\(this, l_ROOT, l_SIZE);
+    jdisc := \BasicGameResources__m_init_2__hSA__xString_StringA\(this, l_ROOT, l_SIZE);
     if (jexc /= 0) then
         return 0;
     end if;

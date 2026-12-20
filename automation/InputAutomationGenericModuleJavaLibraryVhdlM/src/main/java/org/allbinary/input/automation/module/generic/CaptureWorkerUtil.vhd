@@ -66,7 +66,7 @@ impure function \CaptureWorkerUtil__s_processProfileActionConditions_2__pOO\(p_v
     variable l_commonStrings : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N68287 : boolean;
+    variable jfirst_N68389 : boolean;
     variable l_profileActionConditionInterface : jl;
 begin
     jdisc := \CaptureWorkerUtil__clinit\;
@@ -89,12 +89,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N68287 := true;
+    jfirst_N68389 := true;
     loop
-        if (not jfirst_N68287) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68389) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68287 := false;
+        jfirst_N68389 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -102,8 +102,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_shouldProcess_1__hO\(l_profileActionConditionInterface, l_frame)) then
-            jdisc := \jm_process_1__hO\(l_profileActionConditionInterface, l_frame);
+        if jt(\jm_shouldProcess_1__hO__xLong\(l_profileActionConditionInterface, l_frame)) then
+            jdisc := \jm_process_1__hO__xLong\(l_profileActionConditionInterface, l_frame);
             if (jexc /= 0) then
                 exit;
             end if;

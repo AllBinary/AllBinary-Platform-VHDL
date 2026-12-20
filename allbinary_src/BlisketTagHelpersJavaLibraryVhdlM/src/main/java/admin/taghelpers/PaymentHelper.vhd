@@ -105,11 +105,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_2__hSO\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), l_paymentInterface);
+        jdisc := \jm_add_2__hSO__xString_PaymentInterface\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), l_paymentInterface);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setDefault_2__hSO\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), \Integer__new_1\(\jm_getLastId_1__hS\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)))));
+        jdisc := \jm_setDefault_2__hSO__xString_Integer\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), \Integer__new_1\(\jm_getLastId_1__hS\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)))));
         if (jexc /= 0) then
             exit;
         end if;
@@ -152,7 +152,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setDefault_2__hSO\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), \Integer__new_1\(\PaymentHelper__uget_value\(this)));
+        jdisc := \jm_setDefault_2__hSO__xString_Integer\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), \Integer__new_1\(\PaymentHelper__uget_value\(this)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -196,7 +196,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_remove_2__hSO\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), \Integer__new_1\(\PaymentHelper__uget_value\(this)));
+        jdisc := \jm_remove_2__hSO__xString_Integer\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), \Integer__new_1\(\PaymentHelper__uget_value\(this)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -205,7 +205,7 @@ begin
             exit;
         end if;
         if (l_paymentInterface = 0) then
-            jdisc := \jm_setDefault_2__hSO\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), \Integer__new_1\(\jm_getLastId_1__hS\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)))));
+            jdisc := \jm_setDefault_2__hSO__xString_Integer\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)), \Integer__new_1\(\jm_getLastId_1__hS\(l_paymentEntity, jm_getUserName_0(\PaymentHelper__uget_weblisketSession\(this)))));
             if (jexc /= 0) then
                 exit;
             end if;

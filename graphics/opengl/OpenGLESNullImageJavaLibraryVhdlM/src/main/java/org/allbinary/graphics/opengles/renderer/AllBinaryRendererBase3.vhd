@@ -57,7 +57,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryRendererBase3__m_update_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \AllBinaryRendererBase3__m_update_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_openGLESImage : jl;
     variable jdisc : jl;
@@ -69,7 +69,7 @@ begin
             exit;
         end if;
         if (l_openGLESImage /= 0) then
-            jdisc := \jm_set_1__hO\(l_openGLESImage, l_gl);
+            jdisc := \jm_set_1__hO__xGL10\(l_openGLESImage, l_gl);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -80,12 +80,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryRendererBase3__m_add_1__pO\(this : jl; p_image : jl) return jl is
+impure function \AllBinaryRendererBase3__m_add_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable jdisc : jl;
 begin
     l_image := p_image;
-    jdisc := \jm_add_1__hO\(\AllBinaryRendererBase3__uget_list\(this), l_image);
+    jdisc := \jm_add_1__hO__xImage\(\AllBinaryRendererBase3__uget_list\(this), l_image);
     if (jexc /= 0) then
         return 0;
     end if;

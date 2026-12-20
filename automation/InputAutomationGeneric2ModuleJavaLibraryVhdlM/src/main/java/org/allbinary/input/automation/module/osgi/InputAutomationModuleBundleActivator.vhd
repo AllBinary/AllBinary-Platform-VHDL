@@ -75,7 +75,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable l_serviceReference : jl;
     variable l_inputAutomationConfigurationModuleChangeListener : jl;
@@ -87,7 +87,7 @@ begin
         return 0;
     end if;
     if (l_serviceReference /= 0) then
-        l_inputAutomationConfigurationModuleChangeListener := \jm_getService_1__hO\(l_context, l_serviceReference);
+        l_inputAutomationConfigurationModuleChangeListener := \jm_getService_1__hO__xServiceReference\(l_context, l_serviceReference);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -107,7 +107,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationModuleBundleActivator__m_addModules_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
     variable l_inputAutomationConfigurationModuleChangeListener : jl;
@@ -122,7 +122,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_inputAutomationConfigurationModuleChangeListener := \jm_getInputAutomationConfigurationModuleChangeListener_1__hO\(this, l_context);
+        l_inputAutomationConfigurationModuleChangeListener := \jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext\(this, l_context);
         if (jexc /= 0) then
             exit;
         end if;
@@ -131,7 +131,7 @@ begin
             jfirst_N68921 := true;
             loop
                 if (not jfirst_N68921) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N68921 := false;
                 if (not (l_index < jr_alen(jm_getInputAutomationModuleInterface_0(this)))) then
@@ -141,7 +141,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_onAdd_1__hO\(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent);
+                jdisc := \jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent\(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -165,7 +165,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationModuleBundleActivator__m_registerAsService_1__pO\(this : jl; p_bundleContext : jl) return jl is
+impure function \InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext\(this : jl; p_bundleContext : jl) return jl is
     variable l_bundleContext : jl;
     variable jdisc : jl;
 begin
@@ -176,7 +176,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationModuleBundleActivator__m_removeModules_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
     variable l_inputAutomationConfigurationModuleChangeListener : jl;
@@ -191,7 +191,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_inputAutomationConfigurationModuleChangeListener := \jm_getInputAutomationConfigurationModuleChangeListener_1__hO\(this, l_context);
+        l_inputAutomationConfigurationModuleChangeListener := \jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext\(this, l_context);
         if (jexc /= 0) then
             exit;
         end if;
@@ -200,7 +200,7 @@ begin
             jfirst_N69488 := true;
             loop
                 if (not jfirst_N69488) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N69488 := false;
                 if (not (l_index < jr_alen(jm_getInputAutomationModuleInterface_0(this)))) then
@@ -210,7 +210,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_onRemove_1__hO\(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent);
+                jdisc := \jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent\(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -234,7 +234,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationModuleBundleActivator__m_start_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
 begin
@@ -243,17 +243,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addModules_1__hO\(this, l_context);
+    jdisc := \jm_addModules_1__hO__xBundleContext\(this, l_context);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_registerAsService_1__hO\(this, l_context);
+    jdisc := \jm_registerAsService_1__hO__xBundleContext\(this, l_context);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputAutomationModuleBundleActivator__m_stop_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
 begin
@@ -262,7 +262,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removeModules_1__hO\(this, l_context);
+    jdisc := \jm_removeModules_1__hO__xBundleContext\(this, l_context);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -273,7 +273,7 @@ begin
     return \InputAutomationModuleBundleActivator__uget_inputAutomationModuleInterface\(this);
     return 0;
 end function;
-impure function \InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA\(this : jl; p_inputAutomationModuleInterface : jl) return jl is
+impure function \InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA\(this : jl; p_inputAutomationModuleInterface : jl) return jl is
     variable l_inputAutomationModuleInterface : jl;
     variable jdisc : jl;
 begin
@@ -286,7 +286,7 @@ begin
     return \InputAutomationModuleBundleActivator__uget_serviceFactory\(this);
     return 0;
 end function;
-impure function \InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO\(this : jl; p_serviceObject : jl) return jl is
+impure function \InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory\(this : jl; p_serviceObject : jl) return jl is
     variable l_serviceObject : jl;
     variable jdisc : jl;
 begin

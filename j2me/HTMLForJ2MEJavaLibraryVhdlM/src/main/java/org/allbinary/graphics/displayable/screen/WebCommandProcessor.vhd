@@ -87,7 +87,7 @@ begin
     return \WebCommandProcessor__sget_instance\;
     return 0;
 end function;
-impure function \WebCommandProcessor__m_process_3__pOOO\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
+impure function \WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
     variable l_midletCommandListener : jl;
     variable l_command : jl;
     variable l_canvas : jl;
@@ -99,7 +99,7 @@ begin
     l_command := p_command;
     l_canvas := p_canvas;
     loop
-        jdisc := \PlayN__s_openURL_1__hO\(\jm_removeAt_1__hI\(\WebCommandProcessor__uget_list\(this), 0));
+        jdisc := \PlayN__s_openURL_1__hO__xString\(\jm_removeAt_1__hI\(\WebCommandProcessor__uget_list\(this), 0));
         if (jexc /= 0) then
             exit;
         end if;

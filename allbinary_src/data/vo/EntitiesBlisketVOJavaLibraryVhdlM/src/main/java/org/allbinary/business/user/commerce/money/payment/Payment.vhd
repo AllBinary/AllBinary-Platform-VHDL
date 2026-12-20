@@ -63,7 +63,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Payment__uset_number\(this, \jm_decrypt_1__hO\(\SuperCrypt__new_1\(jm_intValue_0(\Integer__new_1\(\Payment__uget_encryption\(this)))), \jm_get_1__hS\(l_payment, \PaymentData__sget_NUMBER\)));
+    jdisc := \Payment__uset_number\(this, \jm_decrypt_1__hO__xString\(\SuperCrypt__new_1\(jm_intValue_0(\Integer__new_1\(\Payment__uget_encryption\(this)))), \jm_get_1__hS\(l_payment, \PaymentData__sget_NUMBER\)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -535,7 +535,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \Payment__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \Payment__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable l_node : jl;
@@ -545,7 +545,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, \PaymentData__sget_PAYMENT\, l_hashMap);
+    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, \PaymentData__sget_PAYMENT\, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -567,7 +567,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \Payment__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \Payment__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

@@ -108,7 +108,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VisibleCellPositionsSingleton__m_init_1__pO\(this : jl; p_simpleTiledLayer : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer\(this : jl; p_simpleTiledLayer : jl) return jl is
     variable l_simpleTiledLayer : jl;
     variable jdisc : jl;
     variable l_rows : jl;
@@ -137,13 +137,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSimpleTiledLayer_1__hO\(this, l_simpleTiledLayer);
+    jdisc := \jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer\(this, l_simpleTiledLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -154,7 +154,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO\(this : jl; p_event : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
     variable jdisc : jl;
 begin
@@ -162,7 +162,7 @@ begin
     jdisc := \VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer\(this, \VisibleCellPositionsSingleton__uget_simpleTiledLayer\(this));
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_onMoveEvent_1__pO\(this : jl; p_scrollMapEvent : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent\(this : jl; p_scrollMapEvent : jl) return jl is
     variable l_scrollMapEvent : jl;
     variable jdisc : jl;
 begin
@@ -173,7 +173,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO\(this : jl; p_list : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_index : jl;
     variable jfirst_N71092 : boolean;
@@ -185,7 +185,7 @@ begin
     jfirst_N71092 := true;
     loop
         if (not jfirst_N71092) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N71092 := false;
         if (not (l_index >= 0)) then
@@ -195,7 +195,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(jr_aget(\VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji((jr_aget(jr_aget(\VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) + 1)));
+        jdisc := jr_aset(jr_aget(\VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji(jr_aget(jr_aget(\VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) + 1));
         if (jexc /= 0) then
             exit;
         end if;
@@ -205,7 +205,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO\(this : jl; p_list : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_index : jl;
     variable jfirst_N71354 : boolean;
@@ -217,7 +217,7 @@ begin
     jfirst_N71354 := true;
     loop
         if (not jfirst_N71354) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N71354 := false;
         if (not (l_index >= 0)) then
@@ -227,7 +227,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(jr_aget(\VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji((jr_aget(jr_aget(\VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) - 1)));
+        jdisc := jr_aset(jr_aget(\VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji(jr_aget(jr_aget(\VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) - 1));
         if (jexc /= 0) then
             exit;
         end if;
@@ -253,7 +253,7 @@ begin
         jfirst_N71754 := true;
         loop
             if (not jfirst_N71754) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N71754 := false;
             if (not (l_index >= 0)) then
@@ -263,7 +263,7 @@ begin
             jfirst_N71762 := true;
             loop
                 if (not jfirst_N71762) then
-                    l_index2 := ji((l_index2 - 1));
+                    l_index2 := ji(l_index2 - 1);
                 end if;
                 jfirst_N71762 := false;
                 if (not (l_index2 >= 0)) then
@@ -282,7 +282,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \VisibleCellPositionsSingleton__uset_currentIndex\(this, ji((\VisibleCellPositionsSingleton__uget_currentIndex\(this) + 1)));
+    jdisc := \VisibleCellPositionsSingleton__uset_currentIndex\(this, ji(\VisibleCellPositionsSingleton__uget_currentIndex\(this) + 1));
     if (\VisibleCellPositionsSingleton__uget_currentIndex\(this) > 10) then
         jdisc := \VisibleCellPositionsSingleton__uset_currentIndex\(this, 0);
     end if;
@@ -297,7 +297,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_addCellPositions_1__pO\(this : jl; p_list : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_index : jl;
     variable jfirst_N72216 : boolean;
@@ -309,7 +309,7 @@ begin
     jfirst_N72216 := true;
     loop
         if (not jfirst_N72216) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N72216 := false;
         if (not (l_index >= 0)) then
@@ -319,7 +319,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(jr_aget(\VisibleCellPositionsSingleton__uget_visibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji((jr_aget(jr_aget(\VisibleCellPositionsSingleton__uget_visibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) + 1)));
+        jdisc := jr_aset(jr_aget(\VisibleCellPositionsSingleton__uget_visibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji(jr_aget(jr_aget(\VisibleCellPositionsSingleton__uget_visibleCellPositions\(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) + 1));
         if (jexc /= 0) then
             exit;
         end if;
@@ -329,7 +329,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_isVisible_1__pO\(this : jl; p_cellPosition : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition\(this : jl; p_cellPosition : jl) return jl is
     variable l_cellPosition : jl;
 begin
     l_cellPosition := p_cellPosition;
@@ -353,7 +353,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -364,7 +364,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO\(this : jl; p_simpleTiledLayer : jl) return jl is
+impure function \VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer\(this : jl; p_simpleTiledLayer : jl) return jl is
     variable l_simpleTiledLayer : jl;
     variable jdisc : jl;
 begin

@@ -82,7 +82,7 @@ impure function \GenericViewTag__m_setFile_1__pS\(this : jl; p_value : jl) retur
 begin
     l_value := p_value;
     jdisc := \GenericViewTag__uset_file\(this, l_value);
-    jdisc := \jm_put_2__hUS\(jm_getPropertiesHashMap_0(this), jgetf_FILE(\InputOutputTypeData__s_getInstance_0\), \GenericViewTag__uget_file\(this));
+    jdisc := \jm_put_2__hSS\(jm_getPropertiesHashMap_0(this), jgetf_FILE(\InputOutputTypeData__s_getInstance_0\), \GenericViewTag__uget_file\(this));
     if (jexc /= 0) then
         return 0;
     end if;

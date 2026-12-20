@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CategoryPrivateTree__m_save_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \CategoryPrivateTree__m_save_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable jdisc : jl;
     variable l_document : jl;
@@ -105,7 +105,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryPrivateTree__m_delete_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \CategoryPrivateTree__m_delete_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable l_categoryFile : jl;
     variable jdisc : jl;

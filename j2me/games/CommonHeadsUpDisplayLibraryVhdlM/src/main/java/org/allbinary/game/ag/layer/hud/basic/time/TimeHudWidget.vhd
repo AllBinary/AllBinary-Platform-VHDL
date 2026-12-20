@@ -101,7 +101,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TimeHudWidget__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TimeHudWidget__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -115,11 +115,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \TimeHudWidget__uset_offset\(this, ji((\jm_stringWidth_1__hS\(l_font, \TimeHudWidget__uget_TIME_STRING\(this)) + \MyFontProcessor__s_defaultStringWidth_2__hOI\(l_font, 3))));
+    jdisc := \TimeHudWidget__uset_offset\(this, ji((\jm_stringWidth_1__hS\(l_font, \TimeHudWidget__uget_TIME_STRING\(this)) + \MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int\(l_font, 3))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicHud__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \BasicHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,7 +156,7 @@ begin
     return \TimeHudWidget__uget_timer\(this);
     return 0;
 end function;
-impure function \TimeHudWidget__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TimeHudWidget__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin

@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_objectConfigFileAbPath : jl) return jl is
+impure function \TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_objectConfigFileAbPath : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable l_objectConfigFileAbPath : jl;
@@ -92,7 +92,7 @@ begin
     l_transformInfoInterface := p_transformInfoInterface;
     l_objectConfigFileAbPath := p_objectConfigFileAbPath;
     loop
-        l_data := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_objectConfigFileAbPath);
+        l_data := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_objectConfigFileAbPath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -118,7 +118,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl) return jl is
+impure function \TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable l_stringValidationUtil : jl;
@@ -166,7 +166,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_document : jl) return jl is
+impure function \TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_document : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable l_document : jl;

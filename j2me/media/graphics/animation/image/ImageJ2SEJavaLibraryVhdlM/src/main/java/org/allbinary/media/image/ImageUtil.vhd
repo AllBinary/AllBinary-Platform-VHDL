@@ -121,7 +121,7 @@ begin
     return \jm_createCompatibleImage_3__hIIU\(l_graphicsConfiguration, l_width, l_height, \Transparency__sget_TRANSLUCENT\);
     return 0;
 end function;
-impure function \ImageUtil__m_createBufferedImageForResize_3__pAIZ\(this : jl; p_bufferedImageArray : jl; p_percent : jl; p_scale : jl) return jl is
+impure function \ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean\(this : jl; p_bufferedImageArray : jl; p_percent : jl; p_scale : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_percent : jl;
     variable l_scale : jl;
@@ -129,7 +129,7 @@ impure function \ImageUtil__m_createBufferedImageForResize_3__pAIZ\(this : jl; p
     variable l_scaledBufferedImageArray : jl;
     variable l_bufferedImage : jl;
     variable l_index : jl;
-    variable jfirst_N72239 : boolean;
+    variable jfirst_N72266 : boolean;
     variable l_newWidth : jl;
     variable l_newHeight : jl;
     variable jdisc : jl;
@@ -144,12 +144,12 @@ begin
     end if;
     l_bufferedImage := 0;
     l_index := 0;
-    jfirst_N72239 := true;
+    jfirst_N72266 := true;
     loop
-        if (not jfirst_N72239) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72266) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72239 := false;
+        jfirst_N72266 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -165,7 +165,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(l_scaledBufferedImageArray, l_index, \jm_createBufferedImage_4__hOIIZ\(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
+        jdisc := jr_aset(l_scaledBufferedImageArray, l_index, \jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean\(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
         if (jexc /= 0) then
             exit;
         end if;
@@ -176,7 +176,7 @@ begin
     return l_scaledBufferedImageArray;
     return 0;
 end function;
-impure function \ImageUtil__m_createBufferedImage2_3__pADZ\(this : jl; p_bufferedImageArray : jl; p_percent : jl; p_scale : jl) return jl is
+impure function \ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean\(this : jl; p_bufferedImageArray : jl; p_percent : jl; p_scale : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_percent : jl;
     variable l_scale : jl;
@@ -184,7 +184,7 @@ impure function \ImageUtil__m_createBufferedImage2_3__pADZ\(this : jl; p_buffere
     variable l_scaledBufferedImageArray : jl;
     variable l_bufferedImage : jl;
     variable l_index : jl;
-    variable jfirst_N72854 : boolean;
+    variable jfirst_N72881 : boolean;
     variable l_newWidth : jl;
     variable l_newHeight : jl;
     variable jdisc : jl;
@@ -199,12 +199,12 @@ begin
     end if;
     l_bufferedImage := 0;
     l_index := 0;
-    jfirst_N72854 := true;
+    jfirst_N72881 := true;
     loop
-        if (not jfirst_N72854) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72881) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72854 := false;
+        jfirst_N72881 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -220,7 +220,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(l_scaledBufferedImageArray, l_index, \jm_createBufferedImage_4__hOIIZ\(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
+        jdisc := jr_aset(l_scaledBufferedImageArray, l_index, \jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean\(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
         if (jexc /= 0) then
             exit;
         end if;
@@ -231,7 +231,7 @@ begin
     return l_scaledBufferedImageArray;
     return 0;
 end function;
-impure function \ImageUtil__m_createBufferedImage3_4__pAIIZ\(this : jl; p_bufferedImageArray : jl; p_width : jl; p_height : jl; p_scale : jl) return jl is
+impure function \ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean\(this : jl; p_bufferedImageArray : jl; p_width : jl; p_height : jl; p_scale : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -239,7 +239,7 @@ impure function \ImageUtil__m_createBufferedImage3_4__pAIIZ\(this : jl; p_buffer
     variable l_size : jl;
     variable l_scaledBufferedImageArray : jl;
     variable l_index : jl;
-    variable jfirst_N73424 : boolean;
+    variable jfirst_N73451 : boolean;
     variable jdisc : jl;
 begin
     l_bufferedImageArray := p_bufferedImageArray;
@@ -252,12 +252,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73424 := true;
+    jfirst_N73451 := true;
     loop
-        if (not jfirst_N73424) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73451) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73424 := false;
+        jfirst_N73451 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -272,7 +272,7 @@ begin
     return l_scaledBufferedImageArray;
     return 0;
 end function;
-impure function \ImageUtil__m_createBufferedImageForSave_3__pOII\(this : jl; p_bufferedImage : jl; p_newWidth : jl; p_newHeight : jl) return jl is
+impure function \ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int\(this : jl; p_bufferedImage : jl; p_newWidth : jl; p_newHeight : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newWidth : jl;
     variable l_newHeight : jl;
@@ -280,10 +280,10 @@ begin
     l_bufferedImage := p_bufferedImage;
     l_newWidth := p_newWidth;
     l_newHeight := p_newHeight;
-    return \jm_createBufferedImage_4__hOIIZ\(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
+    return \jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean\(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
     return 0;
 end function;
-impure function \ImageUtil__m_createBufferedImage_4__pOIIZ\(this : jl; p_bufferedImage : jl; p_newWidth : jl; p_newHeight : jl; p_scale : jl) return jl is
+impure function \ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean\(this : jl; p_bufferedImage : jl; p_newWidth : jl; p_newHeight : jl; p_scale : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newWidth : jl;
     variable l_newHeight : jl;
@@ -293,10 +293,10 @@ begin
     l_newWidth := p_newWidth;
     l_newHeight := p_newHeight;
     l_scale := p_scale;
-    return \jm_createBufferedImageAllowTranslate_5__hOIIZZ\(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
+    return \jm_createBufferedImageAllowTranslate_5__hOIIZZ__xBufferedImage_int_int_boolean_boolean\(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
     return 0;
 end function;
-impure function \ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ\(this : jl; p_bufferedImage : jl; p_newWidth : jl; p_newHeight : jl; p_scale : jl; p_allowTranslate : jl) return jl is
+impure function \ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean\(this : jl; p_bufferedImage : jl; p_newWidth : jl; p_newHeight : jl; p_scale : jl; p_allowTranslate : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newWidth : jl;
     variable l_newHeight : jl;
@@ -360,14 +360,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawRenderedImage_2__hOO\(l_graphics, l_bufferedImage, l_affineTransform);
+    jdisc := \jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform\(l_graphics, l_bufferedImage, l_affineTransform);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_newBufferedImage;
     return 0;
 end function;
-impure function \ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII\(this : jl; p_bufferedImage : jl; p_newWidth : jl; p_newHeight : jl) return jl is
+impure function \ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int\(this : jl; p_bufferedImage : jl; p_newWidth : jl; p_newHeight : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_newWidth : jl;
     variable l_newHeight : jl;
@@ -423,7 +423,7 @@ begin
     return l_newBufferedImage;
     return 0;
 end function;
-impure function \ImageUtil__m_convertToBufferedImage_1__pO\(this : jl; p_toolkitImage : jl) return jl is
+impure function \ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image\(this : jl; p_toolkitImage : jl) return jl is
     variable l_toolkitImage : jl;
     variable l_bufferedImage : jl;
     variable l_g2d : jl;
@@ -452,7 +452,7 @@ begin
     return l_bufferedImage;
     return 0;
 end function;
-impure function \ImageUtil__m_getBufferedImage_1__pO\(this : jl; p_image : jl) return jl is
+impure function \ImageUtil__m_getBufferedImage_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable l_bufferedImage : jl;
     variable l_j2seImage : jl;
@@ -475,7 +475,7 @@ begin
     return l_bufferedImage;
     return 0;
 end function;
-impure function \ImageUtil__m_toString_1__pO\(this : jl; p_bufferedImage : jl) return jl is
+impure function \ImageUtil__m_toString_1__pO__xBufferedImage\(this : jl; p_bufferedImage : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_commonLabels : jl;
     variable l_stringBuffer : jl;

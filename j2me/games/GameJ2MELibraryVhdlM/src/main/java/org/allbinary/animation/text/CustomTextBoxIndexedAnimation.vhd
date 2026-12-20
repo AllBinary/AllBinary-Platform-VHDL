@@ -69,29 +69,29 @@ begin
     end if;
     return this;
 end function;
-impure function \CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_basicColor := p_basicColor;
-    jdisc := \jm_setForegroundBasicColorP_1__hO\(jm_getTextFieldItem_0(\CustomTextBoxIndexedAnimation__uget_customTextBox\(this)), l_basicColor);
+    jdisc := \jm_setForegroundBasicColorP_1__hO__xBasicColor\(jm_getTextFieldItem_0(\CustomTextBoxIndexedAnimation__uget_customTextBox\(this)), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_basicColor := p_basicColor;
-    jdisc := \jm_setBackgroundBasicColorP_1__hO\(jm_getTextFieldItem_0(\CustomTextBoxIndexedAnimation__uget_customTextBox\(this)), l_basicColor);
+    jdisc := \jm_setBackgroundBasicColorP_1__hO__xBasicColor\(jm_getTextFieldItem_0(\CustomTextBoxIndexedAnimation__uget_customTextBox\(this)), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO\(this : jl; p_text : jl; p_textChangeListener : jl) return jl is
+impure function \CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener\(this : jl; p_text : jl; p_textChangeListener : jl) return jl is
     variable l_text : jl;
     variable l_textChangeListener : jl;
     variable jdisc : jl;
@@ -105,7 +105,7 @@ begin
     jdisc := \CustomTextBoxIndexedAnimation__uset_textChangeListener\(this, l_textChangeListener);
     return 0;
 end function;
-impure function \CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -165,7 +165,7 @@ begin
     return jm_getFontHeight_0(jm_getTextFieldItem_0(\CustomTextBoxIndexedAnimation__uget_customTextBox\(this)));
     return 0;
 end function;
-impure function \CustomTextBoxIndexedAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -174,13 +174,13 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_paintXY_3__hOII\(\CustomTextBoxIndexedAnimation__uget_customTextBox\(this), l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\CustomTextBoxIndexedAnimation__uget_customTextBox\(this), l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

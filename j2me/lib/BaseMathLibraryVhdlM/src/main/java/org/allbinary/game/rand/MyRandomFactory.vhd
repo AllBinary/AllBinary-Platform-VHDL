@@ -122,18 +122,18 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyRandomFactory__m_shuffle_1__pA\(this : jl; p_intArray : jl) return jl is
+impure function \MyRandomFactory__m_shuffle_1__pA__xintA\(this : jl; p_intArray : jl) return jl is
     variable l_intArray : jl;
     variable jdisc : jl;
 begin
     l_intArray := p_intArray;
-    jdisc := \jm_shuffleTotal_2__hAI\(this, l_intArray, ji((jr_alen(l_intArray) * 7)));
+    jdisc := \jm_shuffleTotal_2__hAI__xintA_int\(this, l_intArray, ji((jr_alen(l_intArray) * 7)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \MyRandomFactory__m_shuffleTotal_2__pAI\(this : jl; p_intArray : jl; p_shuffleTotal : jl) return jl is
+impure function \MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int\(this : jl; p_intArray : jl; p_shuffleTotal : jl) return jl is
     variable l_intArray : jl;
     variable l_shuffleTotal : jl;
     variable l_size : jl;
@@ -141,7 +141,7 @@ impure function \MyRandomFactory__m_shuffleTotal_2__pAI\(this : jl; p_intArray :
     variable l_randomIndex2 : jl;
     variable l_value : jl;
     variable l_index : jl;
-    variable jfirst_N68052 : boolean;
+    variable jfirst_N68038 : boolean;
     variable jdisc : jl;
 begin
     l_intArray := p_intArray;
@@ -151,12 +151,12 @@ begin
     l_randomIndex2 := 0;
     l_value := 0;
     l_index := 0;
-    jfirst_N68052 := true;
+    jfirst_N68038 := true;
     loop
-        if (not jfirst_N68052) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68038) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68052 := false;
+        jfirst_N68038 := false;
         if (not (l_index < l_shuffleTotal)) then
             exit;
         end if;
@@ -186,20 +186,20 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyRandomFactory__m_shuffle2_2__pAA\(this : jl; p_intArray : jl; p_intArray2 : jl) return jl is
+impure function \MyRandomFactory__m_shuffle2_2__pAA__xintA_intA\(this : jl; p_intArray : jl; p_intArray2 : jl) return jl is
     variable l_intArray : jl;
     variable l_intArray2 : jl;
     variable jdisc : jl;
 begin
     l_intArray := p_intArray;
     l_intArray2 := p_intArray2;
-    jdisc := \jm_shuffle2Total_3__hAAI\(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7)));
+    jdisc := \jm_shuffle2Total_3__hAAI__xintA_intA_int\(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \MyRandomFactory__m_shuffle2Total_3__pAAI\(this : jl; p_intArray : jl; p_intArray2 : jl; p_shuffleTotal : jl) return jl is
+impure function \MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int\(this : jl; p_intArray : jl; p_intArray2 : jl; p_shuffleTotal : jl) return jl is
     variable l_intArray : jl;
     variable l_intArray2 : jl;
     variable l_shuffleTotal : jl;
@@ -209,7 +209,7 @@ impure function \MyRandomFactory__m_shuffle2Total_3__pAAI\(this : jl; p_intArray
     variable l_value : jl;
     variable l_value2 : jl;
     variable l_index : jl;
-    variable jfirst_N68697 : boolean;
+    variable jfirst_N68683 : boolean;
     variable jdisc : jl;
 begin
     l_intArray := p_intArray;
@@ -221,12 +221,12 @@ begin
     l_value := 0;
     l_value2 := 0;
     l_index := 0;
-    jfirst_N68697 := true;
+    jfirst_N68683 := true;
     loop
-        if (not jfirst_N68697) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68683) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68697 := false;
+        jfirst_N68683 := false;
         if (not (l_index < l_shuffleTotal)) then
             exit;
         end if;
@@ -276,17 +276,17 @@ impure function \MyRandomFactory__s_main_1__pA\(p_args : jl) return jl is
     variable l_commonSeps : jl;
     variable l_size2 : jl;
     variable l_index : jl;
-    variable jfirst_N69384 : boolean;
+    variable jfirst_N69370 : boolean;
     variable l_intArray : jl;
     variable l_intArray2 : jl;
     variable l_size : jl;
-    variable jfirst_N69775 : boolean;
-    variable jfirst_N69962 : boolean;
-    variable jfirst_N70196 : boolean;
+    variable jfirst_N69761 : boolean;
+    variable jfirst_N69948 : boolean;
+    variable jfirst_N70182 : boolean;
     variable l_found : jl;
-    variable jfirst_N70414 : boolean;
+    variable jfirst_N70400 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N70443 : boolean;
+    variable jfirst_N70429 : boolean;
 begin
     jdisc := \MyRandomFactory__clinit\;
     l_args := p_args;
@@ -304,12 +304,12 @@ begin
     end if;
     l_size2 := 100;
     l_index := 0;
-    jfirst_N69384 := true;
+    jfirst_N69370 := true;
     loop
-        if (not jfirst_N69384) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69370) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69384 := false;
+        jfirst_N69370 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -339,12 +339,12 @@ begin
     end if;
     l_size := jr_alen(l_intArray);
     l_index := 0;
-    jfirst_N69775 := true;
+    jfirst_N69761 := true;
     loop
-        if (not jfirst_N69775) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69761) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69775 := false;
+        jfirst_N69761 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -360,17 +360,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_shuffle2_2__hAA\(l_randomFactory, l_intArray, l_intArray2);
+    jdisc := \jm_shuffle2_2__hAA__xintA_intA\(l_randomFactory, l_intArray, l_intArray2);
     if (jexc /= 0) then
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69962 := true;
+    jfirst_N69948 := true;
     loop
-        if (not jfirst_N69962) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69948) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69962 := false;
+        jfirst_N69948 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -391,12 +391,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70196 := true;
+    jfirst_N70182 := true;
     loop
-        if (not jfirst_N70196) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70182) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70196 := false;
+        jfirst_N70182 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -414,23 +414,23 @@ begin
     end if;
     l_found := 0;
     l_index := 0;
-    jfirst_N70414 := true;
+    jfirst_N70400 := true;
     loop
-        if (not jfirst_N70414) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70400) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70414 := false;
+        jfirst_N70400 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
         l_found := 0;
         l_index2 := 0;
-        jfirst_N70443 := true;
+        jfirst_N70429 := true;
         loop
-            if (not jfirst_N70443) then
-                l_index2 := ji((l_index2 + 1));
+            if (not jfirst_N70429) then
+                l_index2 := ji(l_index2 + 1);
             end if;
-            jfirst_N70443 := false;
+            jfirst_N70429 := false;
             if (not (l_index2 < l_size)) then
                 exit;
             end if;

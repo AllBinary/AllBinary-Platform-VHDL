@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformGeneratorUtil__m_generate_3__pOOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_ownerTransformInfoInterface : jl) return jl is
+impure function \TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl; p_ownerTransformInfoInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable l_ownerTransformInfoInterface : jl;
@@ -101,7 +101,7 @@ begin
                 exit;
             end if;
         end if;
-        l_componentInterface := \jm_getInstance_3__hOSO\(\TransformFactory__s_getInstance_0\, l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface);
+        l_componentInterface := \jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface\(\TransformFactory__s_getInstance_0\, l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -153,7 +153,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TransformGeneratorUtil__m_generate_3__pOOO\(this : jl; p_abeClientInformation : jl; p_transformInfoDomNode : jl; p_ownerTransformInfoInterface : jl) return jl is
+impure function \TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface\(this : jl; p_abeClientInformation : jl; p_transformInfoDomNode : jl; p_ownerTransformInfoInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoDomNode : jl;
     variable l_ownerTransformInfoInterface : jl;

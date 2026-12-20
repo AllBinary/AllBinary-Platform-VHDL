@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO\(this : jl; p_hashtable : jl; p_ownerLayerInterface : jl; p_gameInput : jl) return jl is
+impure function \DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput\(this : jl; p_hashtable : jl; p_ownerLayerInterface : jl; p_gameInput : jl) return jl is
     variable l_hashtable : jl;
     variable l_ownerLayerInterface : jl;
     variable l_gameInput : jl;
@@ -63,7 +63,7 @@ begin
     l_hashtable := p_hashtable;
     l_ownerLayerInterface := p_ownerLayerInterface;
     l_gameInput := p_gameInput;
-    l_visitorCanBeNull := \jm_get_1__hO\(l_hashtable, \BasicAI__sget_AI_VISITOR\);
+    l_visitorCanBeNull := \jm_get_1__hO__xAny\(l_hashtable, \BasicAI__sget_AI_VISITOR\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -81,7 +81,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_artificialIntelligenceInterface := \jm_getInstance_3__hOOO\(\BasicRandomAIFactory__new_0\, l_hashtable2, l_ownerLayerInterface, l_gameInput);
+    l_artificialIntelligenceInterface := \jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput\(\BasicRandomAIFactory__new_0\, l_hashtable2, l_ownerLayerInterface, l_gameInput);
     if (jexc /= 0) then
         return 0;
     end if;

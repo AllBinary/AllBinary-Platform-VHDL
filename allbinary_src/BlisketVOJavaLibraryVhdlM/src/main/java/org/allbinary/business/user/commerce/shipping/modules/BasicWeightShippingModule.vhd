@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicWeightShippingModule__m_getCost_1__pO\(this : jl; p_order : jl) return jl is
+impure function \BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface\(this : jl; p_order : jl) return jl is
     variable l_order : jl;
     variable l_basket : jl;
     variable l_money : jl;

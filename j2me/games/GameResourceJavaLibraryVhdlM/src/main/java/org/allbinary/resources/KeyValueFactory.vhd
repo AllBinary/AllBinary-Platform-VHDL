@@ -83,10 +83,10 @@ impure function \KeyValueFactory__m_get_1__pS\(this : jl; p_key : jl) return jl 
     variable l_key : jl;
 begin
     l_key := p_key;
-    if jt(jnot(\jm_containsKey_1__hO\(\KeyValueFactory__uget_MAP\(this), l_key))) then
+    if jt(jnot(\jm_containsKey_1__hO__xAny\(\KeyValueFactory__uget_MAP\(this), l_key))) then
         return l_key;
     end if;
-    return \jm_get_1__hO\(\KeyValueFactory__uget_MAP\(this), l_key);
+    return \jm_get_1__hO__xAny\(\KeyValueFactory__uget_MAP\(this), l_key);
     return 0;
 end function;
 

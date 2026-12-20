@@ -155,7 +155,7 @@ begin
                 exit;
             end if;
         end if;
-        return \StreamSource__new_1\(\jm_getInputStream_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoTemplateData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoTemplateData__s_getInstance_0\)), l_abPath));
+        return \StreamSource__new_1\(\jm_getInputStream_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoTemplateData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoTemplateData__s_getInstance_0\)), l_abPath));
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_TransformerException))) then

@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageRotationUtil__m_createRotatedImage_2__pOI\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
+impure function \ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
     variable l_originalImage : jl;
     variable l_rotationInDegrees : jl;
     variable l_image : jl;
@@ -111,7 +111,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_canvasSurface := \jm_getCanvasSurface_1__hO\(l_htmlImage, l_canvasImage);
+        l_canvasSurface := \jm_getCanvasSurface_1__hO__xCanvasImage\(l_htmlImage, l_canvasImage);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -123,7 +123,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_drawImage_3__hOUU\(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2));
+        jdisc := \jm_drawImage_3__hOUU\(l_canvasSurface, l_originalPlayNImage, jidiv(ji(0 - jm_width_0(l_originalPlayNImage)), 2), jidiv(ji(0 - jm_height_0(l_originalPlayNImage)), 2));
         if (jexc /= 0) then
             return 0;
         end if;

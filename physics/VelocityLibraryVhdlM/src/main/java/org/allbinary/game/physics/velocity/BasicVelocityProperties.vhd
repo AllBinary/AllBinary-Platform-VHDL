@@ -110,7 +110,7 @@ begin
     return \BasicVelocityProperties__uget_velocityZBasicDecimal\(this);
     return 0;
 end function;
-impure function \BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO\(this : jl; p_magnitudeBasicDecimal : jl; p_direction : jl; p_otherDirection : jl) return jl is
+impure function \BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction\(this : jl; p_magnitudeBasicDecimal : jl; p_direction : jl; p_otherDirection : jl) return jl is
     variable l_magnitudeBasicDecimal : jl;
     variable l_direction : jl;
     variable l_otherDirection : jl;
@@ -121,21 +121,21 @@ begin
     l_magnitudeBasicDecimal := p_magnitudeBasicDecimal;
     l_direction := p_direction;
     l_otherDirection := p_otherDirection;
-    l_angle := \jm_getAngle_1__hO\(\BasicVelocityProperties__uget_directionUtil\(this), l_direction);
+    l_angle := \jm_getAngle_1__hO__xDirection\(\BasicVelocityProperties__uget_directionUtil\(this), l_direction);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_otherAngle := \jm_getAngle_1__hO\(\BasicVelocityProperties__uget_directionUtil\(this), l_otherDirection);
+    l_otherAngle := \jm_getAngle_1__hO__xDirection\(\BasicVelocityProperties__uget_directionUtil\(this), l_otherDirection);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVelocityWithBigDecimal_3__hOOO\(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
+    jdisc := \jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle\(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO\(this : jl; p_magnitude : jl; p_direction : jl; p_otherDirection : jl) return jl is
+impure function \BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction\(this : jl; p_magnitude : jl; p_direction : jl; p_otherDirection : jl) return jl is
     variable l_magnitude : jl;
     variable l_direction : jl;
     variable l_otherDirection : jl;
@@ -146,21 +146,21 @@ begin
     l_magnitude := p_magnitude;
     l_direction := p_direction;
     l_otherDirection := p_otherDirection;
-    l_angle := \jm_getAngle_1__hO\(\BasicVelocityProperties__uget_directionUtil\(this), l_direction);
+    l_angle := \jm_getAngle_1__hO__xDirection\(\BasicVelocityProperties__uget_directionUtil\(this), l_direction);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_otherAngle := \jm_getAngle_1__hO\(\BasicVelocityProperties__uget_directionUtil\(this), l_otherDirection);
+    l_otherAngle := \jm_getAngle_1__hO__xDirection\(\BasicVelocityProperties__uget_directionUtil\(this), l_otherDirection);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVelocity_3__hLOO\(this, l_magnitude, l_angle, l_otherAngle);
+    jdisc := \jm_setVelocity_3__hLOO__xlong_Angle_Angle\(this, l_magnitude, l_angle, l_otherAngle);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO\(this : jl; p_magnitudeBasicDecimal : jl; p_direction : jl; p_otherDirection : jl) return jl is
+impure function \BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction\(this : jl; p_magnitudeBasicDecimal : jl; p_direction : jl; p_otherDirection : jl) return jl is
     variable l_magnitudeBasicDecimal : jl;
     variable l_direction : jl;
     variable l_otherDirection : jl;
@@ -171,21 +171,21 @@ begin
     l_magnitudeBasicDecimal := p_magnitudeBasicDecimal;
     l_direction := p_direction;
     l_otherDirection := p_otherDirection;
-    l_angle := \jm_getAngle_1__hO\(\BasicVelocityProperties__uget_directionUtil\(this), l_direction);
+    l_angle := \jm_getAngle_1__hO__xDirection\(\BasicVelocityProperties__uget_directionUtil\(this), l_direction);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_otherAngle := \jm_getAngle_1__hO\(\BasicVelocityProperties__uget_directionUtil\(this), l_otherDirection);
+    l_otherAngle := \jm_getAngle_1__hO__xDirection\(\BasicVelocityProperties__uget_directionUtil\(this), l_otherDirection);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addVelocityWithBigDecimal_3__hOOO\(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
+    jdisc := \jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle\(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO\(this : jl; p_magnitude : jl; p_direction : jl; p_otherDirection : jl) return jl is
+impure function \BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction\(this : jl; p_magnitude : jl; p_direction : jl; p_otherDirection : jl) return jl is
     variable l_magnitude : jl;
     variable l_direction : jl;
     variable l_otherDirection : jl;
@@ -196,21 +196,21 @@ begin
     l_magnitude := p_magnitude;
     l_direction := p_direction;
     l_otherDirection := p_otherDirection;
-    l_angle := \jm_getAngle_1__hO\(\BasicVelocityProperties__uget_directionUtil\(this), l_direction);
+    l_angle := \jm_getAngle_1__hO__xDirection\(\BasicVelocityProperties__uget_directionUtil\(this), l_direction);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_otherAngle := \jm_getAngle_1__hO\(\BasicVelocityProperties__uget_directionUtil\(this), l_otherDirection);
+    l_otherAngle := \jm_getAngle_1__hO__xDirection\(\BasicVelocityProperties__uget_directionUtil\(this), l_otherDirection);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addVelocity_3__hLOO\(this, l_magnitude, l_angle, l_otherAngle);
+    jdisc := \jm_addVelocity_3__hLOO__xlong_Angle_Angle\(this, l_magnitude, l_angle, l_otherAngle);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO\(this : jl; p_magnitudeBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle\(this : jl; p_magnitudeBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_magnitudeBasicDecimal : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -224,13 +224,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVelocity_3__hLOO\(this, l_magnitude, l_angle, l_otherAngle);
+    jdisc := \jm_setVelocity_3__hLOO__xlong_Angle_Angle\(this, l_magnitude, l_angle, l_otherAngle);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO\(this : jl; p_magnitudeBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle\(this : jl; p_magnitudeBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_magnitudeBasicDecimal : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -244,13 +244,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addVelocity_3__hLOO\(this, l_magnitude, l_angle, l_otherAngle);
+    jdisc := \jm_addVelocity_3__hLOO__xlong_Angle_Angle\(this, l_magnitude, l_angle, l_otherAngle);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicVelocityProperties__m_setVelocity_3__pLOO\(this : jl; p_magnitude : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle\(this : jl; p_magnitude : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_magnitude : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -265,7 +265,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicVelocityProperties__m_addVelocity_3__pLOO\(this : jl; p_magnitude : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle\(this : jl; p_magnitude : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_magnitude : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;

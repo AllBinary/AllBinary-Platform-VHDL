@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \KeySpecFactory__m_getInstance_2__pSA\(this : jl; p_algorithm : jl; p_keyData : jl) return jl is
+impure function \KeySpecFactory__m_getInstance_2__pSA__xString_byteA\(this : jl; p_algorithm : jl; p_keyData : jl) return jl is
     variable l_algorithm : jl;
     variable l_keyData : jl;
     variable l_tsUtil : jl;

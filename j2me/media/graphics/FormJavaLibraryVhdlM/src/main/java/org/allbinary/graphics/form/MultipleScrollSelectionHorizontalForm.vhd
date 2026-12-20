@@ -65,7 +65,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_2__hOO\(l_scrollSelectionForm, l_rectangle, l_formType);
+    jdisc := \jm_init_2__hOO__xRectangle_FormType\(l_scrollSelectionForm, l_rectangle, l_formType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -113,7 +113,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -128,7 +128,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MultipleScrollSelectionHorizontalForm__m_init_2__pOO\(this : jl; p_rectangle : jl; p_formType : jl) return jl is
+impure function \MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType\(this : jl; p_rectangle : jl; p_formType : jl) return jl is
     variable l_rectangle : jl;
     variable l_formType : jl;
     variable jdisc : jl;
@@ -136,7 +136,7 @@ impure function \MultipleScrollSelectionHorizontalForm__m_init_2__pOO\(this : jl
 begin
     l_rectangle := p_rectangle;
     l_formType := p_formType;
-    jdisc := \ScrollSelectionForm__m_init_2__hOO\(this, l_rectangle, l_formType);
+    jdisc := \ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType\(this, l_rectangle, l_formType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -163,7 +163,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -183,7 +183,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -197,11 +197,11 @@ begin
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    l_dx2 := ji((\jm_paintItem_5__hOIOII\(this, l_graphics, l_index, l_item, l_dx, l_dy) + \MultipleScrollSelectionHorizontalForm__uget_border\(this)));
+    l_dx2 := ji((\jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(this, l_graphics, l_index, l_item, l_dx, l_dy) + \MultipleScrollSelectionHorizontalForm__uget_border\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_4__hOIII\(\MultipleScrollSelectionHorizontalForm__uget_paintable\(this), l_graphics, l_index, l_dx, l_dy);
+    jdisc := \jm_paint_4__hOIII__xGraphics_int_int_int\(\MultipleScrollSelectionHorizontalForm__uget_paintable\(this), l_graphics, l_index, l_dx, l_dy);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -209,7 +209,7 @@ begin
     return l_dx;
     return 0;
 end function;
-impure function \MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -222,11 +222,11 @@ begin
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    jdisc := \jm_paintItem_5__hOIOII\(this, l_graphics, l_index, l_item, l_dx, l_dy);
+    jdisc := \jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(this, l_graphics, l_index, l_item, l_dx, l_dy);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_4__hOIII\(\MultipleScrollSelectionHorizontalForm__uget_paintable\(this), l_graphics, l_index, l_dx, l_dy);
+    jdisc := \jm_paint_4__hOIII__xGraphics_int_int_int\(\MultipleScrollSelectionHorizontalForm__uget_paintable\(this), l_graphics, l_index, l_dx, l_dy);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -238,7 +238,7 @@ begin
     return jm_getSelectedIndex_0(this);
     return 0;
 end function;
-impure function \MultipleScrollSelectionHorizontalForm__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_start : jl;
@@ -247,12 +247,12 @@ impure function \MultipleScrollSelectionHorizontalForm__m_paint_1__pO\(this : jl
     variable l_dy : jl;
     variable l_item : jl;
     variable l_index : jl;
-    variable jfirst_N77537 : boolean;
+    variable jfirst_N77557 : boolean;
     variable l_e : jl;
 begin
     l_graphics := p_graphics;
     loop
-        jdisc := \jm_process_1__hO\(\MultipleScrollSelectionHorizontalForm__uget_myFontProcessor\(this), l_graphics);
+        jdisc := \jm_process_1__hO__xGraphics\(\MultipleScrollSelectionHorizontalForm__uget_myFontProcessor\(this), l_graphics);
         if (jexc /= 0) then
             exit;
         end if;
@@ -266,7 +266,7 @@ begin
         end if;
         l_dx := \MultipleScrollSelectionHorizontalForm__uget_x\(this);
         l_dy := \MultipleScrollSelectionHorizontalForm__uget_y\(this);
-        jdisc := \jm_paint_1__hO\(\MultipleScrollSelectionHorizontalForm__uget_rectPaintable\(this), l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(\MultipleScrollSelectionHorizontalForm__uget_rectPaintable\(this), l_graphics);
         if (jexc /= 0) then
             exit;
         end if;
@@ -276,12 +276,12 @@ begin
         end if;
         l_item := 0;
         l_index := l_start;
-        jfirst_N77537 := true;
+        jfirst_N77557 := true;
         loop
-            if (not jfirst_N77537) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N77557) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N77537 := false;
+            jfirst_N77557 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -299,7 +299,7 @@ begin
                     end if;
                 end if;
             end if;
-            l_dx := \jm_paint_5__hOIOII\(\MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable\(this), l_graphics, l_index, l_item, l_dx, l_dy);
+            l_dx := \jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(\MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable\(this), l_graphics, l_index, l_item, l_dx, l_dy);
             if (jexc /= 0) then
                 exit;
             end if;

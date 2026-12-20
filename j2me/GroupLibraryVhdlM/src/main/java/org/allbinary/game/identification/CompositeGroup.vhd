@@ -74,7 +74,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CompositeGroup__m_add_1__pO\(this : jl; p_groupInterface : jl) return jl is
+impure function \CompositeGroup__m_add_1__pO__xGroup\(this : jl; p_groupInterface : jl) return jl is
     variable l_groupInterface : jl;
     variable l_commonStrings : jl;
     variable l_groupCommonFactory : jl;
@@ -114,17 +114,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\CompositeGroup__uget_list\(this), l_groupInterface);
+    jdisc := \jm_add_1__hO__xGroup\(\CompositeGroup__uget_list\(this), l_groupInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CompositeGroup__m_isInGroup_1__pO\(this : jl; p_groupInterface : jl) return jl is
+impure function \CompositeGroup__m_isInGroup_1__pO__xGroup\(this : jl; p_groupInterface : jl) return jl is
     variable l_groupInterface : jl;
 begin
     l_groupInterface := p_groupInterface;
-    if jt(\jm_contains_1__hO\(\CompositeGroup__uget_list\(this), l_groupInterface)) then
+    if jt(\jm_contains_1__hO__xGroup\(\CompositeGroup__uget_list\(this), l_groupInterface)) then
         return 1;
     else
         return 0;

@@ -75,20 +75,20 @@ begin
     return jm_getSize_0(this);
     return 0;
 end function;
-impure function \SpriteIndexedAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_index : jl;
-    variable jfirst_N73762 : boolean;
+    variable jfirst_N73789 : boolean;
     variable jdisc : jl;
 begin
     l_basicColor := p_basicColor;
     l_index := 0;
-    jfirst_N73762 := true;
+    jfirst_N73789 := true;
     loop
-        if (not jfirst_N73762) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73789) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73762 := false;
+        jfirst_N73789 := false;
         if (not (l_index < jr_alen(\SpriteIndexedAnimation__uget_basicColorArray\(this)))) then
             exit;
         end if;
@@ -114,7 +114,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SpriteIndexedAnimation__m_paintFrame_4__pOIII\(this : jl; p_graphics : jl; p_frame : jl; p_x : jl; p_y : jl) return jl is
+impure function \SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_frame : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_frame : jl;
     variable l_x : jl;
@@ -133,13 +133,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\SpriteIndexedAnimation__uget_sprite\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\SpriteIndexedAnimation__uget_sprite\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \SpriteIndexedAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -152,18 +152,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\SpriteIndexedAnimation__uget_sprite\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\SpriteIndexedAnimation__uget_sprite\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \SpriteIndexedAnimation__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \SpriteIndexedAnimation__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\SpriteIndexedAnimation__uget_sprite\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\SpriteIndexedAnimation__uget_sprite\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -222,7 +222,7 @@ begin
     return jm_getSize_0(this);
     return 0;
 end function;
-impure function \SpriteIndexedAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \SpriteIndexedAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;

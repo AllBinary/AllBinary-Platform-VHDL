@@ -76,23 +76,23 @@ begin
     end if;
     return this;
 end function;
-impure function \PlayerComposite__m_addPlayerListener_1__pO\(this : jl; p_playerListener : jl) return jl is
+impure function \PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener\(this : jl; p_playerListener : jl) return jl is
     variable l_playerListener : jl;
     variable jdisc : jl;
 begin
     l_playerListener := p_playerListener;
-    jdisc := \jm_addPlayerListener_1__hO\(\PlayerComposite__uget_player\(this), l_playerListener);
+    jdisc := \jm_addPlayerListener_1__hO__xPlayerListener\(\PlayerComposite__uget_player\(this), l_playerListener);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PlayerComposite__m_removePlayerListener_1__pO\(this : jl; p_playerListener : jl) return jl is
+impure function \PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener\(this : jl; p_playerListener : jl) return jl is
     variable l_playerListener : jl;
     variable jdisc : jl;
 begin
     l_playerListener := p_playerListener;
-    jdisc := \jm_removePlayerListener_1__hO\(\PlayerComposite__uget_player\(this), l_playerListener);
+    jdisc := \jm_removePlayerListener_1__hO__xPlayerListener\(\PlayerComposite__uget_player\(this), l_playerListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -136,12 +136,12 @@ begin
     return jm_getTimeBase_0((\PlayerComposite__uget_player\(this)));
     return 0;
 end function;
-impure function \PlayerComposite__m_setTimeBase_1__pO\(this : jl; p_timeBase : jl) return jl is
+impure function \PlayerComposite__m_setTimeBase_1__pO__xTimeBase\(this : jl; p_timeBase : jl) return jl is
     variable l_timeBase : jl;
     variable jdisc : jl;
 begin
     l_timeBase := p_timeBase;
-    jdisc := \jm_setTimeBase_1__hO\((\PlayerComposite__uget_player\(this)), l_timeBase);
+    jdisc := \jm_setTimeBase_1__hO__xTimeBase\((\PlayerComposite__uget_player\(this)), l_timeBase);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -228,7 +228,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        return ((-1));
+        return (-1);
     end if;
     if (jexc /= 0) then
         return 0;

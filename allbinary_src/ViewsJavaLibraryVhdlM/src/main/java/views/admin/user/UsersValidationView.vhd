@@ -61,7 +61,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \UsersValidationView__uset_userVector\(this, \jm_getUsersWithRole_1__hO\(\UserEntityFactory__s_getInstance_0\, l_userRole));
+    jdisc := \UsersValidationView__uset_userVector\(this, \jm_getUsersWithRole_1__hO__xUserRole\(\UserEntityFactory__s_getInstance_0\, l_userRole));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -136,7 +136,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \UsersValidationView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UsersValidationView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

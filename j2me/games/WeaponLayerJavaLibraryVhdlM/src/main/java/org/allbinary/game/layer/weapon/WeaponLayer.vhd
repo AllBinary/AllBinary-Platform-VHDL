@@ -81,7 +81,7 @@ begin
     end if;
     jdisc := \WeaponLayer__initFields\(this);
     jdisc := \WeaponLayer__uset_initAnimationInterface\(this, l_animationInterface);
-    jdisc := \jm_setAnimationInterface_1__hO\(this, l_animationInterface);
+    jdisc := \jm_setAnimationInterface_1__hO__xAnimation\(this, l_animationInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,12 +102,12 @@ begin
     end if;
     return this;
 end function;
-impure function \WeaponLayer__m_setCollidableInferface_1__pO\(this : jl; p_collidableInferface : jl) return jl is
+impure function \WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior\(this : jl; p_collidableInferface : jl) return jl is
     variable l_collidableInferface : jl;
     variable jdisc : jl;
 begin
     l_collidableInferface := p_collidableInferface;
-    jdisc := \MultiPlayerGameLayer__m_setCollidableInferface_1__hO\(this, l_collidableInferface);
+    jdisc := \MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior\(this, l_collidableInferface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -131,7 +131,7 @@ begin
     jdisc := \WeaponLayer__uset_z\(this, l_z);
     return 0;
 end function;
-impure function \WeaponLayer__m_init_5__pOIIOO\(this : jl; p_sourceLayerInterface : jl; p_angle : jl; p_otherAngle : jl; p_weaponProperties : jl; p_scoreable : jl) return jl is
+impure function \WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface\(this : jl; p_sourceLayerInterface : jl; p_angle : jl; p_otherAngle : jl; p_weaponProperties : jl; p_scoreable : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -144,7 +144,7 @@ begin
     l_otherAngle := p_otherAngle;
     l_weaponProperties := p_weaponProperties;
     l_scoreable := p_scoreable;
-    jdisc := \jm_setWeaponPropertiesP_1__hO\(this, l_weaponProperties);
+    jdisc := \jm_setWeaponPropertiesP_1__hO__xWeaponProperties\(this, l_weaponProperties);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,11 +156,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setOwnerLayerInterface_1__hO\(this, l_sourceLayerInterface);
+    jdisc := \jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer\(this, l_sourceLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_1__hO\(\WeaponLayer__uget_collidableWeaponBehavior\(this), l_sourceLayerInterface);
+    jdisc := \jm_init_1__hO__xAllBinaryLayer\(\WeaponLayer__uget_collidableWeaponBehavior\(this), l_sourceLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -207,7 +207,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WeaponLayer__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_indexedAnimationInterface : jl;
     variable l_currentFrame : jl;
@@ -350,7 +350,7 @@ begin
     return \WeaponLayer__uget_initDamage\(this);
     return 0;
 end function;
-impure function \WeaponLayer__m_setAnimationInterface_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \WeaponLayer__m_setAnimationInterface_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
     variable jdisc : jl;
 begin
@@ -368,7 +368,7 @@ begin
     return \WeaponLayer__uget_initAnimationInterface\(this);
     return 0;
 end function;
-impure function \WeaponLayer__m_setInitAnimationInterfaceP_1__pO\(this : jl; p_initAnimationInterface : jl) return jl is
+impure function \WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation\(this : jl; p_initAnimationInterface : jl) return jl is
     variable l_initAnimationInterface : jl;
     variable jdisc : jl;
 begin
@@ -386,7 +386,7 @@ begin
     return \WeaponLayer__uget_sourceLayerInterface\(this);
     return 0;
 end function;
-impure function \WeaponLayer__m_setOwnerLayerInterface_1__pO\(this : jl; p_sourceLayerInterface : jl) return jl is
+impure function \WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer\(this : jl; p_sourceLayerInterface : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable jdisc : jl;
 begin
@@ -394,7 +394,7 @@ begin
     jdisc := \WeaponLayer__uset_sourceLayerInterface\(this, l_sourceLayerInterface);
     return 0;
 end function;
-impure function \WeaponLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \WeaponLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_viewPosition : jl;
     variable jdisc : jl;
@@ -404,13 +404,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(\WeaponLayer__uget_animationInterface\(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))));
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\WeaponLayer__uget_animationInterface\(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WeaponLayer__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \WeaponLayer__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_viewPosition : jl;
     variable jdisc : jl;
@@ -420,7 +420,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintThreedXYZ_4__hOIII\(\WeaponLayer__uget_animationInterface\(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))));
+    jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(\WeaponLayer__uget_animationInterface\(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -431,7 +431,7 @@ begin
     return \WeaponLayer__uget_movement\(this);
     return 0;
 end function;
-impure function \WeaponLayer__m_setMovement_1__pO\(this : jl; p_movement : jl) return jl is
+impure function \WeaponLayer__m_setMovement_1__pO__xMovement\(this : jl; p_movement : jl) return jl is
     variable l_movement : jl;
     variable jdisc : jl;
 begin
@@ -456,7 +456,7 @@ begin
     return \WeaponLayer__uget_multiPlayerType\(this);
     return 0;
 end function;
-impure function \WeaponLayer__m_setWeaponPropertiesP_1__pO\(this : jl; p_weaponProperties : jl) return jl is
+impure function \WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties\(this : jl; p_weaponProperties : jl) return jl is
     variable l_weaponProperties : jl;
     variable jdisc : jl;
 begin
@@ -474,12 +474,12 @@ begin
     return 1;
     return 0;
 end function;
-impure function \WeaponLayer__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \WeaponLayer__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable jdisc : jl;
 begin
     l_gl := p_gl;
-    jdisc := \jm_set_1__hO\(\WeaponLayer__uget_initAnimationInterface\(this), l_gl);
+    jdisc := \jm_set_1__hO__xGL\(\WeaponLayer__uget_initAnimationInterface\(this), l_gl);
     if (jexc /= 0) then
         return 0;
     end if;

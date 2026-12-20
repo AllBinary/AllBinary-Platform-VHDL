@@ -94,15 +94,15 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_setAccountName_1__hO\(this, \jm_get_1__hS\(l_hashMap, \EmailServerConfigurationData__sget_ACCOUNT\));
+    jdisc := \jm_setAccountName_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, \EmailServerConfigurationData__sget_ACCOUNT\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPassword_1__hO\(this, \jm_get_1__hS\(l_hashMap, \EmailServerConfigurationData__sget_PASSWORD\));
+    jdisc := \jm_setPassword_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, \EmailServerConfigurationData__sget_PASSWORD\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSmtpServer_1__hO\(this, \jm_get_1__hS\(l_hashMap, \EmailServerConfigurationData__sget_SERVER\));
+    jdisc := \jm_setSmtpServer_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, \EmailServerConfigurationData__sget_SERVER\));
     if (jexc /= 0) then
         return 0;
     end if;

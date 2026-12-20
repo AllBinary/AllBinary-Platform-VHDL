@@ -64,7 +64,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LogoImageFileUtil__m_saveFiles_1__pO\(this : jl; p_fileItem : jl) return jl is
+impure function \LogoImageFileUtil__m_saveFiles_1__pO__xFileItem\(this : jl; p_fileItem : jl) return jl is
     variable l_fileItem : jl;
     variable jdisc : jl;
     variable l_originalImageFile : jl;
@@ -90,7 +90,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_write_2__hOO\(\FileUtil__s_getInstance_0\, \ByteArrayInputStream__new_1\(jm_get_0(l_fileItem)), l_originalImageFile);
+    jdisc := \jm_write_2__hOO__xByteArrayInputStream_AbFile\(\FileUtil__s_getInstance_0\, \ByteArrayInputStream__new_1\(jm_get_0(l_fileItem)), l_originalImageFile);
     if (jexc /= 0) then
         return 0;
     end if;

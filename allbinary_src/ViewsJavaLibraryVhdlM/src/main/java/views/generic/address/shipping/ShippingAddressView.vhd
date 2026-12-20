@@ -74,7 +74,7 @@ begin
     return \ShippingAddressView__uget_request\(this);
     return 0;
 end function;
-impure function \ShippingAddressView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ShippingAddressView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_formNode : jl;
     variable jdisc : jl;
@@ -86,7 +86,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_formNode, \jm_toXmlNode_1__hO\(\ShippingAddressView__uget_streetAddress\(this), l_document));
+        jdisc := \jm_appendChild_1__hU\(l_formNode, \jm_toXmlNode_1__hO__xDocument\(\ShippingAddressView__uget_streetAddress\(this), l_document));
         if (jexc /= 0) then
             exit;
         end if;
@@ -115,11 +115,11 @@ end function;
 impure function \ShippingAddressView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \StatesView__new_0\);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, \StatesView__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

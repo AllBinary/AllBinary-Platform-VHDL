@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RemoteHighScoresProcessor__m_process_3__pOOO\(this : jl; p_remoteHighScores : jl; p_abeClientInformation : jl; p_gameInfo : jl) return jl is
+impure function \RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_GameInfo\(this : jl; p_remoteHighScores : jl; p_abeClientInformation : jl; p_gameInfo : jl) return jl is
     variable l_remoteHighScores : jl;
     variable l_abeClientInformation : jl;
     variable l_gameInfo : jl;
@@ -120,7 +120,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_update_1__hO\(l_remoteHighScores, l_resultHashtable);
+        jdisc := \jm_update_1__hO__xABHashtable\(l_remoteHighScores, l_resultHashtable);
         if (jexc /= 0) then
             return 0;
         end if;

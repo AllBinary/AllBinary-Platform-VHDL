@@ -43,11 +43,11 @@ begin
         return 0;
     end if;
     jdisc := \TransformInfoCustomUriTransformer__initFields\(this);
-    l_transformInfoObjectConfigInterface := \jm_getInstance_2__hOO\(\TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
+    l_transformInfoObjectConfigInterface := \jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface\(\TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setURIResolver_1__hO\(this, \CustomUriResolver__new_2\(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this)));
+    jdisc := \jm_setURIResolver_1__hO__xURIResolver\(this, \CustomUriResolver__new_2\(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this)));
     if (jexc /= 0) then
         return 0;
     end if;

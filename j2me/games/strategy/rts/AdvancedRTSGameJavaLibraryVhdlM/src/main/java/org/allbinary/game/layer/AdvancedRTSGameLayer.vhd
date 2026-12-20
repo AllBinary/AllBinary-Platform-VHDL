@@ -105,14 +105,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setWaypointBehavior_1__hO\(this, \WaypointBehaviorBase__new_0\);
+    jdisc := \jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase\(this, \WaypointBehaviorBase__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
     jdisc := \AdvancedRTSGameLayer__uset_shakeListener\(this, jgetf_shakeListener(l_advancedRTSProperties));
     jdisc := \AdvancedRTSGameLayer__uset_vibration\(this, jgetf_vibration(l_advancedRTSProperties));
     jdisc := \AdvancedRTSGameLayer__uset_duration\(this, jgetf_duration(l_advancedRTSProperties));
-    jdisc := \jm_setParentLayer_1__hO\(this, l_parentLayer);
+    jdisc := \jm_setParentLayer_1__hO__xPathFindingLayerInterface\(this, l_parentLayer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -130,12 +130,12 @@ begin
     end if;
     return this;
 end function;
-impure function \AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO\(this : jl; p_geographicMapInterface : jl) return jl is
+impure function \AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap\(this : jl; p_geographicMapInterface : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable jdisc : jl;
 begin
     l_geographicMapInterface := p_geographicMapInterface;
-    jdisc := \RTSLayer__m_updateWaypointBehavior_1__hO\(this, l_geographicMapInterface);
+    jdisc := \RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap\(this, l_geographicMapInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -145,7 +145,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AdvancedRTSGameLayer__m_initVisibility_1__pO\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
+impure function \AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable l_advancedRTSPlayerLayerInterface : jl;
     variable jdisc : jl;
@@ -165,16 +165,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \AdvancedRTSGameLayer__m_construct_1__pO\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
+impure function \AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable jdisc : jl;
 begin
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-    jdisc := \RTSLayer__m_construct_1__hO\(this, l_rtsPlayerLayerInterface);
+    jdisc := \RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface\(this, l_rtsPlayerLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_initVisibility_1__hO\(this, l_rtsPlayerLayerInterface);
+    jdisc := \jm_initVisibility_1__hO__xRTSPlayerLayerInterface\(this, l_rtsPlayerLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -218,7 +218,7 @@ begin
     return \AdvancedRTSGameLayer__uget_parentLayer\(this);
     return 0;
 end function;
-impure function \AdvancedRTSGameLayer__m_setParentLayer_1__pO\(this : jl; p_parentLayer : jl) return jl is
+impure function \AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface\(this : jl; p_parentLayer : jl) return jl is
     variable l_parentLayer : jl;
     variable jdisc : jl;
 begin
@@ -231,7 +231,7 @@ begin
     return \AdvancedRTSGameLayer__uget_waypointBehaviorBase\(this);
     return 0;
 end function;
-impure function \AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO\(this : jl; p_unitWaypointHelper : jl) return jl is
+impure function \AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase\(this : jl; p_unitWaypointHelper : jl) return jl is
     variable l_unitWaypointHelper : jl;
     variable jdisc : jl;
 begin
@@ -274,7 +274,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \AdvancedRTSGameLayer__m_buildingChase_2__pOO\(this : jl; p_allbinaryLayer : jl; p_cellPosition : jl) return jl is
+impure function \AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition\(this : jl; p_allbinaryLayer : jl; p_cellPosition : jl) return jl is
     variable l_allbinaryLayer : jl;
     variable l_cellPosition : jl;
     variable l_geographicMapCellPosition : jl;
@@ -290,7 +290,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_buildingDirection := \jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO\(\GeographicMapDirectionUtil__s_getInstance_0\, l_geographicMapCellPosition, l_cellPosition);
+    l_buildingDirection := \jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition\(\GeographicMapDirectionUtil__s_getInstance_0\, l_geographicMapCellPosition, l_cellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -442,7 +442,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_update_1__hO\(\AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase\(this), l_geographicMapInterface);
+    jdisc := \jm_update_1__hO__xBasicGeographicMap\(\AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase\(this), l_geographicMapInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -489,7 +489,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AdvancedRTSGameLayer__m_onDestroyed_1__pO\(this : jl; p_destroyedEvent : jl) return jl is
+impure function \AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent\(this : jl; p_destroyedEvent : jl) return jl is
     variable l_destroyedEvent : jl;
     variable l_layerInterface : jl;
     variable jdisc : jl;

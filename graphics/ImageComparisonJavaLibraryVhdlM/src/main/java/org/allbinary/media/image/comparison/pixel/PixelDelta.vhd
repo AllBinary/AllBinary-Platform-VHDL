@@ -43,11 +43,11 @@ begin
         return 0;
     end if;
     jdisc := \PixelDelta__initFields\(this);
-    jdisc := \jm_setPoint_1__hO\(this, l_point);
+    jdisc := \jm_setPoint_1__hO__xGPoint\(this, l_point);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setColorDelta_1__hO\(this, l_colorDelta);
+    jdisc := \jm_setColorDelta_1__hO__xColorDelta\(this, l_colorDelta);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -82,7 +82,7 @@ begin
     jdisc := \PixelDelta__clinit\;
     l_point := p_point;
     l_colorDelta := p_colorDelta;
-    return jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\StringMaker__new_0\, \jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, l_point)), jgetf_UNDERSCORE(\CommonSeps__s_getInstance_0\)), jm_toString_0(jm_getKey_0(l_colorDelta))));
+    return jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\StringMaker__new_0\, \jm_hashCode_1__hO__xGPoint\(\TsUtil__s_getInstance_0\, l_point)), jgetf_UNDERSCORE(\CommonSeps__s_getInstance_0\)), jm_toString_0(jm_getKey_0(l_colorDelta))));
     return 0;
 end function;
 impure function \PixelDelta__m_getPoint_0\(this : jl) return jl is
@@ -90,7 +90,7 @@ begin
     return \PixelDelta__uget_point\(this);
     return 0;
 end function;
-impure function \PixelDelta__m_setPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \PixelDelta__m_setPoint_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin
@@ -103,7 +103,7 @@ begin
     return \PixelDelta__uget_colorDelta\(this);
     return 0;
 end function;
-impure function \PixelDelta__m_setColorDelta_1__pO\(this : jl; p_colorDelta : jl) return jl is
+impure function \PixelDelta__m_setColorDelta_1__pO__xColorDelta\(this : jl; p_colorDelta : jl) return jl is
     variable l_colorDelta : jl;
     variable jdisc : jl;
 begin

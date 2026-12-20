@@ -53,7 +53,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListener_1__hO\(\CompleteMotionGestureInputEventHandler__s_getInstance_0\, \GameKeyFromMotionGestureEventListener__new_0\);
+    jdisc := \jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener\(\CompleteMotionGestureInputEventHandler__s_getInstance_0\, \GameKeyFromMotionGestureEventListener__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -71,7 +71,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO\(this : jl; p_list : jl) return jl is
+impure function \ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_configuration : jl;
     variable l_commandActionsList : jl;
@@ -99,7 +99,7 @@ begin
     jfirst_N69522 := true;
     loop
         if (not jfirst_N69522) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N69522 := false;
         if (not (l_index >= 0)) then
@@ -109,12 +109,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (\jm_isMotionGestureArrayEquals_1__hO\(l_association, l_list) = 1) then
+        if (\jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList\(l_association, l_list) = 1) then
             l_completeMotionGestureInputEvent := jm_getCommandAction_0(l_association);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\CompleteMotionGestureInputEventHandler__s_getInstance_0\, l_completeMotionGestureInputEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent\(\CompleteMotionGestureInputEventHandler__s_getInstance_0\, l_completeMotionGestureInputEvent);
             if (jexc /= 0) then
                 exit;
             end if;

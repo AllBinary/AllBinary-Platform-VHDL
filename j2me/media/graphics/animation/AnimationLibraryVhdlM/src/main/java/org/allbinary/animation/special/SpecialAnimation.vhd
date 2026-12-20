@@ -81,7 +81,7 @@ impure function \SpecialAnimation__m_nextFrame_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     l_indexedAnimationBehavior := (\SpecialAnimation__uget_animationBehaviorP\(this));
-    jdisc := jsetf_loopIndex(l_indexedAnimationBehavior, ji((jgetf_loopIndex(l_indexedAnimationBehavior) + 1)));
+    jdisc := jsetf_loopIndex(l_indexedAnimationBehavior, ji(jgetf_loopIndex(l_indexedAnimationBehavior) + 1));
     return 0;
 end function;
 impure function \SpecialAnimation__m_setLastFrame_0\(this : jl) return jl is

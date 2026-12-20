@@ -67,7 +67,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicInputMappingHelpPaintable__m_update_2__pOO\(this : jl; p_selectedGameKey : jl; p_selectedInput : jl) return jl is
+impure function \BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input\(this : jl; p_selectedGameKey : jl; p_selectedInput : jl) return jl is
     variable l_selectedGameKey : jl;
     variable l_selectedInput : jl;
     variable l_gameKeyMapping : jl;
@@ -105,7 +105,7 @@ begin
     jfirst_N69665 := true;
     loop
         if (not jfirst_N69665) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69665 := false;
         if (not (l_index < l_size)) then
@@ -119,7 +119,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_list := \jm_getMappedInput_1__hO\(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
+        l_list := \jm_getMappedInput_1__hO__xGameKey\(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
         if (jexc /= 0) then
             exit;
         end if;
@@ -127,7 +127,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(\jm_get_1__hO\(this, l_list)))));
+        jdisc := jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(\jm_get_1__hO__xBasicArrayList\(this, l_list)))));
         if (jexc /= 0) then
             exit;
         end if;
@@ -135,13 +135,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \HelpPaintable__m_setInputInfoP_1__hA\(this, l_keyInfo);
+    jdisc := \HelpPaintable__m_setInputInfoP_1__hA__xStringA\(this, l_keyInfo);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicInputMappingHelpPaintable__m_get_1__pO\(this : jl; p_keyList : jl) return jl is
+impure function \BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList\(this : jl; p_keyList : jl) return jl is
     variable l_keyList : jl;
     variable l_commonSeps : jl;
     variable l_stringBuffer : jl;
@@ -171,7 +171,7 @@ begin
     jfirst_N70340 := true;
     loop
         if (not jfirst_N70340) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70340 := false;
         if (not (l_index < l_size)) then

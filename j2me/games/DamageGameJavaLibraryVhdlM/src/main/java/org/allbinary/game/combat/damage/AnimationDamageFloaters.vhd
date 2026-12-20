@@ -43,7 +43,7 @@ impure function \AnimationDamageFloaters__init_4\(this : jl; p_layerInterface : 
     variable l_dy : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N71420 : boolean;
+    variable jfirst_N71435 : boolean;
 begin
     l_layerInterface := p_layerInterface;
     l_animationInterfaceArray := p_animationInterfaceArray;
@@ -56,12 +56,12 @@ begin
     jdisc := \AnimationDamageFloaters__initFields\(this);
     jdisc := \AnimationDamageFloaters__uset_animationInterfaceArray\(this, l_animationInterfaceArray);
     l_index := ji((jr_alen(\AnimationDamageFloaters__uget_animationInterfaceArray\(this)) - 1));
-    jfirst_N71420 := true;
+    jfirst_N71435 := true;
     loop
-        if (not jfirst_N71420) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N71435) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N71420 := false;
+        jfirst_N71435 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -114,13 +114,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \AnimationDamageFloaters__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AnimationDamageFloaters__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_viewPosition : jl;
     variable l_x : jl;
     variable l_y : jl;
     variable l_index : jl;
-    variable jfirst_N72148 : boolean;
+    variable jfirst_N72163 : boolean;
     variable l_animationInterface : jl;
     variable l_delta : jl;
     variable jdisc : jl;
@@ -143,12 +143,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N72148 := true;
+        jfirst_N72163 := true;
         loop
-            if (not jfirst_N72148) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72163) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N72148 := false;
+            jfirst_N72163 := false;
             if (not (l_index < jr_alen(\AnimationDamageFloaters__uget_animationInterfaceArray\(this)))) then
                 exit;
             end if;
@@ -161,7 +161,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_paintXY_3__hOII\(l_animationInterface, l_graphics, ji((l_x + \AnimationDamageFloaters__uget_dx\(this))), ji((ji((l_y - l_delta)) + \AnimationDamageFloaters__uget_dy\(this))));
+                jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(l_animationInterface, l_graphics, ji((l_x + \AnimationDamageFloaters__uget_dx\(this))), ji((ji((l_y - l_delta)) + \AnimationDamageFloaters__uget_dy\(this))));
                 if (jexc /= 0) then
                     exit;
                 end if;

@@ -102,7 +102,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TouchButtonFactory__m_toggle_2__pZO\(this : jl; p_save : jl; p_list : jl) return jl is
+impure function \TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList\(this : jl; p_save : jl; p_list : jl) return jl is
     variable l_save : jl;
     variable l_list : jl;
     variable jdisc : jl;
@@ -129,7 +129,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TouchButtonFactory__m_setList_1__pO\(this : jl; p_list : jl) return jl is
+impure function \TouchButtonFactory__m_setList_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable jdisc : jl;
 begin

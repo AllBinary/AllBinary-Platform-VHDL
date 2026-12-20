@@ -66,7 +66,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_read_1__hA\(\LineReader__uget_idFile\(this), l_bytes);
+        jdisc := \jm_read_1__hA__xbyteA\(\LineReader__uget_idFile\(this), l_bytes);
         if (jexc /= 0) then
             exit;
         end if;
@@ -111,7 +111,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (l_nextIndex = ((-1))) then
+        if (l_nextIndex = (-1)) then
             return 0;
         end if;
         return 1;
@@ -142,7 +142,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (l_nextIndex = ((-1))) then
+        if (l_nextIndex = (-1)) then
             jdisc := jthrow(\Exception__new_1\(jr_str("next() should have been called first")));
             if (jexc /= 0) then
                 exit;

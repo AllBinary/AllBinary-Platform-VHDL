@@ -91,7 +91,7 @@ begin
     return \WebCommandProcessor__sget_instance\;
     return 0;
 end function;
-impure function \WebCommandProcessor__m_process_3__pOOO\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
+impure function \WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
     variable l_midletCommandListener : jl;
     variable l_command : jl;
     variable l_canvas : jl;
@@ -113,7 +113,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_putExtra_2__hSO\(l_intent, jgetf_URL(\WebCommandProcessor__uget_aboutCommandProcessor\(this)), \jm_removeAt_1__hI\(\WebCommandProcessor__uget_list\(this), 0));
+        jdisc := \jm_putExtra_2__hSO__xString_String\(l_intent, jgetf_URL(\WebCommandProcessor__uget_aboutCommandProcessor\(this)), \jm_removeAt_1__hI\(\WebCommandProcessor__uget_list\(this), 0));
         if (jexc /= 0) then
             exit;
         end if;
@@ -121,7 +121,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_startActivity_1__hO\(l_context, l_intent);
+        jdisc := \jm_startActivity_1__hO__xIntent\(l_context, l_intent);
         if (jexc /= 0) then
             exit;
         end if;

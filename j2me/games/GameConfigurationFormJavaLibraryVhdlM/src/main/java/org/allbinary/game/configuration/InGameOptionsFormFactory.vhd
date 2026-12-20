@@ -89,7 +89,7 @@ begin
     return \InGameOptionsFormFactory__sget_instance\;
     return 0;
 end function;
-impure function \InGameOptionsFormFactory__m_init_5__pOOSOO\(this : jl; p_commandListener : jl; p_initInterface : jl; p_title : jl; p_backgrounBasicColor : jl; p_foregroundBasicColor : jl) return jl is
+impure function \InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor\(this : jl; p_commandListener : jl; p_initInterface : jl; p_title : jl; p_backgrounBasicColor : jl; p_foregroundBasicColor : jl) return jl is
     variable l_commandListener : jl;
     variable l_initInterface : jl;
     variable l_title : jl;

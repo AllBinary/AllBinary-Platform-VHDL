@@ -83,7 +83,7 @@ begin
     return \ZipFileUtil__sget_instance\;
     return 0;
 end function;
-impure function \ZipFileUtil__m_create_2__pSO\(this : jl; p_outFilename : jl; p_fileBasicArrayList : jl) return jl is
+impure function \ZipFileUtil__m_create_2__pSO__xString_BasicArrayList\(this : jl; p_outFilename : jl; p_fileBasicArrayList : jl) return jl is
     variable l_outFilename : jl;
     variable l_fileBasicArrayList : jl;
     variable l_zipFile : jl;
@@ -117,7 +117,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_outputStream := \ZipOutputStream__new_1\(\AbFileOutputStream__s_createFromAbFile_1__hO\(l_zipFile));
+        l_outputStream := \ZipOutputStream__new_1\(\AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile\(l_zipFile));
         if (jexc /= 0) then
             exit;
         end if;
@@ -143,7 +143,7 @@ begin
         jfirst_N72468 := true;
         loop
             if (not jfirst_N72468) then
-                l_i := ji((l_i + 1));
+                l_i := ji(l_i + 1);
             end if;
             jfirst_N72468 := false;
             if (not (l_i < l_size)) then
@@ -176,15 +176,15 @@ begin
                     exit;
                 end if;
                 loop
-                    l_fileInputStream := \AbFileInputStream__s_createFromAbFile_1__hO\(l_file);
+                    l_fileInputStream := \AbFileInputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_putNextEntry_1__hO\(l_outputStream, \ZipEntry__new_1\(jm_getPath_0(l_file)));
+                    jdisc := \jm_putNextEntry_1__hO__xZipEntry\(l_outputStream, \ZipEntry__new_1\(jm_getPath_0(l_file)));
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_get_3__hOOA\(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray);
+                    jdisc := \jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA\(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -192,7 +192,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_close_1__hO\(l_streamUtil, l_fileInputStream);
+                    jdisc := \jm_close_1__hO__xAbFileInputStream\(l_streamUtil, l_fileInputStream);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -210,12 +210,12 @@ begin
                     exit;
                 end if;
             end if;
-            l_current := ji((l_current + 1));
+            l_current := ji(l_current + 1);
         end loop;
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_close_1__hO\(l_streamUtil, l_outputStream);
+        jdisc := \jm_close_1__hO__xZipOutputStream\(l_streamUtil, l_outputStream);
         if (jexc /= 0) then
             exit;
         end if;
@@ -234,7 +234,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ZipFileUtil__m_unzip_3__pSOS\(this : jl; p_path : jl; p_zipFile : jl; p_fileName : jl) return jl is
+impure function \ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String\(this : jl; p_path : jl; p_zipFile : jl; p_fileName : jl) return jl is
     variable l_path : jl;
     variable l_zipFile : jl;
     variable l_fileName : jl;
@@ -258,7 +258,7 @@ begin
     end if;
     l_inputStream := 0;
     loop
-        l_inputStream := \ZipInputStream__new_1\(\AbFileInputStream__s_createFromAbFile_1__hO\(l_zipFile));
+        l_inputStream := \ZipInputStream__new_1\(\AbFileInputStream__s_createFromAbFile_1__hO__xAbFile\(l_zipFile));
         if (jexc /= 0) then
             exit;
         end if;
@@ -324,11 +324,11 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_dataOutputStream := \jm_getInstanceForAbFile_1__hO\(\DataOutputStreamFactory__s_getInstance_0\, l_entryFile);
+                l_dataOutputStream := \jm_getInstanceForAbFile_1__hO__xAbFile\(\DataOutputStreamFactory__s_getInstance_0\, l_entryFile);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_write_3__hOOA\(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer);
+                jdisc := \jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA\(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -345,7 +345,7 @@ begin
     end loop;
     jsave_N73424 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_inputStream);
+    jdisc := \jm_close_1__hO__xZipInputStream\(\StreamUtil__s_getInstance_0\, l_inputStream);
     if (jexc /= 0) then
         return 0;
     end if;

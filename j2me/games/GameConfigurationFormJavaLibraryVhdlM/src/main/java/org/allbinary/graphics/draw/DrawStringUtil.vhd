@@ -83,7 +83,7 @@ begin
     return \DrawStringUtil__sget_instance\;
     return 0;
 end function;
-impure function \DrawStringUtil__m_drawCenterString_6__pOSIIII\(this : jl; p_graphics : jl; p_string : jl; p_offset : jl; p_length : jl; p_x : jl; p_y : jl) return jl is
+impure function \DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int\(this : jl; p_graphics : jl; p_string : jl; p_offset : jl; p_length : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_string : jl;
     variable l_offset : jl;
@@ -124,7 +124,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DrawStringUtil__m_drawCenterStrings_6__pOAIIII\(this : jl; p_graphics : jl; p_stringArray : jl; p_maxWidth : jl; p_charHeight : jl; p_x : jl; p_y : jl) return jl is
+impure function \DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int\(this : jl; p_graphics : jl; p_stringArray : jl; p_maxWidth : jl; p_charHeight : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_stringArray : jl;
     variable l_maxWidth : jl;
@@ -141,15 +141,14 @@ impure function \DrawStringUtil__m_drawCenterStrings_6__pOAIIII\(this : jl; p_gr
     variable l_offset : jl;
     variable l_currentLength : jl;
     variable l_size : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
-    variable jtmp3 : jl;
-    variable jtmp4 : jl;
-    variable jtmp5 : jl;
-    variable jtmp6 : jl;
-    variable jtmp7 : jl;
-    variable jtmp8 : jl;
-    variable jtmp9 : jl;
+    variable jtmp_N69853 : jl;
+    variable jtmp_N69861 : jl;
+    variable jtmp_N69869 : jl;
+    variable jtmp_N69877 : jl;
+    variable jtmp_N69885 : jl;
+    variable jtmp_N69897 : jl;
+    variable jtmp_N69919 : jl;
+    variable jtmp_N69927 : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
@@ -163,7 +162,7 @@ begin
     jfirst_N69122 := true;
     loop
         if (not jfirst_N69122) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69122 := false;
         if (not (l_index < jr_alen(l_stringArray))) then
@@ -198,7 +197,7 @@ begin
                 end if;
                 if (ji((l_offset + l_currentLength)) /= l_size) then
                     while ((l_currentLength > 0) and (\jm_charAt_1__hI\(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) /= 32)) loop
-                        l_currentLength := ji((l_currentLength - 1));
+                        l_currentLength := ji(l_currentLength - 1);
                     end loop;
                     if (jexc /= 0) then
                         exit;
@@ -207,17 +206,16 @@ begin
                         l_currentLength := l_linePortion;
                     end if;
                 end if;
-                jtmp4 := this;
-                jtmp5 := l_graphics;
-                jtmp6 := l_string;
-                jtmp7 := l_offset;
-                jtmp8 := l_currentLength;
-                jtmp9 := l_x;
-                jtmp3 := l_y;
-                jtmp2 := l_index;
-                jtmp1 := l_extraLines;
+                jtmp_N69853 := l_graphics;
+                jtmp_N69861 := l_string;
+                jtmp_N69869 := l_offset;
+                jtmp_N69877 := l_currentLength;
+                jtmp_N69885 := l_x;
+                jtmp_N69897 := l_y;
+                jtmp_N69919 := l_index;
+                jtmp_N69927 := l_extraLines;
                 l_extraLines := ji(l_extraLines + 1);
-                jdisc := \jm_drawCenterString_6__hOSIIII\(jtmp4, jtmp5, jtmp6, jtmp7, jtmp8, jtmp9, ji((jtmp3 + (ji(((ji((jtmp2 + jtmp1))) * l_charHeight))))));
+                jdisc := \jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int\(this, jtmp_N69853, jtmp_N69861, jtmp_N69869, jtmp_N69877, jtmp_N69885, ji((jtmp_N69897 + (ji(((ji((jtmp_N69919 + jtmp_N69927))) * l_charHeight))))));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -227,7 +225,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_extraLines := ji((l_extraLines - 1));
+            l_extraLines := ji(l_extraLines - 1);
         end if;
     end loop;
     if (jexc /= 0) then

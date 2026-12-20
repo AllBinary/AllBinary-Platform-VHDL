@@ -85,12 +85,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \PositionWidget__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PositionWidget__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \BasicHud__m_paintString_2__hOS\(this, l_graphics, \PositionWidget__uget_positionString\(this));
+    jdisc := \BasicHud__m_paintString_2__hOS__xGraphics_String\(this, l_graphics, \PositionWidget__uget_positionString\(this));
     if (jexc /= 0) then
         return 0;
     end if;

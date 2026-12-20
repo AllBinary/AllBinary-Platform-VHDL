@@ -99,7 +99,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \Security__s_addProvider_1__hO\(l_sunJce);
+        jdisc := \Security__s_addProvider_1__hO__xProvider\(l_sunJce);
         if (jexc /= 0) then
             exit;
         end if;
@@ -111,7 +111,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbBasicCrypt__uset_secretKey\(this, \jm_generateSecret_1__hO\(l_keyFactory, l_keySpec));
+        jdisc := \AbBasicCrypt__uset_secretKey\(this, \jm_generateSecret_1__hO__xKeySpec\(l_keyFactory, l_keySpec));
         if (jexc /= 0) then
             exit;
         end if;
@@ -138,7 +138,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbBasicCrypt__m_encrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \AbBasicCrypt__m_encrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable jdisc : jl;
     variable l_ivArray : jl;
@@ -159,7 +159,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_encrypted := \jm_doFinal_1__hA\(\AbBasicCrypt__uget_cipher\(this), l_array);
+        l_encrypted := \jm_doFinal_1__hA__xbyteA\(\AbBasicCrypt__uget_cipher\(this), l_array);
         if (jexc /= 0) then
             exit;
         end if;
@@ -175,7 +175,7 @@ begin
         jfirst_N67833 := true;
         loop
             if (not jfirst_N67833) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N67833 := false;
             if (not (l_index < jr_alen(l_ivArray))) then
@@ -193,7 +193,7 @@ begin
         jfirst_N67968 := true;
         loop
             if (not jfirst_N67968) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N67968 := false;
             if (not (l_index < jr_alen(l_encrypted))) then
@@ -224,7 +224,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbBasicCrypt__m_decrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \AbBasicCrypt__m_decrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable jdisc : jl;
     variable l_ivArray : jl;
@@ -249,7 +249,7 @@ begin
         jfirst_N68380 := true;
         loop
             if (not jfirst_N68380) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N68380 := false;
             if (not (l_index < 8)) then
@@ -275,7 +275,7 @@ begin
         jfirst_N68642 := true;
         loop
             if (not jfirst_N68642) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N68642 := false;
             if (not (l_index < jr_alen(l_array))) then
@@ -289,7 +289,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_decrypted := \jm_doFinal_1__hA\(\AbBasicCrypt__uget_cipher\(this), l_result);
+        l_decrypted := \jm_doFinal_1__hA__xbyteA\(\AbBasicCrypt__uget_cipher\(this), l_result);
         if (jexc /= 0) then
             exit;
         end if;

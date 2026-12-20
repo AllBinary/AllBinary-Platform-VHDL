@@ -79,7 +79,7 @@ begin
     return \ScreenListenerHandler__sget_instance\;
     return 0;
 end function;
-impure function \ScreenListenerHandler__m_setListener_1__pO\(this : jl; p_screenListenerInterface : jl) return jl is
+impure function \ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface\(this : jl; p_screenListenerInterface : jl) return jl is
     variable l_screenListenerInterface : jl;
     variable jdisc : jl;
 begin

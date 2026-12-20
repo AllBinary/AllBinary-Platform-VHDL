@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MotionEventProcessor__m_process_1__pO\(this : jl; p_motionEvent : jl) return jl is
+impure function \MotionEventProcessor__m_process_1__pO__xMotionEvent\(this : jl; p_motionEvent : jl) return jl is
     variable l_motionEvent : jl;
 begin
     l_motionEvent := p_motionEvent;

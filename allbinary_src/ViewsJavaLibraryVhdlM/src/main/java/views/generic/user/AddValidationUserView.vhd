@@ -46,7 +46,7 @@ begin
         return 0;
     end if;
     jdisc := \AddValidationUserView__initFields\(this);
-    jdisc := \AddValidationUserView__uset_user\(this, \NewUserFactory__s_getInstance_1__hO\(l_transformInfoInterface));
+    jdisc := \AddValidationUserView__uset_user\(this, \NewUserFactory__s_getInstance_1__hO__xTransformInfoInterface\(l_transformInfoInterface));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -152,7 +152,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \AddValidationUserView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \AddValidationUserView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

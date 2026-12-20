@@ -57,7 +57,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TagHelperFactory__m_getInstance_2__pOO\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
+impure function \TagHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
     variable l_hashMap : jl;
     variable l_pageContext : jl;
     variable jdisc : jl;

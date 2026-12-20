@@ -67,7 +67,7 @@ impure function \BasicDirectionAIHelper__m_turnAI_1__pI\(this : jl; p_frame : jl
     variable l_degrees : jl;
 begin
     l_frame := p_frame;
-    l_keyDirection := ((-1));
+    l_keyDirection := (-1);
     l_directionAngle := \jm_getFrameAngle_1__hI\(jm_getAngleIncrementInfo_0(\BasicDirectionAIHelper__uget_angleInfo\(this)), l_frame);
     if (jexc /= 0) then
         return 0;
@@ -96,7 +96,7 @@ begin
     return l_keyDirection;
     return 0;
 end function;
-impure function \BasicDirectionAIHelper__m_getAIKeyPressed_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable l_angle : jl;
 begin
@@ -112,14 +112,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO\(this : jl; p_geographicMapDirectionData : jl) return jl is
+impure function \BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection\(this : jl; p_geographicMapDirectionData : jl) return jl is
     variable l_geographicMapDirectionData : jl;
     variable l_keyDirection : jl;
     variable l_angleIncrementInfo : jl;
     variable l_directionFactory : jl;
 begin
     l_geographicMapDirectionData := p_geographicMapDirectionData;
-    l_keyDirection := ((-1));
+    l_keyDirection := (-1);
     l_angleIncrementInfo := jm_getAngleIncrementInfo_0(\BasicDirectionAIHelper__uget_angleInfo\(this));
     if (jexc /= 0) then
         return 0;

@@ -82,13 +82,13 @@ end function;
 impure function \TerrainEventCircularStaticPool__m_init_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_initAllBinaryEventCircularPool_1__hO\(\TerrainEventCircularStaticPool__uget_EVENT_POOL\(this), \TerrainEventFactory__new_0\);
+    jdisc := \jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory\(\TerrainEventCircularStaticPool__uget_EVENT_POOL\(this), \TerrainEventFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \TerrainEventCircularStaticPool__m_getNext_1__pO\(this : jl; p_basicTerrainInfo : jl) return jl is
+impure function \TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo\(this : jl; p_basicTerrainInfo : jl) return jl is
     variable l_basicTerrainInfo : jl;
     variable l_trackingEvent : jl;
     variable jdisc : jl;
@@ -98,7 +98,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicTerrainInfoForCircularStaticPool_1__hO\(l_trackingEvent, l_basicTerrainInfo);
+    jdisc := \jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo\(l_trackingEvent, l_basicTerrainInfo);
     if (jexc /= 0) then
         return 0;
     end if;

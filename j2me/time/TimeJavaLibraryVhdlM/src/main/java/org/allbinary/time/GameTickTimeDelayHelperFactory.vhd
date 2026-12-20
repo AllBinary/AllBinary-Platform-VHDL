@@ -38,7 +38,7 @@ begin
     end if;
     \GameTickTimeDelayHelperFactory__sinit\ := 1;
     jdisc := \Object__clinit\;
-    \GameTickTimeDelayHelperFactory__sv_instance\ := \GameTickTimeDelayHelper__new_1\(((-1)));
+    \GameTickTimeDelayHelperFactory__sv_instance\ := \GameTickTimeDelayHelper__new_1\((-1));
     return 0;
 end function;
 impure function \GameTickTimeDelayHelperFactory__initFields\(this : jl) return jl is

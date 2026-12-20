@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryTiledLayer__m_setCells_1__pA\(this : jl; p_mapTwoDArray : jl) return jl is
+impure function \AllBinaryTiledLayer__m_setCells_1__pA__xintAA\(this : jl; p_mapTwoDArray : jl) return jl is
     variable l_mapTwoDArray : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
@@ -152,7 +152,7 @@ begin
     jfirst_N70274 := true;
     loop
         if (not jfirst_N70274) then
-            l_col := ji((l_col + 1));
+            l_col := ji(l_col + 1);
         end if;
         jfirst_N70274 := false;
         if (not (l_col < l_columns)) then
@@ -162,7 +162,7 @@ begin
         jfirst_N70282 := true;
         loop
             if (not jfirst_N70282) then
-                l_row := ji((l_row + 1));
+                l_row := ji(l_row + 1);
             end if;
             jfirst_N70282 := false;
             if (not (l_row < l_rows)) then
@@ -182,7 +182,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryTiledLayer__m_updateCells_3__pAII\(this : jl; p_mapTwoDArray : jl; p_fromTileId : jl; p_toTileId : jl) return jl is
+impure function \AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int\(this : jl; p_mapTwoDArray : jl; p_fromTileId : jl; p_toTileId : jl) return jl is
     variable l_mapTwoDArray : jl;
     variable l_fromTileId : jl;
     variable l_toTileId : jl;
@@ -209,7 +209,7 @@ begin
     jfirst_N70632 := true;
     loop
         if (not jfirst_N70632) then
-            l_col := ji((l_col + 1));
+            l_col := ji(l_col + 1);
         end if;
         jfirst_N70632 := false;
         if (not (l_col < l_columns)) then
@@ -219,7 +219,7 @@ begin
         jfirst_N70640 := true;
         loop
             if (not jfirst_N70640) then
-                l_row := ji((l_row + 1));
+                l_row := ji(l_row + 1);
             end if;
             jfirst_N70640 := false;
             if (not (l_row < l_rows)) then
@@ -250,13 +250,13 @@ begin
     return jr_classNameOf(this);
     return 0;
 end function;
-impure function \AllBinaryTiledLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryTiledLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \AllBinaryTiledLayer__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
@@ -293,17 +293,17 @@ impure function \AllBinaryTiledLayer__m_getCell_2__pII\(this : jl; p_col : jl; p
 begin
     l_col := p_col;
     l_row := p_row;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \AllBinaryTiledLayer__m_getColumns_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \AllBinaryTiledLayer__m_getRows_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \AllBinaryTiledLayer__m_setCell_3__pIII\(this : jl; p_col : jl; p_row : jl; p_tileIndex : jl) return jl is

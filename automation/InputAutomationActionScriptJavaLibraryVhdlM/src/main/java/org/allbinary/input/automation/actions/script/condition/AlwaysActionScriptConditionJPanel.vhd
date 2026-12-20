@@ -122,7 +122,7 @@ begin
     return \AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog\(this);
     return 0;
 end function;
-impure function \AlwaysActionScriptConditionJPanel__m_setAlwaysActionJDialog_1__pO\(this : jl; p_alwaysActionJDialog : jl) return jl is
+impure function \AlwaysActionScriptConditionJPanel__m_setAlwaysActionJDialog_1__pO__xJDialog\(this : jl; p_alwaysActionJDialog : jl) return jl is
     variable l_alwaysActionJDialog : jl;
     variable jdisc : jl;
 begin
@@ -163,7 +163,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog\(this), \Dimension__new_2\(250, 150));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog\(this), \Dimension__new_2\(250, 150));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -175,7 +175,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\AlwaysActionScriptConditionJPanel__uget_okJButton\(this), \AlwaysActionScriptConditionJPanel_1__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\AlwaysActionScriptConditionJPanel__uget_okJButton\(this), \AlwaysActionScriptConditionJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -183,7 +183,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setModel_1__hO\(\AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox\(this), \DefaultComboBoxModel__new_1\(jr_arrayOf(jl_vec'(jr_str("true"), jr_str("false")))));
+    jdisc := \jm_setModel_1__hO__xDefaultComboBoxModel\(\AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox\(this), \DefaultComboBoxModel__new_1\(jr_arrayOf(jl_vec'(jr_str("true"), jr_str("false")))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -191,19 +191,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(jm_getContentPane_0(\AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog\(this)), l_alwaysActionJDialogLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(jm_getContentPane_0(\AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog\(this)), l_alwaysActionJDialogLayout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_alwaysActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_alwaysActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_alwaysActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addGroup_1__hU\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout), 47, 47, 47), \jm_addComponent_1__hO\(\jm_addGroup_2__hUU\(\jm_createParallelGroup_2__hUZ\(l_alwaysActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\), 0), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \jm_addComponent_4__hOUUU\(\jm_addPreferredGap_3__hUUI\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout), \AlwaysActionScriptConditionJPanel__uget_jLabel2\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\), \AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), \AlwaysActionScriptConditionJPanel__uget_titleJLabel\(this)))), \jm_addComponent_1__hO\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout), 79, 79, 79), \AlwaysActionScriptConditionJPanel__uget_okJButton\(this)))), 45, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_alwaysActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_alwaysActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_alwaysActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addGroup_1__hU\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout), 47, 47, 47), \jm_addComponent_1__hO__xJLabel\(\jm_addGroup_2__hUU\(\jm_createParallelGroup_2__hUZ\(l_alwaysActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\), 0), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \jm_addComponent_4__hOUUU\(\jm_addPreferredGap_3__hUUI\(\jm_addComponent_1__hO__xJLabel\(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout), \AlwaysActionScriptConditionJPanel__uget_jLabel2\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\), \AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), \AlwaysActionScriptConditionJPanel__uget_titleJLabel\(this)))), \jm_addComponent_1__hO__xJButton\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout), 79, 79, 79), \AlwaysActionScriptConditionJPanel__uget_okJButton\(this)))), 45, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_alwaysActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_alwaysActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jm_addContainerGap_0(\jm_addComponent_1__hO\(\jm_addGap_3__hIII\(\jm_addGroup_1__hU\(\jm_addGap_3__hIII\(\jm_addComponent_1__hO\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout)), \AlwaysActionScriptConditionJPanel__uget_titleJLabel\(this)), 20, 20, 20), \jm_addComponent_1__hO\(\jm_addComponent_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_alwaysActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \AlwaysActionScriptConditionJPanel__uget_jLabel2\(this))), 15, 15, 15), \AlwaysActionScriptConditionJPanel__uget_okJButton\(this)))));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_alwaysActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_alwaysActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jm_addContainerGap_0(\jm_addComponent_1__hO__xJButton\(\jm_addGap_3__hIII\(\jm_addGroup_1__hU\(\jm_addGap_3__hIII\(\jm_addComponent_1__hO__xJLabel\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout)), \AlwaysActionScriptConditionJPanel__uget_titleJLabel\(this)), 20, 20, 20), \jm_addComponent_1__hO__xJLabel\(\jm_addComponent_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_alwaysActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \AlwaysActionScriptConditionJPanel__uget_jLabel2\(this))), 15, 15, 15), \AlwaysActionScriptConditionJPanel__uget_okJButton\(this)))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AlwaysActionScriptConditionJPanel__u_setMinimumSize_1__hO\(this, \Dimension__new_2\(100, 0));
+    jdisc := \AlwaysActionScriptConditionJPanel__u_setMinimumSize_1__hO__xDimension\(this, \Dimension__new_2\(100, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -211,7 +211,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton\(this), \AlwaysActionScriptConditionJPanel_2__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton\(this), \AlwaysActionScriptConditionJPanel_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -223,21 +223,21 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO\(\jm_addPreferredGap_3__hUII\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_layout), \AlwaysActionScriptConditionJPanel__uget_jLabel1\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), 33, \Short__sget_MAX_VALUE\), \AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton\(this))));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_3__hUII\(\jm_addComponent_1__hO__xJLabel\(jm_createSequentialGroup_0(l_layout), \AlwaysActionScriptConditionJPanel__uget_jLabel1\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), 33, \Short__sget_MAX_VALUE\), \AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \AlwaysActionScriptConditionJPanel__uget_jLabel1\(this)), \AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton\(this))));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \AlwaysActionScriptConditionJPanel__uget_jLabel1\(this)), \AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AlwaysActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \AlwaysActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -252,7 +252,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AlwaysActionScriptConditionJPanel__m_alwaysActionJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \AlwaysActionScriptConditionJPanel__m_alwaysActionJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -290,12 +290,12 @@ begin
     end if;
     return this;
 end function;
-impure function \AlwaysActionScriptConditionJPanel_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \AlwaysActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \AlwaysActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \AlwaysActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -328,12 +328,12 @@ begin
     end if;
     return this;
 end function;
-impure function \AlwaysActionScriptConditionJPanel_2__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \AlwaysActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \AlwaysActionScriptConditionJPanel_2__u_alwaysActionJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \AlwaysActionScriptConditionJPanel_2__u_alwaysActionJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

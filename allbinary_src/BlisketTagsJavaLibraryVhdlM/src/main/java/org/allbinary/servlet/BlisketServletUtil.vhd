@@ -73,7 +73,7 @@ begin
     return \BlisketServletUtil__sget_instance\;
     return 0;
 end function;
-impure function \BlisketServletUtil__m_init_1__pO\(this : jl; p_request : jl) return jl is
+impure function \BlisketServletUtil__m_init_1__pO__xHttpServletRequest\(this : jl; p_request : jl) return jl is
     variable l_request : jl;
     variable l_urlGlobals : jl;
     variable jdisc : jl;
@@ -87,7 +87,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \URLGLOBALS__s_init_1__hO\(l_urlGlobals);
+    jdisc := \URLGLOBALS__s_init_1__hO__xAppUrlGlobals\(l_urlGlobals);
     if (jexc /= 0) then
         return 0;
     end if;

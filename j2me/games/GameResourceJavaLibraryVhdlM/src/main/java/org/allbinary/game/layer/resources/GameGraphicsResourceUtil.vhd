@@ -145,10 +145,10 @@ begin
     elsif jt(\jm_isFeature_1__hU\(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) then
         l_graphicsFeature := jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory);
     end if;
-    return \jm_getStringForFeature_1__hO\(this, l_graphicsFeature);
+    return \jm_getStringForFeature_1__hO__xGraphicsFeature\(this, l_graphicsFeature);
     return 0;
 end function;
-impure function \GameGraphicsResourceUtil__m_getStringForFeature_1__pO\(this : jl; p_graphicsFeature : jl) return jl is
+impure function \GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature\(this : jl; p_graphicsFeature : jl) return jl is
     variable l_graphicsFeature : jl;
     variable l_stringBuffer : jl;
     variable l_graphicsFeatureFactory : jl;

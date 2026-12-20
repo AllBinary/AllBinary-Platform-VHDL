@@ -107,7 +107,7 @@ begin
     l_filePath := p_filePath;
     l_lineNumberReader := 0;
     loop
-        jdisc := \jm_init_2__hOS\(this, l_lineNumberReader, l_filePath);
+        jdisc := \jm_init_2__hOS__xLineNumberReader_String\(this, l_lineNumberReader, l_filePath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -132,7 +132,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Cpu__m_init_2__pOS\(this : jl; p_lineNumberReader : jl; p_filePath : jl) return jl is
+impure function \Cpu__m_init_2__pOS__xLineNumberReader_String\(this : jl; p_lineNumberReader : jl; p_filePath : jl) return jl is
     variable l_lineNumberReader : jl;
     variable l_filePath : jl;
     variable l_fileReader : jl;
@@ -144,7 +144,7 @@ impure function \Cpu__m_init_2__pOS\(this : jl; p_lineNumberReader : jl; p_fileP
     variable l_key : jl;
     variable l_valueIndex : jl;
     variable l_value : jl;
-    variable jsave_N89439 : jl;
+    variable jsave_N89445 : jl;
 begin
     l_lineNumberReader := p_lineNumberReader;
     l_filePath := p_filePath;
@@ -263,7 +263,7 @@ begin
         end if;
         exit;
     end loop;
-    jsave_N89439 := jexc;
+    jsave_N89445 := jexc;
     jexc := 0;
     if (l_lineNumberReader /= 0) then
         jdisc := jm_close_0(l_lineNumberReader);
@@ -272,7 +272,7 @@ begin
         end if;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N89439;
+        jexc := jsave_N89445;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -319,14 +319,14 @@ begin
     return \jm_get_1__hU\(\Cpu__uget_cpuHashMap\(this), \CpuInfo__sget_CACHESIZE\);
     return 0;
 end function;
-impure function \Cpu__m_compareTo_1__pO\(this : jl; p_cpuInterface : jl) return jl is
+impure function \Cpu__m_compareTo_1__pO__xCpuInterface\(this : jl; p_cpuInterface : jl) return jl is
     variable l_cpuInterface : jl;
 begin
     l_cpuInterface := p_cpuInterface;
     return 1;
     return 0;
 end function;
-impure function \Cpu__m_compareTo_1__pO\(this : jl; p_componentInterface : jl) return jl is
+impure function \Cpu__m_compareTo_1__pO__xHardwareComponentInterface\(this : jl; p_componentInterface : jl) return jl is
     variable l_componentInterface : jl;
 begin
     l_componentInterface := p_componentInterface;

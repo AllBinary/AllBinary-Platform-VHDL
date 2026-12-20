@@ -149,7 +149,7 @@ impure function \PaymentTransactionHelper__m_restore_0\(this : jl) return jl is
 begin
     loop
         l_success := jr_str("Restore Successful");
-        l_result := \jm_restoreTable_2__hOO\(\AbSqlTableUtil__s_getInstance_0\, \TransactionEntity__new_0\, \PaymentTransactionHelper__uget_portion\(this));
+        l_result := \jm_restoreTable_2__hOO__xTransactionEntity_Portion\(\AbSqlTableUtil__s_getInstance_0\, \TransactionEntity__new_0\, \PaymentTransactionHelper__uget_portion\(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -188,7 +188,7 @@ impure function \PaymentTransactionHelper__m_backup_0\(this : jl) return jl is
 begin
     loop
         l_success := jr_str("Restore Successful");
-        l_result := \jm_backupTable_1__hO\(\AbSqlTableUtil__s_getInstance_0\, \TransactionEntity__new_0\);
+        l_result := \jm_backupTable_1__hO__xTransactionEntity\(\AbSqlTableUtil__s_getInstance_0\, \TransactionEntity__new_0\);
         if (jexc /= 0) then
             exit;
         end if;

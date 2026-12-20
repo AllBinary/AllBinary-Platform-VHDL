@@ -38,7 +38,7 @@ begin
     end if;
     \LoadedShaderManager__sinit\ := 1;
     jdisc := \Object__clinit\;
-    \LoadedShaderManager__sv_instance\ := \ShaderManager__new_2\(((-1)), ((-1)));
+    \LoadedShaderManager__sv_instance\ := \ShaderManager__new_2\((-1), (-1));
     return 0;
 end function;
 impure function \LoadedShaderManager__initFields\(this : jl) return jl is

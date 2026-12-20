@@ -85,7 +85,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameNotificationHud__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -96,7 +96,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameNotificationHud__m_onGameNotificationEvent_1__pO\(this : jl; p_gameNotificationEvent : jl) return jl is
+impure function \GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent\(this : jl; p_gameNotificationEvent : jl) return jl is
     variable l_gameNotificationEvent : jl;
     variable jdisc : jl;
 begin
@@ -114,7 +114,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameNotificationHud__m_add_4__pSOOO\(this : jl; p_string : jl; p_seconds : jl; p_basicColor : jl; p_permanent : jl) return jl is
+impure function \GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean\(this : jl; p_string : jl; p_seconds : jl; p_basicColor : jl; p_permanent : jl) return jl is
     variable l_string : jl;
     variable l_seconds : jl;
     variable l_basicColor : jl;
@@ -130,7 +130,7 @@ impure function \GameNotificationHud__m_processTick_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \GameNotificationHud__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GameNotificationHud__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

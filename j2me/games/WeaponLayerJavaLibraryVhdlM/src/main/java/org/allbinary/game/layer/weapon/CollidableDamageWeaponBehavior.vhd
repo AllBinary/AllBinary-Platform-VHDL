@@ -67,7 +67,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CollidableDamageWeaponBehavior__m_init_1__pO\(this : jl; p_sourceLayerInterface : jl) return jl is
+impure function \CollidableDamageWeaponBehavior__m_init_1__pO__xAllBinaryLayer\(this : jl; p_sourceLayerInterface : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable jdisc : jl;
 begin
@@ -76,51 +76,51 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setOwnerLayerInterface_1__hO\(\CollidableDamageWeaponBehavior__uget_collisionHelper\(this), l_sourceLayerInterface);
+    jdisc := \jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer\(\CollidableDamageWeaponBehavior__uget_collisionHelper\(this), l_sourceLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CollidableDamageWeaponBehavior__m_isCollision_2__pOO\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
+impure function \CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collisionLayer : jl;
 begin
     l_ownerLayer := p_ownerLayer;
     l_collisionLayer := p_collisionLayer;
-    if jt(\jm_isCollidable_1__hO\(\CollidableDamageWeaponBehavior__uget_collisionHelper\(this), l_collisionLayer)) then
+    if jt(\jm_isCollidable_1__hO__xCollidableCompositeLayer\(\CollidableDamageWeaponBehavior__uget_collisionHelper\(this), l_collisionLayer)) then
         if (jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) /= jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) then
-            return \CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO\(this, l_ownerLayer, l_collisionLayer);
+            return \CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this, l_ownerLayer, l_collisionLayer);
         end if;
     end if;
     return 0;
     return 0;
 end function;
-impure function \CollidableDamageWeaponBehavior__m_collide_2__pOO\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
+impure function \CollidableDamageWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collisionLayer : jl;
     variable jdisc : jl;
 begin
     l_ownerLayer := p_ownerLayer;
     l_collisionLayer := p_collisionLayer;
-    jdisc := \CollidableDestroyableDamageableBehavior__m_collide_2__hOO\(this, l_ownerLayer, l_collisionLayer);
+    jdisc := \CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this, l_ownerLayer, l_collisionLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     jdisc := \CollidableDamageWeaponBehavior__uset_collided\(this, 1);
     return 0;
 end function;
-impure function \CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable l_layerInterface : jl;
 begin
     l_ownerLayer := p_ownerLayer;
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
-    if jt(\jm_isCollidable_1__hO\(\CollidableDamageWeaponBehavior__uget_collisionHelper\(this), l_collidableInterfaceCompositeInterface)) then
+    if jt(\jm_isCollidable_1__hO__xCollidableCompositeLayer\(\CollidableDamageWeaponBehavior__uget_collisionHelper\(this), l_collidableInterfaceCompositeInterface)) then
         l_layerInterface := l_collidableInterfaceCompositeInterface;
         if (jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) /= jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)) then
-            if jt(\jm_isCollision_2__hOO\(\CollidableDamageWeaponBehavior__uget_layerCollisionUtil\(this), l_ownerLayer, l_layerInterface)) then
+            if jt(\jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer\(\CollidableDamageWeaponBehavior__uget_layerCollisionUtil\(this), l_ownerLayer, l_layerInterface)) then
                 return 1;
             end if;
         end if;
@@ -128,21 +128,21 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CollidableDamageWeaponBehavior__m_collideInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableDamageWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable jdisc : jl;
 begin
     l_ownerLayer := p_ownerLayer;
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
-    jdisc := \jm_process_2__hOO\(\CollidableDamageWeaponBehavior__uget_damageUtil\(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    jdisc := \jm_process_2__hOO__xDamageableInterface_DamageableInterface\(\CollidableDamageWeaponBehavior__uget_damageUtil\(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     jdisc := \CollidableDamageWeaponBehavior__uset_collided\(this, 1);
     return 0;
 end function;
-impure function \CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;

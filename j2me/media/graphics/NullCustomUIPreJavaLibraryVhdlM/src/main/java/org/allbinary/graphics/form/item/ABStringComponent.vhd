@@ -67,7 +67,7 @@ begin
     return jgetf_WHITE(\BasicColorFactory__s_getInstance_0\);
     return 0;
 end function;
-impure function \ABStringComponent__m_setForegroundBasicColor_1__pO\(this : jl; p_foregroundBasicColor : jl) return jl is
+impure function \ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor\(this : jl; p_foregroundBasicColor : jl) return jl is
     variable l_foregroundBasicColor : jl;
 begin
     l_foregroundBasicColor := p_foregroundBasicColor;

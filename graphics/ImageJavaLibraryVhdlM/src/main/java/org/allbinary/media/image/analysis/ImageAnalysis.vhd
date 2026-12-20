@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageAnalysis__m_process_2__pAO\(this : jl; p_bufferedImageArray : jl; p_colorRangeInterface : jl) return jl is
+impure function \ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface\(this : jl; p_bufferedImageArray : jl; p_colorRangeInterface : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_colorRangeInterface : jl;
     variable l_commonStrings : jl;
@@ -107,7 +107,7 @@ begin
     jfirst_N69377 := true;
     loop
         if (not jfirst_N69377) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69377 := false;
         if (not (l_index < jr_alen(l_bufferedImageArray))) then
@@ -156,7 +156,7 @@ begin
     jfirst_N69755 := true;
     loop
         if (not jfirst_N69755) then
-            l_indexY := ji((l_indexY + 1));
+            l_indexY := ji(l_indexY + 1);
         end if;
         jfirst_N69755 := false;
         if (not (l_indexY < jm_getHeight_0(l_bufferedImage))) then
@@ -166,7 +166,7 @@ begin
         jfirst_N69763 := true;
         loop
             if (not jfirst_N69763) then
-                l_indexX := ji((l_indexX + 1));
+                l_indexX := ji(l_indexX + 1);
             end if;
             jfirst_N69763 := false;
             if (not (l_indexX < jm_getWidth_0(l_bufferedImage))) then
@@ -176,7 +176,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_colorCacheable := \jm_get_1__hO\(\ColorCacheFactory__s_getInstance_0\, l_keyInteger);
+            l_colorCacheable := \jm_get_1__hO__xInteger\(\ColorCacheFactory__s_getInstance_0\, l_keyInteger);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -184,7 +184,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \ImageAnalysis__s_processColorRangeResults_3__hOOO\(l_imageAnalysisResults, l_colorRangeInterface, l_color);
+            jdisc := \ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color\(l_imageAnalysisResults, l_colorRangeInterface, l_color);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -245,7 +245,7 @@ begin
     l_imageAnalysisResults := p_imageAnalysisResults;
     l_colorRangeInterface := p_colorRangeInterface;
     l_color := p_color;
-    if jt(\jm_isInRange_1__hO\(l_colorRangeInterface, l_color)) then
+    if jt(\jm_isInRange_1__hO__xColor\(l_colorRangeInterface, l_color)) then
         jdisc := jm_addMatchingPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults));
         if (jexc /= 0) then
             return 0;

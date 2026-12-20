@@ -87,7 +87,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII\(this : jl; p_hashtable : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int\(this : jl; p_hashtable : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_hashtable : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -106,7 +106,7 @@ begin
 end function;
 impure function \CountedPickedUpLayerInterfaceFactory__m_getTotal_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \CountedPickedUpLayerInterfaceFactory__m_getId_0\(this : jl) return jl is

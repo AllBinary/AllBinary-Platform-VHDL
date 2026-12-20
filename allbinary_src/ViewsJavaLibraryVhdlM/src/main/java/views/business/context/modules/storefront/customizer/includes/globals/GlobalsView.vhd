@@ -67,20 +67,20 @@ end function;
 impure function \GlobalsView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \GlobalsView__uget_globalsValidation\(this));
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, \GlobalsView__uget_globalsValidation\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GlobalsView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GlobalsView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_e : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
     loop
-        return \jm_toXmlNode_1__hO\(\GlobalsView__uget_globalsValidation\(this), l_document);
+        return \jm_toXmlNode_1__hO__xDocument\(\GlobalsView__uget_globalsValidation\(this), l_document);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

@@ -63,7 +63,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicArrayListPool__m_remove_1__pO\(this : jl; p_key : jl) return jl is
+impure function \BasicArrayListPool__m_remove_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable l_size : jl;
 begin
@@ -75,11 +75,11 @@ begin
     if (l_size > 0) then
         return \jm_removeAt_1__hI\(\BasicArrayListPool__uget_buffers\(this), ji((l_size - 1)));
     else
-        return \jm_getInstance_1__hO\(\BasicArrayListPool__uget_cacheableInterfaceFactoryInterface\(this), l_key);
+        return \jm_getInstance_1__hO__xAny\(\BasicArrayListPool__uget_cacheableInterfaceFactoryInterface\(this), l_key);
     end if;
     return 0;
 end function;
-impure function \BasicArrayListPool__m_addAll_1__pO\(this : jl; p_usedList : jl) return jl is
+impure function \BasicArrayListPool__m_addAll_1__pO__xBasicArrayList\(this : jl; p_usedList : jl) return jl is
     variable l_usedList : jl;
     variable l_index : jl;
     variable jfirst_N67181 : boolean;
@@ -99,7 +99,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(this, l_anyType);
+        jdisc := \jm_add_1__hO__xCacheableInterface\(this, l_anyType);
         if (jexc /= 0) then
             exit;
         end if;
@@ -113,7 +113,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicArrayListPool__m_releaseUsedBackToPool_1__pO\(this : jl; p_usedList : jl) return jl is
+impure function \BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList\(this : jl; p_usedList : jl) return jl is
     variable l_usedList : jl;
     variable l_index : jl;
     variable jfirst_N67421 : boolean;
@@ -138,7 +138,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(this, l_list);
+            jdisc := \jm_add_1__hO__xBasicArrayListCacheable\(this, l_list);
             if (jexc /= 0) then
                 exit;
             end if;

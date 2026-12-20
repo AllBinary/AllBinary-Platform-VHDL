@@ -73,7 +73,7 @@ begin
     end if;
     return this;
 end function;
-impure function \EndGameInfo__m_update_2__pOO\(this : jl; p_gameInfo : jl; p_myCanvas : jl) return jl is
+impure function \EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas\(this : jl; p_gameInfo : jl; p_myCanvas : jl) return jl is
     variable l_gameInfo : jl;
     variable l_myCanvas : jl;
     variable jdisc : jl;

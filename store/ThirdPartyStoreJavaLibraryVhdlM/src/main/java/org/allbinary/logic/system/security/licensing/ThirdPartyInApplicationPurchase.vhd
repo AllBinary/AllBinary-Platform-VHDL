@@ -51,14 +51,14 @@ begin
     end if;
     return this;
 end function;
-impure function \ThirdPartyInApplicationPurchase__m_isPurchased_1__pO\(this : jl; p_lockableFeature : jl) return jl is
+impure function \ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature\(this : jl; p_lockableFeature : jl) return jl is
     variable l_lockableFeature : jl;
 begin
     l_lockableFeature := p_lockableFeature;
     return 0;
     return 0;
 end function;
-impure function \ThirdPartyInApplicationPurchase__m_onCreate_2__pOO\(this : jl; p_anyType : jl; p_stateObject : jl) return jl is
+impure function \ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any\(this : jl; p_anyType : jl; p_stateObject : jl) return jl is
     variable l_anyType : jl;
     variable l_stateObject : jl;
 begin
@@ -74,7 +74,7 @@ impure function \ThirdPartyInApplicationPurchase__m_onStart_0\(this : jl) return
 begin
     return 0;
 end function;
-impure function \ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO\(this : jl; p_requestCode : jl; p_resultCode : jl; p_dataObject : jl) return jl is
+impure function \ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any\(this : jl; p_requestCode : jl; p_resultCode : jl; p_dataObject : jl) return jl is
     variable l_requestCode : jl;
     variable l_resultCode : jl;
     variable l_dataObject : jl;
@@ -84,7 +84,7 @@ begin
     l_dataObject := p_dataObject;
     return 0;
 end function;
-impure function \ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
@@ -94,7 +94,7 @@ impure function \ThirdPartyInApplicationPurchase__m_onStop_0\(this : jl) return 
 begin
     return 0;
 end function;
-impure function \ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO\(this : jl; p_lockableFeature : jl) return jl is
+impure function \ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature\(this : jl; p_lockableFeature : jl) return jl is
     variable l_lockableFeature : jl;
 begin
     l_lockableFeature := p_lockableFeature;
@@ -104,7 +104,7 @@ impure function \ThirdPartyInApplicationPurchase__m_requestReceipts_0\(this : jl
 begin
     return 0;
 end function;
-impure function \ThirdPartyInApplicationPurchase__m_add_1__pO\(this : jl; p_lockableFeature : jl) return jl is
+impure function \ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature\(this : jl; p_lockableFeature : jl) return jl is
     variable l_lockableFeature : jl;
 begin
     l_lockableFeature := p_lockableFeature;

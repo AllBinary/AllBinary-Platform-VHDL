@@ -138,7 +138,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RequestParams__m_setMap_1__pO\(this : jl; p_map : jl) return jl is
+impure function \RequestParams__m_setMap_1__pO__xMap\(this : jl; p_map : jl) return jl is
     variable l_map : jl;
     variable jdisc : jl;
 begin
@@ -151,7 +151,7 @@ begin
     return \RequestParams__uget_map\(this);
     return 0;
 end function;
-impure function \RequestParams__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \RequestParams__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_stringBuffer : jl;
@@ -159,7 +159,7 @@ impure function \RequestParams__m_toXmlNode_1__pO\(this : jl; p_document : jl) r
     variable l_keyArray : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N70374 : boolean;
+    variable jfirst_N71672 : boolean;
     variable l_key : jl;
     variable l_values : jl;
     variable jdisc : jl;
@@ -185,12 +185,12 @@ begin
         end if;
         l_size := jr_alen(l_keyArray);
         l_i := 0;
-        jfirst_N70374 := true;
+        jfirst_N71672 := true;
         loop
-            if (not jfirst_N70374) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N71672) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N70374 := false;
+            jfirst_N71672 := false;
             if (not (l_i < l_size)) then
                 exit;
             end if;
@@ -226,7 +226,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_4__hOSOO\(l_document, \RequestData__sget_PARAMETER\, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
+            jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String\(l_document, \RequestData__sget_PARAMETER\, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -258,7 +258,7 @@ impure function \RequestParams__m_toHashMap_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_stringBuffer : jl;
     variable l_i : jl;
-    variable jfirst_N71326 : boolean;
+    variable jfirst_N72624 : boolean;
     variable l_key : jl;
     variable l_values : jl;
     variable jdisc : jl;
@@ -281,12 +281,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N71326 := true;
+    jfirst_N72624 := true;
     loop
-        if (not jfirst_N71326) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N72624) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N71326 := false;
+        jfirst_N72624 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -298,7 +298,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hOO\(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
+        jdisc := \jm_put_2__hOO__xString_String\(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
         if (jexc /= 0) then
             exit;
         end if;

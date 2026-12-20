@@ -69,11 +69,11 @@ begin
         return 0;
     end if;
     jdisc := \Driver__initFields\(this);
-    jdisc := \jm_setTurnSpeed_1__hO\(this, l_turnSpeed);
+    jdisc := \jm_setTurnSpeed_1__hO__xInteger\(this, l_turnSpeed);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTrackPathSelectionSkill_1__hO\(this, l_trackPathSelectionSkill);
+    jdisc := \jm_setTrackPathSelectionSkill_1__hO__xInteger\(this, l_trackPathSelectionSkill);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -97,7 +97,7 @@ begin
     return \Driver__uget_turnSpeed\(this);
     return 0;
 end function;
-impure function \Driver__m_setTurnSpeed_1__pO\(this : jl; p_turnSpeed : jl) return jl is
+impure function \Driver__m_setTurnSpeed_1__pO__xInteger\(this : jl; p_turnSpeed : jl) return jl is
     variable l_turnSpeed : jl;
     variable jdisc : jl;
 begin
@@ -110,7 +110,7 @@ begin
     return \Driver__uget_trackPathSelectionSkill\(this);
     return 0;
 end function;
-impure function \Driver__m_setTrackPathSelectionSkill_1__pO\(this : jl; p_trackPathSelectionSkill : jl) return jl is
+impure function \Driver__m_setTrackPathSelectionSkill_1__pO__xInteger\(this : jl; p_trackPathSelectionSkill : jl) return jl is
     variable l_trackPathSelectionSkill : jl;
     variable jdisc : jl;
 begin
@@ -123,7 +123,7 @@ begin
     return \Driver__uget_aggression\(this);
     return 0;
 end function;
-impure function \Driver__m_setAggression_1__pO\(this : jl; p_aggression : jl) return jl is
+impure function \Driver__m_setAggression_1__pO__xAggression\(this : jl; p_aggression : jl) return jl is
     variable l_aggression : jl;
     variable jdisc : jl;
 begin

@@ -58,7 +58,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO\(this : jl; p_userEmailInfoEvent : jl) return jl is
+impure function \LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent\(this : jl; p_userEmailInfoEvent : jl) return jl is
     variable l_userEmailInfoEvent : jl;
     variable l_message : jl;
     variable jdisc : jl;

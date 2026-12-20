@@ -85,7 +85,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OwnershipPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -109,7 +109,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OwnershipPaintable__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -126,14 +126,14 @@ begin
     return \OwnershipPaintable__uget_basicColor\(this);
     return 0;
 end function;
-impure function \OwnershipPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \OwnershipPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_halfWidth : jl;
     variable l_height : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\OwnershipPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\OwnershipPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

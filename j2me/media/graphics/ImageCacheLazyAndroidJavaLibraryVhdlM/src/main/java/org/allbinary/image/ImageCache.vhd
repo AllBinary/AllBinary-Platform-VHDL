@@ -117,7 +117,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if (l_foundIndex = ((-1))) then
+        if (l_foundIndex = (-1)) then
             l_foundIndex := \ImageCache__uget_nextIndex\(this);
             jdisc := jr_aset(\ImageCache__uget_widths\(this), \ImageCache__uget_nextIndex\(this), l_width);
             if (jexc /= 0) then
@@ -127,9 +127,9 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \ImageCache__uset_nextIndex\(this, ji((\ImageCache__uget_nextIndex\(this) + 1)));
+            jdisc := \ImageCache__uset_nextIndex\(this, ji(\ImageCache__uget_nextIndex\(this) + 1));
         end if;
-        jdisc := \jm_add_1__hO\(jr_aget(\ImageCache__uget_listOfList\(this), l_foundIndex), l_image);
+        jdisc := \jm_add_1__hO__xImage\(jr_aget(\ImageCache__uget_listOfList\(this), l_foundIndex), l_image);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -137,7 +137,7 @@ begin
     return l_image;
     return 0;
 end function;
-impure function \ImageCache__m_get_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ImageCache__m_get_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable l_resourceUtil : jl;
     variable l_resourceId : jl;
@@ -151,11 +151,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_resourceId := \jm_getResourceId_1__hO\(l_resourceUtil, l_key);
+    l_resourceId := \jm_getResourceId_1__hO__xString\(l_resourceUtil, l_key);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_image := \jm_getImage_1__hO\(this, l_resourceId);
+    l_image := \jm_getImage_1__hO__xInteger\(this, l_resourceId);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -166,7 +166,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_image := \jm_createImage_2__hOO\(this, l_key, l_inputStream);
+            l_image := \jm_createImage_2__hOO__xAny_InputStream\(this, l_key, l_inputStream);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -199,7 +199,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            l_image := \jm_createImage_2__hOO\(this, l_key, l_inputStream);
+            l_image := \jm_createImage_2__hOO__xAny_InputStream\(this, l_key, l_inputStream);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -207,7 +207,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hOO\(\ImageCache__uget_hashtable\(this), l_resourceId, l_image);
+        jdisc := \jm_put_2__hOO__xInteger_Image\(\ImageCache__uget_hashtable\(this), l_resourceId, l_image);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -215,13 +215,13 @@ begin
     return l_image;
     return 0;
 end function;
-impure function \ImageCache__m_getIndex_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ImageCache__m_getIndex_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable l_gdResources : jl;
     variable l_resourceStringArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77521 : boolean;
+    variable jfirst_N77746 : boolean;
     variable jdisc : jl;
 begin
     l_key := p_key;
@@ -232,12 +232,12 @@ begin
     l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
     l_size := jr_alen(l_resourceStringArray);
     l_index := 0;
-    jfirst_N77521 := true;
+    jfirst_N77746 := true;
     loop
-        if (not jfirst_N77521) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77746) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77521 := false;
+        jfirst_N77746 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -248,7 +248,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(\ImageCache__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("unable to find key: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_key))), this, jgetf_RUN(\ImageCache__uget_commonStrings\(this)));
+    jdisc := \jm_putF_3__hSOS\(\ImageCache__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("unable to find key: ")), \jm_toString_1__hO__xAny\(\StringUtil__s_getInstance_0\, l_key))), this, jgetf_RUN(\ImageCache__uget_commonStrings\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -258,13 +258,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageCache__m_createImage_2__pOO\(this : jl; p_key : jl; p_inputStream : jl) return jl is
+impure function \ImageCache__m_createImage_2__pOO__xAny_InputStream\(this : jl; p_key : jl; p_inputStream : jl) return jl is
     variable l_key : jl;
     variable l_inputStream : jl;
 begin
     l_key := p_key;
     l_inputStream := p_inputStream;
-    return \Image__s_createImageLater_3__hOII\(l_key, ((-1)), ((-1)));
+    return \Image__s_createImageLater_3__hOII__xString_int_int\(l_key, (-1), (-1));
     return 0;
 end function;
 impure function \ImageCache__m_isLazy_0\(this : jl) return jl is

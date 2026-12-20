@@ -60,7 +60,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLBitmap__m_getPixels_7__pAIIIIII\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
+impure function \OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
     variable l_pixels : jl;
     variable l_offset : jl;
     variable l_stride : jl;
@@ -81,20 +81,20 @@ begin
     l_height := p_height;
     if jt(jm_isMutable_0(\OpenGLBitmap__uget_image\(this))) then
         l_mutableImage := \OpenGLBitmap__uget_image\(this);
-        jdisc := \jm_getRGB_7__hAIIIIII\(l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+        jdisc := \jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int\(l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
         if (jexc /= 0) then
             return 0;
         end if;
     else
         l_immutableImage := \OpenGLBitmap__uget_image\(this);
-        jdisc := \jm_getRGB_7__hAIIIIII\(l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+        jdisc := \jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int\(l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \OpenGLBitmap__m_setPixels_7__pAIIIIII\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
+impure function \OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
     variable l_pixels : jl;
     variable l_offset : jl;
     variable l_stride : jl;
@@ -111,7 +111,7 @@ begin
     l_y := p_y;
     l_width := p_width;
     l_height := p_height;
-    jdisc := \jm_setRGB2_7__hAIIIIII\(\OpenGLBitmap__uget_image\(this), l_pixels, l_offset, l_height, l_x, l_y, l_width, l_height);
+    jdisc := \jm_setRGB2_7__hAIIIIII__xintA_int_int_int_int_int_int\(\OpenGLBitmap__uget_image\(this), l_pixels, l_offset, l_height, l_x, l_y, l_width, l_height);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -115,21 +115,21 @@ begin
     return 0;
     return 0;
 end function;
-impure function \EditCssStyleValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
     return 0;
     return 0;
 end function;
-impure function \EditCssStyleValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \EditCssStyleValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_styleNode : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N68596 : boolean;
+    variable jfirst_N69724 : boolean;
     variable l_styleDomNodeInterface : jl;
 begin
     l_document := p_document;
@@ -141,11 +141,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_node, l_styleNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_styleNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_styleNode, \jm_toXmlNode_1__hO\(\ColorsView__new_0\, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_styleNode, \jm_toXmlNode_1__hO__xDocument\(\ColorsView__new_0\, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -154,12 +154,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N68596 := true;
+    jfirst_N69724 := true;
     loop
-        if (not jfirst_N68596) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N69724) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N68596 := false;
+        jfirst_N69724 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -167,7 +167,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_styleNode, \jm_toXmlNode_1__hO\(l_styleDomNodeInterface, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_styleNode, \jm_toXmlNode_1__hO__xDocument\(l_styleDomNodeInterface, l_document));
         if (jexc /= 0) then
             exit;
         end if;

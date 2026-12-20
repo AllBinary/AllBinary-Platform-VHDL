@@ -52,7 +52,7 @@ begin
         return 0;
     end if;
     jdisc := \BasicConstantVelocityMovement__initFields\(this);
-    jdisc := \jm_setSpeedBasicDecimal_1__hO\(this, l_basicDecimal);
+    jdisc := \jm_setSpeedBasicDecimal_1__hO__xBasicDecimal\(this, l_basicDecimal);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -71,7 +71,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicConstantVelocityMovement__m_init_3__pOII\(this : jl; p_speedBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int\(this : jl; p_speedBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_speedBasicDecimal : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -92,7 +92,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII\(this : jl; p_layer : jl; p_radius : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int\(this : jl; p_layer : jl; p_radius : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_layer : jl;
     variable l_radius : jl;
     variable l_angle : jl;
@@ -129,7 +129,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicConstantVelocityMovement__m_process_1__pO\(this : jl; p_layer : jl) return jl is
+impure function \BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer\(this : jl; p_layer : jl) return jl is
     variable l_layer : jl;
     variable jdisc : jl;
 begin
@@ -159,7 +159,7 @@ begin
     return \BasicConstantVelocityMovement__uget_velocityProperties\(this);
     return 0;
 end function;
-impure function \BasicConstantVelocityMovement__m_setVelocityProperties_1__pO\(this : jl; p_velocityProperties : jl) return jl is
+impure function \BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties\(this : jl; p_velocityProperties : jl) return jl is
     variable l_velocityProperties : jl;
     variable jdisc : jl;
 begin
@@ -167,7 +167,7 @@ begin
     jdisc := \BasicConstantVelocityMovement__uset_velocityProperties\(this, l_velocityProperties);
     return 0;
 end function;
-impure function \BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO\(this : jl; p_speedBasicDecimal : jl) return jl is
+impure function \BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal\(this : jl; p_speedBasicDecimal : jl) return jl is
     variable l_speedBasicDecimal : jl;
     variable jdisc : jl;
 begin

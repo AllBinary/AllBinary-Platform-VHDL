@@ -64,7 +64,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setServiceFactory_1__hO\(this, l_inputAutomationGenericModuleServiceFactory);
+    jdisc := \jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory\(this, l_inputAutomationGenericModuleServiceFactory);
     if (jexc /= 0) then
         return 0;
     end if;

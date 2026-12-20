@@ -46,7 +46,7 @@ begin
         return 0;
     end if;
     jdisc := \DirectoryDataModel__initFields\(this);
-    jdisc := \DirectoryDataModel__uset_fileBasicArrayList\(this, \jm_search_1__hO\(\Directory__s_getInstance_0\, l_file));
+    jdisc := \DirectoryDataModel__uset_fileBasicArrayList\(this, \jm_search_1__hO__xAbFile\(\Directory__s_getInstance_0\, l_file));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,7 +78,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \DirectoryDataModel__m_setTransformDocumentInterface_1__pO\(this : jl; p_transformDocumentInterface : jl) return jl is
+impure function \DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface\(this : jl; p_transformDocumentInterface : jl) return jl is
     variable l_transformDocumentInterface : jl;
     variable jdisc : jl;
 begin
@@ -91,14 +91,14 @@ begin
     return \DirectoryDataModel__uget_transformDocumentInterface\(this);
     return 0;
 end function;
-impure function \DirectoryDataModel__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \DirectoryDataModel__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_dirNode : jl;
     variable l_size : jl;
     variable l_nextFile : jl;
     variable l_fileNode : jl;
     variable l_index : jl;
-    variable jfirst_N69687 : boolean;
+    variable jfirst_N70985 : boolean;
     variable jdisc : jl;
 begin
     l_document := p_document;
@@ -113,12 +113,12 @@ begin
     l_nextFile := 0;
     l_fileNode := 0;
     l_index := 0;
-    jfirst_N69687 := true;
+    jfirst_N70985 := true;
     loop
-        if (not jfirst_N69687) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70985) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69687 := false;
+        jfirst_N70985 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -126,11 +126,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_fileNode := \jm_toXmlNode_1__hO\(\FileDomDataModel__new_1\(l_nextFile), l_document);
+        l_fileNode := \jm_toXmlNode_1__hO__xDocument\(\FileDomDataModel__new_1\(l_nextFile), l_document);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_dirNode, l_fileNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_dirNode, l_fileNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -154,7 +154,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_node);
+    jdisc := \jm_appendChild_1__hO__xNode\(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_node);
     if (jexc /= 0) then
         return 0;
     end if;

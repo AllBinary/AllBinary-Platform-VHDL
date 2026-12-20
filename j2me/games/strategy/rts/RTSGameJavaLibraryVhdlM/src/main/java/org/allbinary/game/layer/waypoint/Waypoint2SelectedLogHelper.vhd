@@ -123,7 +123,7 @@ begin
     return \Waypoint2SelectedLogHelper__sget_instanceC\;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_initRange_3__pOII\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_closeRange : jl; p_sensorRange : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_closeRange : jl; p_sensorRange : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_closeRange : jl;
     variable l_sensorRange : jl;
@@ -163,7 +163,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_layerInterface : jl; p_anotherTargetDistance : jl; p_isShorterThanCurrentTargetDistance : jl; p_isCurrentTargetDestroyed : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_layerInterface : jl; p_anotherTargetDistance : jl; p_isShorterThanCurrentTargetDistance : jl; p_isCurrentTargetDestroyed : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_waypointBehaviorBase : jl;
     variable l_layerInterface : jl;
@@ -179,7 +179,7 @@ begin
     l_anotherTargetDistance := p_anotherTargetDistance;
     l_isShorterThanCurrentTargetDistance := p_isShorterThanCurrentTargetDistance;
     l_isCurrentTargetDestroyed := p_isCurrentTargetDestroyed;
-    if (jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) and jt(\jm_isInSensorRange_2__hOI\(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))) then
+    if (jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) and jt(\jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int\(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))) then
         l_stringBuffer := \StringMaker__new_0\;
         if (jexc /= 0) then
             return 0;
@@ -227,7 +227,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_layerInterface : jl; p_anotherTargetDistance : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_layerInterface : jl; p_anotherTargetDistance : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_waypointBehaviorBase : jl;
     variable l_layerInterface : jl;
@@ -277,7 +277,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_layerInterface : jl; p_anotherTargetDistance : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_layerInterface : jl; p_anotherTargetDistance : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_waypointBehaviorBase : jl;
     variable l_layerInterface : jl;
@@ -327,7 +327,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_layerInterface : jl; p_anotherTargetDistance : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_layerInterface : jl; p_anotherTargetDistance : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_waypointBehaviorBase : jl;
     variable l_layerInterface : jl;
@@ -385,7 +385,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_setTargetPath_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -396,7 +396,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_waypointBehaviorBase : jl;
     variable l_stringBuffer : jl;
@@ -434,7 +434,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_targetLayer : jl; p_size : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl; p_targetLayer : jl; p_size : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_waypointBehaviorBase : jl;
     variable l_targetLayer : jl;
@@ -500,7 +500,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_waypointBehaviorBase : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_waypointBehaviorBase : jl;
     variable l_stringBuffer : jl;
@@ -546,7 +546,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_geographicMapCellPosition : jl;
     variable l_stringBuffer : jl;
@@ -566,7 +566,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\Waypoint2SelectedLogHelper__uget_stringUtil\(this), l_geographicMapCellPosition));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xGeographicMapCellPosition\(\Waypoint2SelectedLogHelper__uget_stringUtil\(this), l_geographicMapCellPosition));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -576,7 +576,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_reason : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_reason : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_reason : jl;
     variable jdisc : jl;
@@ -589,7 +589,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_wander_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -600,7 +600,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -611,7 +611,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processTargeting_3__pOII\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_dx : jl;
     variable l_dy : jl;
@@ -659,7 +659,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_dx : jl;
     variable l_dy : jl;
@@ -707,7 +707,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_unitWaypointBehavior2 : jl; p_waypointLayer : jl; p_reason : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_unitWaypointBehavior2 : jl; p_waypointLayer : jl; p_reason : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_unitWaypointBehavior2 : jl;
     variable l_waypointLayer : jl;
@@ -757,7 +757,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_unitWaypointBehavior2 : jl; p_list : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_unitWaypointBehavior2 : jl; p_list : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_unitWaypointBehavior2 : jl;
     variable l_list : jl;
@@ -787,7 +787,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\Waypoint2SelectedLogHelper__uget_stringUtil\(this), l_list));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xBasicArrayList\(\Waypoint2SelectedLogHelper__uget_stringUtil\(this), l_list));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -797,7 +797,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -808,7 +808,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_clearTarget_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -819,7 +819,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_advancedRTSGameLayer : jl;
     variable l_stringBuffer : jl;
@@ -859,7 +859,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin

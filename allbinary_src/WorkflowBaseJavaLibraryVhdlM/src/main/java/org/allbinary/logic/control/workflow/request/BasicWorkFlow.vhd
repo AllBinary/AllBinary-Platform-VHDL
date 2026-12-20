@@ -57,11 +57,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_workFlowNode := \jm_createElement_1__hU\(\BasicWorkFlow__uget_workFlowDoc\(this), jgetf_WORKFLOW(\WorkFlowData__s_getInstance_0\));
+    l_workFlowNode := \jm_createElement_1__hS\(\BasicWorkFlow__uget_workFlowDoc\(this), jgetf_WORKFLOW(\WorkFlowData__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(\BasicWorkFlow__uget_workFlowDoc\(this), l_workFlowNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(\BasicWorkFlow__uget_workFlowDoc\(this), l_workFlowNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -109,7 +109,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicWorkFlow__uset_workFlowDoc\(this, \DomDocumentHelper__s_create_1__hO\(\jm_get_1__hS\(l_requestHashMap, jgetf_DATA(\WorkFlowData__s_getInstance_0\))));
+    jdisc := \BasicWorkFlow__uset_workFlowDoc\(this, \DomDocumentHelper__s_create_1__hO__xString\(\jm_get_1__hS\(l_requestHashMap, jgetf_DATA(\WorkFlowData__s_getInstance_0\))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -145,7 +145,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicWorkFlow__uset_workFlowDoc\(this, \DomDocumentHelper__s_create_1__hO\(\jm_get_1__hS\(l_hashMap, jgetf_DATA(\WorkFlowData__s_getInstance_0\))));
+    jdisc := \BasicWorkFlow__uset_workFlowDoc\(this, \DomDocumentHelper__s_create_1__hO__xString\(\jm_get_1__hS\(l_hashMap, jgetf_DATA(\WorkFlowData__s_getInstance_0\))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -256,7 +256,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \BasicWorkFlow__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \BasicWorkFlow__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable l_keySet : jl;
@@ -264,7 +264,7 @@ impure function \BasicWorkFlow__m_toXmlNode_1__pO\(this : jl; p_document : jl) r
     variable l_nameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N74795 : boolean;
+    variable jfirst_N76093 : boolean;
     variable l_name : jl;
     variable l_value : jl;
     variable jdisc : jl;
@@ -280,7 +280,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_node := \jm_createElement_1__hU\(l_document, jgetf_WORKFLOW(\WorkFlowData__s_getInstance_0\));
+        l_node := \jm_createElement_1__hS\(l_document, jgetf_WORKFLOW(\WorkFlowData__s_getInstance_0\));
         if (jexc /= 0) then
             exit;
         end if;
@@ -290,12 +290,12 @@ begin
         end if;
         l_size := jr_alen(l_nameArray);
         l_index := 0;
-        jfirst_N74795 := true;
+        jfirst_N76093 := true;
         loop
-            if (not jfirst_N74795) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N76093) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N74795 := false;
+            jfirst_N76093 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -307,7 +307,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, l_name, l_value));
+            jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, l_name, l_value));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -427,7 +427,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \BasicWorkFlow__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

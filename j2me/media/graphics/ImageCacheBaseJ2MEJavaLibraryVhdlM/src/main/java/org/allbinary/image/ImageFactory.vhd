@@ -91,25 +91,25 @@ begin
     return \jm_createImageWH_2__hII\(\MIDPUtil__s_getInstance_0\, l_width, l_height);
     return 0;
 end function;
-impure function \ImageFactory__m_createImageFromInputStream_2__pOO\(this : jl; p_key : jl; p_inputStream : jl) return jl is
+impure function \ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream\(this : jl; p_key : jl; p_inputStream : jl) return jl is
     variable l_key : jl;
     variable l_inputStream : jl;
     variable l_image : jl;
 begin
     l_key := p_key;
     l_inputStream := p_inputStream;
-    l_image := \jm_createImageFromInputStream_1__hO\(\MIDPUtil__s_getInstance_0\, l_inputStream);
+    l_image := \jm_createImageFromInputStream_1__hO__xInputStream\(\MIDPUtil__s_getInstance_0\, l_inputStream);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_image;
     return 0;
 end function;
-impure function \ImageFactory__m_createImageFromInputStream_1__pO\(this : jl; p_inputStream : jl) return jl is
+impure function \ImageFactory__m_createImageFromInputStream_1__pO__xInputStream\(this : jl; p_inputStream : jl) return jl is
     variable l_inputStream : jl;
 begin
     l_inputStream := p_inputStream;
-    return \jm_createImageFromInputStream_1__hO\(\MIDPUtil__s_getInstance_0\, l_inputStream);
+    return \jm_createImageFromInputStream_1__hO__xInputStream\(\MIDPUtil__s_getInstance_0\, l_inputStream);
     return 0;
 end function;
 

@@ -55,7 +55,7 @@ end function;
 impure function \NoMenuInputProcessor__init_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \BasicMenuInputProcessor__init_3\(this, jm_getImmutableInstance_0(\BasicArrayListUtil__s_getInstance_0\), ((-1)), \NullCanvas__sget_NULL_CANVAS\);
+    jdisc := \BasicMenuInputProcessor__init_3\(this, jm_getImmutableInstance_0(\BasicArrayListUtil__s_getInstance_0\), (-1), \NullCanvas__sget_NULL_CANVAS\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -74,19 +74,19 @@ begin
     end if;
     return this;
 end function;
-impure function \NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \NoMenuInputProcessor__m_onMotionGestureEvent_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
 begin
     l_motionGestureEvent := p_motionGestureEvent;

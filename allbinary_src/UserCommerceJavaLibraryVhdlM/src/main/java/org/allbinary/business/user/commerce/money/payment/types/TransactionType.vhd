@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransactionType__m_isEqual_1__pO\(this : jl; p_transactionType : jl) return jl is
+impure function \TransactionType__m_isEqual_1__pO__xTransactionType\(this : jl; p_transactionType : jl) return jl is
     variable l_transactionType : jl;
 begin
     l_transactionType := p_transactionType;

@@ -76,7 +76,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\AllBinaryHTMLImageRotationAnimation__uget_twoImages\(this), 1, \jm_createImage_1__hO\(\ImageCopyUtil__s_getInstance_0\, l_image));
+    jdisc := jr_aset(\AllBinaryHTMLImageRotationAnimation__uget_twoImages\(this), 1, \jm_createImage_1__hO__xImage\(\ImageCopyUtil__s_getInstance_0\, l_image));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,7 +102,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO\(this : jl; p_image : jl) return jl is
+impure function \AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable l_htmlImage : jl;
     variable l_canvasImage : jl;
@@ -125,7 +125,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_canvas := \jm_get_1__hO\(l_htmlGraphics, l_canvasImage);
+    l_canvas := \jm_get_1__hO__xHtmlImage\(l_htmlGraphics, l_canvasImage);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -136,7 +136,7 @@ begin
     return l_canvas;
     return 0;
 end function;
-impure function \AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_changed : jl;
     variable jdisc : jl;
@@ -146,7 +146,7 @@ begin
     if ((jm_getBasicColorP_0(this) = 0) or (jm_intValue_0(jm_getBasicColorP_0(this)) /= jm_intValue_0(l_basicColor))) then
         l_changed := 1;
     end if;
-    jdisc := \ImageBaseRotationAnimation__m_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -273,7 +273,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

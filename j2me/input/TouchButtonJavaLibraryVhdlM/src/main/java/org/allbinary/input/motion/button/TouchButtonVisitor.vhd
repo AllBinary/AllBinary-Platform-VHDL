@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TouchButtonVisitor__m_process_2__pOS\(this : jl; p_touchButtonInput : jl; p_string : jl) return jl is
+impure function \TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String\(this : jl; p_touchButtonInput : jl; p_string : jl) return jl is
     variable l_touchButtonInput : jl;
     variable l_string : jl;
 begin

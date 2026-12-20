@@ -83,7 +83,7 @@ begin
     return \ThreadUtil__sget_instance\;
     return 0;
 end function;
-impure function \ThreadUtil__m_isRunning_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \ThreadUtil__m_isRunning_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
 begin
     l_thread := p_thread;
@@ -94,12 +94,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \ThreadUtil__m_join_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \ThreadUtil__m_join_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
     variable jdisc : jl;
 begin
     l_thread := p_thread;
-    if jt(\jm_isRunning_1__hO\(\ThreadUtil__s_getInstance_0\, l_thread)) then
+    if jt(\jm_isRunning_1__hO__xThread\(\ThreadUtil__s_getInstance_0\, l_thread)) then
         jdisc := \jm_putF_3__hSOS\(\ThreadUtil__uget_logUtil\(this), jr_str("Waiting for Thread To Join/End"), this, \ThreadUtil__uget_JOIN\(this));
         if (jexc /= 0) then
             return 0;

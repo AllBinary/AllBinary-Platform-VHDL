@@ -198,7 +198,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageCache__m_addListener_1__pO\(this : jl; p_renderer : jl) return jl is
+impure function \ImageCache__m_addListener_1__pO__xAny\(this : jl; p_renderer : jl) return jl is
     variable l_renderer : jl;
 begin
     l_renderer := p_renderer;
@@ -215,7 +215,7 @@ begin
             return 0;
         end if;
         l_abCanvas := jgetf_abCanvas(l_abToGBUtil);
-        while ((jt(jm_isEmpty_0(\ImageCache__uget_loadNowList\(this))) and (jt(jnot(jm_isInitialized_0(l_abCanvas))) or (jt(jm_isInitialized_0(l_abCanvas)) and jt(\ImageCache__uget_hasAnyLazyAnimationFactories\(this))))) and jt(jnot(\ImageCache__uget_progressEnded\(this)))) loop
+        while ((jt(jm_isEmpty_0(\ImageCache__uget_loadNowList\(this))) and ((jt(jnot(jm_isInitialized_0(l_abCanvas))) or ((jt(jm_isInitialized_0(l_abCanvas)) and jt(\ImageCache__uget_hasAnyLazyAnimationFactories\(this))))))) and jt(jnot(\ImageCache__uget_progressEnded\(this)))) loop
             jdisc := \Thread__s_sleep_1__hI\(120);
             if (jexc /= 0) then
                 exit;
@@ -258,8 +258,8 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                if jt(\jm_loadImageForLazyAnimation_1__hO\(this, l_lazyImageRotationAnimation)) then
-                    jdisc := \jm_remove_1__hO\(\ImageCache__uget_loadAfterList\(this), l_lazyImageRotationAnimation);
+                if jt(\jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation\(this, l_lazyImageRotationAnimation)) then
+                    jdisc := \jm_remove_1__hO__xLazyImageRotationAnimation\(\ImageCache__uget_loadAfterList\(this), l_lazyImageRotationAnimation);
                     if (jexc /= 0) then
                         return 0;
                     end if;
@@ -270,8 +270,8 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            if jt(\jm_loadImageForLazyAnimation_1__hO\(this, l_lazyImageRotationAnimation)) then
-                jdisc := \jm_remove_1__hO\(\ImageCache__uget_loadSoonList\(this), l_lazyImageRotationAnimation);
+            if jt(\jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation\(this, l_lazyImageRotationAnimation)) then
+                jdisc := \jm_remove_1__hO__xLazyImageRotationAnimation\(\ImageCache__uget_loadSoonList\(this), l_lazyImageRotationAnimation);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -283,13 +283,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_loadImageForLazyAnimation_1__hO\(this, l_lazyImageRotationAnimation)) then
-        jdisc := \jm_remove_1__hO\(\ImageCache__uget_loadNowList\(this), l_lazyImageRotationAnimation);
+    if jt(\jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation\(this, l_lazyImageRotationAnimation)) then
+        jdisc := \jm_remove_1__hO__xLazyImageRotationAnimation\(\ImageCache__uget_loadNowList\(this), l_lazyImageRotationAnimation);
         if (jexc /= 0) then
             return 0;
         end if;
         if (jgetf_layoutIndex(l_lazyImageRotationAnimation) /= 0) then
-            l_list := \jm_getAssociated_1__hO\(this, l_lazyImageRotationAnimation);
+            l_list := \jm_getAssociated_1__hO__xLazyImageRotationAnimation\(this, l_lazyImageRotationAnimation);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -298,7 +298,7 @@ begin
                 return 0;
             end if;
             if (l_size > 0) then
-                jdisc := \jm_addAllList_1__hO\(\ImageCache__uget_loadSoonList\(this), l_list);
+                jdisc := \jm_addAllList_1__hO__xBasicArrayList\(\ImageCache__uget_loadSoonList\(this), l_list);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -312,7 +312,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if (jt(jm_isEmpty_0(\ImageCache__uget_loadNowList\(this))) and (jt(jnot(l_isHTML)) or jt(\ImageCache__uget_firstTime\(this)))) then
+        if (jt(jm_isEmpty_0(\ImageCache__uget_loadNowList\(this))) and ((jt(jnot(l_isHTML)) or jt(\ImageCache__uget_firstTime\(this))))) then
             jdisc := jm_endFromInitialLazyLoadingComplete_0(l_progressCanvas);
             if (jexc /= 0) then
                 return 0;
@@ -382,7 +382,7 @@ begin
             end if;
         end if;
         if (l_lazyImageRotationAnimation /= 0) then
-            jdisc := \jm_loadImageForLazyAnimation_1__hO\(this, l_lazyImageRotationAnimation);
+            jdisc := \jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation\(this, l_lazyImageRotationAnimation);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -393,7 +393,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageCache__m_loadImageForLazyAnimation_1__pO\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
+impure function \ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
     variable l_lazyImageRotationAnimation : jl;
     variable l_image : jl;
     variable jdisc : jl;
@@ -403,7 +403,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_loadImage_1__hO\(this, l_image)) then
+    if jt(\jm_loadImage_1__hO__xImage\(this, l_image)) then
         jdisc := jm_setRealAnimation_0(l_lazyImageRotationAnimation);
         if (jexc /= 0) then
             return 0;
@@ -425,13 +425,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_loadImage_1__hO\(this, l_image);
+    jdisc := \jm_loadImage_1__hO__xImage\(this, l_image);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ImageCache__m_loadImage_1__pO\(this : jl; p_image : jl) return jl is
+impure function \ImageCache__m_loadImage_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable jdisc : jl;
     variable l_key : jl;
@@ -444,7 +444,7 @@ begin
         if (jm_getImage_0(l_image) /= 0) then
             if jt(jm_setReady_0(l_image)) then
                 if jt(jm_isReady_0(l_image)) then
-                    jdisc := \ImageCache__uset_totalLoaded\(this, ji((\ImageCache__uget_totalLoaded\(this) + 1)));
+                    jdisc := \ImageCache__uset_totalLoaded\(this, ji(\ImageCache__uget_totalLoaded\(this) + 1));
                     return 1;
                 end if;
             end if;
@@ -458,7 +458,7 @@ begin
                 return 0;
             end if;
             if jt(jm_isReady_0(l_image2)) then
-                jdisc := \jm_init_2__hOO\(this, l_image, l_image2);
+                jdisc := \jm_init_2__hOO__xImage_Image\(this, l_image, l_image2);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -474,7 +474,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ImageCache__m_init_2__pOO\(this : jl; p_image : jl; p_image2 : jl) return jl is
+impure function \ImageCache__m_init_2__pOO__xImage_Image\(this : jl; p_image : jl; p_image2 : jl) return jl is
     variable l_image : jl;
     variable l_image2 : jl;
     variable jdisc : jl;
@@ -498,7 +498,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_image := \jm_createImageFromInputStream_1__hO\(\ImageFactory__s_getInstance_0\, l_inputStream);
+    l_image := \jm_createImageFromInputStream_1__hO__xInputStream\(\ImageFactory__s_getInstance_0\, l_inputStream);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -542,7 +542,7 @@ begin
             return 0;
         end if;
         if (\ImageCache__uget_nextIndex\(this) > ji((jr_alen(\ImageCache__uget_widths\(this)) - 1))) then
-            if (l_foundIndex = ((-1))) then
+            if (l_foundIndex = (-1)) then
                 l_foundIndex := \ImageCache__uget_nextIndex\(this);
                 jdisc := jr_aset(\ImageCache__uget_widths\(this), \ImageCache__uget_nextIndex\(this), l_width);
                 if (jexc /= 0) then
@@ -552,9 +552,9 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                jdisc := \ImageCache__uset_nextIndex\(this, ji((\ImageCache__uget_nextIndex\(this) + 1)));
+                jdisc := \ImageCache__uset_nextIndex\(this, ji(\ImageCache__uget_nextIndex\(this) + 1));
             end if;
-            jdisc := \jm_add_1__hO\(jr_aget(\ImageCache__uget_listOfList\(this), l_foundIndex), l_image);
+            jdisc := \jm_add_1__hO__xImage\(jr_aget(\ImageCache__uget_listOfList\(this), l_foundIndex), l_image);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -563,7 +563,7 @@ begin
     return l_image;
     return 0;
 end function;
-impure function \ImageCache__m_getWithKey_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ImageCache__m_getWithKey_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable l_image : jl;
     variable l_inputStream : jl;
@@ -571,14 +571,14 @@ impure function \ImageCache__m_getWithKey_1__pO\(this : jl; p_key : jl) return j
     variable jdisc : jl;
 begin
     l_key := p_key;
-    l_image := \jm_getImage_1__hO\(this, l_key);
+    l_image := \jm_getImage_1__hO__xAny\(this, l_key);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_image = \NullImage__sget_NULL_IMAGE\) then
         l_inputStream := 0;
         loop
-            l_image := \jm_createImageFromInputStream_2__hOO\(this, l_key, l_inputStream);
+            l_image := \jm_createImageFromInputStream_2__hOO__xAny_InputStream\(this, l_key, l_inputStream);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -591,7 +591,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_putF_3__hSOS\(\ImageCache__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("InputStream: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_inputStream))), this, jgetf_GET(\ImageCache__uget_commonStrings\(this)));
+            jdisc := \jm_putF_3__hSOS\(\ImageCache__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("InputStream: ")), \jm_toString_1__hO__xInputStream\(\StringUtil__s_getInstance_0\, l_inputStream))), this, jgetf_GET(\ImageCache__uget_commonStrings\(this)));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -611,7 +611,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            l_image := \jm_createImageFromInputStream_2__hOO\(this, l_key, l_inputStream);
+            l_image := \jm_createImageFromInputStream_2__hOO__xAny_InputStream\(this, l_key, l_inputStream);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -619,7 +619,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hOO\(\ImageCache__uget_hashtable\(this), l_key, l_image);
+        jdisc := \jm_put_2__hOO__xAny_Image\(\ImageCache__uget_hashtable\(this), l_key, l_image);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -627,13 +627,13 @@ begin
     return l_image;
     return 0;
 end function;
-impure function \ImageCache__m_getIndex_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ImageCache__m_getIndex_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable l_gdResources : jl;
     variable l_resourceStringArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N99331 : boolean;
+    variable jfirst_N99486 : boolean;
     variable jdisc : jl;
 begin
     l_key := p_key;
@@ -644,12 +644,12 @@ begin
     l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
     l_size := jr_alen(l_resourceStringArray);
     l_index := 0;
-    jfirst_N99331 := true;
+    jfirst_N99486 := true;
     loop
-        if (not jfirst_N99331) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N99486) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N99331 := false;
+        jfirst_N99486 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -660,7 +660,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(\ImageCache__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("unable to find key: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_key))), this, jgetf_RUN(\ImageCache__uget_commonStrings\(this)));
+    jdisc := \jm_putF_3__hSOS\(\ImageCache__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("unable to find key: ")), \jm_toString_1__hO__xAny\(\StringUtil__s_getInstance_0\, l_key))), this, jgetf_RUN(\ImageCache__uget_commonStrings\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -670,14 +670,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageCache__m_createImageFromInputStream_2__pOO\(this : jl; p_key : jl; p_inputStream : jl) return jl is
+impure function \ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream\(this : jl; p_key : jl; p_inputStream : jl) return jl is
     variable l_key : jl;
     variable l_inputStream : jl;
     variable l_gdLazyResources : jl;
     variable l_resourceStringArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N99803 : boolean;
+    variable jfirst_N99958 : boolean;
     variable jdisc : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -692,17 +692,17 @@ begin
     l_resourceStringArray := jgetf_requiredResourcesBeforeLoadingArray(l_gdLazyResources);
     l_size := jr_alen(l_resourceStringArray);
     l_index := 0;
-    jfirst_N99803 := true;
+    jfirst_N99958 := true;
     loop
-        if (not jfirst_N99803) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N99958) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N99803 := false;
+        jfirst_N99958 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
         if (l_key = jr_aget(l_resourceStringArray, l_index)) then
-            return \jm_creatImage_1__hO\(this, l_key);
+            return \jm_creatImage_1__hO__xString\(this, l_key);
         end if;
     end loop;
     if (jexc /= 0) then
@@ -712,7 +712,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_index := \jm_getIndex_1__hO\(this, l_key);
+    l_index := \jm_getIndex_1__hO__xAny\(this, l_key);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -724,11 +724,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_image := \jm_createImageLater_3__hOII\(this, l_key, l_width, l_height);
+    l_image := \jm_createImageLater_3__hOII__xString_int_int\(this, l_key, l_width, l_height);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\ImageCache__uget_loadList\(this), l_image);
+    jdisc := \jm_add_1__hO__xImage\(\ImageCache__uget_loadList\(this), l_image);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -746,16 +746,16 @@ begin
     return \Image__s_createImageLater_3__hSII\(l_key, l_width, l_height);
     return 0;
 end function;
-impure function \ImageCache__m_getAssociated_1__pO\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
+impure function \ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
     variable l_lazyImageRotationAnimation : jl;
     variable l_list : jl;
     variable l_lazyImageRotationAnimation2 : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N100697 : boolean;
+    variable jfirst_N100852 : boolean;
     variable jdisc : jl;
     variable l_size2 : jl;
-    variable jfirst_N100955 : boolean;
+    variable jfirst_N101110 : boolean;
 begin
     l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
     l_list := \BasicArrayListD__new_0\;
@@ -768,12 +768,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N100697 := true;
+    jfirst_N100852 := true;
     loop
-        if (not jfirst_N100697) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N100852) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N100697 := false;
+        jfirst_N100852 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -782,7 +782,7 @@ begin
             exit;
         end if;
         if (jgetf_instanceId(l_lazyImageRotationAnimation2) = jgetf_instanceId(l_lazyImageRotationAnimation)) then
-            jdisc := \jm_add_1__hO\(l_list, l_lazyImageRotationAnimation2);
+            jdisc := \jm_add_1__hO__xLazyImageRotationAnimation\(l_list, l_lazyImageRotationAnimation2);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -796,12 +796,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N100955 := true;
+    jfirst_N101110 := true;
     loop
-        if (not jfirst_N100955) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N101110) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N100955 := false;
+        jfirst_N101110 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -816,29 +816,29 @@ begin
     return l_list;
     return 0;
 end function;
-impure function \ImageCache__m_add_1__pO\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
+impure function \ImageCache__m_add_1__pO__xLazyImageRotationAnimation\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
     variable l_lazyImageRotationAnimation : jl;
     variable jdisc : jl;
 begin
     l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
-    jdisc := \jm_add_1__hO\(\ImageCache__uget_loadAfterList\(this), l_lazyImageRotationAnimation);
+    jdisc := \jm_add_1__hO__xLazyImageRotationAnimation\(\ImageCache__uget_loadAfterList\(this), l_lazyImageRotationAnimation);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ImageCache__m_insertFirst_1__pO\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
+impure function \ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
     variable l_lazyImageRotationAnimation : jl;
     variable jdisc : jl;
 begin
     l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
-    if jt(\jm_contains_1__hO\(\ImageCache__uget_loadNowList\(this), l_lazyImageRotationAnimation)) then
+    if jt(\jm_contains_1__hO__xLazyImageRotationAnimation\(\ImageCache__uget_loadNowList\(this), l_lazyImageRotationAnimation)) then
     else
-        jdisc := \jm_add_1__hO\(\ImageCache__uget_loadNowList\(this), l_lazyImageRotationAnimation);
+        jdisc := \jm_add_1__hO__xLazyImageRotationAnimation\(\ImageCache__uget_loadNowList\(this), l_lazyImageRotationAnimation);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_remove_1__hO\(\ImageCache__uget_loadAfterList\(this), l_lazyImageRotationAnimation);
+        jdisc := \jm_remove_1__hO__xLazyImageRotationAnimation\(\ImageCache__uget_loadAfterList\(this), l_lazyImageRotationAnimation);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -877,7 +877,7 @@ begin
     return 1;
     return 0;
 end function;
--- jclass NotHTMLProcessor extends ImageCacheBase
+-- jclass NotHTMLProcessor extends Processor
 -- jfield NotHTMLProcessor jouter
 -- jouter NotHTMLProcessor ImageCache
 variable \NotHTMLProcessor__sinit\ : jl := 0;
@@ -888,7 +888,7 @@ begin
         return 0;
     end if;
     \NotHTMLProcessor__sinit\ := 1;
-    jdisc := \ImageCacheBase__clinit\;
+    jdisc := \Processor__clinit\;
     return 0;
 end function;
 impure function \NotHTMLProcessor__initFields\(this : jl) return jl is
@@ -899,7 +899,7 @@ impure function \NotHTMLProcessor__init_1\(this : jl; p_jouter : jl) return jl i
     variable jdisc : jl;
 begin
     jdisc := \NotHTMLProcessor__uset_jouter\(this, p_jouter);
-    jdisc := \ImageCacheBase__init_0\(this);
+    jdisc := \Processor__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -917,16 +917,16 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageCache__m_process_0\(this : jl) return jl is
+impure function \NotHTMLProcessor__m_process_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := jm_runTask_0(\ImageCache__uget_concurrentImageLoadingProcessor\(this));
+    jdisc := jm_runTask_0(\NotHTMLProcessor__uget_concurrentImageLoadingProcessor\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
--- jclass NotHTMLEndProcessor extends ImageCacheBase
+-- jclass NotHTMLEndProcessor extends Processor
 -- jfield NotHTMLEndProcessor jouter
 -- jouter NotHTMLEndProcessor ImageCache
 variable \NotHTMLEndProcessor__sinit\ : jl := 0;
@@ -937,7 +937,7 @@ begin
         return 0;
     end if;
     \NotHTMLEndProcessor__sinit\ := 1;
-    jdisc := \ImageCacheBase__clinit\;
+    jdisc := \Processor__clinit\;
     return 0;
 end function;
 impure function \NotHTMLEndProcessor__initFields\(this : jl) return jl is
@@ -948,7 +948,7 @@ impure function \NotHTMLEndProcessor__init_1\(this : jl; p_jouter : jl) return j
     variable jdisc : jl;
 begin
     jdisc := \NotHTMLEndProcessor__uset_jouter\(this, p_jouter);
-    jdisc := \ImageCacheBase__init_0\(this);
+    jdisc := \Processor__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -966,7 +966,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageCache__m_process_0\(this : jl) return jl is
+impure function \NotHTMLEndProcessor__m_process_0\(this : jl) return jl is
     variable l_progressCanvas : jl;
     variable jdisc : jl;
 begin
@@ -980,7 +980,7 @@ begin
     end if;
     return 0;
 end function;
--- jclass HTMLEndProcessor extends ImageCacheBase
+-- jclass HTMLEndProcessor extends Processor
 -- jfield HTMLEndProcessor jouter
 -- jouter HTMLEndProcessor ImageCache
 variable \HTMLEndProcessor__sinit\ : jl := 0;
@@ -991,7 +991,7 @@ begin
         return 0;
     end if;
     \HTMLEndProcessor__sinit\ := 1;
-    jdisc := \ImageCacheBase__clinit\;
+    jdisc := \Processor__clinit\;
     return 0;
 end function;
 impure function \HTMLEndProcessor__initFields\(this : jl) return jl is
@@ -1002,7 +1002,7 @@ impure function \HTMLEndProcessor__init_1\(this : jl; p_jouter : jl) return jl i
     variable jdisc : jl;
 begin
     jdisc := \HTMLEndProcessor__uset_jouter\(this, p_jouter);
-    jdisc := \ImageCacheBase__init_0\(this);
+    jdisc := \Processor__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1020,12 +1020,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageCache__m_process_0\(this : jl) return jl is
+impure function \HTMLEndProcessor__m_process_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_progressCanvas : jl;
     variable jdisc : jl;
 begin
-    l_size := jgetf_currentLayoutRequiredTotal(\ImageCache__uget_gdResources\(this));
+    l_size := jgetf_currentLayoutRequiredTotal(\HTMLEndProcessor__uget_gdResources\(this));
     if (l_size = 0) then
         l_progressCanvas := \ProgressCanvasFactory__s_getInstance_0\;
         if (jexc /= 0) then
@@ -1035,7 +1035,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-    elsif (\ImageCache__uget_totalLoaded\(this) > jidiv(l_size, 12)) then
+    elsif (\HTMLEndProcessor__uget_totalLoaded\(this) > jidiv(l_size, 12)) then
         l_progressCanvas := \ProgressCanvasFactory__s_getInstance_0\;
         if (jexc /= 0) then
             return 0;
@@ -1044,14 +1044,14 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \ImageCache__uset_endProcessor\(this, \NotHTMLEndProcessor__new_1\(this));
+        jdisc := \HTMLEndProcessor__uset_endProcessor\(this, \NotHTMLEndProcessor__new_1\(this));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
--- jclass FirstProcessor extends ImageCacheBase
+-- jclass FirstProcessor extends Processor
 -- jfield FirstProcessor jouter
 -- jouter FirstProcessor ImageCache
 variable \FirstProcessor__sinit\ : jl := 0;
@@ -1062,7 +1062,7 @@ begin
         return 0;
     end if;
     \FirstProcessor__sinit\ := 1;
-    jdisc := \ImageCacheBase__clinit\;
+    jdisc := \Processor__clinit\;
     return 0;
 end function;
 impure function \FirstProcessor__initFields\(this : jl) return jl is
@@ -1073,7 +1073,7 @@ impure function \FirstProcessor__init_1\(this : jl; p_jouter : jl) return jl is
     variable jdisc : jl;
 begin
     jdisc := \FirstProcessor__uset_jouter\(this, p_jouter);
-    jdisc := \ImageCacheBase__init_0\(this);
+    jdisc := \Processor__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1091,10 +1091,10 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageCache__m_process_0\(this : jl) return jl is
+impure function \FirstProcessor__m_process_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := jm_firstProcess_0(this);
+    jdisc := jm_firstProcess_0(\FirstProcessor__uget_jouter\(this));
     if (jexc /= 0) then
         return 0;
     end if;

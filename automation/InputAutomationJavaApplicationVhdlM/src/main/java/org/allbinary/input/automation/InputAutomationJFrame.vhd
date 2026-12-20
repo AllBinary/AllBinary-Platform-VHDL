@@ -84,7 +84,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \InputAutomationJFrame__uset_helpSet\(this, \jm_getHelpSet_1__hO\(\JavaHelpUtil__s_getInstance_0\, l_url));
+    jdisc := \InputAutomationJFrame__uset_helpSet\(this, \jm_getHelpSet_1__hO__xURL\(\JavaHelpUtil__s_getInstance_0\, l_url));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame__m_helpSetAdded_1__pO\(this : jl; p_helpSetEvent : jl) return jl is
+impure function \InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent\(this : jl; p_helpSetEvent : jl) return jl is
     variable l_helpSetEvent : jl;
     variable jdisc : jl;
 begin
@@ -129,7 +129,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_helpSetRemoved_1__pO\(this : jl; p_helpSetEvent : jl) return jl is
+impure function \InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent\(this : jl; p_helpSetEvent : jl) return jl is
     variable l_helpSetEvent : jl;
     variable jdisc : jl;
 begin
@@ -265,7 +265,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\InputAutomationJFrame__uget_noModuleSelectedJDialog\(this), \Dimension__new_2\(200, 100));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\InputAutomationJFrame__uget_noModuleSelectedJDialog\(this), \Dimension__new_2\(200, 100));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -277,11 +277,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(jm_getContentPane_0(\InputAutomationJFrame__uget_noModuleSelectedJDialog\(this)), l_noModuleSelectedJDialogLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(jm_getContentPane_0(\InputAutomationJFrame__uget_noModuleSelectedJDialog\(this)), l_noModuleSelectedJDialogLayout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_noModuleSelectedJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_noModuleSelectedJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hUI\(\jm_addComponent_1__hO\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), \InputAutomationJFrame__uget_noModuleSelectedJLabel\(this)), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_noModuleSelectedJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_noModuleSelectedJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hUI\(\jm_addComponent_1__hO__xJLabel\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), \InputAutomationJFrame__uget_noModuleSelectedJLabel\(this)), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -293,7 +293,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(this, \Dimension__new_2\(325, 215));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(this, \Dimension__new_2\(325, 215));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -301,23 +301,23 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \InputAutomationJFrame__u_addWindowFocusListener_1__hO\(this, \InputAutomationJFrame_1__new_1\(this));
+    jdisc := \InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener\(this, \InputAutomationJFrame_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \InputAutomationJFrame__u_addFocusListener_1__hO\(this, \InputAutomationJFrame_2__new_1\(this));
+    jdisc := \InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter\(this, \InputAutomationJFrame_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\InputAutomationJFrame__uget_gameRobotJTabbedPane\(this), \Dimension__new_2\(320, 200));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\InputAutomationJFrame__uget_gameRobotJTabbedPane\(this), \Dimension__new_2\(320, 200));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\InputAutomationJFrame__uget_inputAutomationModuleJList\(this), \Dimension__new_2\(200, 0));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\InputAutomationJFrame__uget_inputAutomationModuleJList\(this), \Dimension__new_2\(200, 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListSelectionListener_1__hO\(\InputAutomationJFrame__uget_inputAutomationModuleJList\(this), \InputAutomationJFrame_3__new_1\(this));
+    jdisc := \jm_addListSelectionListener_1__hO__xListSelectionListener\(\InputAutomationJFrame__uget_inputAutomationModuleJList\(this), \InputAutomationJFrame_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -329,7 +329,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\InputAutomationJFrame__uget_inputAutomationModuleJPanel\(this), l_inputAutomationModuleJPanelLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\InputAutomationJFrame__uget_inputAutomationModuleJPanel\(this), l_inputAutomationModuleJPanelLayout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -341,7 +341,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addTab_2__hSO\(\InputAutomationJFrame__uget_gameRobotJTabbedPane\(this), jr_str("Modules"), \InputAutomationJFrame__uget_inputAutomationModuleJPanel\(this));
+    jdisc := \jm_addTab_2__hSO__xString_JPanel\(\InputAutomationJFrame__uget_gameRobotJTabbedPane\(this), jr_str("Modules"), \InputAutomationJFrame__uget_inputAutomationModuleJPanel\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -349,7 +349,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\InputAutomationJFrame__uget_automationModuleConfigurationJPanel\(this), l_automationModuleConfigurationJPanelLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\InputAutomationJFrame__uget_automationModuleConfigurationJPanel\(this), l_automationModuleConfigurationJPanelLayout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -361,7 +361,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addTab_2__hSO\(\InputAutomationJFrame__uget_gameRobotJTabbedPane\(this), jr_str("Configuration"), \InputAutomationJFrame__uget_automationModuleConfigurationJPanel\(this));
+    jdisc := \jm_addTab_2__hSO__xString_JPanel\(\InputAutomationJFrame__uget_gameRobotJTabbedPane\(this), jr_str("Configuration"), \InputAutomationJFrame__uget_automationModuleConfigurationJPanel\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -377,7 +377,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_startJMenuItem\(this), \InputAutomationJFrame_4__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_startJMenuItem\(this), \InputAutomationJFrame_4__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -389,7 +389,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_stopJMenuItem\(this), \InputAutomationJFrame_5__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_stopJMenuItem\(this), \InputAutomationJFrame_5__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -405,7 +405,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_optionsJMenu\(this), \InputAutomationJFrame_6__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_optionsJMenu\(this), \InputAutomationJFrame_6__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -421,7 +421,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem\(this), \InputAutomationJFrame_7__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem\(this), \InputAutomationJFrame_7__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -441,7 +441,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_helpJMenuItem\(this), \InputAutomationJFrame_8__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_helpJMenuItem\(this), \InputAutomationJFrame_8__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -453,7 +453,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_updatesJMenuItem\(this), \InputAutomationJFrame_9__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_updatesJMenuItem\(this), \InputAutomationJFrame_9__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -465,7 +465,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_subscriptionJMenuItem\(this), \InputAutomationJFrame_10__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_subscriptionJMenuItem\(this), \InputAutomationJFrame_10__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -477,7 +477,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_modulesJMenuItem\(this), \InputAutomationJFrame_11__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_modulesJMenuItem\(this), \InputAutomationJFrame_11__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -489,7 +489,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\InputAutomationJFrame__uget_aboutJMenuItem\(this), \InputAutomationJFrame_12__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\InputAutomationJFrame__uget_aboutJMenuItem\(this), \InputAutomationJFrame_12__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -509,7 +509,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\InputAutomationJFrame__u_getContentPane_0\(this), l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\InputAutomationJFrame__u_getContentPane_0\(this), l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -527,7 +527,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -553,7 +553,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -579,7 +579,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_textJDialog : jl;
     variable jdisc : jl;
@@ -599,7 +599,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -625,7 +625,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -636,19 +636,19 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_formWindowLostFocus_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -659,7 +659,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_formWindowGainedFocus_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -678,19 +678,19 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_formFocusLost_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_formFocusGained_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_gameAutomationRobotModuleNameString : jl;
     variable jdisc : jl;
@@ -757,7 +757,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -779,7 +779,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -887,7 +887,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \URLGLOBALS__s_init_1__hO\(l_appUrlGlobals);
+    jdisc := \URLGLOBALS__s_init_1__hO__xAppUrlGlobals\(l_appUrlGlobals);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -895,7 +895,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \EventQueue__s_invokeLater_1__hO\(\InputAutomationJFrame_13__new_2\(0, l_inputAutomationBundleActivatorListenerInterface));
+    jdisc := \EventQueue__s_invokeLater_1__hO__xARunnable\(\InputAutomationJFrame_13__new_2\(0, l_inputAutomationBundleActivatorListenerInterface));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -918,7 +918,7 @@ begin
     return \InputAutomationJFrame__uget_automationModuleConfigurationJPanel\(this);
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO\(this : jl; p_automationModuleConfigurationJPanel : jl) return jl is
+impure function \InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel\(this : jl; p_automationModuleConfigurationJPanel : jl) return jl is
     variable l_automationModuleConfigurationJPanel : jl;
     variable jdisc : jl;
 begin
@@ -926,7 +926,7 @@ begin
     jdisc := \InputAutomationJFrame__uset_automationModuleConfigurationJPanel\(this, l_automationModuleConfigurationJPanel);
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_onAdd_1__pO\(this : jl; p_inputAutomationRobotChangeEvent : jl) return jl is
+impure function \InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent\(this : jl; p_inputAutomationRobotChangeEvent : jl) return jl is
     variable l_inputAutomationRobotChangeEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -956,7 +956,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_onRemove_1__pO\(this : jl; p_inputAutomationRobotChangeEvent : jl) return jl is
+impure function \InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent\(this : jl; p_inputAutomationRobotChangeEvent : jl) return jl is
     variable l_inputAutomationRobotChangeEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -986,7 +986,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_onAdd_1__pO\(this : jl; p_inputAutomationConfigurationChangeEvent : jl) return jl is
+impure function \InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent\(this : jl; p_inputAutomationConfigurationChangeEvent : jl) return jl is
     variable l_inputAutomationConfigurationChangeEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -1020,7 +1020,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame__m_onRemove_1__pO\(this : jl; p_inputAutomationConfigurationChangeEvent : jl) return jl is
+impure function \InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent\(this : jl; p_inputAutomationConfigurationChangeEvent : jl) return jl is
     variable l_inputAutomationConfigurationChangeEvent : jl;
     variable jdisc : jl;
     variable l_inputAutomationConfiguration : jl;
@@ -1116,23 +1116,23 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_1__m_windowGainedFocus_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame_1__m_windowLostFocus_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_1__u_formWindowLostFocus_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1165,23 +1165,23 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_2__m_focusGained_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_2__u_formFocusGained_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputAutomationJFrame_2__m_focusLost_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_2__u_formFocusLost_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1214,12 +1214,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_3__m_valueChanged_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1252,12 +1252,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_4__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1290,12 +1290,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_5__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1328,12 +1328,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_6__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1366,12 +1366,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_7__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1404,12 +1404,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_8__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1442,12 +1442,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_9__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1480,12 +1480,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_10__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1518,12 +1518,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_11__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1556,12 +1556,12 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationJFrame_12__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CollidableRTSBehavior__m_isCollision_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable l_collisionTypeFactory : jl;
@@ -66,13 +66,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_collisionType := \jm_getCollisionTypeWith_1__hO\(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType := \jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer\(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)) then
     elsif (l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)) then
-        return \CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO\(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        return \CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
     else
         if ((((jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)) or (jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))) or (jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))) or (jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer))) then
             return 0;
@@ -83,7 +83,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CollidableRTSBehavior__m_collide_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable l_collisionTypeFactory : jl;
@@ -96,25 +96,25 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_collisionType := \jm_getCollisionTypeWith_1__hO\(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType := \jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer\(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)) then
     elsif (l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)) then
-        jdisc := \CollidableDestroyableDamageableBehavior__m_collide_2__hOO\(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        jdisc := \CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        jdisc := \jm_collideNone_2__hOO\(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        jdisc := \jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \CollidableRTSBehavior__m_collideNone_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterface : jl) return jl is
+impure function \CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collidableInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterface : jl;
 begin

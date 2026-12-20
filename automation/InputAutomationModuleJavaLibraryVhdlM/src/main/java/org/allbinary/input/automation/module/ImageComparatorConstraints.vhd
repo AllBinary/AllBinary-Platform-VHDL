@@ -47,7 +47,7 @@ begin
     end if;
     jdisc := \ImageComparatorConstraints__initFields\(this);
     jdisc := \ImageComparatorConstraints__uset_doImageComparisonEveryNthFrame\(this, l_doImageComparisonEveryNthFrame);
-    jdisc := \jm_setAvoidVector_1__hO\(this, \BasicArrayListD__new_0\);
+    jdisc := \jm_setAvoidVector_1__hO__xBasicArrayListD\(this, \BasicArrayListD__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -70,7 +70,7 @@ begin
     return \ImageComparatorConstraints__uget_avoidVector\(this);
     return 0;
 end function;
-impure function \ImageComparatorConstraints__m_isColorAllowed_3__pIOO\(this : jl; p_frame : jl; p_point : jl; p_color : jl) return jl is
+impure function \ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color\(this : jl; p_frame : jl; p_point : jl; p_color : jl) return jl is
     variable l_frame : jl;
     variable l_point : jl;
     variable l_color : jl;
@@ -85,13 +85,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
     variable l_isCollsionWithAvoidRectangles : jl;
     variable l_avoidVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69179 : boolean;
+    variable jfirst_N69206 : boolean;
     variable l_avoidRectangle : jl;
 begin
     l_rectangle := p_rectangle;
@@ -105,12 +105,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69179 := true;
+    jfirst_N69206 := true;
     loop
-        if (not jfirst_N69179) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69206) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69179 := false;
+        jfirst_N69206 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -118,7 +118,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\RectangleCollisionUtil__s_isCollision_2__hOO\(l_avoidRectangle, l_rectangle)) then
+        if jt(\RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle\(l_avoidRectangle, l_rectangle)) then
             l_isCollsionWithAvoidRectangles := 1;
         end if;
     end loop;
@@ -128,13 +128,13 @@ begin
     return l_isCollsionWithAvoidRectangles;
     return 0;
 end function;
-impure function \ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO\(this : jl; p_point : jl) return jl is
+impure function \ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable l_isCollsionWithAvoidRectangles : jl;
     variable l_avoidVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69566 : boolean;
+    variable jfirst_N69593 : boolean;
     variable l_avoidRectangle : jl;
 begin
     l_point := p_point;
@@ -148,12 +148,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69566 := true;
+    jfirst_N69593 := true;
     loop
-        if (not jfirst_N69566) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69593) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69566 := false;
+        jfirst_N69593 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -161,7 +161,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\RectangleCollisionUtil__s_isCollision_2__hOO\(l_avoidRectangle, l_point)) then
+        if jt(\RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint\(l_avoidRectangle, l_point)) then
             l_isCollsionWithAvoidRectangles := 1;
             exit;
         end if;
@@ -172,7 +172,7 @@ begin
     return l_isCollsionWithAvoidRectangles;
     return 0;
 end function;
-impure function \ImageComparatorConstraints__m_setAvoidVector_1__pO\(this : jl; p_avoidVector : jl) return jl is
+impure function \ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList\(this : jl; p_avoidVector : jl) return jl is
     variable l_avoidVector : jl;
     variable jdisc : jl;
 begin
@@ -211,7 +211,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageComparatorConstraints__m_isImageValid_1__pO\(this : jl; p_bufferedImage : jl) return jl is
+impure function \ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage\(this : jl; p_bufferedImage : jl) return jl is
     variable l_bufferedImage : jl;
     variable jdisc : jl;
 begin
@@ -226,7 +226,7 @@ impure function \ImageComparatorConstraints__m_log_0\(this : jl) return jl is
     variable l_avoidVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70439 : boolean;
+    variable jfirst_N70466 : boolean;
     variable l_avoidRectangle : jl;
     variable jdisc : jl;
 begin
@@ -239,12 +239,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70439 := true;
+    jfirst_N70466 := true;
     loop
-        if (not jfirst_N70439) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70466) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70439 := false;
+        jfirst_N70466 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

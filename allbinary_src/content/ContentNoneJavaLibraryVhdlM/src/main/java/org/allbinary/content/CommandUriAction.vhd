@@ -79,7 +79,7 @@ begin
     return \CommandUriAction__sget_instance\;
     return 0;
 end function;
-impure function \CommandUriAction__m_add_2__pOS\(this : jl; p_command : jl; p_url : jl) return jl is
+impure function \CommandUriAction__m_add_2__pOS__xCommand_String\(this : jl; p_command : jl; p_url : jl) return jl is
     variable l_command : jl;
     variable l_url : jl;
 begin
@@ -87,7 +87,7 @@ begin
     l_url := p_url;
     return 0;
 end function;
-impure function \CommandUriAction__m_process_1__pO\(this : jl; p_command : jl) return jl is
+impure function \CommandUriAction__m_process_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
 begin
     l_command := p_command;

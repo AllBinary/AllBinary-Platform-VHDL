@@ -203,12 +203,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_backupFile := \AbFile__s_createAbFile_1__hO\(l_backupFilePath);
+        l_backupFile := \AbFile__s_createAbFile_1__hO__xAbPath\(l_backupFilePath);
         if (jexc /= 0) then
             exit;
         end if;
         if jt(jm_exists_0(l_backupFile)) then
-            jdisc := \jm_backupFile_3__hOSS\(this, l_backupFilePath, l_backupPath, l_tableName);
+            jdisc := \jm_backupFile_3__hOSS__xAbPath_String_String\(this, l_backupFilePath, l_backupPath, l_tableName);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -244,7 +244,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbSqlTableUtil__m_backupFile_3__pOSS\(this : jl; p_path : jl; p_backupPath : jl; p_tableName : jl) return jl is
+impure function \AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String\(this : jl; p_path : jl; p_backupPath : jl; p_tableName : jl) return jl is
     variable l_path : jl;
     variable l_backupPath : jl;
     variable l_tableName : jl;
@@ -321,7 +321,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \Directory__s_create_1__hO\(l_backupAbPath);
+        jdisc := \Directory__s_create_1__hO__xAbPath\(l_backupAbPath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -333,7 +333,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_copy_2__hOO\(\FileUtil__s_getInstance_0\, l_path, l_backupAbPath);
+        jdisc := \jm_copy_2__hOO__xAbPath_AbPath\(\FileUtil__s_getInstance_0\, l_path, l_backupAbPath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -376,7 +376,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (l_index /= ((-1))) then
+        if (l_index /= (-1)) then
             l_nextLine := \jm_substring_2__hII\(l_value, l_lastIndex, ji((l_index - 1)));
             if (jexc /= 0) then
                 exit;
@@ -406,7 +406,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \AbSqlTableUtil__m_backupTable_1__pO\(this : jl; p_abSqlTable : jl) return jl is
+impure function \AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable\(this : jl; p_abSqlTable : jl) return jl is
     variable l_abSqlTable : jl;
     variable l_tableName : jl;
     variable l_count : jl;
@@ -437,7 +437,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(jnot(\Directory__s_create_1__hO\(\AbPath__new_1\(l_path)))) then
+        if jt(jnot(\Directory__s_create_1__hO__xAbPath\(\AbPath__new_1\(l_path)))) then
             if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_SQLLOGGING(\LogConfigTypeFactory__s_getInstance_0\))) then
                 jdisc := \jm_putF_3__hSOS\(\AbSqlTableUtil__uget_logUtil\(this), jr_concat(\AbSqlTableUtil__uget_ERROR_CREATING\(this), l_path), this, \AbSqlTableUtil__uget_METHOD_BACKUP_TABLE\(this));
                 if (jexc /= 0) then
@@ -482,7 +482,7 @@ begin
             jfirst_N78376 := true;
             loop
                 if (not jfirst_N78376) then
-                    l_i := ji((l_i + 1));
+                    l_i := ji(l_i + 1);
                 end if;
                 jfirst_N78376 := false;
                 if (not (l_i < l_colNum)) then
@@ -530,7 +530,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_outputStream);
+        jdisc := \jm_close_1__hO__xOutputStream\(\StreamUtil__s_getInstance_0\, l_outputStream);
         if (jexc /= 0) then
             exit;
         end if;
@@ -553,7 +553,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbSqlTableUtil__m_restoreTable_2__pOO\(this : jl; p_abSqlTable : jl; p_portion : jl) return jl is
+impure function \AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion\(this : jl; p_abSqlTable : jl; p_portion : jl) return jl is
     variable l_abSqlTable : jl;
     variable l_portion : jl;
     variable l_tableName : jl;
@@ -586,7 +586,7 @@ begin
             exit;
         end if;
         if (l_current = 0) then
-            if jt(\Directory__s_create_1__hO\(\AbPath__new_1\(l_path))) then
+            if jt(\Directory__s_create_1__hO__xAbPath\(\AbPath__new_1\(l_path))) then
                 if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_SQLLOGGING(\LogConfigTypeFactory__s_getInstance_0\))) then
                     jdisc := \jm_putF_3__hSOS\(\AbSqlTableUtil__uget_logUtil\(this), jr_concat(\AbSqlTableUtil__uget_ERROR_CREATING\(this), l_path), this, \AbSqlTableUtil__uget_METHOD_RESTORE_TABLE\(this));
                     if (jexc /= 0) then

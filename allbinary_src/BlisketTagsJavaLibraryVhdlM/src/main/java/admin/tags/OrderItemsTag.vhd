@@ -44,11 +44,11 @@ begin
         return 0;
     end if;
     jdisc := \OrderItemsTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \OrderItemsHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xOrderItemsHelperFactory\(this, \OrderItemsHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \OrderItemsRequestHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xOrderItemsRequestHelperFactory\(this, \OrderItemsRequestHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -113,12 +113,12 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_method := \jm_getMethod_2__hSA\(l_helperClass, jr_str("setOrderStatus"), l_methodParams);
+            l_method := \jm_getMethod_2__hSA__xString_ClassA\(l_helperClass, jr_str("setOrderStatus"), l_methodParams);
             if (jexc /= 0) then
                 exit;
             end if;
             l_methodArgs := jr_arrayOf(jl_vec'(0 => \OrderItemsTag__uget_status\(this)));
-            l_result := \jm_invoke_2__hOA\(l_method, l_anyType, l_methodArgs);
+            l_result := \jm_invoke_2__hOA__xAny_AnyA\(l_method, l_anyType, l_methodArgs);
             if (jexc /= 0) then
                 exit;
             end if;

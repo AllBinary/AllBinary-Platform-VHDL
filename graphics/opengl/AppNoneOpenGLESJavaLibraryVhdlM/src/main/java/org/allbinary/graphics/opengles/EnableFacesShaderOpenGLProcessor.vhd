@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \EnableFacesShaderOpenGLProcessor__m_process_2__pOO\(this : jl; p_gl : jl; p_anyType : jl) return jl is
+impure function \EnableFacesShaderOpenGLProcessor__m_process_2__pOO__xGL10_Any\(this : jl; p_gl : jl; p_anyType : jl) return jl is
     variable l_gl : jl;
     variable l_anyType : jl;
 begin

@@ -66,13 +66,13 @@ begin
     return \LayerBounds__uget_rectangle\(this);
     return 0;
 end function;
-impure function \LayerBounds__m_visit_1__pO\(this : jl; p_boundsVisitorInterface : jl) return jl is
+impure function \LayerBounds__m_visit_1__pO__xBoundsVisitorInterface\(this : jl; p_boundsVisitorInterface : jl) return jl is
     variable l_boundsVisitorInterface : jl;
 begin
     l_boundsVisitorInterface := p_boundsVisitorInterface;
     return 0;
 end function;
-impure function \LayerBounds__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -83,7 +83,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerBounds__m_onBoundsChangeEvent_1__pO\(this : jl; p_boundsChangeEvent : jl) return jl is
+impure function \LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent\(this : jl; p_boundsChangeEvent : jl) return jl is
     variable l_boundsChangeEvent : jl;
     variable jdisc : jl;
 begin

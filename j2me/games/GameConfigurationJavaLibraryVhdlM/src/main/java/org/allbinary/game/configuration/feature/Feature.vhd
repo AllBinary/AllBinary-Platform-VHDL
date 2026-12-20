@@ -96,7 +96,7 @@ begin
     jdisc := \Feature__clinit\;
     l_name := p_name;
     l_gameFeature := p_gameFeature;
-    jdisc := \jm_put_2__hSO\(\Feature__sget_hashtable\, l_name, l_gameFeature);
+    jdisc := \jm_put_2__hSO__xString_Feature\(\Feature__sget_hashtable\, l_name, l_gameFeature);
     if (jexc /= 0) then
         return 0;
     end if;

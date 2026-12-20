@@ -58,7 +58,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImmutableBasicArrayList__m_add_1__pO\(this : jl; p_e : jl) return jl is
+impure function \ImmutableBasicArrayList__m_add_1__pO__xAny\(this : jl; p_e : jl) return jl is
     variable l_e : jl;
     variable jdisc : jl;
 begin
@@ -70,7 +70,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \ImmutableBasicArrayList__m_addAt_2__pIO\(this : jl; p_index : jl; p_element : jl) return jl is
+impure function \ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any\(this : jl; p_index : jl; p_element : jl) return jl is
     variable l_index : jl;
     variable l_element : jl;
     variable jdisc : jl;

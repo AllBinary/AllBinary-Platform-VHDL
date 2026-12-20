@@ -97,11 +97,11 @@ begin
             exit;
         end if;
         l_methodArgs := jr_arrayOf(jl_vec'(0 => \CustomLoaderTag__uget_webappPath\(this)));
-        l_setMethod := \jm_getMethod_2__hSA\(l_helperClass, jr_str("setWebappPath"), l_methodParams);
+        l_setMethod := \jm_getMethod_2__hSA__xString_ClassA\(l_helperClass, jr_str("setWebappPath"), l_methodParams);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_invoke_2__hOA\(l_setMethod, l_anyType, l_methodArgs);
+        jdisc := \jm_invoke_2__hOA__xAny_AnyA\(l_setMethod, l_anyType, l_methodArgs);
         if (jexc /= 0) then
             exit;
         end if;

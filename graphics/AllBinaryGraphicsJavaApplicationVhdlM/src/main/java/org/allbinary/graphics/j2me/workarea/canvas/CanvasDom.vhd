@@ -383,7 +383,7 @@ begin
             return 0;
         end if;
         if (l_graphicItemNodeList /= 0) then
-            jdisc := \CanvasDom__uset_graphicItemHashMap\(this, \jm_getInstance_1__hO\(\GraphicItemFactory__s_getInstance_0\, l_graphicItemNodeList));
+            jdisc := \CanvasDom__uset_graphicItemHashMap\(this, \jm_getInstance_1__hO__xBasicArrayList\(\GraphicItemFactory__s_getInstance_0\, l_graphicItemNodeList));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -477,7 +477,7 @@ impure function \CanvasDom__m_setWorkArea_2__pII\(this : jl; p_x : jl; p_y : jl)
 begin
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_setDimension_1__hO\(this, \IntegerDimension__new_2\(l_x, l_y));
+    jdisc := \jm_setDimension_1__hO__xIntegerDimension\(this, \IntegerDimension__new_2\(l_x, l_y));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -496,7 +496,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasDom__m_getPointNode_2__pOS\(this : jl; p_point : jl; p_pointName : jl) return jl is
+impure function \CanvasDom__m_getPointNode_2__pOS__xGPoint_String\(this : jl; p_point : jl; p_pointName : jl) return jl is
     variable l_point : jl;
     variable l_pointName : jl;
     variable l_document : jl;
@@ -525,7 +525,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_xNode, l_xTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_xNode, l_xTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -537,15 +537,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_yNode, l_yTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_yNode, l_yTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_pointNode, l_xNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_pointNode, l_xNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_pointNode, l_yNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_pointNode, l_yNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -577,7 +577,7 @@ impure function \CanvasDom__m_toDom_0\(this : jl) return jl is
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N78430 : boolean;
+    variable jfirst_N79764 : boolean;
     variable l_item : jl;
 begin
     l_document := \WorkAreaJPanel__s_getDocument_0\;
@@ -596,7 +596,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_angleNode, l_angleTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_angleNode, l_angleTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -612,7 +612,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_zoomNode, l_zoomTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_zoomNode, l_zoomTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -624,7 +624,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_gridNode, l_gridSizeNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_gridNode, l_gridSizeNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -636,11 +636,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_enableNode, l_enableTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_enableNode, l_enableTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_gridNode, l_enableNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_gridNode, l_enableNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -652,11 +652,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_possibleNode, l_possibleTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_possibleNode, l_possibleTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_gridNode, l_possibleNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_gridNode, l_possibleNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -680,11 +680,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_widthNode, l_widthTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_widthNode, l_widthTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_realSizeNode, l_widthNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_realSizeNode, l_widthNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -696,31 +696,31 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_heightNode, l_heightTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_heightNode, l_heightTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_realSizeNode, l_heightNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_realSizeNode, l_heightNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_frameNode, l_angleNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_frameNode, l_angleNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_frameNode, l_sizeNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_frameNode, l_sizeNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_frameNode, l_zoomNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_frameNode, l_zoomNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_frameNode, l_gridNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_frameNode, l_gridNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_frameNode, l_realSizeNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_frameNode, l_realSizeNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -734,12 +734,12 @@ begin
     end if;
     l_size := jr_alen(l_graphicItemArray);
     l_index := 0;
-    jfirst_N78430 := true;
+    jfirst_N79764 := true;
     loop
-        if (not jfirst_N78430) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79764) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78430 := false;
+        jfirst_N79764 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -759,7 +759,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_frameNode, l_graphicItemNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_frameNode, l_graphicItemNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -771,7 +771,7 @@ begin
     return \CanvasDom__uget_dimension\(this);
     return 0;
 end function;
-impure function \CanvasDom__m_setDimension_1__pO\(this : jl; p_dimension : jl) return jl is
+impure function \CanvasDom__m_setDimension_1__pO__xIntegerDimension\(this : jl; p_dimension : jl) return jl is
     variable l_dimension : jl;
     variable jdisc : jl;
 begin

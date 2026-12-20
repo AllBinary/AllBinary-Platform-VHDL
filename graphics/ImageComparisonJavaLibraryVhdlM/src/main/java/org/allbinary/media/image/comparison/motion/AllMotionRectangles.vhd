@@ -55,7 +55,7 @@ begin
         return 0;
     end if;
     jdisc := \AllMotionRectangles__initFields\(this);
-    jdisc := \jm_createMotionRectangles_1__hO\(this, l_imageComparisonResult);
+    jdisc := \jm_createMotionRectangles_1__hO__xImageComparisonResult\(this, l_imageComparisonResult);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -73,12 +73,12 @@ begin
     end if;
     return this;
 end function;
-impure function \AllMotionRectangles__m_createMotionRectangles_1__pO\(this : jl; p_imageComparisonInfo : jl) return jl is
+impure function \AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult\(this : jl; p_imageComparisonInfo : jl) return jl is
     variable l_imageComparisonInfo : jl;
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N67928 : boolean;
+    variable jfirst_N67955 : boolean;
     variable l_pixelDelta : jl;
     variable jdisc : jl;
 begin
@@ -92,12 +92,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N67928 := true;
+    jfirst_N67955 := true;
     loop
-        if (not jfirst_N67928) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N67955) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N67928 := false;
+        jfirst_N67955 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -105,7 +105,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addPixelDeltaToAMotionRectangle_1__hO\(this, l_pixelDelta);
+        jdisc := \jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta\(this, l_pixelDelta);
         if (jexc /= 0) then
             exit;
         end if;
@@ -115,12 +115,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO\(this : jl; p_pixelDelta : jl) return jl is
+impure function \AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta\(this : jl; p_pixelDelta : jl) return jl is
     variable l_pixelDelta : jl;
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N68245 : boolean;
+    variable jfirst_N68272 : boolean;
     variable l_motionRectangle : jl;
     variable l_newWidth : jl;
     variable l_newHeight : jl;
@@ -136,12 +136,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N68245 := true;
+    jfirst_N68272 := true;
     loop
-        if (not jfirst_N68245) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68272) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68245 := false;
+        jfirst_N68272 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -149,7 +149,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO\(this, l_motionRectangle, l_pixelDelta)) then
+        if jt(\AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta\(this, l_motionRectangle, l_pixelDelta)) then
             l_newWidth := ji((jm_getX_0(jm_getPoint_0(l_pixelDelta)) - jgetf_x(jm_getRectangle_0(l_motionRectangle))));
             if (jexc /= 0) then
                 exit;
@@ -183,14 +183,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO\(this : jl; p_pixelDelta : jl) return jl is
+impure function \AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta\(this : jl; p_pixelDelta : jl) return jl is
     variable l_pixelDelta : jl;
     variable l_newRectangle : jl;
     variable l_motionRectangle : jl;
     variable jdisc : jl;
 begin
     l_pixelDelta := p_pixelDelta;
-    if jt(jnot(\AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO\(this, l_pixelDelta))) then
+    if jt(jnot(\AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta\(this, l_pixelDelta))) then
         l_newRectangle := \Rectangle__new_4\(jm_getX_0(jm_getPoint_0(l_pixelDelta)), jm_getY_0(jm_getPoint_0(l_pixelDelta)), 1, 1);
         if (jexc /= 0) then
             return 0;
@@ -199,18 +199,18 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta);
+        jdisc := \jm_add_1__hO__xPixelDelta\(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getVector_0(this), l_motionRectangle);
+        jdisc := \jm_add_1__hO__xMotionRectangle\(jm_getVector_0(this), l_motionRectangle);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO\(this : jl; p_motionRectangle : jl; p_pixelDelta : jl) return jl is
+impure function \AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta\(this : jl; p_motionRectangle : jl; p_pixelDelta : jl) return jl is
     variable l_motionRectangle : jl;
     variable l_pixelDelta : jl;
     variable l_isPixelLeftOfTheRectangle : jl;
@@ -229,12 +229,12 @@ begin
         l_isPixelLeftOfTheRectangle := 1;
     end if;
     if jt(jnot(l_isPixelLeftOfTheRectangle)) then
-        return \jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO\(this, l_motionRectangle, l_pixelDelta);
+        return \jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta\(this, l_motionRectangle, l_pixelDelta);
     end if;
     return 0;
     return 0;
 end function;
-impure function \AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO\(this : jl; p_motionRectangle : jl; p_pixelDelta : jl) return jl is
+impure function \AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta\(this : jl; p_motionRectangle : jl; p_pixelDelta : jl) return jl is
     variable l_motionRectangle : jl;
     variable l_pixelDelta : jl;
     variable l_maxX : jl;

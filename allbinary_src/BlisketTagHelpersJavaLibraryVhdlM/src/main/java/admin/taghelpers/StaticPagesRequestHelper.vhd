@@ -183,7 +183,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_success := \jm_generateAll_1__hS\(\ProductListingFactory__s_getInstance_1__hO\(l_searchRequest), \StaticPagesRequestHelper__uget_storeName\(this));
+        l_success := \jm_generateAll_1__hS\(\ProductListingFactory__s_getInstance_1__hO__xSearchRequest\(l_searchRequest), \StaticPagesRequestHelper__uget_storeName\(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -239,7 +239,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_copy_2__hOO\(\FileUtil__s_getInstance_0\, l_fromAbPath, l_toAbPath);
+        jdisc := \jm_copy_2__hOO__xAbPath_AbPath\(\FileUtil__s_getInstance_0\, l_fromAbPath, l_toAbPath);
         if (jexc /= 0) then
             exit;
         end if;

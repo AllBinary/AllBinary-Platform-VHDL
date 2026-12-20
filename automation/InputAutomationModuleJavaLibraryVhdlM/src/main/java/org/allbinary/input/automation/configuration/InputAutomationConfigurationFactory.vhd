@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationConfigurationFactory__m_init_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_logUtil : jl;
     variable l_commonStrings : jl;
@@ -98,7 +98,7 @@ impure function \InputAutomationConfigurationFactory__m_init_1__pO\(this : jl; p
     variable l_size : jl;
     variable l_inputAutomationModuleConfiguration : jl;
     variable l_index : jl;
-    variable jfirst_N78304 : boolean;
+    variable jfirst_N78414 : boolean;
 begin
     l_abeClientInformation := p_abeClientInformation;
     l_logUtil := \LogUtil__s_getInstance_0\;
@@ -119,7 +119,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_jaxbContext := \JAXBContext__s_newInstance_1__hU\(jr_str("InputAutomationConfiguration"));
+        l_jaxbContext := \JAXBContext__s_newInstance_1__hU__xClass\(jr_str("InputAutomationConfiguration"));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -127,7 +127,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_root := \jm_unmarshal_2__hOU\(l_unmarshaller, \StreamSource__new_1\(\FileInputStream__new_1\(l_file)), jr_str("InputAutomationConfiguration"));
+        l_root := \jm_unmarshal_2__hOU__xStreamSource_Class\(l_unmarshaller, \StreamSource__new_1\(\FileInputStream__new_1\(l_file)), jr_str("InputAutomationConfiguration"));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -150,12 +150,12 @@ begin
             end if;
             l_inputAutomationModuleConfiguration := 0;
             l_index := 0;
-            jfirst_N78304 := true;
+            jfirst_N78414 := true;
             loop
-                if (not jfirst_N78304) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N78414) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N78304 := false;
+                jfirst_N78414 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -163,7 +163,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_init_1__hO\(l_inputAutomationModuleConfiguration, l_abeClientInformation);
+                jdisc := \jm_init_1__hO__xAbeClientInformationInterface\(l_inputAutomationModuleConfiguration, l_abeClientInformation);
                 if (jexc /= 0) then
                     exit;
                 end if;

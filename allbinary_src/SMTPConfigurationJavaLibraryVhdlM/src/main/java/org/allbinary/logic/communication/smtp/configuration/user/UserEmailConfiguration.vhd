@@ -54,7 +54,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_setUserEmailEventsConfigurationInterface_1__hO\(this, \UserEmailEventsConfiguration__new_0\);
+    jdisc := \jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration\(this, \UserEmailEventsConfiguration__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -88,7 +88,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_setUserEmailEventsConfigurationInterface_1__hO\(this, \UserEmailEventsConfiguration__new_1\(l_hashMap));
+    jdisc := \jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration\(this, \UserEmailEventsConfiguration__new_1\(l_hashMap));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -111,7 +111,7 @@ begin
     return \UserEmailConfiguration__uget_userEmailEventsConfigurationInterface\(this);
     return 0;
 end function;
-impure function \UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO\(this : jl; p_userEmailEventsConfigurationInterface : jl) return jl is
+impure function \UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface\(this : jl; p_userEmailEventsConfigurationInterface : jl) return jl is
     variable l_userEmailEventsConfigurationInterface : jl;
     variable jdisc : jl;
 begin

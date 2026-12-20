@@ -154,13 +154,13 @@ begin
             return 0;
         end if;
     else
-        jdisc := \jm_runTask_1__hO\(\PrimaryThreadPool__s_getInstance_0\, \CommandRunnable__new_2\(this, l_command));
+        jdisc := \jm_runTask_1__hO__xCommandRunnable\(\PrimaryThreadPool__s_getInstance_0\, \CommandRunnable__new_2\(this, l_command));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     if (l_command = jgetf_QUIT_COMMAND(\GameCommandsFactory__s_getInstance_0\)) then
-        return ((-1));
+        return (-1);
     else
         return 1;
     end if;
@@ -173,7 +173,7 @@ impure function \CommandFormInputProcessor__m_processInputList_0\(this : jl) ret
     variable l_key : jl;
     variable l_gameKeyEvent : jl;
     variable l_index : jl;
-    variable jfirst_N83522 : boolean;
+    variable jfirst_N83635 : boolean;
     variable jdisc : jl;
     variable l_e : jl;
 begin
@@ -193,12 +193,12 @@ begin
         l_key := 0;
         l_gameKeyEvent := 0;
         l_index := 0;
-        jfirst_N83522 := true;
+        jfirst_N83635 := true;
         loop
-            if (not jfirst_N83522) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N83635) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N83522 := false;
+            jfirst_N83635 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -226,7 +226,7 @@ begin
         if ((l_size > 0) or (l_motionInputsIndex >= 0)) then
             return 1;
         else
-            return ((-1));
+            return (-1);
         end if;
         exit;
     end loop;
@@ -237,7 +237,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        return ((-1));
+        return (-1);
     end if;
     if (jexc /= 0) then
         return 0;
@@ -258,7 +258,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_processMotionInput_1__hO\(this, l_motionGestureEvent);
+        jdisc := \jm_processMotionInput_1__hO__xMotionGestureEvent\(this, l_motionGestureEvent);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -270,7 +270,7 @@ begin
     return l_lastIndex;
     return 0;
 end function;
-impure function \CommandFormInputProcessor__m_processMotionInput_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
     variable l_touchMotionGestureFactory : jl;
     variable l_motionGestureInput : jl;
@@ -292,12 +292,12 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if jt(\jm_isInForm_1__hO\(\CommandFormInputProcessor__uget_form\(this), l_point)) then
-            l_index := \jm_getSelectedIndexForPoint_1__hO\(\CommandFormInputProcessor__uget_form\(this), l_point);
+        if jt(\jm_isInForm_1__hO__xGPoint\(\CommandFormInputProcessor__uget_form\(this), l_point)) then
+            l_index := \jm_getSelectedIndexForPoint_1__hO__xGPoint\(\CommandFormInputProcessor__uget_form\(this), l_point);
             if (jexc /= 0) then
                 return 0;
             end if;
-            if (l_index /= ((-1))) then
+            if (l_index /= (-1)) then
                 jdisc := \jm_add_1__hU\(\PrimaryPlayerQueueFactory__s_getInstance_0\, \SelectSound__s_getInstance_0\);
                 if (jexc /= 0) then
                     return 0;

@@ -97,7 +97,7 @@ begin
     l_portion := p_portion;
     return 0;
 end function;
-impure function \BaseGameInitialization__m_initKeyMapping_2__pOI\(this : jl; p_abeClientInformation : jl; p_portion : jl) return jl is
+impure function \BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int\(this : jl; p_abeClientInformation : jl; p_portion : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_portion : jl;
     variable jdisc : jl;
@@ -105,7 +105,7 @@ begin
     l_abeClientInformation := p_abeClientInformation;
     l_portion := p_portion;
     if jt(\jm_isChangedFeature_1__hU\(\ChangedGameFeatureListener__s_getInstance_0\, jgetf_INPUT_MAPPING(\InputFeatureFactory__s_getInstance_0\))) then
-        jdisc := \jm_init_1__hO\(jm_getPersistentInputMappingInstance_0(\PlatformInputMappingFactory__s_getInstance_0\), l_abeClientInformation);
+        jdisc := \jm_init_1__hO__xAbeClientInformationInterface\(jm_getPersistentInputMappingInstance_0(\PlatformInputMappingFactory__s_getInstance_0\), l_abeClientInformation);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -120,7 +120,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseGameInitialization__m_init_3__pOOI\(this : jl; p_abeClientInformation : jl; p_commandListener : jl; p_level : jl) return jl is
+impure function \BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int\(this : jl; p_abeClientInformation : jl; p_commandListener : jl; p_level : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_commandListener : jl;
     variable l_level : jl;
@@ -136,7 +136,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (jt(jnot(jm_isInitialized_0(this))) and ((l_level = jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) or (l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))))) then
+    if (jt(jnot(jm_isInitialized_0(this))) and (((l_level = jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) or (l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))))) then
         l_localPortion := 40;
         if (l_level = jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) then
             l_localPortion := 8;
@@ -149,7 +149,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_initKeyMapping_2__hOI\(this, l_abeClientInformation, jm_getPortion_0(this));
+        jdisc := \jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int\(this, l_abeClientInformation, jm_getPortion_0(this));
         if (jexc /= 0) then
             return 0;
         end if;

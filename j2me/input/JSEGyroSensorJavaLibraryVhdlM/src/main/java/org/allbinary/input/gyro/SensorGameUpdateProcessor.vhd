@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SensorGameUpdateProcessor__m_setInputSensor_1__pO\(this : jl; p_inputSensor : jl) return jl is
+impure function \SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor\(this : jl; p_inputSensor : jl) return jl is
     variable l_inputSensor : jl;
     variable jdisc : jl;
 begin
@@ -65,13 +65,13 @@ begin
     return \SensorGameUpdateProcessor__uget_inputSensor\(this);
     return 0;
 end function;
-impure function \SensorGameUpdateProcessor__m_process_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \SensorGameUpdateProcessor__m_process_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
     return 0;
 end function;
-impure function \SensorGameUpdateProcessor__m_sendNotifications_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;

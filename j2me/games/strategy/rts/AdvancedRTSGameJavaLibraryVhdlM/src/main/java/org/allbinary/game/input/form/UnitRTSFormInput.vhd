@@ -91,14 +91,14 @@ begin
     end if;
     return this;
 end function;
-impure function \UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
     variable l_geographicMapCompositeInterface : jl;
     variable l_geographicMapInterface : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \RTSFormInput__m_setAllBinaryGameLayerManager_1__hO\(this, l_allBinaryGameLayerManager);
+    jdisc := \RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(this, l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -117,7 +117,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \UnitRTSFormInput__m_processGameSpecific_5__pOOOOI\(this : jl; p_associatedRtsLayer : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_item : jl; p_itemIndex : jl) return jl is
+impure function \UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int\(this : jl; p_associatedRtsLayer : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_item : jl; p_itemIndex : jl) return jl is
     variable l_associatedRtsLayer : jl;
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerManager : jl;
@@ -139,7 +139,7 @@ begin
     l_layerManager := p_layerManager;
     l_item := p_item;
     l_itemIndex := p_itemIndex;
-    jdisc := \RTSFormInput__m_process_1__hO\(this, l_layerManager);
+    jdisc := \RTSFormInput__m_process_1__hO__xAllBinaryLayerManager\(this, l_layerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -158,7 +158,7 @@ begin
         return 0;
     end if;
     if (jr_aget(\UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray\(this), l_itemIndex) = \CollidableDestroyableDamageableLayer__s_getNullInstance_0\) then
-        jdisc := jr_aset(\UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray\(this), l_itemIndex, \jm_getInstance_3__hOOO\(this, l_layerManager, l_item, l_geographicMapCellPosition));
+        jdisc := jr_aset(\UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray\(this), l_itemIndex, \jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition\(this, l_layerManager, l_item, l_geographicMapCellPosition));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -180,7 +180,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_update_1__hO\(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface);
+        jdisc := \jm_update_1__hO__xBasicGeographicMap\(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -197,13 +197,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_attemptBuild_5__hOOOOI\(this, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex);
+    jdisc := \jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int\(this, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UnitRTSFormInput__m_attemptBuild_5__pOOOOI\(this : jl; p_associatedRtsLayer : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_layerInterface : jl; p_itemIndex : jl) return jl is
+impure function \UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int\(this : jl; p_associatedRtsLayer : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_layerInterface : jl; p_itemIndex : jl) return jl is
     variable l_associatedRtsLayer : jl;
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerManager : jl;
@@ -262,7 +262,7 @@ begin
         return 0;
     end if;
     if (l_cost <= jm_getTotalMoney_0(l_capital)) then
-        jdisc := \jm_construct_1__hO\(l_layerInterface, l_rtsPlayerLayerInterface);
+        jdisc := \jm_construct_1__hO__xRTSPlayerLayerInterface\(l_layerInterface, l_rtsPlayerLayerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -278,11 +278,11 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_set_2__hOO\(\AssignWaypointsUtil__s_getInstance_0\, l_layerInterface, l_associatedRtsLayer);
+        jdisc := \jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer\(\AssignWaypointsUtil__s_getInstance_0\, l_layerInterface, l_associatedRtsLayer);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_appendAt_2__hOI\(l_layerManager, l_layerInterface, \PlayersSingletonFactory__sget_total\);
+        jdisc := \jm_appendAt_2__hOI__xRTSLayer_int\(l_layerManager, l_layerInterface, \PlayersSingletonFactory__sget_total\);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -291,7 +291,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_addUnit_1__hO\(l_advancedPlayerOwnedRTSLayers, l_layerInterface);
+        jdisc := \jm_addUnit_1__hO__xRTSLayer\(l_advancedPlayerOwnedRTSLayers, l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;

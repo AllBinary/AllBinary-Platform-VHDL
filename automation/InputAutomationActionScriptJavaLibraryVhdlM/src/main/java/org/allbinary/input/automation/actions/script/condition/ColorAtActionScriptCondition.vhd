@@ -61,7 +61,7 @@ impure function \ColorAtActionScriptCondition__init_1\(this : jl; p_node : jl) r
     variable l_actionNode : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N72220 : boolean;
+    variable jfirst_N73518 : boolean;
     variable l_childNode : jl;
     variable l_locationX : jl;
     variable l_locationY : jl;
@@ -87,12 +87,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N72220 := true;
+        jfirst_N73518 := true;
         loop
-            if (not jfirst_N72220) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N73518) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N72220 := false;
+            jfirst_N73518 := false;
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 exit;
             end if;
@@ -101,7 +101,7 @@ begin
                 exit;
             end if;
             if (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ColorAtActionScriptConditionData__sget_LOCATION_X\) = 0) then
-                l_locationX := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_locationX := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -110,7 +110,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ColorAtActionScriptConditionData__sget_LOCATION_Y\) = 0) then
-                l_locationY := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_locationY := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -119,7 +119,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ColorAtActionScriptConditionData__sget_MIN_RED\) = 0) then
-                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -128,7 +128,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ColorAtActionScriptConditionData__sget_MAX_RED\) = 0) then
-                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -137,7 +137,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ColorAtActionScriptConditionData__sget_MIN_GREEN\) = 0) then
-                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -146,7 +146,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ColorAtActionScriptConditionData__sget_MAX_GREEN\) = 0) then
-                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -155,7 +155,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ColorAtActionScriptConditionData__sget_MIN_BLUE\) = 0) then
-                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -164,7 +164,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ColorAtActionScriptConditionData__sget_MAX_BLUE\) = 0) then
-                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_string := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -245,7 +245,7 @@ begin
     return \ColorAtActionScriptCondition__uget_point\(this);
     return 0;
 end function;
-impure function \ColorAtActionScriptCondition__m_setPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin
@@ -309,13 +309,13 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \ColorAtActionScriptCondition__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_node := \BasicProfileActionScriptCondition__m_toXmlNode_1__hO\(this, l_document);
+    l_node := \BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument\(this, l_document);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -352,7 +352,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_colorCacheable := \jm_get_1__hO\(l_automaticCacheInterface, l_colorInteger);
+    l_colorCacheable := \jm_get_1__hO__xInteger\(l_automaticCacheInterface, l_colorInteger);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -360,7 +360,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_isInRange_1__hO\(\ColorAtActionScriptCondition__uget_colorRangeInterface\(this), l_color)) then
+    if jt(\jm_isInRange_1__hO__xColor\(\ColorAtActionScriptCondition__uget_colorRangeInterface\(this), l_color)) then
         return \BasicProfileActionScriptCondition__m_shouldProcess_1__hL\(this, l_frame);
     end if;
     return 0;
@@ -385,7 +385,7 @@ begin
     return \ColorAtActionScriptCondition__uget_colorRangeInterface\(this);
     return 0;
 end function;
-impure function \ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO\(this : jl; p_colorRangeInterface : jl) return jl is
+impure function \ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface\(this : jl; p_colorRangeInterface : jl) return jl is
     variable l_colorRangeInterface : jl;
     variable jdisc : jl;
 begin

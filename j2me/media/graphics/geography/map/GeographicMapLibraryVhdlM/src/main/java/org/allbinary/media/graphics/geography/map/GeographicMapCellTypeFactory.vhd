@@ -122,7 +122,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellTypeFactory__m_isPath_1__pO\(this : jl; p_cellType : jl) return jl is
+impure function \GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType\(this : jl; p_cellType : jl) return jl is
     variable l_cellType : jl;
     variable jdisc : jl;
 begin

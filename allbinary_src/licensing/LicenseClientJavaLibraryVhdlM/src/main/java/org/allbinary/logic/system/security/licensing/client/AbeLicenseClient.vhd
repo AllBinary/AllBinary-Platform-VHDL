@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AbeLicenseClient__m_get_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
     variable l_xmlRpcAbeLicenseClient : jl;
@@ -110,7 +110,7 @@ begin
         if (jt(\jm_isEmpty_1__hS\(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) and jt(jnot(\jm_isSameId_1__hS\(l_abeClientInformation, l_licenseId)))) then
             l_isNewLicenseId := 1;
         end if;
-        if ((jm_size_0(l_servers) >= \AbeLicenseClient__uget_MINSERVERS\(this)) and jt(\jm_isLargerOrDifferentServerList_1__hO\(l_abeClientInformation, l_servers))) then
+        if ((jm_size_0(l_servers) >= \AbeLicenseClient__uget_MINSERVERS\(this)) and jt(\jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList\(l_abeClientInformation, l_servers))) then
             l_isBetterServerList := 1;
         end if;
         if (jt(l_isBetterServerList) or jt(l_isNewLicenseId)) then
@@ -122,11 +122,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setServerList_1__hO\(l_initInfo, l_servers);
+            jdisc := \jm_setServerList_1__hO__xBasicArrayList\(l_initInfo, l_servers);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_write_1__hO\(\LicenseInitInfoUtil__s_getInstance_0\, l_initInfo);
+            jdisc := \jm_write_1__hO__xLicenseInitInfo\(\LicenseInitInfoUtil__s_getInstance_0\, l_initInfo);
             if (jexc /= 0) then
                 exit;
             end if;

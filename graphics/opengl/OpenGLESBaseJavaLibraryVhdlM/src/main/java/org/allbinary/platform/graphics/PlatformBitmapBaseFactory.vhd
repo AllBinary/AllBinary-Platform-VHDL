@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PlatformBitmapBaseFactory__m_createBitmap_1__pO\(this : jl; p_image : jl) return jl is
+impure function \PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
 begin
     l_image := p_image;

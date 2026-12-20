@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO\(this : jl; p_paintableForm : jl) return jl is
+impure function \LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm\(this : jl; p_paintableForm : jl) return jl is
     variable l_paintableForm : jl;
 begin
     l_paintableForm := p_paintableForm;

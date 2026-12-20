@@ -64,7 +64,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapCellPositionEventUtil__m_update_1__pO\(this : jl; p_geographicMapCellPositionTracking : jl) return jl is
+impure function \GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking\(this : jl; p_geographicMapCellPositionTracking : jl) return jl is
     variable l_geographicMapCellPositionTracking : jl;
     variable jdisc : jl;
 begin
@@ -79,7 +79,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellPositionEventUtil__m_remove_1__pO\(this : jl; p_geographicMapCellPositionTracking : jl) return jl is
+impure function \GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking\(this : jl; p_geographicMapCellPositionTracking : jl) return jl is
     variable l_geographicMapCellPositionTracking : jl;
     variable jdisc : jl;
 begin

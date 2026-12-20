@@ -83,13 +83,13 @@ begin
     return \AssignWaypointsUtil__sget_instance\;
     return 0;
 end function;
-impure function \AssignWaypointsUtil__m_set_2__pOO\(this : jl; p_unitLayer : jl; p_ownerAdvancedRTSGameLayer : jl) return jl is
+impure function \AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer\(this : jl; p_unitLayer : jl; p_ownerAdvancedRTSGameLayer : jl) return jl is
     variable l_unitLayer : jl;
     variable l_ownerAdvancedRTSGameLayer : jl;
     variable l_list : jl;
     variable l_unitWaypointBehavior : jl;
     variable l_index : jl;
-    variable jfirst_N79143 : boolean;
+    variable jfirst_N79158 : boolean;
     variable l_ownedWaypointLayer : jl;
     variable jdisc : jl;
     variable l_waypointLayer : jl;
@@ -108,12 +108,12 @@ begin
             exit;
         end if;
         l_index := ji((jm_size_0(l_list) - 1));
-        jfirst_N79143 := true;
+        jfirst_N79158 := true;
         loop
-            if (not jfirst_N79143) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N79158) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N79143 := false;
+            jfirst_N79158 := false;
             if (not (l_index >= 0)) then
                 exit;
             end if;
@@ -121,7 +121,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setRtsLayer_1__hO\(\AssignWaypointsUtil__uget_WAYPOINT_EVENT\(this), l_ownedWaypointLayer);
+            jdisc := \jm_setRtsLayer_1__hO__xRTSLayer\(\AssignWaypointsUtil__uget_WAYPOINT_EVENT\(this), l_ownedWaypointLayer);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -138,7 +138,7 @@ begin
             exit;
         end if;
         if (l_waypointLayer /= \NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER\) then
-            jdisc := \jm_setRtsLayer_1__hO\(\AssignWaypointsUtil__uget_WAYPOINT_EVENT\(this), l_waypointLayer);
+            jdisc := \jm_setRtsLayer_1__hO__xPathFindingLayerInterface\(\AssignWaypointsUtil__uget_WAYPOINT_EVENT\(this), l_waypointLayer);
             if (jexc /= 0) then
                 exit;
             end if;

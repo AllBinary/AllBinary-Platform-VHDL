@@ -79,7 +79,7 @@ begin
     return \AnimationFactoryImageScaleUtil__sget_instance\;
     return 0;
 end function;
-impure function \AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII\(this : jl; p_image : jl; p_width : jl; p_height : jl; p_scaleWidth : jl; p_scaleHeight : jl) return jl is
+impure function \AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int\(this : jl; p_image : jl; p_width : jl; p_height : jl; p_scaleWidth : jl; p_scaleHeight : jl) return jl is
     variable l_image : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -100,12 +100,12 @@ begin
     if ((l_scaleWidth /= 0) and (l_scaleHeight /= 0)) then
         l_scaleX := jd2f(jd((jf((jd2f(jl2d(l_scaleWidth)))) / jf((jd2f(jl2d(l_width)))))));
         l_scaleY := jd2f(jd((jf((jd2f(jl2d(l_scaleHeight)))) / jf((jd2f(jl2d(l_height)))))));
-        if (((jf(l_scaleX) = jf(jd(1.0))) and (jf(l_scaleY) = jf(jd(1.0)))) or ((jf(l_scaleX) = jf(jd(0.0))) or (jf(l_scaleY) = jf(jd(0.0))))) then
+        if ((((jf(l_scaleX) = jf(jd(1.0))) and (jf(l_scaleY) = jf(jd(1.0))))) or (((jf(l_scaleX) = jf(jd(0.0))) or (jf(l_scaleY) = jf(jd(0.0)))))) then
             l_scaledImage := l_image;
         else
             l_scaledWidth := jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))));
             l_scaledHeight := jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))));
-            l_scaledImage := \jm_scale_3__hOII\(\AnimationFactoryImageScaleUtil__uget_imageScaleUtil\(this), l_image, l_scaledWidth, l_scaledHeight);
+            l_scaledImage := \jm_scale_3__hOII__xImage_int_int\(\AnimationFactoryImageScaleUtil__uget_imageScaleUtil\(this), l_image, l_scaledWidth, l_scaledHeight);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -116,7 +116,7 @@ begin
     return l_scaledImage;
     return 0;
 end function;
-impure function \AnimationFactoryImageScaleUtil__m_processAdjust_1__pO\(this : jl; p_baseImageAnimationFactory : jl) return jl is
+impure function \AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory\(this : jl; p_baseImageAnimationFactory : jl) return jl is
     variable l_baseImageAnimationFactory : jl;
     variable l_scaleProperties : jl;
     variable l_animationFactoryInitializationVisitor : jl;
@@ -136,7 +136,7 @@ begin
         end if;
         l_scaleX := jd2f(jd((jf((jd2f(jl2d(jgetf_scaleWidth(l_scaleProperties))))) / jf((jd2f(jl2d(jgetf_width(l_animationFactoryInitializationVisitor))))))));
         l_scaleY := jd2f(jd((jf((jd2f(jl2d(jgetf_scaleHeight(l_scaleProperties))))) / jf((jd2f(jl2d(jgetf_height(l_animationFactoryInitializationVisitor))))))));
-        if (((jf(l_scaleX) = jf(jd(1.0))) and (jf(l_scaleY) = jf(jd(1.0)))) or ((jf(l_scaleX) = jf(jd(0.0))) or (jf(l_scaleY) = jf(jd(0.0))))) then
+        if ((((jf(l_scaleX) = jf(jd(1.0))) and (jf(l_scaleY) = jf(jd(1.0))))) or (((jf(l_scaleX) = jf(jd(0.0))) or (jf(l_scaleY) = jf(jd(0.0)))))) then
         else
             jdisc := jsetf_dx(l_animationFactoryInitializationVisitor, jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_originalDx(l_animationFactoryInitializationVisitor)))) * jf(l_scaleX)))))));
             jdisc := jsetf_dy(l_animationFactoryInitializationVisitor, jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_originalDy(l_animationFactoryInitializationVisitor)))) * jf(l_scaleY)))))));

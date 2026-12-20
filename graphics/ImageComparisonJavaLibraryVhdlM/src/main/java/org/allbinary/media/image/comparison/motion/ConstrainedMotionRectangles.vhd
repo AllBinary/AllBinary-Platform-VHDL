@@ -63,7 +63,7 @@ begin
         return 0;
     end if;
     jdisc := \ConstrainedMotionRectangles__initFields\(this);
-    jdisc := \jm_setMotionRectangleConstraintsInterface_1__hO\(this, l_motionRectangleConstraintsInterface);
+    jdisc := \jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface\(this, l_motionRectangleConstraintsInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -81,7 +81,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO\(this : jl; p_motionRectangles : jl) return jl is
+impure function \ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles\(this : jl; p_motionRectangles : jl) return jl is
     variable l_motionRectangles : jl;
     variable jdisc : jl;
     variable l_bufferedImageArray : jl;
@@ -90,7 +90,7 @@ impure function \ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_
     variable l_vector2 : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69578 : boolean;
+    variable jfirst_N69605 : boolean;
     variable l_motionRectangle : jl;
     variable l_rectangle : jl;
     variable l_isTooSmall : jl;
@@ -124,12 +124,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69578 := true;
+    jfirst_N69605 := true;
     loop
-        if (not jfirst_N69578) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69605) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69578 := false;
+        jfirst_N69605 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -141,21 +141,21 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_isTooSmall := \jm_isTooSmall_1__hO\(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+        l_isTooSmall := \jm_isTooSmall_1__hO__xRectangle\(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
         if (jexc /= 0) then
             exit;
         end if;
         if jt(l_isTooSmall) then
             next;
         end if;
-        l_isAreaTooSmall := \jm_isAreaTooSmall_1__hO\(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+        l_isAreaTooSmall := \jm_isAreaTooSmall_1__hO__xRectangle\(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
         if (jexc /= 0) then
             exit;
         end if;
         if jt(l_isAreaTooSmall) then
             next;
         end if;
-        l_isTooBig := \jm_isTooBig_1__hO\(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+        l_isTooBig := \jm_isTooBig_1__hO__xRectangle\(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
         if (jexc /= 0) then
             exit;
         end if;
@@ -170,7 +170,7 @@ begin
             next;
         end if;
         if (((jt(jnot(l_isTooSmall)) and jt(jnot(l_isAreaTooSmall))) and jt(jnot(l_isTooBig))) and jt(l_isValid)) then
-            jdisc := \jm_add_1__hO\(l_vector, l_motionRectangle);
+            jdisc := \jm_add_1__hO__xMotionRectangle\(l_vector, l_motionRectangle);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -179,7 +179,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVector_1__hO\(this, l_vector);
+    jdisc := \jm_setVector_1__hO__xBasicArrayList\(this, l_vector);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -190,7 +190,7 @@ begin
     return \ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface\(this);
     return 0;
 end function;
-impure function \ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO\(this : jl; p_motionRectangleConstraintsInterface : jl) return jl is
+impure function \ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface\(this : jl; p_motionRectangleConstraintsInterface : jl) return jl is
     variable l_motionRectangleConstraintsInterface : jl;
     variable jdisc : jl;
 begin

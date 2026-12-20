@@ -105,14 +105,14 @@ begin
     return jm_read_0(\AbFileInputStream__uget_fileInputStream\(this));
     return 0;
 end function;
-impure function \AbFileInputStream__m_read_1__pA\(this : jl; p_b : jl) return jl is
+impure function \AbFileInputStream__m_read_1__pA__xbyteA\(this : jl; p_b : jl) return jl is
     variable l_b : jl;
 begin
     l_b := p_b;
-    return \jm_read_1__hA\(\AbFileInputStream__uget_fileInputStream\(this), l_b);
+    return \jm_read_1__hA__xbyteA\(\AbFileInputStream__uget_fileInputStream\(this), l_b);
     return 0;
 end function;
-impure function \AbFileInputStream__m_read_3__pAII\(this : jl; p_buffer : jl; p_offset : jl; p_count : jl) return jl is
+impure function \AbFileInputStream__m_read_3__pAII__xbyteA_int_int\(this : jl; p_buffer : jl; p_offset : jl; p_count : jl) return jl is
     variable l_buffer : jl;
     variable l_offset : jl;
     variable l_count : jl;
@@ -120,7 +120,7 @@ begin
     l_buffer := p_buffer;
     l_offset := p_offset;
     l_count := p_count;
-    return \jm_read_3__hAII\(\AbFileInputStream__uget_fileInputStream\(this), l_buffer, l_offset, l_count);
+    return \jm_read_3__hAII__xbyteA_int_int\(\AbFileInputStream__uget_fileInputStream\(this), l_buffer, l_offset, l_count);
     return 0;
 end function;
 impure function \AbFileInputStream__m_skip_1__pL\(this : jl; p_n : jl) return jl is

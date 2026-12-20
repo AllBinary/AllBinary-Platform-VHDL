@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AbKeys__m_getKey_2__pOS\(this : jl; p_abeClientInformation : jl; p_keyName : jl) return jl is
+impure function \AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String\(this : jl; p_abeClientInformation : jl; p_keyName : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_keyName : jl;
     variable jdisc : jl;
@@ -96,7 +96,7 @@ begin
         if ((((\jm_compareTo_1__hS\(l_keyName, jr_str("DirectX 8")) = 0) or (\jm_compareTo_1__hS\(l_keyName, jr_str("DirectX")) = 0)) or (\jm_compareTo_1__hS\(l_keyName, jr_str("Low Level")) = 0)) or (\jm_compareTo_1__hS\(l_keyName, jr_str("System Drivers")) = 0)) then
             return jr_str("Temp For Input Library");
         end if;
-        return \jm_getKey_1__hS\(\jm_getLicenseInstance_1__hO\(\AbeLicenseInterfaceFactory__s_getInstance_0\, l_abeClientInformation), l_keyName);
+        return \jm_getKey_1__hS\(\jm_getLicenseInstance_1__hO__xAbeClientInformationInterface\(\AbeLicenseInterfaceFactory__s_getInstance_0\, l_abeClientInformation), l_keyName);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_LicensingException))) then

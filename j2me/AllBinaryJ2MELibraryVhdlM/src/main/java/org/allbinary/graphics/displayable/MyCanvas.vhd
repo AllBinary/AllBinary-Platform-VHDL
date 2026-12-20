@@ -143,40 +143,40 @@ begin
     return \MyCanvas__uget_commandStack\(this);
     return 0;
 end function;
-impure function \MyCanvas__m_isCommand_1__pO\(this : jl; p_command : jl) return jl is
+impure function \MyCanvas__m_isCommand_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
 begin
     l_command := p_command;
-    return \jm_contains_1__hO\(\MyCanvas__uget_commandStack\(this), l_command);
+    return \jm_contains_1__hO__xCommand\(\MyCanvas__uget_commandStack\(this), l_command);
     return 0;
 end function;
-impure function \MyCanvas__m_addCommand_1__pO\(this : jl; p_command : jl) return jl is
+impure function \MyCanvas__m_addCommand_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
     variable jdisc : jl;
 begin
     l_command := p_command;
-    if jt(jnot(\jm_contains_1__hO\(\MyCanvas__uget_commandStack\(this), l_command))) then
-        jdisc := \jm_push_1__hO\(\MyCanvas__uget_commandStack\(this), l_command);
+    if jt(jnot(\jm_contains_1__hO__xCommand\(\MyCanvas__uget_commandStack\(this), l_command))) then
+        jdisc := \jm_push_1__hO__xCommand\(\MyCanvas__uget_commandStack\(this), l_command);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \Canvas__m_addCommand_1__hO\(this, l_command);
+        jdisc := \Canvas__m_addCommand_1__hO__xCommand\(this, l_command);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \MyCanvas__m_removeCommand_1__pO\(this : jl; p_command : jl) return jl is
+impure function \MyCanvas__m_removeCommand_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
     variable jdisc : jl;
 begin
     l_command := p_command;
-    jdisc := \jm_removeElement_1__hO\(\MyCanvas__uget_commandStack\(this), l_command);
+    jdisc := \jm_removeElement_1__hO__xCommand\(\MyCanvas__uget_commandStack\(this), l_command);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Canvas__m_removeCommand_1__hO\(this, l_command);
+    jdisc := \Canvas__m_removeCommand_1__hO__xCommand\(this, l_command);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -185,7 +185,7 @@ end function;
 impure function \MyCanvas__m_removeAllCommands_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N80596 : boolean;
+    variable jfirst_N80708 : boolean;
     variable jdisc : jl;
 begin
     l_size := jm_size_0(\MyCanvas__uget_commandStack\(this));
@@ -193,16 +193,16 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N80596 := true;
+    jfirst_N80708 := true;
     loop
-        if (not jfirst_N80596) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N80708) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N80596 := false;
+        jfirst_N80708 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := \Canvas__m_removeCommand_1__hO\(this, jm_pop_0(\MyCanvas__uget_commandStack\(this)));
+        jdisc := \Canvas__m_removeCommand_1__hO__xCommand\(this, jm_pop_0(\MyCanvas__uget_commandStack\(this)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -212,12 +212,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyCanvas__m_setCommandListener_1__pO\(this : jl; p_l : jl) return jl is
+impure function \MyCanvas__m_setCommandListener_1__pO__xCommandListener\(this : jl; p_l : jl) return jl is
     variable l_l : jl;
     variable jdisc : jl;
 begin
     l_l := p_l;
-    jdisc := \Canvas__m_setCommandListener_1__hO\(this, l_l);
+    jdisc := \Canvas__m_setCommandListener_1__hO__xCommandListener\(this, l_l);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -294,19 +294,19 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MyCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \MyCanvas__m_draw_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MyCanvas__m_draw_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \MyCanvas__m_hasChild_1__pO\(this : jl; p_displayable : jl) return jl is
+impure function \MyCanvas__m_hasChild_1__pO__xMyCanvas\(this : jl; p_displayable : jl) return jl is
     variable l_displayable : jl;
 begin
     l_displayable := p_displayable;
@@ -393,7 +393,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyCanvas__m_nextSong_3__pOII\(this : jl; p_nextSongSound : jl; p_leftVolume : jl; p_rightVolume : jl) return jl is
+impure function \MyCanvas__m_nextSong_3__pOII__xSound_int_int\(this : jl; p_nextSongSound : jl; p_leftVolume : jl; p_rightVolume : jl) return jl is
     variable l_nextSongSound : jl;
     variable l_leftVolume : jl;
     variable l_rightVolume : jl;

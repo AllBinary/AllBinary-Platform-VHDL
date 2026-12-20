@@ -218,10 +218,10 @@ begin
             return 0;
         end if;
         if (l_beginIndex >= 0) then
-            l_beginIndex := ji((l_beginIndex + 1));
+            l_beginIndex := ji(l_beginIndex + 1);
             while ((\jm_charAt_1__hI\(l_tempPath, l_beginIndex) = jgetf_SEPARATORCHAR(\AbPath__uget_abPathData\(this))) or (\jm_charAt_1__hI\(l_tempPath, l_beginIndex) = jgetf_SEPARATORCHAR(l_filePathData))) loop
-                l_beginIndex := ji((l_beginIndex + 1));
-                jdisc := \AbPath__uset_numberOfSeps\(this, ji((\AbPath__uget_numberOfSeps\(this) + 1)));
+                l_beginIndex := ji(l_beginIndex + 1);
+                jdisc := \AbPath__uset_numberOfSeps\(this, ji(\AbPath__uget_numberOfSeps\(this) + 1));
                 if (\AbPath__uget_numberOfSeps\(this) > 2) then
                     jdisc := jthrow(\Exception__new_1\(jr_str("Should Not Have More Than Two Seps")));
                     if (jexc /= 0) then

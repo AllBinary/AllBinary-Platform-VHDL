@@ -82,13 +82,13 @@ end function;
 impure function \TrackingEventCircularStaticPool__m_init_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_initAllBinaryEventCircularPool_1__hO\(\TrackingEventCircularStaticPool__uget_EVENT_POOL\(this), \TrackingEventFactory__new_0\);
+    jdisc := \jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory\(\TrackingEventCircularStaticPool__uget_EVENT_POOL\(this), \TrackingEventFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \TrackingEventCircularStaticPool__m_getNextInstance_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable l_trackingEvent : jl;
     variable jdisc : jl;
@@ -98,7 +98,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayerInterfaceForCircularStaticPool_1__hO\(l_trackingEvent, l_layerInterface);
+    jdisc := \jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer\(l_trackingEvent, l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;

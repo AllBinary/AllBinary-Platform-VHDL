@@ -119,19 +119,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Order__m_setUserComments_1__hO\(this, jm_getUserComments_0(l_orderHistory));
+    jdisc := \Order__m_setUserComments_1__hO__xString\(this, jm_getUserComments_0(l_orderHistory));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Order__m_setUserCancelComments_1__hO\(this, jm_getUserCancelComments_0(l_orderHistory));
+    jdisc := \Order__m_setUserCancelComments_1__hO__xString\(this, jm_getUserCancelComments_0(l_orderHistory));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Order__m_setStoreComments_1__hO\(this, jm_getStoreComments_0(l_orderHistory));
+    jdisc := \Order__m_setStoreComments_1__hO__xString\(this, jm_getStoreComments_0(l_orderHistory));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Order__m_setStoreCancelComments_1__hO\(this, jm_getStoreCancelComments_0(l_orderHistory));
+    jdisc := \Order__m_setStoreCancelComments_1__hO__xString\(this, jm_getStoreCancelComments_0(l_orderHistory));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -213,19 +213,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Order__m_setUserComments_1__hO\(this, \jm_get_1__hS\(l_orderHistoryHashMap, \OrderData__sget_CUSTOMERCOMMENT\));
+    jdisc := \Order__m_setUserComments_1__hO__xString\(this, \jm_get_1__hS\(l_orderHistoryHashMap, \OrderData__sget_CUSTOMERCOMMENT\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Order__m_setUserCancelComments_1__hO\(this, \jm_get_1__hS\(l_orderHistoryHashMap, \OrderData__sget_CUSTOMERCANCELCOMMENT\));
+    jdisc := \Order__m_setUserCancelComments_1__hO__xString\(this, \jm_get_1__hS\(l_orderHistoryHashMap, \OrderData__sget_CUSTOMERCANCELCOMMENT\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Order__m_setStoreComments_1__hO\(this, \jm_get_1__hS\(l_orderHistoryHashMap, \OrderData__sget_STORECOMMENT\));
+    jdisc := \Order__m_setStoreComments_1__hO__xString\(this, \jm_get_1__hS\(l_orderHistoryHashMap, \OrderData__sget_STORECOMMENT\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Order__m_setStoreCancelComments_1__hO\(this, \jm_get_1__hS\(l_orderHistoryHashMap, \OrderData__sget_STORECANCELCOMMENT\));
+    jdisc := \Order__m_setStoreCancelComments_1__hO__xString\(this, \jm_get_1__hS\(l_orderHistoryHashMap, \OrderData__sget_STORECANCELCOMMENT\));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -251,7 +251,7 @@ begin
     jdisc := \OrderHistory__uset_userName\(this, l_value);
     return 0;
 end function;
-impure function \OrderHistory__m_setDefaultShippingAddress_1__pO\(this : jl; p_shippingAddress : jl) return jl is
+impure function \OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress\(this : jl; p_shippingAddress : jl) return jl is
     variable l_shippingAddress : jl;
     variable jdisc : jl;
 begin
@@ -259,7 +259,7 @@ begin
     jdisc := \OrderHistory__uset_shippingAddress\(this, l_shippingAddress);
     return 0;
 end function;
-impure function \OrderHistory__m_setBillingAddress_1__pO\(this : jl; p_billingAddress : jl) return jl is
+impure function \OrderHistory__m_setBillingAddress_1__pO__xStreetAddress\(this : jl; p_billingAddress : jl) return jl is
     variable l_billingAddress : jl;
     variable jdisc : jl;
 begin
@@ -267,7 +267,7 @@ begin
     jdisc := \OrderHistory__uset_billingAddress\(this, l_billingAddress);
     return 0;
 end function;
-impure function \OrderHistory__m_setPaymentInfo_1__pO\(this : jl; p_payment : jl) return jl is
+impure function \OrderHistory__m_setPaymentInfo_1__pO__xPayment\(this : jl; p_payment : jl) return jl is
     variable l_payment : jl;
     variable jdisc : jl;
 begin
@@ -315,7 +315,7 @@ begin
     jdisc := \OrderHistory__uset_status\(this, l_value);
     return 0;
 end function;
-impure function \OrderHistory__m_setSubTotal_1__pO\(this : jl; p_value : jl) return jl is
+impure function \OrderHistory__m_setSubTotal_1__pO__xMoney\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -323,7 +323,7 @@ begin
     jdisc := \OrderHistory__uset_subTotal\(this, l_value);
     return 0;
 end function;
-impure function \OrderHistory__m_setShippingCost_1__pO\(this : jl; p_value : jl) return jl is
+impure function \OrderHistory__m_setShippingCost_1__pO__xMoney\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -331,7 +331,7 @@ begin
     jdisc := \OrderHistory__uset_shippingCost\(this, l_value);
     return 0;
 end function;
-impure function \OrderHistory__m_setTaxes_1__pO\(this : jl; p_value : jl) return jl is
+impure function \OrderHistory__m_setTaxes_1__pO__xMoney\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -339,7 +339,7 @@ begin
     jdisc := \OrderHistory__uset_taxes\(this, l_value);
     return 0;
 end function;
-impure function \OrderHistory__m_setTotal_1__pO\(this : jl; p_value : jl) return jl is
+impure function \OrderHistory__m_setTotal_1__pO__xMoney\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -479,7 +479,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \OrderHistory__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \OrderHistory__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable l_keySet : jl;
@@ -490,7 +490,7 @@ impure function \OrderHistory__m_toXmlNode_1__pO\(this : jl; p_document : jl) re
     variable l_billingAddressNode : jl;
     variable l_shippingAddressNode : jl;
     variable l_i : jl;
-    variable jfirst_N77759 : boolean;
+    variable jfirst_N79057 : boolean;
     variable l_name : jl;
     variable l_value : jl;
 begin
@@ -512,7 +512,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \Order__m_toXmlNode_1__hO\(this, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \Order__m_toXmlNode_1__hO__xDocument\(this, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -520,7 +520,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_billingAddressNode, \jm_toXmlNode_1__hO\(\OrderHistory__uget_billingAddress\(this), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_billingAddressNode, \jm_toXmlNode_1__hO__xDocument\(\OrderHistory__uget_billingAddress\(this), l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -528,29 +528,29 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_shippingAddressNode, \jm_toXmlNode_1__hO\(\OrderHistory__uget_shippingAddress\(this), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_shippingAddressNode, \jm_toXmlNode_1__hO__xDocument\(\OrderHistory__uget_shippingAddress\(this), l_document));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_node, l_billingAddressNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_billingAddressNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_node, l_shippingAddressNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_shippingAddressNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(\OrderHistory__uget_payment\(this), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(\OrderHistory__uget_payment\(this), l_document));
     if (jexc /= 0) then
         return 0;
     end if;
     l_i := 0;
-    jfirst_N77759 := true;
+    jfirst_N79057 := true;
     loop
-        if (not jfirst_N77759) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N79057) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N77759 := false;
+        jfirst_N79057 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -566,7 +566,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, l_name, l_value));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, l_name, l_value));
         if (jexc /= 0) then
             exit;
         end if;

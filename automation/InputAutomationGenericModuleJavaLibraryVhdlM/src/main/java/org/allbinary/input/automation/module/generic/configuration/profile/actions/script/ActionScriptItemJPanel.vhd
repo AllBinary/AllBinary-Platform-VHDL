@@ -62,7 +62,7 @@ begin
     return \ActionScriptItemJPanel__uget_newActionScriptInputJPanel\(this);
     return 0;
 end function;
-impure function \ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO\(this : jl; p_newActionScriptInputJPanel : jl) return jl is
+impure function \ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel\(this : jl; p_newActionScriptInputJPanel : jl) return jl is
     variable l_newActionScriptInputJPanel : jl;
     variable jdisc : jl;
 begin
@@ -75,7 +75,7 @@ begin
     return \ActionScriptItemJPanel__uget_removeJPanel\(this);
     return 0;
 end function;
-impure function \ActionScriptItemJPanel__m_setRemoveJPanel_1__pO\(this : jl; p_removeJPanel : jl) return jl is
+impure function \ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel\(this : jl; p_removeJPanel : jl) return jl is
     variable l_removeJPanel : jl;
     variable jdisc : jl;
 begin
@@ -88,7 +88,7 @@ begin
     return \ActionScriptItemJPanel__uget_scriptItemJPanel\(this);
     return 0;
 end function;
-impure function \ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO\(this : jl; p_scriptItemJPanel : jl) return jl is
+impure function \ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel\(this : jl; p_scriptItemJPanel : jl) return jl is
     variable l_scriptItemJPanel : jl;
     variable jdisc : jl;
 begin
@@ -101,7 +101,7 @@ begin
     return \ActionScriptItemJPanel__uget_newActionScriptConditionJPanel\(this);
     return 0;
 end function;
-impure function \ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO\(this : jl; p_newActionScriptConditionJPanel : jl) return jl is
+impure function \ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel\(this : jl; p_newActionScriptConditionJPanel : jl) return jl is
     variable l_newActionScriptConditionJPanel : jl;
     variable jdisc : jl;
 begin
@@ -114,7 +114,7 @@ begin
     return \ActionScriptItemJPanel__uget_childActionScriptConditionJPanel\(this);
     return 0;
 end function;
-impure function \ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO\(this : jl; p_childActionScriptConditionJPanel : jl) return jl is
+impure function \ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel\(this : jl; p_childActionScriptConditionJPanel : jl) return jl is
     variable l_childActionScriptConditionJPanel : jl;
     variable jdisc : jl;
 begin
@@ -147,7 +147,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\ActionScriptItemJPanel__uget_newActionScriptInputJPanel\(this), \GridLayout__new_2\(1, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\ActionScriptItemJPanel__uget_newActionScriptInputJPanel\(this), \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -155,7 +155,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\ActionScriptItemJPanel__uget_childActionScriptConditionJPanel\(this), l_childActionScriptConditionJPanelLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\ActionScriptItemJPanel__uget_childActionScriptConditionJPanel\(this), l_childActionScriptConditionJPanelLayout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -167,19 +167,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\ActionScriptItemJPanel__uget_newActionScriptConditionJPanel\(this), \GridLayout__new_2\(1, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\ActionScriptItemJPanel__uget_newActionScriptConditionJPanel\(this), \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\ActionScriptItemJPanel__uget_scriptItemJPanel\(this), \GridLayout__new_2\(1, 1));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\ActionScriptItemJPanel__uget_scriptItemJPanel\(this), \GridLayout__new_2\(1, 1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\ActionScriptItemJPanel__uget_removeJPanel\(this), \GridLayout__new_2\(1, 1));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\ActionScriptItemJPanel__uget_removeJPanel\(this), \GridLayout__new_2\(1, 1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\ActionScriptItemJPanel__uget_removeJPanel\(this), \Dimension__new_2\(30, 20));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\ActionScriptItemJPanel__uget_removeJPanel\(this), \Dimension__new_2\(30, 20));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -187,7 +187,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;

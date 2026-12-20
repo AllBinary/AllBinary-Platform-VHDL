@@ -79,16 +79,16 @@ begin
     return \GameLevelDisplayChangeEventListenersFactory__sget_instance\;
     return 0;
 end function;
-impure function \GameLevelDisplayChangeEventListenersFactory__m_add_1__pO\(this : jl; p_displayChangeEventListener : jl) return jl is
+impure function \GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener\(this : jl; p_displayChangeEventListener : jl) return jl is
     variable l_displayChangeEventListener : jl;
     variable jdisc : jl;
 begin
     l_displayChangeEventListener := p_displayChangeEventListener;
-    jdisc := \jm_add_1__hO\(\GameLevelDisplayChangeEventListenersFactory__uget_list\(this), l_displayChangeEventListener);
+    jdisc := \jm_add_1__hO__xDisplayChangeEventListener\(\GameLevelDisplayChangeEventListenersFactory__uget_list\(this), l_displayChangeEventListener);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListenerInterface_1__hO\(\DisplayChangeEventHandler__s_getInstance_0\, l_displayChangeEventListener);
+    jdisc := \jm_addListenerInterface_1__hO__xDisplayChangeEventListener\(\DisplayChangeEventHandler__s_getInstance_0\, l_displayChangeEventListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_removeListener_1__hO\(l_displayChangeEventHandler, l_displayChangeEventListener);
+        jdisc := \jm_removeListener_1__hO__xDisplayChangeEventListener\(l_displayChangeEventHandler, l_displayChangeEventListener);
         if (jexc /= 0) then
             exit;
         end if;

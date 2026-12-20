@@ -75,7 +75,7 @@ impure function \CaptionAnimationHelperBase__m_tick_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \CaptionAnimationHelperBase__m_update_2__pSO\(this : jl; p_message : jl; p_basicColor : jl) return jl is
+impure function \CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor\(this : jl; p_message : jl; p_basicColor : jl) return jl is
     variable l_message : jl;
     variable l_basicColor : jl;
 begin
@@ -83,7 +83,7 @@ begin
     l_basicColor := p_basicColor;
     return 0;
 end function;
-impure function \CaptionAnimationHelperBase__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

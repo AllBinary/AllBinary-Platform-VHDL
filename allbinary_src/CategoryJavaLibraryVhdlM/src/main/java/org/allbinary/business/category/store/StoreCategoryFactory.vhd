@@ -96,7 +96,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreCategoryFactory__m_getRootInstance_1__pO\(this : jl; p_categoryPath : jl) return jl is
+impure function \StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath\(this : jl; p_categoryPath : jl) return jl is
     variable l_categoryPath : jl;
     variable l_level : jl;
     variable l_categoryPropertiesFactoryInterface : jl;
@@ -105,7 +105,7 @@ impure function \StoreCategoryFactory__m_getRootInstance_1__pO\(this : jl; p_cat
 begin
     l_categoryPath := p_categoryPath;
     loop
-        l_level := \CategoryUtil__s_getPathLevel_1__hO\(l_categoryPath);
+        l_level := \CategoryUtil__s_getPathLevel_1__hO__xAbPath\(l_categoryPath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -132,7 +132,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreCategoryFactory__m_getRootInstanceFromNode_1__pO\(this : jl; p_node : jl) return jl is
+impure function \StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable l_categoryPropertiesFactoryInterface : jl;
     variable l_categoryPath : jl;
@@ -146,11 +146,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_categoryPath := \AbPath__new_2\(\CategoryUtil__s_getNameFromNode_1__hO\(l_node), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
+        l_categoryPath := \AbPath__new_2\(\CategoryUtil__s_getNameFromNode_1__hO__xNode\(l_node), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
         if (jexc /= 0) then
             exit;
         end if;
-        l_level := \CategoryUtil__s_getPathLevel_1__hO\(l_categoryPath);
+        l_level := \CategoryUtil__s_getPathLevel_1__hO__xAbPath\(l_categoryPath);
         if (jexc /= 0) then
             exit;
         end if;

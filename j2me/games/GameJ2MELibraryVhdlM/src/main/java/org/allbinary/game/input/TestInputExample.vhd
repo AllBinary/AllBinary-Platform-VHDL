@@ -63,13 +63,13 @@ end function;
 impure function \TestInputExample__m_left_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \TestInputExample__uset_testValue\(this, ji((\TestInputExample__uget_testValue\(this) + 1)));
+    jdisc := \TestInputExample__uset_testValue\(this, ji(\TestInputExample__uget_testValue\(this) + 1));
     return 0;
 end function;
 impure function \TestInputExample__m_right_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \TestInputExample__uset_testValue\(this, ji((\TestInputExample__uget_testValue\(this) - 1)));
+    jdisc := \TestInputExample__uset_testValue\(this, ji(\TestInputExample__uget_testValue\(this) - 1));
     return 0;
 end function;
 impure function \TestInputExample__m_strafeLeft_0\(this : jl) return jl is
@@ -80,13 +80,13 @@ impure function \TestInputExample__m_strafeRight_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \TestInputExample__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TestInputExample__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \TestInputExample__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TestInputExample__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

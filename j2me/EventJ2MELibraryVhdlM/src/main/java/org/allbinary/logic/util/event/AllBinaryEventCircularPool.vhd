@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO\(this : jl; p_allBinaryEventObjectFactoryInterface : jl) return jl is
+impure function \AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface\(this : jl; p_allBinaryEventObjectFactoryInterface : jl) return jl is
     variable l_allBinaryEventObjectFactoryInterface : jl;
     variable jdisc : jl;
     variable l_size : jl;
@@ -82,7 +82,7 @@ begin
     jfirst_N66453 := true;
     loop
         if (not jfirst_N66453) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66453 := false;
         if (not (l_index < l_size)) then

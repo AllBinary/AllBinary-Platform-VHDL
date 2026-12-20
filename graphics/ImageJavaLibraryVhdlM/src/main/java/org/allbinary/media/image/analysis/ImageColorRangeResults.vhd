@@ -39,7 +39,7 @@ begin
         return 0;
     end if;
     jdisc := \ImageColorRangeResults__initFields\(this);
-    jdisc := \jm_setColorRangeInterface_1__hO\(this, \ColorRange__new_0\);
+    jdisc := \jm_setColorRangeInterface_1__hO__xColorRangeInterface\(this, \ColorRange__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -62,7 +62,7 @@ begin
     return \ImageColorRangeResults__uget_colorRangeInterface\(this);
     return 0;
 end function;
-impure function \ImageColorRangeResults__m_setColorRangeInterface_1__pO\(this : jl; p_colorRangeInterface : jl) return jl is
+impure function \ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface\(this : jl; p_colorRangeInterface : jl) return jl is
     variable l_colorRangeInterface : jl;
     variable jdisc : jl;
 begin

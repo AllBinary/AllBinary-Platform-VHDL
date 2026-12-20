@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO\(this : jl; p_transformInfoInterface : jl; p_objectConfigFileAbPath : jl) return jl is
+impure function \TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath\(this : jl; p_transformInfoInterface : jl; p_objectConfigFileAbPath : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable l_objectConfigFileAbPath : jl;
     variable l_transformInfoObjectConfigData : jl;
@@ -96,7 +96,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_data := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath);
+        l_data := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath);
         if (jexc /= 0) then
             exit;
         end if;

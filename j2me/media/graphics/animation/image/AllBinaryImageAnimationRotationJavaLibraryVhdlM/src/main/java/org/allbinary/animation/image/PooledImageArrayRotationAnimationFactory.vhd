@@ -54,7 +54,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \PooledImageArrayRotationAnimationFactory__new_7\(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), ji((0 - (jishr(jm_getWidth_0(l_image), 2)))), ji((0 - (jishr(jm_getHeight_0(l_image), 2)))), l_angleIncrement, l_animationBehaviorFactory);
+    return \PooledImageArrayRotationAnimationFactory__new_7\(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), ji(0 - (jishr(jm_getWidth_0(l_image), 2))), ji(0 - (jishr(jm_getHeight_0(l_image), 2))), l_angleIncrement, l_animationBehaviorFactory);
     return 0;
 end function;
 impure function \PooledImageArrayRotationAnimationFactory__s_createDXY_4__pOIIO\(p_image : jl; p_dx : jl; p_dy : jl; p_animationBehaviorFactory : jl) return jl is
@@ -111,7 +111,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_imageArray := \jm_generate_3__hOII\(\ImageToRotationImageArrayUtil__s_getInstance_0\, l_image, l_angleIncrement, l_totalAngle);
+    l_imageArray := \jm_generate_3__hOII__xImage_int_int\(\ImageToRotationImageArrayUtil__s_getInstance_0\, l_image, l_angleIncrement, l_totalAngle);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -140,7 +140,7 @@ begin
     return \AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU\(\PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo\(this), jm_getOrCreateInstance_0(\PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory\(this)));
     return 0;
 end function;
-impure function \PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

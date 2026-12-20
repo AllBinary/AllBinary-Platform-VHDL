@@ -62,7 +62,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\AppletUtil__s_isAppletLoader_1__hO\(l_canvas)) then
+    if jt(\AppletUtil__s_isAppletLoader_1__hO__xMyCanvas\(l_canvas)) then
     elsif jt(\J2MEUtil__s_isHTML_0\) then
     else
         jdisc := \jm_addCommand_1__hU\(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory));

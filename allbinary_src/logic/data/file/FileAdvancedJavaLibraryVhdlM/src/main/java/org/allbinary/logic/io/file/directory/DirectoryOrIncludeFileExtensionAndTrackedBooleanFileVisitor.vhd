@@ -92,7 +92,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO\(this : jl; p_file : jl) return jl is
+impure function \DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
 begin
     l_file := p_file;
@@ -100,13 +100,13 @@ begin
         return 1;
     end if;
     if ((\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString\(this) = 0) or (\jm_indexOf_1__hS\(jm_getAbsolutePath_0(l_file), \DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString\(this)) >= 0)) then
-        return \IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO\(this, l_file);
+        return \IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile\(this, l_file);
     else
         return 0;
     end if;
     return 0;
 end function;
-impure function \DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS\(this : jl; p_file : jl; p_fileNameString : jl) return jl is
+impure function \DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String\(this : jl; p_file : jl; p_fileNameString : jl) return jl is
     variable l_file : jl;
     variable l_fileNameString : jl;
     variable l_filePath : jl;
@@ -117,10 +117,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS\(this, l_file, l_fileNameString)) then
+    if jt(\IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String\(this, l_file, l_fileNameString)) then
         if jt(jnot((jb(((jt(\jm_contains_1__hS\(l_filePath, jgetf_APPLICATION(\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings\(this)))) or jt(\jm_contains_1__hS\(l_filePath, jgetf_APP(\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings\(this))))) or jt(\jm_contains_1__hS\(l_filePath, jgetf_HTML_TEMP(\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings\(this))))))))) then
             if jt(jnot((jb((jt(\jm_contains_1__hS\(l_filePath, jgetf_TARGET_PATH_WINDOWS(\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings\(this)))) or jt(\jm_contains_1__hS\(l_filePath, jgetf_TARGET_PATH_UNIX(\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings\(this))))))))) then
-                if jt(\jm_isTracked_1__hO\(\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper\(this), l_file)) then
+                if jt(\jm_isTracked_1__hO__xAbFile\(\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper\(this), l_file)) then
                     return 1;
                 else
                 end if;

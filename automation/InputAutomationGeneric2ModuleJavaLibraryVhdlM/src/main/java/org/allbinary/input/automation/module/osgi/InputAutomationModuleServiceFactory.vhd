@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationModuleServiceFactory__m_getService_2__pOO\(this : jl; p_bundle : jl; p_registration : jl) return jl is
+impure function \InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration\(this : jl; p_bundle : jl; p_registration : jl) return jl is
     variable l_bundle : jl;
     variable l_registration : jl;
     variable jdisc : jl;
@@ -76,7 +76,7 @@ begin
     return \InputAutomationModuleService__new_1\(jm_getInputAutomationModuleInterfaceArray_0(this));
     return 0;
 end function;
-impure function \InputAutomationModuleServiceFactory__m_ungetService_3__pOOO\(this : jl; p_bundle : jl; p_registration : jl; p_service : jl) return jl is
+impure function \InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any\(this : jl; p_bundle : jl; p_registration : jl; p_service : jl) return jl is
     variable l_bundle : jl;
     variable l_registration : jl;
     variable l_service : jl;
@@ -91,7 +91,7 @@ begin
     return \InputAutomationModuleServiceFactory__uget_inputAutomationModuleInterfaceArray\(this);
     return 0;
 end function;
-impure function \InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA\(this : jl; p_inputAutomationModuleInterfaceArray : jl) return jl is
+impure function \InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA\(this : jl; p_inputAutomationModuleInterfaceArray : jl) return jl is
     variable l_inputAutomationModuleInterfaceArray : jl;
     variable jdisc : jl;
 begin

@@ -219,7 +219,7 @@ begin
     end if;
     jdisc := \StartCanvas__uset_overlayPaintable\(this, l_overlayPaintable);
     jdisc := \StartCanvas__uset_highScoresFactoryInterface\(this, l_highScoresFactoryInterface);
-    jdisc := \jm_setDefaultPaintableInterface_1__hO\(this, l_paintable);
+    jdisc := \jm_setDefaultPaintableInterface_1__hO__xPaintable\(this, l_paintable);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -257,7 +257,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StartCanvas__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -268,7 +268,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StartCanvas__m_onDisplayChangeEvent_1__pO\(this : jl; p_displayChangeEvent : jl) return jl is
+impure function \StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent\(this : jl; p_displayChangeEvent : jl) return jl is
     variable l_displayChangeEvent : jl;
     variable l_scrollSelectionForm : jl;
     variable l_formType : jl;
@@ -291,7 +291,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_init_2__hOO\(l_scrollSelectionForm, l_rectangle, l_formType);
+            jdisc := \jm_init_2__hOO__xRectangle_FormType\(l_scrollSelectionForm, l_rectangle, l_formType);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -353,7 +353,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            if ((jm_size_0(l_list) > 0) and jt(jnot(\jm_isPurchased_1__hO\(l_inApplicationPurchaseFactory, \jm_get_1__hI\(l_list, 0))))) then
+            if ((jm_size_0(l_list) > 0) and jt(jnot(\jm_isPurchased_1__hO__xLockableFeature\(l_inApplicationPurchaseFactory, \jm_get_1__hI\(l_list, 0))))) then
                 jdisc := \jm_add_1__hU\(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory));
                 if (jexc /= 0) then
                     return 0;
@@ -409,13 +409,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \StartCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \StartCanvas__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable jdisc : jl;
     variable l_commandArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N100178 : boolean;
+    variable jfirst_N100746 : boolean;
 begin
     l_cmdListener := p_cmdListener;
     jdisc := jm_removeAllCommands_0(this);
@@ -428,16 +428,16 @@ begin
     end if;
     l_size := jr_alen(l_commandArray);
     l_index := 0;
-    jfirst_N100178 := true;
+    jfirst_N100746 := true;
     loop
-        if (not jfirst_N100178) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N100746) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N100178 := false;
+        jfirst_N100746 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := \jm_addCommand_1__hO\(this, jr_aget(l_commandArray, l_index));
+        jdisc := \jm_addCommand_1__hO__xCommand\(this, jr_aget(l_commandArray, l_index));
         if (jexc /= 0) then
             exit;
         end if;
@@ -449,7 +449,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -468,7 +468,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StartCanvas__m_itemStateChanged_1__pO\(this : jl; p_item : jl) return jl is
+impure function \StartCanvas__m_itemStateChanged_1__pO__xLcduiItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
     variable jdisc : jl;
 begin
@@ -617,7 +617,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\DownGameKeyEventHandler__s_getInstance_0\, l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\DownGameKeyEventHandler__s_getInstance_0\, l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -662,7 +662,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\UpGameKeyEventHandler__s_getInstance_0\, l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\UpGameKeyEventHandler__s_getInstance_0\, l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -732,7 +732,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \StartCanvas__m_setLoadStateHashtable_1__pO\(this : jl; p_hashtable : jl) return jl is
+impure function \StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable\(this : jl; p_hashtable : jl) return jl is
     variable l_hashtable : jl;
     variable jdisc : jl;
 begin
@@ -769,47 +769,47 @@ begin
     l_isNotUsed := p_isNotUsed;
     return 0;
 end function;
-impure function \StartCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \StartCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\StartCanvas__uget_paintableInterface\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\StartCanvas__uget_paintableInterface\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(\StartCanvas__uget_paintedSpecialAnimationInterface\(this), l_graphics, 0, 0);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\StartCanvas__uget_paintedSpecialAnimationInterface\(this), l_graphics, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\StartCanvas__uget_highScoresPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\StartCanvas__uget_highScoresPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(jm_getBasicGameDemoPaintable_0(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(jm_getBasicGameDemoPaintable_0(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\StartCanvas__uget_overlayPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\StartCanvas__uget_overlayPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\StartCanvas__uget_progressPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\StartCanvas__uget_progressPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \StartCanvas__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \StartCanvas__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paintThreed_1__hO\(\StartCanvas__uget_paintableInterface\(this), l_graphics);
+    jdisc := \jm_paintThreed_1__hO__xGraphics\(\StartCanvas__uget_paintableInterface\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintThreedXYZ_4__hOIII\(\StartCanvas__uget_paintedSpecialAnimationInterface\(this), l_graphics, 0, 0, 0);
+    jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(\StartCanvas__uget_paintedSpecialAnimationInterface\(this), l_graphics, 0, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -843,7 +843,7 @@ begin
             if (l_highScores = \NullHighScoresSingletonFactory__s_getInstance_0\) then
                 l_newState := 0;
             else
-                jdisc := \jm_setHighScores_1__hO\(jm_getRealHighScoresPaintable_0(this), l_highScores);
+                jdisc := \jm_setHighScores_1__hO__xHighScores\(jm_getRealHighScoresPaintable_0(this), l_highScores);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -1130,7 +1130,7 @@ begin
         return 0;
     end if;
     loop
-        if ((jt(\jm_isDefault_1__hU\(\StartCanvas__uget_features\(this), jgetf_OPENGL(\StartCanvas__uget_openGLFeatureFactory\(this)))) or jt(\J2MEUtil__s_isHTML_0\)) and jt(jnot(l_running))) then
+        if (((jt(\jm_isDefault_1__hU\(\StartCanvas__uget_features\(this), jgetf_OPENGL(\StartCanvas__uget_openGLFeatureFactory\(this)))) or jt(\J2MEUtil__s_isHTML_0\))) and jt(jnot(l_running))) then
             l_currentDisplayableFactory := \CurrentDisplayableFactory__s_getInstance_0\;
             if (jexc /= 0) then
                 exit;
@@ -1195,7 +1195,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StartCanvas__m_setGameState_1__pO\(this : jl; p_gameState : jl) return jl is
+impure function \StartCanvas__m_setGameState_1__pO__xGameState\(this : jl; p_gameState : jl) return jl is
     variable l_gameState : jl;
 begin
     l_gameState := p_gameState;
@@ -1234,7 +1234,7 @@ begin
     return \StartCanvas__uget_realHighScoresPaintable\(this);
     return 0;
 end function;
-impure function \StartCanvas__m_setSpecialAnimationInterface_1__pO\(this : jl; p_specialAnimationInterface : jl) return jl is
+impure function \StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation\(this : jl; p_specialAnimationInterface : jl) return jl is
     variable l_specialAnimationInterface : jl;
     variable jdisc : jl;
 begin
@@ -1251,7 +1251,7 @@ begin
     return \StartCanvas__uget_specialAnimationInterface\(this);
     return 0;
 end function;
-impure function \StartCanvas__m_setPaintableInterface_1__pO\(this : jl; p_paintableInterface : jl) return jl is
+impure function \StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface\(this : jl; p_paintableInterface : jl) return jl is
     variable l_paintableInterface : jl;
     variable jdisc : jl;
 begin
@@ -1264,7 +1264,7 @@ begin
     return \StartCanvas__uget_paintableInterface\(this);
     return 0;
 end function;
-impure function \StartCanvas__m_setDefaultPaintableInterface_1__pO\(this : jl; p_defaultPaintableInterface : jl) return jl is
+impure function \StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable\(this : jl; p_defaultPaintableInterface : jl) return jl is
     variable l_defaultPaintableInterface : jl;
     variable jdisc : jl;
 begin
@@ -1282,7 +1282,7 @@ begin
     return \StartCanvas__uget_highScoresFactoryInterface\(this);
     return 0;
 end function;
-impure function \StartCanvas__m_setMenuInputProcessor_1__pO\(this : jl; p_menuInputProcessor : jl) return jl is
+impure function \StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor\(this : jl; p_menuInputProcessor : jl) return jl is
     variable l_menuInputProcessor : jl;
     variable jdisc : jl;
 begin
@@ -1300,7 +1300,7 @@ begin
     return \StartCanvas__uget_menuForm\(this);
     return 0;
 end function;
-impure function \StartCanvas__m_setMenuForm_1__pO\(this : jl; p_menuForm : jl) return jl is
+impure function \StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm\(this : jl; p_menuForm : jl) return jl is
     variable l_menuForm : jl;
     variable jdisc : jl;
 begin
@@ -1318,7 +1318,7 @@ begin
     return \StartCanvas__uget_overlayPaintable\(this);
     return 0;
 end function;
-impure function \StartCanvas__m_setBasicGameDemoPaintable_1__pO\(this : jl; p_basicGameDemoPaintable : jl) return jl is
+impure function \StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable\(this : jl; p_basicGameDemoPaintable : jl) return jl is
     variable l_basicGameDemoPaintable : jl;
     variable jdisc : jl;
 begin

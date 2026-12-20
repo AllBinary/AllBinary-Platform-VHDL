@@ -82,7 +82,7 @@ begin
     return \Image__s_createImageWH_2\(l_width, l_height);
     return 0;
 end function;
-impure function \MIDPUtil__m_createImageFromByteArray_3__pAII\(this : jl; p_imageData : jl; p_imageOffset : jl; p_imageLength : jl) return jl is
+impure function \MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int\(this : jl; p_imageData : jl; p_imageOffset : jl; p_imageLength : jl) return jl is
     variable l_imageData : jl;
     variable l_imageOffset : jl;
     variable l_imageLength : jl;
@@ -93,14 +93,14 @@ begin
     return \Image__s_createImageFromByteArray_3\(l_imageData, l_imageOffset, l_imageLength);
     return 0;
 end function;
-impure function \MIDPUtil__m_createImageFromInputStream_1__pO\(this : jl; p_inputStream : jl) return jl is
+impure function \MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream\(this : jl; p_inputStream : jl) return jl is
     variable l_inputStream : jl;
 begin
     l_inputStream := p_inputStream;
     return \Image__s_createImageFromInputStream_1\(l_inputStream);
     return 0;
 end function;
-impure function \MIDPUtil__m_createPlayerFromInputStream_2__pOS\(this : jl; p_inputStream : jl; p_type : jl) return jl is
+impure function \MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String\(this : jl; p_inputStream : jl; p_type : jl) return jl is
     variable l_inputStream : jl;
     variable l_type : jl;
 begin
@@ -109,7 +109,7 @@ begin
     return \Manager__s_createPlayerFromInputStream_2\(l_inputStream, l_type);
     return 0;
 end function;
-impure function \MIDPUtil__m_appendItem_2__pOO\(this : jl; p_form : jl; p_item : jl) return jl is
+impure function \MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem\(this : jl; p_form : jl; p_item : jl) return jl is
     variable l_form : jl;
     variable l_item : jl;
 begin

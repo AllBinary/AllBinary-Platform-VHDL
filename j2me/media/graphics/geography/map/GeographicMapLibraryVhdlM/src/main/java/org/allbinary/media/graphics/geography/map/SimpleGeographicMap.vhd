@@ -72,11 +72,11 @@ begin
     jdisc := \SimpleGeographicMap__uset_name\(this, l_name);
     jdisc := \SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType\(this, l_cellTypeIdToGeographicMapCellType);
     jdisc := \SimpleGeographicMap__uset_tiledLayer\(this, l_tiledLayer);
-    jdisc := \jm_setBackgroundBasicColor_1__hO\(this, l_backgroundBasicColor);
+    jdisc := \jm_setBackgroundBasicColor_1__hO__xBasicColor\(this, l_backgroundBasicColor);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setForegroundBasicColor_1__hO\(this, l_foregroundBasicColor);
+    jdisc := \jm_setForegroundBasicColor_1__hO__xBasicColor\(this, l_foregroundBasicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -113,7 +113,7 @@ begin
     return \SimpleGeographicMap__uget_tiledLayer\(this);
     return 0;
 end function;
-impure function \SimpleGeographicMap__m_getCellTypeAt_1__pO\(this : jl; p_cellPosition : jl) return jl is
+impure function \SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition\(this : jl; p_cellPosition : jl) return jl is
     variable l_cellPosition : jl;
     variable l_i_column : jl;
     variable l_i_row : jl;
@@ -153,7 +153,7 @@ begin
     return \SimpleGeographicMap__uget_foregroundBasicColor\(this);
     return 0;
 end function;
-impure function \SimpleGeographicMap__m_setForegroundBasicColor_1__pO\(this : jl; p_foregroundBasicColor : jl) return jl is
+impure function \SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor\(this : jl; p_foregroundBasicColor : jl) return jl is
     variable l_foregroundBasicColor : jl;
     variable jdisc : jl;
 begin
@@ -166,7 +166,7 @@ begin
     return \SimpleGeographicMap__uget_backgroundBasicColor\(this);
     return 0;
 end function;
-impure function \SimpleGeographicMap__m_setBackgroundBasicColor_1__pO\(this : jl; p_backgroundBasicColor : jl) return jl is
+impure function \SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor\(this : jl; p_backgroundBasicColor : jl) return jl is
     variable l_backgroundBasicColor : jl;
     variable jdisc : jl;
 begin

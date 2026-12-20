@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LicenseCheckRunnableFactory__m_getInstance_1__pO\(this : jl; p_specialDemoGameMidlet : jl) return jl is
+impure function \LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet\(this : jl; p_specialDemoGameMidlet : jl) return jl is
     variable l_specialDemoGameMidlet : jl;
 begin
     l_specialDemoGameMidlet := p_specialDemoGameMidlet;

@@ -59,7 +59,7 @@ begin
     return \OpenGLGLUUtils__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLGLUUtils__m_makeByteBuffer_2__pOZ\(this : jl; p_bmp : jl; p_flip : jl) return jl is
+impure function \OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean\(this : jl; p_bmp : jl; p_flip : jl) return jl is
     variable l_bmp : jl;
     variable l_flip : jl;
     variable jdisc : jl;
@@ -72,7 +72,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ\(this : jl; p_gl : jl; p_glVersion : jl; p_target : jl; p_level : jl; p_generateMipMap : jl; p_openGLESImage : jl; p_border : jl; p_flip : jl) return jl is
+impure function \OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean\(this : jl; p_gl : jl; p_glVersion : jl; p_target : jl; p_level : jl; p_generateMipMap : jl; p_openGLESImage : jl; p_border : jl; p_flip : jl) return jl is
     variable l_gl : jl;
     variable l_glVersion : jl;
     variable l_target : jl;
@@ -97,7 +97,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ\(this : jl; p_gl : jl; p_glVersion : jl; p_target : jl; p_level : jl; p_generateMipMap : jl; p_bitmap : jl; p_border : jl; p_flip : jl) return jl is
+impure function \OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean\(this : jl; p_gl : jl; p_glVersion : jl; p_target : jl; p_level : jl; p_generateMipMap : jl; p_bitmap : jl; p_border : jl; p_flip : jl) return jl is
     variable l_gl : jl;
     variable l_glVersion : jl;
     variable l_target : jl;

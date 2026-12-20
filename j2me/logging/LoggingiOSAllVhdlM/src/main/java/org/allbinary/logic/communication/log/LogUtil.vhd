@@ -95,7 +95,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LogUtil__m_putL_1__pO\(this : jl; p_log : jl) return jl is
+impure function \LogUtil__m_putL_1__pO__xLog\(this : jl; p_log : jl) return jl is
     variable l_log : jl;
     variable l_specialMessage : jl;
     variable l_anyType : jl;
@@ -120,13 +120,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_4__hSOSO\(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+    jdisc := \jm_put_4__hSOSO__xString_Any_String_Any\(this, l_specialMessage, l_anyType, l_functionName, l_exception);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \LogUtil__m_putF_3__pSOS\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl) return jl is
+impure function \LogUtil__m_putF_3__pSOS__xString_Any_String\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl) return jl is
     variable l_specialMessage : jl;
     variable l_anyType : jl;
     variable l_functionName : jl;
@@ -142,7 +142,7 @@ begin
         return 0;
     end if;
     if (jr_classNameOf(l_anyType) /= 0) then
-        l_className := jr_newString1(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_classNameOf(l_anyType)), jgetf_COLON(\CommonSeps__s_getInstance_0\)), \Integer__s_toHexString_1__hI\(\jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, l_anyType)))));
+        l_className := jr_newString1(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_classNameOf(l_anyType)), jgetf_COLON(\CommonSeps__s_getInstance_0\)), \Integer__s_toHexString_1__hI\(\jm_hashCode_1__hO__xAny\(\TsUtil__s_getInstance_0\, l_anyType)))));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -171,7 +171,7 @@ begin
     l_specialMessage := p_specialMessage;
     l_className := p_className;
     l_functionName := p_functionName;
-    l_className := jr_newString1(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, l_className), jgetf_COLON(\CommonSeps__s_getInstance_0\)), \Integer__s_toHexString_1__hI\(\jm_hashCode_1__hU\(\TsUtil__s_getInstance_0\, \LogUtil__uget_anyType\(this))))));
+    l_className := jr_newString1(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, l_className), jgetf_COLON(\CommonSeps__s_getInstance_0\)), \Integer__s_toHexString_1__hI\(\jm_hashCode_1__hU__xAny\(\TsUtil__s_getInstance_0\, \LogUtil__uget_anyType\(this))))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -189,7 +189,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LogUtil__m_put_4__pSOSO\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl; p_exception : jl) return jl is
+impure function \LogUtil__m_put_4__pSOSO__xString_Any_String_Any\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl; p_exception : jl) return jl is
     variable l_specialMessage : jl;
     variable l_anyType : jl;
     variable l_functionName : jl;
@@ -207,12 +207,12 @@ begin
         return 0;
     end if;
     if (jr_classNameOf(l_anyType) /= 0) then
-        l_className := jr_newString1(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_classNameOf(l_anyType)), jgetf_COLON(\CommonSeps__s_getInstance_0\)), \Integer__s_toHexString_1__hI\(\jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, l_anyType)))));
+        l_className := jr_newString1(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_classNameOf(l_anyType)), jgetf_COLON(\CommonSeps__s_getInstance_0\)), \Integer__s_toHexString_1__hI\(\jm_hashCode_1__hO__xAny\(\TsUtil__s_getInstance_0\, l_anyType)))));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    l_message := \jm_get_4__hSSSO\(\LogUtil__uget_logFormatUtil\(this), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message := \jm_get_4__hSSSO__xString_String_String_Any\(\LogUtil__uget_logFormatUtil\(this), l_className, l_functionName, l_specialMessage, l_exception);
     if (jexc /= 0) then
         return 0;
     end if;

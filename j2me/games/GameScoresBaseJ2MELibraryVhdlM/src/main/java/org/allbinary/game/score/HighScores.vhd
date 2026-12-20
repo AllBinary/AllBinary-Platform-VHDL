@@ -71,7 +71,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScores__m_setList_1__pO\(this : jl; p_orderedHighScoresList : jl) return jl is
+impure function \HighScores__m_setList_1__pO__xBasicArrayList\(this : jl; p_orderedHighScoresList : jl) return jl is
     variable l_orderedHighScoresList : jl;
     variable jdisc : jl;
 begin
@@ -94,12 +94,12 @@ begin
     return jm_size_0(jm_getList_0(this));
     return 0;
 end function;
-impure function \HighScores__m_addHighScore_1__pO\(this : jl; p_newHighScore : jl) return jl is
+impure function \HighScores__m_addHighScore_1__pO__xHighScore\(this : jl; p_newHighScore : jl) return jl is
     variable l_newHighScore : jl;
     variable jdisc : jl;
 begin
     l_newHighScore := p_newHighScore;
-    jdisc := \jm_add_1__hO\(\HighScores__uget_orderedHighScoresList\(this), l_newHighScore);
+    jdisc := \jm_add_1__hO__xHighScore\(\HighScores__uget_orderedHighScoresList\(this), l_newHighScore);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -120,7 +120,7 @@ begin
     return \HighScores__uget_columnTwoHeading\(this);
     return 0;
 end function;
-impure function \HighScores__m_isBestScore_1__pO\(this : jl; p_newHighScore : jl) return jl is
+impure function \HighScores__m_isBestScore_1__pO__xHighScore\(this : jl; p_newHighScore : jl) return jl is
     variable l_newHighScore : jl;
 begin
     l_newHighScore := p_newHighScore;

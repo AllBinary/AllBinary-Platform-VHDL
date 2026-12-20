@@ -73,7 +73,7 @@ begin
     return \ItemPaintableFactory__sget_instance\;
     return 0;
 end function;
-impure function \ItemPaintableFactory__m_getInstanceItemPaintable_1__pO\(this : jl; p_paintableForm : jl) return jl is
+impure function \ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm\(this : jl; p_paintableForm : jl) return jl is
     variable l_paintableForm : jl;
 begin
     l_paintableForm := p_paintableForm;

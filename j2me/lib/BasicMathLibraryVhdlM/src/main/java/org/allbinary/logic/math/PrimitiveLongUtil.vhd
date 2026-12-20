@@ -62,7 +62,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_4__hSOSO\(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), \Exception__new_1\(jr_str("Max must be power of 10")));
+        jdisc := \jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception\(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), \Exception__new_1\(jr_str("Max must be power of 10")));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -113,8 +113,8 @@ impure function \PrimitiveLongUtil__m_getCharArray_1__pI\(this : jl; p_value : j
     variable l_div : jl;
     variable l_lastValue : jl;
     variable l_digit : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N68895 : jl;
+    variable jtmp_N68908 : jl;
 begin
     l_value := p_value;
     if (l_value < 10) then
@@ -139,10 +139,10 @@ begin
         if ((l_digit >= 0) and (l_digit < 10)) then
             if ((l_digit = 0) and (l_index = 0)) then
             else
-                jtmp2 := \PrimitiveLongUtil__uget_charArray\(this);
-                jtmp1 := l_index;
+                jtmp_N68895 := l_index;
                 l_index := ji(l_index + 1);
-                jdisc := jr_aset(jtmp2, jtmp1, jr_aget(jgetf_NUMBER_CHAR_ARRAY(\PrimitiveLongUtil__uget_primitiveLongSingleton\(this)), l_digit));
+                jtmp_N68908 := \PrimitiveLongUtil__uget_charArray\(this);
+                jdisc := jr_aset(jtmp_N68908, jtmp_N68895, jr_aget(jgetf_NUMBER_CHAR_ARRAY(\PrimitiveLongUtil__uget_primitiveLongSingleton\(this)), l_digit));
                 if (jexc /= 0) then
                     exit;
                 end if;

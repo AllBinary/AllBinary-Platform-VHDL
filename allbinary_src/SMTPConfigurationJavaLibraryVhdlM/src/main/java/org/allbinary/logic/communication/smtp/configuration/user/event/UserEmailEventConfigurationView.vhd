@@ -53,7 +53,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_name := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\UserEmailEventConfigurationData__sget_NAME\, l_childNodeList);
+    l_name := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\UserEmailEventConfigurationData__sget_NAME\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -61,7 +61,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_eventListenerClassPath := \DomNodeHelper__s_getTextNodeValue_2__hSO\(\UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH\, l_childNodeList);
+    l_eventListenerClassPath := \DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList\(\UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -69,7 +69,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setUserEmailEventConfigurationInterface_1__hO\(this, \UserEmailEventConfiguration__new_1\(l_hashMap));
+    jdisc := \jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface\(this, \UserEmailEventConfiguration__new_1\(l_hashMap));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -97,7 +97,7 @@ begin
         return 0;
     end if;
     jdisc := \UserEmailEventConfigurationView__initFields\(this);
-    jdisc := \jm_setUserEmailEventConfigurationInterface_1__hO\(this, l_userEmailEventConfigurationInterface);
+    jdisc := \jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface\(this, l_userEmailEventConfigurationInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -115,7 +115,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UserEmailEventConfigurationView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_userEmailEventConfigurationMapping : jl;
     variable l_hashMap : jl;
@@ -130,7 +130,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, \UserEmailEventConfigurationData__sget_NAME\, l_hashMap);
+    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, \UserEmailEventConfigurationData__sget_NAME\, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -142,7 +142,7 @@ begin
     return \UserEmailEventConfigurationView__uget_userEmailEventConfigurationInterface\(this);
     return 0;
 end function;
-impure function \UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO\(this : jl; p_userEmailEventConfigurationInterface : jl) return jl is
+impure function \UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface\(this : jl; p_userEmailEventConfigurationInterface : jl) return jl is
     variable l_userEmailEventConfigurationInterface : jl;
     variable jdisc : jl;
 begin

@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicHighScoresFactory__m_fetchHighScores_2__pOO\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl) return jl is
+impure function \BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl) return jl is
     variable l_gameInfo : jl;
     variable l_highScoresResultsListener : jl;
     variable jdisc : jl;
@@ -99,13 +99,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fetchHighScoresPreload_3__hOOZ\(this, l_gameInfo, l_highScoresResultsListener, 1);
+    jdisc := \jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean\(this, l_gameInfo, l_highScoresResultsListener, 1);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl; p_preload : jl) return jl is
+impure function \BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl; p_preload : jl) return jl is
     variable l_gameInfo : jl;
     variable l_highScoresResultsListener : jl;
     variable l_preload : jl;
@@ -114,7 +114,7 @@ begin
     l_gameInfo := p_gameInfo;
     l_highScoresResultsListener := p_highScoresResultsListener;
     l_preload := p_preload;
-    jdisc := \jm_runTask_1__hO\(\SecondaryThreadPool__s_getInstance_0\, \BasicHighScoresFactory_1__new_4\(this, l_gameInfo, l_preload, l_highScoresResultsListener));
+    jdisc := \jm_runTask_1__hO__xARunnable\(\SecondaryThreadPool__s_getInstance_0\, \BasicHighScoresFactory_1__new_4\(this, l_gameInfo, l_preload, l_highScoresResultsListener));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -184,7 +184,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(\BasicHighScoresFactory_1__uget_highScoresArray\(this), 0, \RecordStoreHighScores__s_getInstance_6__hOOSSSO\(\BasicHighScoresFactory_1__uget_abeClientInformation\(this), \BasicHighScoresFactory_1__uget_c_gameInfo\(this), \BasicHighScoresFactory_1__uget_TOP\(this), \BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES\(this), \BasicHighScoresFactory_1__uget_SCORES\(this), \ScoreComparator__new_1\(1)));
+        jdisc := jr_aset(\BasicHighScoresFactory_1__uget_highScoresArray\(this), 0, \RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_ScoreComparator\(\BasicHighScoresFactory_1__uget_abeClientInformation\(this), \BasicHighScoresFactory_1__uget_c_gameInfo\(this), \BasicHighScoresFactory_1__uget_TOP\(this), \BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES\(this), \BasicHighScoresFactory_1__uget_SCORES\(this), \ScoreComparator__new_1\(1)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -220,7 +220,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setHighScoresArray_1__hA\(\BasicHighScoresFactory_1__uget_c_highScoresResultsListener\(this), \BasicHighScoresFactory_1__uget_highScoresArray\(this));
+        jdisc := \jm_setHighScoresArray_1__hA__xHighScoresA\(\BasicHighScoresFactory_1__uget_c_highScoresResultsListener\(this), \BasicHighScoresFactory_1__uget_highScoresArray\(this));
         if (jexc /= 0) then
             exit;
         end if;

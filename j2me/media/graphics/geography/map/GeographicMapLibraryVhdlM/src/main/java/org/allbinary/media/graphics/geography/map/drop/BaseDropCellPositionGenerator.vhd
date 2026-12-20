@@ -56,7 +56,7 @@ begin
     return jr_classNameOf(this);
     return 0;
 end function;
-impure function \BaseDropCellPositionGenerator__m_update_2__pOO\(this : jl; p_allBinaryGameLayerManager : jl; p_geographicMapInterface : jl) return jl is
+impure function \BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap\(this : jl; p_allBinaryGameLayerManager : jl; p_geographicMapInterface : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable l_geographicMapInterface : jl;
 begin
@@ -64,14 +64,14 @@ begin
     l_geographicMapInterface := p_geographicMapInterface;
     return 0;
 end function;
-impure function \BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     return 1;
     return 0;
 end function;
-impure function \BaseDropCellPositionGenerator__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;

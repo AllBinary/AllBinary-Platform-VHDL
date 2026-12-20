@@ -79,7 +79,7 @@ begin
     return \LayerDistanceUtil__sget_instance\;
     return 0;
 end function;
-impure function \LayerDistanceUtil__m_getDistance_2__pOO\(this : jl; p_layerInterface : jl; p_layerInterface2 : jl) return jl is
+impure function \LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer\(this : jl; p_layerInterface : jl; p_layerInterface2 : jl) return jl is
     variable l_layerInterface : jl;
     variable l_layerInterface2 : jl;
     variable l_dx : jl;
@@ -98,7 +98,7 @@ begin
     return \jm_sqrt_1__hI\(\LayerDistanceUtil__uget_mathUtil\(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))));
     return 0;
 end function;
-impure function \LayerDistanceUtil__m_getDistance3D_2__pOO\(this : jl; p_layerInterface : jl; p_layerInterface2 : jl) return jl is
+impure function \LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer\(this : jl; p_layerInterface : jl; p_layerInterface2 : jl) return jl is
     variable l_layerInterface : jl;
     variable l_layerInterface2 : jl;
     variable l_dx : jl;
@@ -122,7 +122,7 @@ begin
     return \jm_sqrt_1__hI\(\LayerDistanceUtil__uget_mathUtil\(this), ji((ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))) + (ji((l_dz * l_dz))))));
     return 0;
 end function;
-impure function \LayerDistanceUtil__m_getDistanceAt_2__pOO\(this : jl; p_layerInterface : jl; p_point : jl) return jl is
+impure function \LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint\(this : jl; p_layerInterface : jl; p_point : jl) return jl is
     variable l_layerInterface : jl;
     variable l_point : jl;
     variable l_dx : jl;

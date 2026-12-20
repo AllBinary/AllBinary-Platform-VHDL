@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CustomMapGeneratorFactory__m_create_1__pO\(this : jl; p_raceTrackGeographicMap : jl) return jl is
+impure function \CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap\(this : jl; p_raceTrackGeographicMap : jl) return jl is
     variable l_raceTrackGeographicMap : jl;
 begin
     l_raceTrackGeographicMap := p_raceTrackGeographicMap;

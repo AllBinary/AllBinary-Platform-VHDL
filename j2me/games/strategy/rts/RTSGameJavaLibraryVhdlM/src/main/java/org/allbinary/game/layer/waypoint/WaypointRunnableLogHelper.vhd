@@ -73,13 +73,13 @@ begin
     return \WaypointRunnableLogHelper__sget_instance\;
     return 0;
 end function;
-impure function \WaypointRunnableLogHelper__m_start_1__pO\(this : jl; p_pathFindingLayerInterface : jl) return jl is
+impure function \WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface\(this : jl; p_pathFindingLayerInterface : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
 begin
     l_pathFindingLayerInterface := p_pathFindingLayerInterface;
     return 0;
 end function;
-impure function \WaypointRunnableLogHelper__m_end_1__pO\(this : jl; p_pathFindingLayerInterface : jl) return jl is
+impure function \WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface\(this : jl; p_pathFindingLayerInterface : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
 begin
     l_pathFindingLayerInterface := p_pathFindingLayerInterface;

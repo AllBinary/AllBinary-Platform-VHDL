@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ThirdPartyStore__m_authorize_1__pO\(this : jl; p_clientInformationInterface : jl) return jl is
+impure function \ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface\(this : jl; p_clientInformationInterface : jl) return jl is
     variable l_clientInformationInterface : jl;
 begin
     l_clientInformationInterface := p_clientInformationInterface;

@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OnDemandLoader__m_init_3__pOIS\(this : jl; p_imageCache : jl; p_level : jl; p_loadingString : jl) return jl is
+impure function \OnDemandLoader__m_init_3__pOIS__xImageCache_int_String\(this : jl; p_imageCache : jl; p_level : jl; p_loadingString : jl) return jl is
     variable l_imageCache : jl;
     variable l_level : jl;
     variable l_loadingString : jl;
@@ -81,7 +81,7 @@ begin
         if jt(jm_isInitialized_0(\OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory\(this))) then
             return 0;
         end if;
-        jdisc := \jm_initAll_2__hOS\(this, l_imageCache, l_loadingString);
+        jdisc := \jm_initAll_2__hOS__xImageCache_String\(this, l_imageCache, l_loadingString);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -90,21 +90,21 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_initLevel_4__hOOIS\(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+        jdisc := \jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String\(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \OnDemandLoader__m_initAll_2__pOS\(this : jl; p_imageCache : jl; p_loadingString : jl) return jl is
+impure function \OnDemandLoader__m_initAll_2__pOS__xImageCache_String\(this : jl; p_imageCache : jl; p_loadingString : jl) return jl is
     variable l_imageCache : jl;
     variable l_loadingString : jl;
     variable l_index : jl;
     variable l_portion : jl;
     variable l_onDemandResources : jl;
     variable l_onDemandIndex : jl;
-    variable jfirst_N70714 : boolean;
+    variable jfirst_N70819 : boolean;
 begin
     l_imageCache := p_imageCache;
     l_loadingString := p_loadingString;
@@ -112,9 +112,9 @@ begin
     l_portion := 120;
     l_onDemandResources := 0;
     l_onDemandIndex := jm_size_0(\OnDemandLoader__uget_onDemandResourcesFactory\(this));
-    jfirst_N70714 := true;
+    jfirst_N70819 := true;
     loop
-        jfirst_N70714 := false;
+        jfirst_N70819 := false;
         l_onDemandIndex := ji(l_onDemandIndex - 1);
         if (not (l_onDemandIndex >= 0)) then
             exit;
@@ -135,7 +135,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OnDemandLoader__m_initLevel_4__pOOIS\(this : jl; p_layerPlacementInterfaceBasicArrayListFactoryInterface : jl; p_imageCache : jl; p_level : jl; p_loadingString : jl) return jl is
+impure function \OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String\(this : jl; p_layerPlacementInterfaceBasicArrayListFactoryInterface : jl; p_imageCache : jl; p_level : jl; p_loadingString : jl) return jl is
     variable l_layerPlacementInterfaceBasicArrayListFactoryInterface : jl;
     variable l_imageCache : jl;
     variable l_level : jl;
@@ -147,7 +147,7 @@ impure function \OnDemandLoader__m_initLevel_4__pOOIS\(this : jl; p_layerPlaceme
     variable jdisc : jl;
     variable l_onDemandResources : jl;
     variable l_onDemandIndex : jl;
-    variable jfirst_N71338 : boolean;
+    variable jfirst_N71443 : boolean;
 begin
     l_layerPlacementInterfaceBasicArrayListFactoryInterface := p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     l_imageCache := p_imageCache;
@@ -169,9 +169,9 @@ begin
     end if;
     l_onDemandResources := 0;
     l_onDemandIndex := jr_alen(l_onDemandArray);
-    jfirst_N71338 := true;
+    jfirst_N71443 := true;
     loop
-        jfirst_N71338 := false;
+        jfirst_N71443 := false;
         l_onDemandIndex := ji(l_onDemandIndex - 1);
         if (not (l_onDemandIndex >= 0)) then
             exit;

@@ -107,7 +107,7 @@ begin
     jdisc := \LicenseInitInfoUtil__uset_filePath\(this, l_filePath);
     return 0;
 end function;
-impure function \LicenseInitInfoUtil__m_write_1__pO\(this : jl; p_initData : jl) return jl is
+impure function \LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo\(this : jl; p_initData : jl) return jl is
     variable l_initData : jl;
     variable jdisc : jl;
     variable l_tsUtil : jl;
@@ -116,7 +116,7 @@ impure function \LicenseInitInfoUtil__m_write_1__pO\(this : jl; p_initData : jl)
     variable l_numberOfLicenseServers : jl;
     variable l_licenseServerCrypted : jl;
     variable l_index : jl;
-    variable jfirst_N71528 : boolean;
+    variable jfirst_N71648 : boolean;
     variable l_e : jl;
 begin
     l_initData := p_initData;
@@ -139,7 +139,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_licenseIdCrypted));
+        jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_licenseIdCrypted));
         if (jexc /= 0) then
             exit;
         end if;
@@ -153,12 +153,12 @@ begin
         end if;
         l_licenseServerCrypted := 0;
         l_index := 0;
-        jfirst_N71528 := true;
+        jfirst_N71648 := true;
         loop
-            if (not jfirst_N71528) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71648) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71528 := false;
+            jfirst_N71648 := false;
             if (not (l_index < l_numberOfLicenseServers)) then
                 exit;
             end if;
@@ -166,7 +166,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_licenseServerCrypted));
+            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_licenseServerCrypted));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -216,7 +216,7 @@ impure function \LicenseInitInfoUtil__m_readAgain_1__pI\(this : jl; p_initialize
     variable l_NEXT_FILE : jl;
     variable l_licenseServerDecoded : jl;
     variable l_index : jl;
-    variable jfirst_N72911 : boolean;
+    variable jfirst_N73031 : boolean;
     variable l_e : jl;
     variable l_e2 : jl;
 begin
@@ -272,12 +272,12 @@ begin
             end if;
             l_licenseServerDecoded := 0;
             l_index := 0;
-            jfirst_N72911 := true;
+            jfirst_N73031 := true;
             loop
-                if (not jfirst_N72911) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N73031) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N72911 := false;
+                jfirst_N73031 := false;
                 if (not (l_index < l_numberOfLicenseServers)) then
                     exit;
                 end if;

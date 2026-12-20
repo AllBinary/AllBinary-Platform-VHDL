@@ -117,7 +117,7 @@ impure function \GitProcessHelper__m_trackedFiles_3__pSSS\(this : jl; p_rootAsSt
     variable l_start : jl;
     variable l_relativePath : jl;
     variable l_index : jl;
-    variable jfirst_N78428 : boolean;
+    variable jfirst_N78436 : boolean;
 begin
     l_rootAsString := p_rootAsString;
     l_pathspec := p_pathspec;
@@ -147,12 +147,12 @@ begin
     l_start := 0;
     l_relativePath := 0;
     l_index := 0;
-    jfirst_N78428 := true;
+    jfirst_N78436 := true;
     loop
-        if (not jfirst_N78428) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78436) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78428 := false;
+        jfirst_N78436 := false;
         if (not (l_index < jr_alen(l_output))) then
             exit;
         end if;
@@ -176,7 +176,7 @@ begin
     return l_files;
     return 0;
 end function;
-impure function \GitProcessHelper__m_isTracked_1__pO\(this : jl; p_file : jl) return jl is
+impure function \GitProcessHelper__m_isTracked_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable l_nativeFile : jl;
     variable l_parentFile : jl;
@@ -186,7 +186,7 @@ impure function \GitProcessHelper__m_isTracked_1__pO\(this : jl; p_file : jl) re
 begin
     l_file := p_file;
     loop
-        l_nativeFile := \AbFileNativeUtil__s_get_1__hO\(l_file);
+        l_nativeFile := \AbFileNativeUtil__s_get_1__hO__xAbFile\(l_file);
         if (jexc /= 0) then
             exit;
         end if;

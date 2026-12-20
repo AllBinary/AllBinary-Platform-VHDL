@@ -246,7 +246,7 @@ impure function \WindowsHardware__m_toString_0\(this : jl) return jl is
     variable l_hardwareBuffer : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72061 : boolean;
+    variable jfirst_N72104 : boolean;
     variable l_componentInterface : jl;
     variable jdisc : jl;
 begin
@@ -259,12 +259,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N72061 := true;
+    jfirst_N72104 := true;
     loop
-        if (not jfirst_N72061) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72104) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72061 := false;
+        jfirst_N72104 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -287,14 +287,14 @@ begin
     return jm_toString_0(l_hardwareBuffer);
     return 0;
 end function;
-impure function \WindowsHardware__m_compareTo_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \WindowsHardware__m_compareTo_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;
     return 1;
     return 0;
 end function;
-impure function \WindowsHardware__m_difference_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \WindowsHardware__m_difference_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;

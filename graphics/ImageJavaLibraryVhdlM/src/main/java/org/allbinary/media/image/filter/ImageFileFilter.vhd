@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageFileFilter__m_accept_1__pO\(this : jl; p_f : jl) return jl is
+impure function \ImageFileFilter__m_accept_1__pO__xFile\(this : jl; p_f : jl) return jl is
     variable l_f : jl;
     variable l_s : jl;
     variable l_i : jl;

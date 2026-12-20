@@ -80,15 +80,15 @@ begin
     end if;
     return this;
 end function;
-impure function \PlayerQueue__m_add_1__pO\(this : jl; p_sound : jl) return jl is
+impure function \PlayerQueue__m_add_1__pO__xSound\(this : jl; p_sound : jl) return jl is
     variable l_sound : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_sound := p_sound;
     loop
-        if jt(jnot(\jm_contains_1__hO\(\PlayerQueue__uget_list\(this), l_sound))) then
-            jdisc := \jm_add_1__hO\(\PlayerQueue__uget_list\(this), l_sound);
+        if jt(jnot(\jm_contains_1__hO__xSound\(\PlayerQueue__uget_list\(this), l_sound))) then
+            jdisc := \jm_add_1__hO__xSound\(\PlayerQueue__uget_list\(this), l_sound);
             if (jexc /= 0) then
                 exit;
             end if;

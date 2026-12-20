@@ -38,7 +38,7 @@ impure function \StoreFrontUsersStatistics__init_1\(this : jl; p_storeFrontInter
     variable l_userVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70029 : boolean;
+    variable jfirst_N70131 : boolean;
     variable l_userInterface : jl;
     variable l_nextUserRole : jl;
     variable l_currentNumberOfUsersForRole : jl;
@@ -70,12 +70,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70029 := true;
+    jfirst_N70131 := true;
     loop
-        if (not jfirst_N70029) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70131) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70029 := false;
+        jfirst_N70131 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -87,11 +87,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_currentNumberOfUsersForRole := \jm_getNewTotal_1__hO\(this, l_nextUserRole);
+        l_currentNumberOfUsersForRole := \jm_getNewTotal_1__hO__xUserRole\(this, l_nextUserRole);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hOO\(\StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap\(this), l_nextUserRole, l_currentNumberOfUsersForRole);
+        jdisc := \jm_put_2__hOO__xUserRole_Long\(\StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap\(this), l_nextUserRole, l_currentNumberOfUsersForRole);
         if (jexc /= 0) then
             exit;
         end if;
@@ -113,12 +113,12 @@ begin
     end if;
     return this;
 end function;
-impure function \StoreFrontUsersStatistics__m_getNewTotal_1__pO\(this : jl; p_userRole : jl) return jl is
+impure function \StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole\(this : jl; p_userRole : jl) return jl is
     variable l_userRole : jl;
     variable l_numberOfUsersForRoleLong : jl;
 begin
     l_userRole := p_userRole;
-    l_numberOfUsersForRoleLong := \jm_get_1__hO\(\StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap\(this), l_userRole);
+    l_numberOfUsersForRoleLong := \jm_get_1__hO__xUserRole\(\StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap\(this), l_userRole);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,7 +156,7 @@ impure function \StoreFrontUsersStatistics__m_toHashMap_0\(this : jl) return jl 
     variable l_userRoleArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71049 : boolean;
+    variable jfirst_N71151 : boolean;
     variable l_totalForRole : jl;
 begin
     l_hashMap := jm_createHashMap_0(\StdUtil__s_getInstance_0\);
@@ -178,12 +178,12 @@ begin
     end if;
     l_size := jr_alen(l_userRoleArray);
     l_index := 0;
-    jfirst_N71049 := true;
+    jfirst_N71151 := true;
     loop
-        if (not jfirst_N71049) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71151) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71049 := false;
+        jfirst_N71151 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -191,7 +191,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_totalForRole := \jm_get_1__hO\(\StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap\(this), l_nextUserRole);
+        l_totalForRole := \jm_get_1__hO__xUserRole\(\StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap\(this), l_nextUserRole);
         if (jexc /= 0) then
             exit;
         end if;

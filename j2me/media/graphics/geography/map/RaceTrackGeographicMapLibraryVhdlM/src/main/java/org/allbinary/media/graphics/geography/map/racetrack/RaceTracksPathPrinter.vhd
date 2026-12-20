@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RaceTracksPathPrinter__m_printPath_1__pO\(this : jl; p_list : jl) return jl is
+impure function \RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
@@ -68,7 +68,7 @@ begin
     jfirst_N67053 := true;
     loop
         if (not jfirst_N67053) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67053 := false;
         if (not (l_index < l_size)) then
@@ -88,7 +88,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RaceTracksPathPrinter__m_printPaths_1__pO\(this : jl; p_list : jl) return jl is
+impure function \RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
@@ -104,7 +104,7 @@ begin
     jfirst_N67383 := true;
     loop
         if (not jfirst_N67383) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67383 := false;
         if (not (l_index < l_size)) then
@@ -114,7 +114,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_printPath_1__hO\(this, \jm_get_1__hI\(l_list, l_index));
+        jdisc := \jm_printPath_1__hO__xBasicArrayList\(this, \jm_get_1__hI\(l_list, l_index));
         if (jexc /= 0) then
             exit;
         end if;

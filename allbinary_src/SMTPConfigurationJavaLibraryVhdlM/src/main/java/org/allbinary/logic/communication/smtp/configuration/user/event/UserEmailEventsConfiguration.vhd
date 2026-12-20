@@ -114,7 +114,7 @@ begin
     return \UserEmailEventsConfiguration__uget_emailEventHashMap\(this);
     return 0;
 end function;
-impure function \UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO\(this : jl; p_userEmailEventConfigurationInterface : jl) return jl is
+impure function \UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface\(this : jl; p_userEmailEventConfigurationInterface : jl) return jl is
     variable l_userEmailEventConfigurationInterface : jl;
     variable jdisc : jl;
 begin
@@ -125,13 +125,13 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_put_2__hSO\(\UserEmailEventsConfiguration__uget_emailEventHashMap\(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface);
+    jdisc := \jm_put_2__hSO__xString_UserEmailEventConfigurationInterface\(\UserEmailEventsConfiguration__uget_emailEventHashMap\(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UserEmailEventsConfiguration__m_getEventListener_3__pOOO\(this : jl; p_abeClientInformation : jl; p_userEmailEventNameData : jl; p_userInterface : jl) return jl is
+impure function \UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface\(this : jl; p_abeClientInformation : jl; p_userEmailEventNameData : jl; p_userInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_userEmailEventNameData : jl;
     variable l_userInterface : jl;
@@ -144,7 +144,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \UserEmailEventListenerFactory__s_getInstance_3__hOOO\(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface);
+    return \UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface\(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface);
     return 0;
 end function;
 

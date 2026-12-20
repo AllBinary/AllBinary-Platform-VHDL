@@ -80,12 +80,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ProfilingRefreshHelper__m_initView_1__pO\(this : jl; p_view : jl) return jl is
+impure function \ProfilingRefreshHelper__m_initView_1__pO__xView\(this : jl; p_view : jl) return jl is
     variable l_view : jl;
     variable jdisc : jl;
 begin
     l_view := p_view;
-    jdisc := \AndroidGameStatistics__m_initView_1__hO\(this, l_view);
+    jdisc := \AndroidGameStatistics__m_initView_1__hO__xView\(this, l_view);
     if (jexc /= 0) then
         return 0;
     end if;

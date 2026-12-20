@@ -150,14 +150,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \ValidationViewHelper__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ValidationViewHelper__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_e : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
     loop
-        return \jm_toValidationInfoNode_1__hO\(\ValidationViewHelper__uget_viewInterface\(this), l_document);
+        return \jm_toValidationInfoNode_1__hO__xDocument\(\ValidationViewHelper__uget_viewInterface\(this), l_document);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

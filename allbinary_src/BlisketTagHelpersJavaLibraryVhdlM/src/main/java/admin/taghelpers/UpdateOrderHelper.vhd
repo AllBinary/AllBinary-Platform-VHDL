@@ -385,7 +385,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_2__hOO\(\OrderHistoryEntityFactory__s_getInstance_0\, l_whereHashMap, l_orderHashMap);
+        jdisc := \jm_update_2__hOO__xHashMap_HashMap\(\OrderHistoryEntityFactory__s_getInstance_0\, l_whereHashMap, l_orderHashMap);
         if (jexc /= 0) then
             exit;
         end if;

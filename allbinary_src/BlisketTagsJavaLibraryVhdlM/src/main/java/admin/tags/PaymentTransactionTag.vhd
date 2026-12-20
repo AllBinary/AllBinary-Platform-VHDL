@@ -38,11 +38,11 @@ begin
         return 0;
     end if;
     jdisc := \PaymentTransactionTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \PaymentTransactionHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xPaymentTransactionHelperFactory\(this, \PaymentTransactionHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \PaymentTransactionHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xPaymentTransactionHelperFactory\(this, \PaymentTransactionHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

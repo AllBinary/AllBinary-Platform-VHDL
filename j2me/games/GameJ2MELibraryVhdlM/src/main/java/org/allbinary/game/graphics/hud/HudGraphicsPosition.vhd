@@ -67,7 +67,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPoint_1__hO\(this, l_point);
+    jdisc := \jm_setPoint_1__hO__xGPoint\(this, l_point);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -103,7 +103,7 @@ begin
     return \HudGraphicsPosition__uget_point\(this);
     return 0;
 end function;
-impure function \HudGraphicsPosition__m_setPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \HudGraphicsPosition__m_setPoint_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin

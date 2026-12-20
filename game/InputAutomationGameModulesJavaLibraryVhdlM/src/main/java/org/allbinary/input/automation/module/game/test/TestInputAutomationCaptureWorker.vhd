@@ -72,7 +72,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setGenericProfileActions_1__hO\(this, l_genericProfileActions);
+    jdisc := \jm_setGenericProfileActions_1__hO__xGenericProfileActions\(this, l_genericProfileActions);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -99,7 +99,7 @@ impure function \TestInputAutomationCaptureWorker__m_processDataWorkerResults_0\
     variable l_actionNameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71987 : boolean;
+    variable jfirst_N72089 : boolean;
     variable l_actionNameString : jl;
     variable l_genericProfileAction : jl;
     variable l_genericProfileActionScript : jl;
@@ -132,12 +132,12 @@ begin
         end if;
         l_size := jr_alen(l_actionNameArray);
         l_index := 0;
-        jfirst_N71987 := true;
+        jfirst_N72089 := true;
         loop
-            if (not jfirst_N71987) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72089) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71987 := false;
+            jfirst_N72089 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -161,7 +161,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_get_1__hO\(l_cacheInterface, l_anyType);
+        jdisc := \jm_get_1__hO__xAny\(l_cacheInterface, l_anyType);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -195,7 +195,7 @@ begin
     return \TestInputAutomationCaptureWorker__uget_genericProfileActions\(this);
     return 0;
 end function;
-impure function \TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO\(this : jl; p_genericProfileActions : jl) return jl is
+impure function \TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions\(this : jl; p_genericProfileActions : jl) return jl is
     variable l_genericProfileActions : jl;
     variable jdisc : jl;
 begin

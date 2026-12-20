@@ -98,7 +98,7 @@ begin
     return \AllBinaryPreloaderActivator__sget_context\;
     return 0;
 end function;
-impure function \AllBinaryPreloaderActivator__m_start_1__pO\(this : jl; p_context : jl) return jl is
+impure function \AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -143,7 +143,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_serviceRegistration := \jm_registerService_3__hSOO\(\AllBinaryPreloaderActivator__sget_context\, \AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME\(this), \CryptServiceFactory__new_0\, l_properties);
+    l_serviceRegistration := \jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable\(\AllBinaryPreloaderActivator__sget_context\, \AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME\(this), \CryptServiceFactory__new_0\, l_properties);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -163,7 +163,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryPreloaderActivator__m_stop_1__pO\(this : jl; p_context : jl) return jl is
+impure function \AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
 begin

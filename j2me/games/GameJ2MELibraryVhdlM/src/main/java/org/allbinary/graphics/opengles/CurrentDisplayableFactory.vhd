@@ -152,39 +152,39 @@ begin
     end if;
     return this;
 end function;
-impure function \CurrentDisplayableFactory__m_setMyCanvas_1__pO\(this : jl; p_displayable : jl) return jl is
+impure function \CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas\(this : jl; p_displayable : jl) return jl is
     variable l_displayable : jl;
     variable jdisc : jl;
 begin
     l_displayable := p_displayable;
     if jisa(jclass(\CurrentDisplayableFactory__uget_displayable\(this)), jcid_MyCanvas) then
-        if jt(\jm_hasChild_1__hO\(l_displayable, \CurrentDisplayableFactory__uget_displayable\(this))) then
-            jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Child Displayable is already set for: ")), \jm_toString_1__hO\(\CurrentDisplayableFactory__uget_stringUtil\(this), l_displayable))), this, \CurrentDisplayableFactory__uget_SET_DISPLAYABLE\(this));
+        if jt(\jm_hasChild_1__hO__xMyCanvas\(l_displayable, \CurrentDisplayableFactory__uget_displayable\(this))) then
+            jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Child Displayable is already set for: ")), \jm_toString_1__hO__xMyCanvas\(\CurrentDisplayableFactory__uget_stringUtil\(this), l_displayable))), this, \CurrentDisplayableFactory__uget_SET_DISPLAYABLE\(this));
             if (jexc /= 0) then
                 return 0;
             end if;
             return 0;
         end if;
     end if;
-    jdisc := \jm_setDisplayable_1__hO\(this, l_displayable);
+    jdisc := \jm_setDisplayable_1__hO__xMyCanvas\(this, l_displayable);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CurrentDisplayableFactory__m_setDisplayable_1__pO\(this : jl; p_displayable : jl) return jl is
+impure function \CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable\(this : jl; p_displayable : jl) return jl is
     variable l_displayable : jl;
     variable jdisc : jl;
 begin
     l_displayable := p_displayable;
     jdisc := \CurrentDisplayableFactory__uset_displayable\(this, l_displayable);
-    jdisc := \jm_setOpenGlReadydisplayable_1__hO\(this, l_displayable);
+    jdisc := \jm_setOpenGlReadydisplayable_1__hO__xDisplayable\(this, l_displayable);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO\(this : jl; p_openGlReadydisplayable : jl) return jl is
+impure function \CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable\(this : jl; p_openGlReadydisplayable : jl) return jl is
     variable l_openGlReadydisplayable : jl;
     variable jdisc : jl;
 begin
@@ -201,12 +201,12 @@ begin
     return \CurrentDisplayableFactory__uget_openGlReadydisplayable\(this);
     return 0;
 end function;
-impure function \CurrentDisplayableFactory__m_setRunnable_1__pO\(this : jl; p_runnable : jl) return jl is
+impure function \CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable\(this : jl; p_runnable : jl) return jl is
     variable l_runnable : jl;
     variable jdisc : jl;
 begin
     l_runnable := p_runnable;
-    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \CurrentDisplayableFactory__uget_RUNNABLE\(this)), \jm_toString_1__hO\(\CurrentDisplayableFactory__uget_stringUtil\(this), l_runnable))), this, \CurrentDisplayableFactory__uget_SET_RUNNABLE\(this));
+    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \CurrentDisplayableFactory__uget_RUNNABLE\(this)), \jm_toString_1__hO__xGameRunnable\(\CurrentDisplayableFactory__uget_stringUtil\(this), l_runnable))), this, \CurrentDisplayableFactory__uget_SET_RUNNABLE\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -217,7 +217,7 @@ begin
             return 0;
         end if;
     else
-        jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE\(this)), \jm_toString_1__hO\(\CurrentDisplayableFactory__uget_stringUtil\(this), l_runnable))), this, \CurrentDisplayableFactory__uget_SET_RUNNABLE\(this));
+        jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE\(this)), \jm_toString_1__hO__xGameRunnable\(\CurrentDisplayableFactory__uget_stringUtil\(this), l_runnable))), this, \CurrentDisplayableFactory__uget_SET_RUNNABLE\(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -308,12 +308,12 @@ begin
     return \CurrentDisplayableFactory__uget_usedRunnable\(this);
     return 0;
 end function;
-impure function \CurrentDisplayableFactory__m_setUsedRunnable_1__pO\(this : jl; p_usedRunnable : jl) return jl is
+impure function \CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable\(this : jl; p_usedRunnable : jl) return jl is
     variable l_usedRunnable : jl;
     variable jdisc : jl;
 begin
     l_usedRunnable := p_usedRunnable;
-    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \CurrentDisplayableFactory__uget_RUNNABLE\(this)), \jm_toString_1__hO\(\CurrentDisplayableFactory__uget_stringUtil\(this), \CurrentDisplayableFactory__uget_runnable\(this))), jgetf_COLON_SEP(\CommonSeps__s_getInstance_0\)), \jm_toString_1__hO\(\CurrentDisplayableFactory__uget_stringUtil\(this), l_usedRunnable))), this, \CurrentDisplayableFactory__uget_SET_USED_RUNNABLE\(this));
+    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \CurrentDisplayableFactory__uget_RUNNABLE\(this)), \jm_toString_1__hO\(\CurrentDisplayableFactory__uget_stringUtil\(this), \CurrentDisplayableFactory__uget_runnable\(this))), jgetf_COLON_SEP(\CommonSeps__s_getInstance_0\)), \jm_toString_1__hO__xGameRunnable\(\CurrentDisplayableFactory__uget_stringUtil\(this), l_usedRunnable))), this, \CurrentDisplayableFactory__uget_SET_USED_RUNNABLE\(this));
     if (jexc /= 0) then
         return 0;
     end if;

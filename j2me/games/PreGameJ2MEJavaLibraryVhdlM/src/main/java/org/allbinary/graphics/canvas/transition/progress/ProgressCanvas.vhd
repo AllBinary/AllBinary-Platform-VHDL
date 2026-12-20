@@ -133,7 +133,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ProgressCanvas__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ProgressCanvas__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -153,7 +153,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ProgressCanvas__m_init_1__pO\(this : jl; p_gameMidlet : jl) return jl is
+impure function \ProgressCanvas__m_init_1__pO__xAllBinaryMidlet\(this : jl; p_gameMidlet : jl) return jl is
     variable l_gameMidlet : jl;
     variable jdisc : jl;
 begin
@@ -161,13 +161,13 @@ begin
     jdisc := \ProgressCanvas__uset_allbinaryMidlet\(this, l_gameMidlet);
     return 0;
 end function;
-impure function \ProgressCanvas__m_update_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ProgressCanvas__m_update_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \ProgressCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \ProgressCanvas__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
 begin
     l_cmdListener := p_cmdListener;
@@ -394,23 +394,23 @@ begin
     end if;
     return 0;
 end function;
-impure function \ProgressCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ProgressCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\ProgressCanvas__uget_paintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\ProgressCanvas__uget_paintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ProgressCanvas__m_paint2_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ProgressCanvas__m_paint2_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\ProgressCanvas__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\ProgressCanvas__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -422,14 +422,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(\ProgressCanvas__uget_gauge\(this), l_graphics, 0, 0);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\ProgressCanvas__uget_gauge\(this), l_graphics, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     jdisc := \ProgressCanvas__uset_hasPainted\(this, 1);
     return 0;
 end function;
-impure function \ProgressCanvas__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ProgressCanvas__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

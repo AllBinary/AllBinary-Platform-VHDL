@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PCGameInputMapping__m_init_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
 begin
@@ -65,7 +65,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PersistentInputMapping__m_init_1__hO\(this, l_abeClientInformation);
+    jdisc := \PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -74,14 +74,14 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_save_1__hO\(this, l_abeClientInformation);
+        jdisc := \jm_save_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \PCGameInputMapping__m_isDelete_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCGameInputMapping__m_isDelete_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
@@ -92,7 +92,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PCGameInputMapping__m_isSystemInput_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCGameInputMapping__m_isSystemInput_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;

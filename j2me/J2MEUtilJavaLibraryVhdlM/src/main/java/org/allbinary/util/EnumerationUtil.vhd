@@ -73,21 +73,21 @@ begin
     return \EnumerationUtil__sget_instance\;
     return 0;
 end function;
-impure function \EnumerationUtil__m_hasMoreElements_1__pO\(this : jl; p_enumeration : jl) return jl is
+impure function \EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration\(this : jl; p_enumeration : jl) return jl is
     variable l_enumeration : jl;
 begin
     l_enumeration := p_enumeration;
     return jm_hasMoreElements_0(l_enumeration);
     return 0;
 end function;
-impure function \EnumerationUtil__m_nextElement_1__pO\(this : jl; p_enumeration : jl) return jl is
+impure function \EnumerationUtil__m_nextElement_1__pO__xEnumeration\(this : jl; p_enumeration : jl) return jl is
     variable l_enumeration : jl;
 begin
     l_enumeration := p_enumeration;
     return jm_nextElement_0(l_enumeration);
     return 0;
 end function;
-impure function \EnumerationUtil__m_getAsArray_1__pO\(this : jl; p_enumeration : jl) return jl is
+impure function \EnumerationUtil__m_getAsArray_1__pO__xEnumeration\(this : jl; p_enumeration : jl) return jl is
     variable l_enumeration : jl;
     variable l_basicArrayList : jl;
     variable jdisc : jl;
@@ -97,8 +97,8 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    while jt(\jm_hasMoreElements_1__hO\(this, l_enumeration)) loop
-        jdisc := \jm_add_1__hO\(l_basicArrayList, \jm_nextElement_1__hO\(this, l_enumeration));
+    while jt(\jm_hasMoreElements_1__hO__xEnumeration\(this, l_enumeration)) loop
+        jdisc := \jm_add_1__hO\(l_basicArrayList, \jm_nextElement_1__hO__xEnumeration\(this, l_enumeration));
         if (jexc /= 0) then
             exit;
         end if;

@@ -176,7 +176,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_putL_1__hO\(\OperatingSystemFactory__uget_logUtil\(this), l_log);
+            jdisc := \jm_putL_1__hO__xLog\(\OperatingSystemFactory__uget_logUtil\(this), l_log);
             if (jexc /= 0) then
                 exit;
             end if;

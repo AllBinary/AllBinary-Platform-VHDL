@@ -60,7 +60,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_initCommands_1__hO\(this, l_commandListener);
+    jdisc := \jm_initCommands_1__hO__xCommandListener\(this, l_commandListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,7 +78,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LoadGameForm__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \LoadGameForm__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable l_gameCommandsFactory : jl;
     variable jdisc : jl;
@@ -104,7 +104,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,7 +123,7 @@ begin
         return 0;
     end if;
     if (jm_size_0(l_list) > 0) then
-        jdisc := \jm_add_3__hOSI\(this, l_list, jr_str("Select A Saved Game"), \Choice__sget_EXCLUSIVE\);
+        jdisc := \jm_add_3__hOSI__xBasicArrayList_String_int\(this, l_list, jr_str("Select A Saved Game"), \Choice__sget_EXCLUSIVE\);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -141,7 +141,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LoadGameForm__m_add_3__pOSI\(this : jl; p_list : jl; p_name : jl; p_option : jl) return jl is
+impure function \LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int\(this : jl; p_list : jl; p_name : jl; p_option : jl) return jl is
     variable l_list : jl;
     variable l_name : jl;
     variable l_option : jl;
@@ -151,7 +151,7 @@ begin
     l_list := p_list;
     l_name := p_name;
     l_option := p_option;
-    l_choiceGroup := \jm_getChoiceGroup_3__hOSI\(this, l_list, l_name, l_option);
+    l_choiceGroup := \jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int\(this, l_list, l_name, l_option);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -167,7 +167,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LoadGameForm__m_getChoiceGroup_3__pOSI\(this : jl; p_list : jl; p_name : jl; p_option : jl) return jl is
+impure function \LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int\(this : jl; p_list : jl; p_name : jl; p_option : jl) return jl is
     variable l_list : jl;
     variable l_name : jl;
     variable l_option : jl;
@@ -176,7 +176,7 @@ impure function \LoadGameForm__m_getChoiceGroup_3__pOSI\(this : jl; p_list : jl;
     variable l_choiceGroup : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N80747 : boolean;
+    variable jfirst_N81226 : boolean;
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
@@ -194,12 +194,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N80747 := true;
+    jfirst_N81226 := true;
     loop
-        if (not jfirst_N80747) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N81226) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N80747 := false;
+        jfirst_N81226 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -232,7 +232,7 @@ begin
         end if;
         return jm_getSelectedIndex_0(l_choiceGroup);
     else
-        return ((-1));
+        return (-1);
     end if;
     return 0;
 end function;
@@ -251,7 +251,7 @@ begin
         end if;
         return l_value;
     else
-        return ((-1));
+        return (-1);
     end if;
     return 0;
 end function;

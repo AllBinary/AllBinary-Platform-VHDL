@@ -50,7 +50,7 @@ begin
     end if;
     return this;
 end function;
-impure function \FillAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \FillAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_changed : jl;
     variable jdisc : jl;
@@ -60,7 +60,7 @@ begin
     if ((jm_getBasicColorP_0(this) = 0) or (jm_intValue_0(jm_getBasicColorP_0(this)) /= jm_intValue_0(l_basicColor))) then
         l_changed := 1;
     end if;
-    jdisc := \IndexedAnimation__m_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -72,7 +72,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \FillAnimation__m_changeBasicColor_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \FillAnimation__m_changeBasicColor_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_changed : jl;
     variable jdisc : jl;
@@ -82,7 +82,7 @@ begin
     if ((jm_getChangeBasicColor_0(this) = 0) or (jm_intValue_0(jm_getChangeBasicColor_0(this)) /= jm_intValue_0(l_basicColor))) then
         l_changed := 1;
     end if;
-    jdisc := \IndexedAnimation__m_changeBasicColor_1__hO\(this, l_basicColor);
+    jdisc := \IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -136,12 +136,12 @@ impure function \FillAnimation__m_updateModifiers_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \FillAnimation__m_paint_1__pO\(this : jl; p_g : jl) return jl is
+impure function \FillAnimation__m_paint_1__pO__xGraphics\(this : jl; p_g : jl) return jl is
     variable l_g : jl;
     variable jdisc : jl;
 begin
     l_g := p_g;
-    jdisc := \jm_drawRGB_8__hAIIIIIIZ\(l_g, \FillAnimation__uget_pixelBuffer\(this), 0, \FillAnimation__uget_width\(this), 0, 0, \FillAnimation__uget_width\(this), \FillAnimation__uget_height\(this), 1);
+    jdisc := \jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean\(l_g, \FillAnimation__uget_pixelBuffer\(this), 0, \FillAnimation__uget_width\(this), 0, 0, \FillAnimation__uget_width\(this), \FillAnimation__uget_height\(this), 1);
     if (jexc /= 0) then
         return 0;
     end if;

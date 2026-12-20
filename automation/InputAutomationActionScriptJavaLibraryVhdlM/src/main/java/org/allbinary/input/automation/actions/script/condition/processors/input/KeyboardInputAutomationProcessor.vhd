@@ -60,9 +60,9 @@ impure function \KeyboardInputAutomationProcessor__s_process_1__pO\(p_keyActionS
     variable l_inputRobotInterface : jl;
     variable l_integer : jl;
     variable l_index : jl;
-    variable jfirst_N70549 : boolean;
-    variable jfirst_N70748 : boolean;
-    variable jfirst_N70090 : boolean;
+    variable jfirst_N70651 : boolean;
+    variable jfirst_N70850 : boolean;
+    variable jfirst_N70192 : boolean;
     variable l_timeHelper : jl;
     variable l_toLong : jl;
 begin
@@ -90,12 +90,12 @@ begin
     end if;
     if (jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface) = 0) then
         l_index := 0;
-        jfirst_N70549 := true;
+        jfirst_N70651 := true;
         loop
-            if (not jfirst_N70549) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N70651) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70549 := false;
+            jfirst_N70651 := false;
             if (not (l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))) then
                 exit;
             end if;
@@ -114,12 +114,12 @@ begin
             return 0;
         end if;
         l_index := ji((jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)) - 1));
-        jfirst_N70748 := true;
+        jfirst_N70850 := true;
         loop
-            if (not jfirst_N70748) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N70850) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N70748 := false;
+            jfirst_N70850 := false;
             if (not (l_index >= 0)) then
                 exit;
             end if;
@@ -135,12 +135,12 @@ begin
         end if;
     else
         l_index := 0;
-        jfirst_N70090 := true;
+        jfirst_N70192 := true;
         loop
-            if (not jfirst_N70090) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N70192) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70090 := false;
+            jfirst_N70192 := false;
             if (not (l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))) then
                 exit;
             end if;
@@ -166,7 +166,7 @@ begin
             end if;
             l_toLong := 0;
             while (jt(jnot(jm_isTimeTNT_0(l_timeHelper))) or (l_toLong > 6000)) loop
-                l_toLong := ji((l_toLong + 1));
+                l_toLong := ji(l_toLong + 1);
                 jdisc := \Thread__s_sleep_1__hI\(50);
                 if (jexc /= 0) then
                     exit;

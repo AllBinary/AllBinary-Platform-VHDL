@@ -60,7 +60,7 @@ begin
         return 0;
     end if;
     jdisc := \ImageArrayRotationAnimation__initFields\(this);
-    jdisc := \jm_initImageArray_3__hAOI\(this, l_imageArray, l_angleInfo, l_totalAngle);
+    jdisc := \jm_initImageArray_3__hAOI__xImageA_AngleInfo_int\(this, l_imageArray, l_angleInfo, l_totalAngle);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,7 +78,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageArrayRotationAnimation__m_initImageArray_3__pAOI\(this : jl; p_imageArray : jl; p_angleInfo : jl; p_totalAngle : jl) return jl is
+impure function \ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int\(this : jl; p_imageArray : jl; p_angleInfo : jl; p_totalAngle : jl) return jl is
     variable l_imageArray : jl;
     variable l_angleInfo : jl;
     variable l_totalAngle : jl;
@@ -103,12 +103,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageArrayRotationAnimation__m_setImageArray_1__pA\(this : jl; p_imageArray : jl) return jl is
+impure function \ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA\(this : jl; p_imageArray : jl) return jl is
     variable l_imageArray : jl;
     variable jdisc : jl;
 begin
     l_imageArray := p_imageArray;
-    jdisc := \ImageArrayBaseRotationAnimation__m_setImageArray_1__hA\(this, l_imageArray);
+    jdisc := \ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA\(this, l_imageArray);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -41,7 +41,7 @@ begin
         return 0;
     end if;
     jdisc := \BufferedLineReader__initFields\(this);
-    jdisc := \BufferedLineReader__uset_tmpIn\(this, \BufferedReader__new_1\(\FileReader__new_1\(\AbFileNativeUtil__s_get_1__hO\(l_file))));
+    jdisc := \BufferedLineReader__uset_tmpIn\(this, \BufferedReader__new_1\(\FileReader__new_1\(\AbFileNativeUtil__s_get_1__hO__xAbFile\(l_file))));
     if (jexc /= 0) then
         return 0;
     end if;

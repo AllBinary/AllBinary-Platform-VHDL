@@ -45,7 +45,7 @@ end function;
 impure function \RaceTrackGeographicMapCellTypeFactory__initFields\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE\(this, \GeographicMapCellType__new_2\(0, ((-1))));
+    jdisc := \RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE\(this, \GeographicMapCellType__new_2\(0, (-1)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -116,7 +116,7 @@ begin
     return jm_getType_0(\RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE\(this));
     return 0;
 end function;
-impure function \RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO\(this : jl; p_cellType : jl) return jl is
+impure function \RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType\(this : jl; p_cellType : jl) return jl is
     variable l_cellType : jl;
 begin
     l_cellType := p_cellType;

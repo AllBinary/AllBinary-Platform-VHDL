@@ -43,7 +43,7 @@ begin
         return 0;
     end if;
     jdisc := \ImageComparisonSearchResultsEvent__initFields\(this);
-    jdisc := \jm_setImageComparisonSearch_1__hO\(this, l_imageComparisonSearch);
+    jdisc := \jm_setImageComparisonSearch_1__hO__xImageComparisonSearch\(this, l_imageComparisonSearch);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -66,7 +66,7 @@ begin
     return \ImageComparisonSearchResultsEvent__uget_imageComparisonSearch\(this);
     return 0;
 end function;
-impure function \ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO\(this : jl; p_imageComparisonSearch : jl) return jl is
+impure function \ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO__xImageComparisonSearch\(this : jl; p_imageComparisonSearch : jl) return jl is
     variable l_imageComparisonSearch : jl;
     variable jdisc : jl;
 begin

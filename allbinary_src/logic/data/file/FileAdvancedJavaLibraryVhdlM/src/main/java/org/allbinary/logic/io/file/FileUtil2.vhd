@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \FileUtil2__m_loadFileAsList_3__pOIA\(this : jl; p_file : jl; p_max : jl; p_byteArray1 : jl) return jl is
+impure function \FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA\(this : jl; p_file : jl; p_max : jl; p_byteArray1 : jl) return jl is
     variable l_file : jl;
     variable l_max : jl;
     variable l_byteArray1 : jl;
@@ -101,7 +101,7 @@ begin
     l_byteArray1 := p_byteArray1;
     l_inputStream := 0;
     loop
-        l_inputStream := \AbFileInputStream__s_createFromAbFile_1__hO\(l_file);
+        l_inputStream := \AbFileInputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
         if (jexc /= 0) then
             exit;
         end if;
@@ -118,7 +118,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_loadFileAsList_3__hOIA\(\SimpleFileUtil__s_getInstance_0\, l_inputStream, l_max, l_byteArray1);
+    return \jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA\(\SimpleFileUtil__s_getInstance_0\, l_inputStream, l_max, l_byteArray1);
     return 0;
 end function;
 

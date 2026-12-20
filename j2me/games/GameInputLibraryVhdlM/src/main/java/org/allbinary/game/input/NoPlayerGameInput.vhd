@@ -55,7 +55,7 @@ end function;
 impure function \NoPlayerGameInput__init_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \PlayerGameInput__init_3\(this, \BasicArrayListD__new_0\, \BasicArrayListD__new_0\, ((-1)));
+    jdisc := \PlayerGameInput__init_3\(this, \BasicArrayListD__new_0\, \BasicArrayListD__new_0\, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -74,13 +74,13 @@ begin
     end if;
     return this;
 end function;
-impure function \NoPlayerGameInput__m_onDownGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \NoPlayerGameInput__m_onUpGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;

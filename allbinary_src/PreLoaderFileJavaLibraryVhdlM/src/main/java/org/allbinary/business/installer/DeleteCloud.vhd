@@ -97,11 +97,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_path);
+            l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_path);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_fileBasicArrayList := \jm_search_2__hOZ\(\Directory__s_getInstance_0\, l_file, 1);
+            l_fileBasicArrayList := \jm_search_2__hOZ__xAbFile_boolean\(\Directory__s_getInstance_0\, l_file, 1);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -160,7 +160,7 @@ begin
             jfirst_N70285 := true;
             loop
                 if (not jfirst_N70285) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N70285 := false;
                 if (not (l_index < l_end)) then

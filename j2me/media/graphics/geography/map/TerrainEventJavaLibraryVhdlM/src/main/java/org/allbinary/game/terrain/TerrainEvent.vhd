@@ -92,7 +92,7 @@ begin
     return \TerrainEvent__uget_basicTerrainInfo\(this);
     return 0;
 end function;
-impure function \TerrainEvent__m_setBasicTerrainInfo_1__pO\(this : jl; p_basicTerrainInfo : jl) return jl is
+impure function \TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo\(this : jl; p_basicTerrainInfo : jl) return jl is
     variable l_basicTerrainInfo : jl;
     variable jdisc : jl;
 begin
@@ -100,7 +100,7 @@ begin
     jdisc := \TerrainEvent__uset_basicTerrainInfo\(this, l_basicTerrainInfo);
     return 0;
 end function;
-impure function \TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO\(this : jl; p_basicTerrainInfo : jl) return jl is
+impure function \TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo\(this : jl; p_basicTerrainInfo : jl) return jl is
     variable l_basicTerrainInfo : jl;
     variable jdisc : jl;
 begin

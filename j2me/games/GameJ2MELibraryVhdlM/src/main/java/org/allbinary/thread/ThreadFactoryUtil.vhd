@@ -79,21 +79,21 @@ begin
     return \ThreadFactoryUtil__sget_instance\;
     return 0;
 end function;
-impure function \ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO\(this : jl; p_runnable : jl) return jl is
+impure function \ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface\(this : jl; p_runnable : jl) return jl is
     variable l_runnable : jl;
 begin
     l_runnable := p_runnable;
-    return \jm_getInstanceType_2__hOI\(this, l_runnable, jm_getType_0(l_runnable));
+    return \jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int\(this, l_runnable, jm_getType_0(l_runnable));
     return 0;
 end function;
-impure function \ThreadFactoryUtil__m_getInstanceForRunnable_1__pO\(this : jl; p_runnable : jl) return jl is
+impure function \ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable\(this : jl; p_runnable : jl) return jl is
     variable l_runnable : jl;
 begin
     l_runnable := p_runnable;
-    return \jm_getInstanceType_2__hOI\(this, l_runnable, jm_getType_0(l_runnable));
+    return \jm_getInstanceType_2__hOI__xABRunnable_int\(this, l_runnable, jm_getType_0(l_runnable));
     return 0;
 end function;
-impure function \ThreadFactoryUtil__m_getInstanceType_2__pOI\(this : jl; p_runnable : jl; p_type : jl) return jl is
+impure function \ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int\(this : jl; p_runnable : jl; p_type : jl) return jl is
     variable l_runnable : jl;
     variable l_type : jl;
     variable l_commonStrings : jl;
@@ -114,7 +114,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
+            jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), \jm_toString_1__hO__xRunnable\(\StringUtil__s_getInstance_0\, l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -122,12 +122,12 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_runTask_1__hO\(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable);
+            jdisc := \jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable\(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable);
             if (jexc /= 0) then
                 return 0;
             end if;
         else
-            jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
+            jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), \jm_toString_1__hO__xRunnable\(\StringUtil__s_getInstance_0\, l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -135,7 +135,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_runTask_1__hO\(l_primaryThreadPool, l_runnable);
+            jdisc := \jm_runTask_1__hO__xRunnable\(l_primaryThreadPool, l_runnable);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -152,7 +152,7 @@ begin
     return l_thread;
     return 0;
 end function;
-impure function \ThreadFactoryUtil__m_start_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \ThreadFactoryUtil__m_start_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
     variable jdisc : jl;
 begin

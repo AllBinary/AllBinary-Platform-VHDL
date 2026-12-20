@@ -94,7 +94,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO\(this : jl; p_abeClientInformation : jl; p_userEmailEventNameData : jl) return jl is
+impure function \AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO__xAbeClientInformationInterface_UserEmailEventNameData\(this : jl; p_abeClientInformation : jl; p_userEmailEventNameData : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_userEmailEventNameData : jl;
     variable jdisc : jl;
@@ -110,7 +110,7 @@ begin
             return 0;
         end if;
     end if;
-    l_userEmailEventHandler := \jm_get_1__hO\(\AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData);
+    l_userEmailEventHandler := \jm_get_1__hO__xUserEmailEventNameData\(\AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -125,11 +125,11 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_newUserEmailEventHandler := \jm_getEventHandler_3__hOOO\(\EmailEventHandlerUtil__s_getInstance_0\, l_abeClientInformation, l_userEmailEventNameData, l_userVector);
+        l_newUserEmailEventHandler := \jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList\(\EmailEventHandlerUtil__s_getInstance_0\, l_abeClientInformation, l_userEmailEventNameData, l_userVector);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hOO\(\AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
+        jdisc := \jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler\(\AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
         if (jexc /= 0) then
             return 0;
         end if;

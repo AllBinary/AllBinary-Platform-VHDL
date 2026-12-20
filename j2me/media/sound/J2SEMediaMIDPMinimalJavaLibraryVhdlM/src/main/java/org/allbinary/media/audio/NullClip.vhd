@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullClip__m_open_4__pOAII\(this : jl; p_format : jl; p_data : jl; p_offset : jl; p_bufferSize : jl) return jl is
+impure function \NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int\(this : jl; p_format : jl; p_data : jl; p_offset : jl; p_bufferSize : jl) return jl is
     variable l_format : jl;
     variable l_data : jl;
     variable l_offset : jl;
@@ -78,7 +78,7 @@ begin
     l_bufferSize := p_bufferSize;
     return 0;
 end function;
-impure function \NullClip__m_open_1__pO\(this : jl; p_stream : jl) return jl is
+impure function \NullClip__m_open_1__pO__xAudioInputStream\(this : jl; p_stream : jl) return jl is
     variable l_stream : jl;
 begin
     l_stream := p_stream;
@@ -204,27 +204,27 @@ begin
     return jr_newArray(0);
     return 0;
 end function;
-impure function \NullClip__m_isControlSupported_1__pO\(this : jl; p_control : jl) return jl is
+impure function \NullClip__m_isControlSupported_1__pO__xType\(this : jl; p_control : jl) return jl is
     variable l_control : jl;
 begin
     l_control := p_control;
     return 0;
     return 0;
 end function;
-impure function \NullClip__m_getControl_1__pO\(this : jl; p_control : jl) return jl is
+impure function \NullClip__m_getControl_1__pO__xType\(this : jl; p_control : jl) return jl is
     variable l_control : jl;
 begin
     l_control := p_control;
     return \NullClip__sget_NULL_CONTROL\;
     return 0;
 end function;
-impure function \NullClip__m_addLineListener_1__pO\(this : jl; p_listener : jl) return jl is
+impure function \NullClip__m_addLineListener_1__pO__xLineListener\(this : jl; p_listener : jl) return jl is
     variable l_listener : jl;
 begin
     l_listener := p_listener;
     return 0;
 end function;
-impure function \NullClip__m_removeLineListener_1__pO\(this : jl; p_listener : jl) return jl is
+impure function \NullClip__m_removeLineListener_1__pO__xLineListener\(this : jl; p_listener : jl) return jl is
     variable l_listener : jl;
 begin
     l_listener := p_listener;

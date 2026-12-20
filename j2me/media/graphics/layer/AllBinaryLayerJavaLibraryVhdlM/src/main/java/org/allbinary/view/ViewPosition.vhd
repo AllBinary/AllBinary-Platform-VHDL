@@ -101,7 +101,7 @@ begin
     return ji((jladd(jm_getZ_0(this), jm_getDepth_0(\ViewPosition__uget_allbinaryLayer\(this)))));
     return 0;
 end function;
-impure function \ViewPosition__m_setAllbinaryLayer_1__pO\(this : jl; p_allbinaryLayer : jl) return jl is
+impure function \ViewPosition__m_setAllbinaryLayer_1__pO__xAny\(this : jl; p_allbinaryLayer : jl) return jl is
     variable l_allbinaryLayer : jl;
     variable jdisc : jl;
 begin

@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameNotification__m_add_3__pSOO\(this : jl; p_string : jl; p_seconds : jl; p_basicColor : jl) return jl is
+impure function \GameNotification__m_add_3__pSOO__xString_Integer_BasicColor\(this : jl; p_string : jl; p_seconds : jl; p_basicColor : jl) return jl is
     variable l_string : jl;
     variable l_seconds : jl;
     variable l_basicColor : jl;
@@ -94,11 +94,11 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\GameNotification__uget_timeList\(this), l_seconds);
+        jdisc := \jm_add_1__hO__xInteger\(\GameNotification__uget_timeList\(this), l_seconds);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\GameNotification__uget_colorList\(this), l_basicColor);
+        jdisc := \jm_add_1__hO__xBasicColor\(\GameNotification__uget_colorList\(this), l_basicColor);
         if (jexc /= 0) then
             return 0;
         end if;

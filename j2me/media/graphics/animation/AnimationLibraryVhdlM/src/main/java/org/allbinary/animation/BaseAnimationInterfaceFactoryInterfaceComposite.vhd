@@ -68,7 +68,7 @@ begin
     return \BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray\(this);
     return 0;
 end function;
-impure function \BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA\(this : jl; p_basicAnimationInterfaceFactoryInterfaceArray : jl) return jl is
+impure function \BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA\(this : jl; p_basicAnimationInterfaceFactoryInterfaceArray : jl) return jl is
     variable l_basicAnimationInterfaceFactoryInterfaceArray : jl;
     variable jdisc : jl;
 begin
@@ -76,7 +76,7 @@ begin
     jdisc := \BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray\(this, l_basicAnimationInterfaceFactoryInterfaceArray);
     return 0;
 end function;
-impure function \BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

@@ -174,12 +174,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_hashMap := \InitInfoEntity__u_getRow_1__hO\(this, l_keyAndValue);
+        l_hashMap := \InitInfoEntity__u_getRow_1__hO__xHashMap\(this, l_keyAndValue);
         if (jexc /= 0) then
             exit;
         end if;
         if (l_hashMap /= 0) then
-            jdisc := \jm_set_1__hO\(\InitInfo__s_getInstance_0\, l_hashMap);
+            jdisc := \jm_set_1__hO__xHashMap\(\InitInfo__s_getInstance_0\, l_hashMap);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -226,7 +226,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_hashMap := \InitInfoEntity__u_getRow_1__hO\(this, l_keyAndValue);
+        l_hashMap := \InitInfoEntity__u_getRow_1__hO__xHashMap\(this, l_keyAndValue);
         if (jexc /= 0) then
             exit;
         end if;
@@ -294,7 +294,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \InitInfoEntity__u_insert_1__hO\(this, l_values);
+        jdisc := \InitInfoEntity__u_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;

@@ -72,7 +72,7 @@ impure function \InputRobotFactory__init_0\(this : jl) return jl is
     variable l_screens : jl;
     variable l_inputRobotInterface : jl;
     variable l_i : jl;
-    variable jfirst_N70404 : boolean;
+    variable jfirst_N70473 : boolean;
     variable l_e : jl;
 begin
     jdisc := \Object__init_0\(this);
@@ -91,12 +91,12 @@ begin
         end if;
         l_inputRobotInterface := 0;
         l_i := 0;
-        jfirst_N70404 := true;
+        jfirst_N70473 := true;
         loop
-            if (not jfirst_N70404) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N70473) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N70404 := false;
+            jfirst_N70473 := false;
             if (not (l_i < jr_alen(l_screens))) then
                 exit;
             end if;
@@ -108,7 +108,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_put_2__hSO\(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
+            jdisc := \jm_put_2__hSO__xString_InputRobotInterface\(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -147,7 +147,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputRobotFactory__m_addListener_1__pO\(this : jl; p_helpSetListenerInterface : jl) return jl is
+impure function \InputRobotFactory__m_addListener_1__pO__xHelpSetListener\(this : jl; p_helpSetListenerInterface : jl) return jl is
     variable l_helpSetListenerInterface : jl;
     variable jdisc : jl;
 begin
@@ -155,7 +155,7 @@ begin
     jdisc := \InputRobotFactory__uset_helpSetListenerInterface\(this, l_helpSetListenerInterface);
     return 0;
 end function;
-impure function \InputRobotFactory__m_add_1__pO\(this : jl; p_inputRobotInterface : jl) return jl is
+impure function \InputRobotFactory__m_add_1__pO__xInputRobotInterface\(this : jl; p_inputRobotInterface : jl) return jl is
     variable l_inputRobotInterface : jl;
     variable jdisc : jl;
     variable l_helpSet : jl;
@@ -166,7 +166,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hSO\(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
+    jdisc := \jm_put_2__hSO__xString_InputRobotInterface\(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -176,12 +176,12 @@ begin
     end if;
     if (\InputRobotFactory__uget_helpSetListenerInterface\(this) /= 0) then
         if (l_helpSet /= 0) then
-            if jt(jnot(\JavaHelpSetNotifier__s_isNotified_1__hO\(l_helpSet))) then
+            if jt(jnot(\JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet\(l_helpSet))) then
                 l_helpSetEvent := \HelpSetEvent__new_3\(this, l_helpSet, \HelpSetEvent__sget_HELPSET_ADDED\);
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                jdisc := \jm_helpSetAdded_1__hO\(\InputRobotFactory__uget_helpSetListenerInterface\(this), l_helpSetEvent);
+                jdisc := \jm_helpSetAdded_1__hO__xHelpSetEvent\(\InputRobotFactory__uget_helpSetListenerInterface\(this), l_helpSetEvent);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -206,7 +206,7 @@ impure function \InputRobotFactory__m_loadLibraries_0\(this : jl) return jl is
     variable l_nameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71653 : boolean;
+    variable jfirst_N71722 : boolean;
     variable l_inputRobotInterface : jl;
 begin
     l_set := jm_keySet_0(jm_get_0(this));
@@ -223,20 +223,20 @@ begin
     end if;
     l_size := jr_alen(l_nameArray);
     l_index := 0;
-    jfirst_N71653 := true;
+    jfirst_N71722 := true;
     loop
-        if (not jfirst_N71653) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71722) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71653 := false;
+        jfirst_N71722 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        l_inputRobotInterface := \jm_get_1__hO\(\InputRobotFactory__s_getInstance_0\, jr_aget(l_nameArray, l_index));
+        l_inputRobotInterface := \jm_get_1__hO__xString\(\InputRobotFactory__s_getInstance_0\, jr_aget(l_nameArray, l_index));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \InputRobotFactory__s_loadLibrary_1__hO\(l_inputRobotInterface);
+        jdisc := \InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface\(l_inputRobotInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -267,7 +267,7 @@ begin
         return 0;
     end if;
     while jt(jm_hasNext_0(l_iterator)) loop
-        jdisc := \InputRobotFactory__s_loadLibrary_1__hO\(jm_next_0(l_iterator));
+        jdisc := \InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface\(jm_next_0(l_iterator));
         if (jexc /= 0) then
             exit;
         end if;
@@ -289,7 +289,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\InterfaceUtil__s_isImplemented_2__hUO\(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface)) then
+    if jt(\InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface\(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface)) then
         jdisc := \jm_putF_3__hSSS\(l_logUtil, jr_concat(jr_str("Loading Library: "), jm_getName_0(l_inputRobotInterface)), jr_str("InputRobotFactory"), jr_str("loadLibraries"));
         if (jexc /= 0) then
             return 0;
@@ -309,7 +309,7 @@ impure function \InputRobotFactory__m_unloadLibraries_0\(this : jl) return jl is
     variable l_inputRobotArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72668 : boolean;
+    variable jfirst_N72737 : boolean;
     variable l_securedNativeLibraryInterface : jl;
 begin
     jdisc := \jm_putF_3__hSOS\(\InputRobotFactory__uget_logUtil\(this), jr_str("Unloading Libraries"), this, jr_str("unloadLibraries"));
@@ -327,20 +327,20 @@ begin
     end if;
     l_size := jr_alen(l_inputRobotArray);
     l_index := 0;
-    jfirst_N72668 := true;
+    jfirst_N72737 := true;
     loop
-        if (not jfirst_N72668) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72737) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72668 := false;
+        jfirst_N72737 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        l_inputRobotInterface := \jm_get_1__hO\(this, jr_aget(l_inputRobotArray, l_index));
+        l_inputRobotInterface := \jm_get_1__hO__xString\(this, jr_aget(l_inputRobotArray, l_index));
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\InterfaceUtil__s_isImplemented_2__hUO\(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface)) then
+        if jt(\InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface\(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface)) then
             jdisc := \jm_putF_3__hSOS\(\InputRobotFactory__uget_logUtil\(this), jr_concat(jr_str("Unloading Library: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("unloadLibraries"));
             if (jexc /= 0) then
                 exit;

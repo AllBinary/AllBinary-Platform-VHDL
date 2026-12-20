@@ -79,7 +79,7 @@ begin
     return \HashtableUtil__sget_instance\;
     return 0;
 end function;
-impure function \HashtableUtil__m_putAll_2__pOO\(this : jl; p_fromHashtable : jl; p_hashtable : jl) return jl is
+impure function \HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable\(this : jl; p_fromHashtable : jl; p_hashtable : jl) return jl is
     variable l_fromHashtable : jl;
     variable l_hashtable : jl;
     variable l_enumeration : jl;
@@ -95,18 +95,18 @@ begin
     end if;
     l_keyCanBeNull := 0;
     l_valueCanBeNull := 0;
-    while jt(\jm_hasMoreElements_1__hO\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration)) loop
-        l_keyCanBeNull := \jm_nextElement_1__hO\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration);
+    while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration)) loop
+        l_keyCanBeNull := \jm_nextElement_1__hO__xEnumeration\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration);
         if (jexc /= 0) then
             exit;
         end if;
-        l_valueCanBeNull := \jm_get_1__hO\(l_hashtable, l_keyCanBeNull);
+        l_valueCanBeNull := \jm_get_1__hO__xAny\(l_hashtable, l_keyCanBeNull);
         if (jexc /= 0) then
             exit;
         end if;
         if (l_valueCanBeNull = 0) then
         else
-            jdisc := \jm_put_2__hOO\(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+            jdisc := \jm_put_2__hOO__xAny_Any\(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -117,13 +117,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \HashtableUtil__m_getKeysAsArray_1__pO\(this : jl; p_hashtable : jl) return jl is
+impure function \HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable\(this : jl; p_hashtable : jl) return jl is
     variable l_hashtable : jl;
     variable l_objectArray : jl;
     variable l_index : jl;
     variable l_enumeration : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N67829 : jl;
+    variable jtmp_N67842 : jl;
     variable jdisc : jl;
 begin
     l_hashtable := p_hashtable;
@@ -136,11 +136,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    while jt(\jm_hasMoreElements_1__hO\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration)) loop
-        jtmp2 := l_objectArray;
-        jtmp1 := l_index;
+    while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration)) loop
+        jtmp_N67829 := l_index;
         l_index := ji(l_index + 1);
-        jdisc := jr_aset(jtmp2, jtmp1, \jm_nextElement_1__hO\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration));
+        jtmp_N67842 := l_objectArray;
+        jdisc := jr_aset(jtmp_N67842, jtmp_N67829, \jm_nextElement_1__hO__xEnumeration\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration));
         if (jexc /= 0) then
             exit;
         end if;
@@ -151,7 +151,7 @@ begin
     return l_objectArray;
     return 0;
 end function;
-impure function \HashtableUtil__m_getKeysAsList_1__pO\(this : jl; p_hashtable : jl) return jl is
+impure function \HashtableUtil__m_getKeysAsList_1__pO__xABHashtable\(this : jl; p_hashtable : jl) return jl is
     variable l_hashtable : jl;
     variable l_list : jl;
     variable l_enumeration : jl;
@@ -166,8 +166,8 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    while jt(\jm_hasMoreElements_1__hO\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration)) loop
-        jdisc := \jm_add_1__hU\(l_list, \jm_nextElement_1__hO\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration));
+    while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration)) loop
+        jdisc := \jm_add_1__hU\(l_list, \jm_nextElement_1__hO__xEnumeration\(\HashtableUtil__uget_enumerationUtil\(this), l_enumeration));
         if (jexc /= 0) then
             exit;
         end if;

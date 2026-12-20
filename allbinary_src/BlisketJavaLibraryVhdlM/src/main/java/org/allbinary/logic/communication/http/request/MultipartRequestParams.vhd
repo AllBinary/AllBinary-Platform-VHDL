@@ -50,7 +50,7 @@ begin
         return 0;
     end if;
     jdisc := \MultipartRequestParams__initFields\(this);
-    jdisc := \jm_processMultipartRequest_1__hO\(this, l_request);
+    jdisc := \jm_processMultipartRequest_1__hO__xHttpServletRequest\(this, l_request);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,7 +78,7 @@ begin
         return 0;
     end if;
     jdisc := \MultipartRequestParams__initFields\(this);
-    jdisc := \jm_processMultipartRequest_1__hO\(this, jm_getRequest_0(l_pageContext));
+    jdisc := \jm_processMultipartRequest_1__hO__xHttpServletRequest\(this, jm_getRequest_0(l_pageContext));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,7 +102,7 @@ begin
     jdisc := \MultipartRequestParams__uset_special\(this, 1);
     return 0;
 end function;
-impure function \MultipartRequestParams__m_processMultipartRequest_1__pO\(this : jl; p_request : jl) return jl is
+impure function \MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest\(this : jl; p_request : jl) return jl is
     variable l_request : jl;
     variable l_specialRequest : jl;
     variable l_multipartRequestList : jl;
@@ -110,7 +110,7 @@ impure function \MultipartRequestParams__m_processMultipartRequest_1__pO\(this :
     variable l_fileItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79135 : boolean;
+    variable jfirst_N79245 : boolean;
     variable l_fileItem : jl;
     variable l_name : jl;
     variable l_e : jl;
@@ -121,7 +121,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_multipartRequestList := \jm_getFileItemStreamList_1__hO\(\AbFileUploadFactory__s_getInstance_0\, l_request);
+        l_multipartRequestList := \jm_getFileItemStreamList_1__hO__xHttpServletRequest\(\AbFileUploadFactory__s_getInstance_0\, l_request);
         if (jexc /= 0) then
             exit;
         end if;
@@ -138,12 +138,12 @@ begin
             end if;
             l_size := jr_alen(l_fileItemArray);
             l_index := 0;
-            jfirst_N79135 := true;
+            jfirst_N79245 := true;
             loop
-                if (not jfirst_N79135) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N79245) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N79135 := false;
+                jfirst_N79245 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -180,7 +180,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setMap_1__hO\(this, l_specialRequest);
+            jdisc := \jm_setMap_1__hO__xHashMap\(this, l_specialRequest);
             if (jexc /= 0) then
                 exit;
             end if;

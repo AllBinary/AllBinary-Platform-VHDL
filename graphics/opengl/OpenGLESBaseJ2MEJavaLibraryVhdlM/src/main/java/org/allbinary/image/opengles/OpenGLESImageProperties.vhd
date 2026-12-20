@@ -30,7 +30,7 @@ end function;
 impure function \OpenGLESImageProperties__initFields\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \OpenGLESImageProperties__uset_textureID\(this, ((-1)));
+    jdisc := \OpenGLESImageProperties__uset_textureID\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;

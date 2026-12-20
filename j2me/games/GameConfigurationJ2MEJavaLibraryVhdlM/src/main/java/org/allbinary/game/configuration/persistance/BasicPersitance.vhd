@@ -81,18 +81,18 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicPersitance__m_deleteRecoreStore_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
-    jdisc := \RecordStore__s_deleteRecordStore_1__hO\(\jm_getRecordId_1__hO\(this, l_abeClientInformation));
+    jdisc := \RecordStore__s_deleteRecordStore_1__hO\(\jm_getRecordId_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicPersitance__m_deleteAll_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_size : jl;
     variable l_index : jl;
@@ -109,7 +109,7 @@ begin
     jfirst_N69509 := true;
     loop
         if (not jfirst_N69509) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69509 := false;
         if (not (l_index < l_size)) then
@@ -119,7 +119,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_delete_2__hOI\(this, l_abeClientInformation, jm_intValue_0(l_integer));
+        jdisc := \jm_delete_2__hOI__xAbeClientInformationInterface_int\(this, l_abeClientInformation, jm_intValue_0(l_integer));
         if (jexc /= 0) then
             exit;
         end if;
@@ -133,7 +133,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicPersitance__m_delete_2__pOI\(this : jl; p_abeClientInformation : jl; p_deleteId : jl) return jl is
+impure function \BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int\(this : jl; p_abeClientInformation : jl; p_deleteId : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_deleteId : jl;
     variable l_recordStore : jl;
@@ -149,7 +149,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_recordStore := \RecordStore__s_openRecordStore_2__hOZ\(\jm_getRecordId_1__hO\(this, l_abeClientInformation), 1);
+        l_recordStore := \RecordStore__s_openRecordStore_2__hOZ\(\jm_getRecordId_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation), 1);
         if (jexc /= 0) then
             exit;
         end if;
@@ -187,11 +187,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicPersitance__m_getRecordId_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
-    return \jm_getRecordId_2__hOS\(\BasicPersitance__uget_platformRecordIdUtil\(this), l_abeClientInformation, \BasicPersitance__uget_recordId\(this));
+    return \jm_getRecordId_2__hOS__xAbeClientInformationInterface_String\(\BasicPersitance__uget_platformRecordIdUtil\(this), l_abeClientInformation, \BasicPersitance__uget_recordId\(this));
     return 0;
 end function;
 impure function \BasicPersitance__m_getList_0\(this : jl) return jl is

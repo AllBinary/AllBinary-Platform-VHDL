@@ -58,7 +58,7 @@ begin
         return 0;
     end if;
     jdisc := \TerrainPatrolAI__initFields\(this);
-    jdisc := \jm_addListener_1__hO\(\TerrainEventHandler__s_getInstance_1__hO\(l_ownerLayerInterface), \TerrainPatrolAI__uget_terrainEventListener\(this));
+    jdisc := \jm_addListener_1__hO\(\TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer\(l_ownerLayerInterface), \TerrainPatrolAI__uget_terrainEventListener\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -97,7 +97,7 @@ impure function \TerrainPatrolAI__m_changeDirectionIfCliffReached_0\(this : jl) 
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71593 : boolean;
+    variable jfirst_N71651 : boolean;
     variable l_terrainEvent : jl;
     variable l_basicTerrainInfo : jl;
     variable l_angle : jl;
@@ -112,12 +112,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71593 := true;
+    jfirst_N71651 := true;
     loop
-        if (not jfirst_N71593) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71651) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71593 := false;
+        jfirst_N71651 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

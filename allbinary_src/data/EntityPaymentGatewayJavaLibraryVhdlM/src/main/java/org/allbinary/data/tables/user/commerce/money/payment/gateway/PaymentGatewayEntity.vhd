@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentGatewayEntity__m_add_1__pO\(this : jl; p_paymentGatewayInterface : jl) return jl is
+impure function \PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface\(this : jl; p_paymentGatewayInterface : jl) return jl is
     variable l_paymentGatewayInterface : jl;
     variable jdisc : jl;
     variable l_vector : jl;
@@ -116,7 +116,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_vector);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_vector);
         if (jexc /= 0) then
             exit;
         end if;
@@ -143,7 +143,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PaymentGatewayEntity__m_update_1__pO\(this : jl; p_paymentGatewayInterface : jl) return jl is
+impure function \PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface\(this : jl; p_paymentGatewayInterface : jl) return jl is
     variable l_paymentGatewayInterface : jl;
     variable l_calendar : jl;
     variable l_time : jl;
@@ -188,7 +188,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_updateWhere_2__hOO\(this, l_whereKeyValuePairs, l_updateHashMap);
+        jdisc := \AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap\(this, l_whereKeyValuePairs, l_updateHashMap);
         if (jexc /= 0) then
             exit;
         end if;
@@ -215,7 +215,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO\(this : jl; p_storeName : jl; p_paymentType : jl) return jl is
+impure function \PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType\(this : jl; p_storeName : jl; p_paymentType : jl) return jl is
     variable l_storeName : jl;
     variable l_paymentType : jl;
     variable l_paymentGatewayHashMap : jl;
@@ -255,7 +255,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_paymentGatewayHashMap := \AbSqlBean__m_getRow_1__hO\(this, l_whereKeyAndValue);
+        l_paymentGatewayHashMap := \AbSqlBean__m_getRow_1__hO__xHashMap\(this, l_whereKeyAndValue);
         if (jexc /= 0) then
             exit;
         end if;
@@ -352,7 +352,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_paymentGatewayInterface := \jm_getInstance_1__hO\(\PaymentGatewayInterfaceFactory__new_0\, l_paymentGatewayHashMap);
+            l_paymentGatewayInterface := \jm_getInstance_1__hO__xHashMap\(\PaymentGatewayInterfaceFactory__new_0\, l_paymentGatewayHashMap);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -364,7 +364,7 @@ begin
             end if;
             return l_paymentGatewayInterface;
         else
-            return \jm_getInstance_1__hO\(\PaymentGatewayInterfaceFactory__new_0\, l_paymentType);
+            return \jm_getInstance_1__hO__xBasicPaymentType\(\PaymentGatewayInterfaceFactory__new_0\, l_paymentType);
         end if;
         exit;
     end loop;
@@ -419,7 +419,7 @@ begin
             jfirst_N80618 := true;
             loop
                 if (not jfirst_N80618) then
-                    l_i := ji((l_i + 1));
+                    l_i := ji(l_i + 1);
                 end if;
                 jfirst_N80618 := false;
                 if (not (l_i < l_size)) then
@@ -433,7 +433,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_add_1__hO\(l_paymentGatewayVector, l_paymentType);
+                jdisc := \jm_add_1__hO__xBasicPaymentType\(l_paymentGatewayVector, l_paymentType);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -469,7 +469,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PaymentGatewayEntity__m_remove_2__pSO\(this : jl; p_storeName : jl; p_paymentType : jl) return jl is
+impure function \PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType\(this : jl; p_storeName : jl; p_paymentType : jl) return jl is
     variable l_storeName : jl;
     variable l_paymentType : jl;
     variable l_whereHashMap : jl;
@@ -491,7 +491,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_deleteWhere_1__hO\(this, l_whereHashMap);
+        jdisc := \AbSqlBean__m_deleteWhere_1__hO__xHashMap\(this, l_whereHashMap);
         if (jexc /= 0) then
             exit;
         end if;
@@ -554,7 +554,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hU\(l_stringBuffer, jgetf_NAME(\StoreFrontData__s_getInstance_0\));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, jgetf_NAME(\StoreFrontData__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;

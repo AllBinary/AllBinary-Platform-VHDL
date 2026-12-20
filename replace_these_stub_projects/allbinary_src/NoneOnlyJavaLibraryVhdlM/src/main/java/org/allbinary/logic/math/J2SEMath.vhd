@@ -82,28 +82,28 @@ begin
 end function;
 impure function \J2SEMath__m_abs_1__pD\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N65955 : jl;
 begin
     l_value := p_value;
-    if (jf(l_value) < jf(jd(0.0))) then
-        jtmp1 := jd((0.0 - jf(l_value)));
+    if ((jf(l_value) < jf(jd(0.0)))) then
+        jtmp_N65955 := jd(0.0 - jf(l_value));
     else
-        jtmp1 := l_value;
+        jtmp_N65955 := l_value;
     end if;
-    return jtmp1;
+    return jtmp_N65955;
     return 0;
 end function;
 impure function \J2SEMath__m_absdouble_1__pD\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N66047 : jl;
 begin
     l_value := p_value;
-    if (jf(l_value) < jf(jd(0.0))) then
-        jtmp1 := jd((0.0 - jf(l_value)));
+    if ((jf(l_value) < jf(jd(0.0)))) then
+        jtmp_N66047 := jd(0.0 - jf(l_value));
     else
-        jtmp1 := l_value;
+        jtmp_N66047 := l_value;
     end if;
-    return jtmp1;
+    return jtmp_N66047;
     return 0;
 end function;
 

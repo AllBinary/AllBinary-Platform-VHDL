@@ -107,7 +107,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VirtualKeyboardAPI3__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -118,7 +118,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO\(this : jl; p_virtualKeyboardEvent : jl) return jl is
+impure function \VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent\(this : jl; p_virtualKeyboardEvent : jl) return jl is
     variable l_virtualKeyboardEvent : jl;
     variable l_isShow : jl;
     variable jdisc : jl;

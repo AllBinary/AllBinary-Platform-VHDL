@@ -112,7 +112,7 @@ begin
     jfirst_N66647 := true;
     loop
         if (not jfirst_N66647) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N66647 := false;
         if (not (l_index >= 0)) then

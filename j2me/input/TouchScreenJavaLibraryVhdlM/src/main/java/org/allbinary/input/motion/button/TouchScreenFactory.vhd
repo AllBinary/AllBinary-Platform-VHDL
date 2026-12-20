@@ -151,7 +151,7 @@ begin
     return \TouchScreenFactory__uget_multiTouchDistinct\(this);
     return 0;
 end function;
-impure function \TouchScreenFactory__m_setTouchScreenType_1__pO\(this : jl; p_touchScreenType : jl) return jl is
+impure function \TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType\(this : jl; p_touchScreenType : jl) return jl is
     variable l_touchScreenType : jl;
     variable jdisc : jl;
 begin

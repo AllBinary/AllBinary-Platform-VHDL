@@ -95,7 +95,7 @@ begin
     return \GameFeatureUtil__sget_instance\;
     return 0;
 end function;
-impure function \GameFeatureUtil__m_setDefault_1__pO\(this : jl; p_choiceGroup : jl) return jl is
+impure function \GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup\(this : jl; p_choiceGroup : jl) return jl is
     variable l_choiceGroup : jl;
     variable l_stringBuffer : jl;
     variable l_METHOD_NAME : jl;
@@ -106,7 +106,7 @@ impure function \GameFeatureUtil__m_setDefault_1__pO\(this : jl; p_choiceGroup :
     variable jdisc : jl;
     variable l_features : jl;
     variable l_index : jl;
-    variable jfirst_N75207 : boolean;
+    variable jfirst_N75258 : boolean;
     variable l_isSelected : jl;
     variable l_selectedChoiceLabel : jl;
     variable l_gameFeature : jl;
@@ -123,7 +123,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_total := \jm_getSelectedFlags_1__hA\(l_choiceGroup, l_selectedArray_return);
+    l_total := \jm_getSelectedFlags_1__hA__xbooleanA\(l_choiceGroup, l_selectedArray_return);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -144,12 +144,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N75207 := true;
+    jfirst_N75258 := true;
     loop
-        if (not jfirst_N75207) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75258) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75207 := false;
+        jfirst_N75258 := false;
         if (not (l_index < jr_alen(l_selectedArray_return))) then
             exit;
         end if;
@@ -189,8 +189,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_isDefault_1__hO\(l_features, l_gameFeature)) then
-            jdisc := \jm_add_1__hO\(l_features, l_gameFeature);
+        if jt(\jm_isDefault_1__hO__xFeature\(l_features, l_gameFeature)) then
+            jdisc := \jm_add_1__hO__xFeature\(l_features, l_gameFeature);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -199,7 +199,7 @@ begin
                 exit;
             end if;
         else
-            jdisc := \jm_remove_1__hO\(l_features, l_gameFeature);
+            jdisc := \jm_remove_1__hO__xFeature\(l_features, l_gameFeature);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -214,7 +214,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameFeatureUtil__m_updateMultiple_1__pO\(this : jl; p_choiceGroup : jl) return jl is
+impure function \GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup\(this : jl; p_choiceGroup : jl) return jl is
     variable l_choiceGroup : jl;
     variable l_stringBuffer : jl;
     variable l_METHOD_NAME : jl;
@@ -225,7 +225,7 @@ impure function \GameFeatureUtil__m_updateMultiple_1__pO\(this : jl; p_choiceGro
     variable jdisc : jl;
     variable l_features : jl;
     variable l_index : jl;
-    variable jfirst_N76309 : boolean;
+    variable jfirst_N76360 : boolean;
     variable l_isSelected : jl;
     variable l_selectedChoiceLabel : jl;
     variable l_gameFeature : jl;
@@ -242,7 +242,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_total := \jm_getSelectedFlags_1__hA\(l_choiceGroup, l_selectedArray_return);
+    l_total := \jm_getSelectedFlags_1__hA__xbooleanA\(l_choiceGroup, l_selectedArray_return);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -263,12 +263,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N76309 := true;
+    jfirst_N76360 := true;
     loop
-        if (not jfirst_N76309) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N76360) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N76309 := false;
+        jfirst_N76360 := false;
         if (not (l_index < jr_alen(l_selectedArray_return))) then
             exit;
         end if;
@@ -308,13 +308,13 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (jt(jnot(l_isSelected)) and jt(\jm_isFeature_1__hO\(l_features, l_gameFeature))) then
-            jdisc := \jm_remove_1__hO\(l_features, l_gameFeature);
+        if (jt(jnot(l_isSelected)) and jt(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature))) then
+            jdisc := \jm_remove_1__hO__xFeature\(l_features, l_gameFeature);
             if (jexc /= 0) then
                 exit;
             end if;
-        elsif (jt(l_isSelected) and jt(jnot(\jm_isFeature_1__hO\(l_features, l_gameFeature)))) then
-            jdisc := \jm_add_1__hO\(l_features, l_gameFeature);
+        elsif (jt(l_isSelected) and jt(jnot(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature)))) then
+            jdisc := \jm_add_1__hO__xFeature\(l_features, l_gameFeature);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -325,7 +325,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO\(this : jl; p_choiceGroup : jl) return jl is
+impure function \GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup\(this : jl; p_choiceGroup : jl) return jl is
     variable l_choiceGroup : jl;
     variable l_stringBuffer : jl;
     variable l_METHOD_NAME : jl;
@@ -335,7 +335,7 @@ impure function \GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO\(this : 
     variable l_total : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N77365 : boolean;
+    variable jfirst_N77416 : boolean;
     variable l_isSelected : jl;
     variable l_selectedChoiceLabel : jl;
 begin
@@ -351,7 +351,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_total := \jm_getSelectedFlags_1__hA\(l_choiceGroup, l_selectedArray_return);
+    l_total := \jm_getSelectedFlags_1__hA__xbooleanA\(l_choiceGroup, l_selectedArray_return);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -368,12 +368,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N77365 := true;
+    jfirst_N77416 := true;
     loop
-        if (not jfirst_N77365) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77416) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77365 := false;
+        jfirst_N77416 := false;
         if (not (l_index < jr_alen(l_selectedArray_return))) then
             exit;
         end if;
@@ -432,8 +432,8 @@ begin
         return 0;
     end if;
     l_name := 0;
-    while jt(\jm_hasMoreElements_1__hO\(\GameFeatureUtil__uget_enumerationUtil\(this), l_enumeration)) loop
-        l_name := \jm_nextElement_1__hO\(\GameFeatureUtil__uget_enumerationUtil\(this), l_enumeration);
+    while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\GameFeatureUtil__uget_enumerationUtil\(this), l_enumeration)) loop
+        l_name := \jm_nextElement_1__hO__xEnumeration\(\GameFeatureUtil__uget_enumerationUtil\(this), l_enumeration);
         if (jexc /= 0) then
             exit;
         end if;
@@ -457,7 +457,7 @@ impure function \GameFeatureUtil__m_updateExclusive_1__pS\(this : jl; p_selected
     variable l_anyType : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N78590 : boolean;
+    variable jfirst_N78641 : boolean;
 begin
     l_selectedChoiceLabel := p_selectedChoiceLabel;
     jdisc := \jm_putF_3__hSOS\(\GameFeatureUtil__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_ITEM_LABEL(\CommonLabels__s_getInstance_0\)), l_selectedChoiceLabel)), this, jr_str("updateExclusive"));
@@ -472,7 +472,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectArray := \jm_getKeysAsArray_1__hO\(\HashtableUtil__s_getInstance_0\, l_hashtable);
+    l_objectArray := \jm_getKeysAsArray_1__hO__xABHashtable\(\HashtableUtil__s_getInstance_0\, l_hashtable);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -480,12 +480,12 @@ begin
     l_anyType := 0;
     l_size := jr_alen(l_objectArray);
     l_index := 0;
-    jfirst_N78590 := true;
+    jfirst_N78641 := true;
     loop
-        if (not jfirst_N78590) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78641) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78590 := false;
+        jfirst_N78641 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -493,11 +493,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_basicArrayList := \jm_get_1__hO\(l_hashtable, l_anyType);
+        l_basicArrayList := \jm_get_1__hO__xAny\(l_hashtable, l_anyType);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_updateExclusiveList_2__hOO\(this, l_gameFeature, l_basicArrayList);
+        jdisc := \jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList\(this, l_gameFeature, l_basicArrayList);
         if (jexc /= 0) then
             exit;
         end if;
@@ -507,24 +507,24 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameFeatureUtil__m_updateExclusiveList_2__pOO\(this : jl; p_gameFeature : jl; p_list : jl) return jl is
+impure function \GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList\(this : jl; p_gameFeature : jl; p_list : jl) return jl is
     variable l_gameFeature : jl;
     variable l_list : jl;
     variable l_features : jl;
     variable l_addIndex : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79033 : boolean;
+    variable jfirst_N79084 : boolean;
     variable jdisc : jl;
 begin
     l_gameFeature := p_gameFeature;
     l_list := p_list;
-    if jt(\jm_contains_1__hO\(l_list, l_gameFeature)) then
+    if jt(\jm_contains_1__hO__xFeature\(l_list, l_gameFeature)) then
         l_features := \Features__s_getInstance_0\;
         if (jexc /= 0) then
             return 0;
         end if;
-        l_addIndex := \jm_indexOf_1__hO\(l_list, l_gameFeature);
+        l_addIndex := \jm_indexOf_1__hO__xFeature\(l_list, l_gameFeature);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -533,22 +533,22 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N79033 := true;
+        jfirst_N79084 := true;
         loop
-            if (not jfirst_N79033) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N79084) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N79033 := false;
+            jfirst_N79084 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
             if (l_addIndex /= l_index) then
-                jdisc := \jm_remove_1__hO\(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
+                jdisc := \jm_remove_1__hO__xFeature\(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
                 if (jexc /= 0) then
                     exit;
                 end if;
             else
-                jdisc := \jm_add_1__hO\(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
+                jdisc := \jm_add_1__hO__xFeature\(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
                 if (jexc /= 0) then
                     exit;
                 end if;

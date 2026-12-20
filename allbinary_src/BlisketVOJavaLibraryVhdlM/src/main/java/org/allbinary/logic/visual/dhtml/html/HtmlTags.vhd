@@ -64,12 +64,12 @@ begin
     return \jm_get_1__hI\(\HtmlTags__uget_htmlTagVector\(this), l_index);
     return 0;
 end function;
-impure function \HtmlTags__m_add_1__pO\(this : jl; p_htmlTag : jl) return jl is
+impure function \HtmlTags__m_add_1__pO__xHtmlTag\(this : jl; p_htmlTag : jl) return jl is
     variable l_htmlTag : jl;
     variable jdisc : jl;
 begin
     l_htmlTag := p_htmlTag;
-    jdisc := \jm_add_1__hO\(\HtmlTags__uget_htmlTagVector\(this), l_htmlTag);
+    jdisc := \jm_add_1__hO__xHtmlTag\(\HtmlTags__uget_htmlTagVector\(this), l_htmlTag);
     if (jexc /= 0) then
         return 0;
     end if;

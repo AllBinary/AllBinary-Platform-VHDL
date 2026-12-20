@@ -70,7 +70,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO\(this : jl; p_geographicMap : jl) return jl is
+impure function \GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap\(this : jl; p_geographicMap : jl) return jl is
     variable l_geographicMap : jl;
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
@@ -78,7 +78,7 @@ begin
     l_geographicMap := p_geographicMap;
     l_geographicMapCellPosition := \GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition\(this);
     if (l_geographicMapCellPosition /= \GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition\(this)) then
-        jdisc := \GeographicMapCellPositionTracking__uset_currentCellType\(this, \jm_getCellTypeAt_1__hO\(l_geographicMap, l_geographicMapCellPosition));
+        jdisc := \GeographicMapCellPositionTracking__uset_currentCellType\(this, \jm_getCellTypeAt_1__hO__xGeographicMapCellPosition\(l_geographicMap, l_geographicMapCellPosition));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -86,7 +86,7 @@ begin
     return \GeographicMapCellPositionTracking__uget_currentCellType\(this);
     return 0;
 end function;
-impure function \GeographicMapCellPositionTracking__m_updateStart_2__pOO\(this : jl; p_gameCanvasInterface : jl; p_layer : jl) return jl is
+impure function \GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer\(this : jl; p_gameCanvasInterface : jl; p_layer : jl) return jl is
     variable l_gameCanvasInterface : jl;
     variable l_layer : jl;
     variable l_geographicMapCompositeInterface : jl;

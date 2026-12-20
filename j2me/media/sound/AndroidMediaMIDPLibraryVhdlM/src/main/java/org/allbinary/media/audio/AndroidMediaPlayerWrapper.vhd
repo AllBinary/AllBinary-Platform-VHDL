@@ -107,7 +107,7 @@ begin
                     exit;
                 end if;
             end if;
-            jdisc := \jm_setMediaPlayer_1__hO\(this, l_mediaPlayer);
+            jdisc := \jm_setMediaPlayer_1__hO__xMediaPlayer\(this, l_mediaPlayer);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -167,23 +167,23 @@ begin
     end if;
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO\(this : jl; p_playerListener : jl) return jl is
+impure function \AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO__xPlayerListener\(this : jl; p_playerListener : jl) return jl is
     variable l_playerListener : jl;
     variable jdisc : jl;
 begin
     l_playerListener := p_playerListener;
-    jdisc := \BasicPlayer__m_addPlayerListener_1__hO\(this, l_playerListener);
+    jdisc := \BasicPlayer__m_addPlayerListener_1__hO__xPlayerListener\(this, l_playerListener);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO\(this : jl; p_playerListener : jl) return jl is
+impure function \AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO__xPlayerListener\(this : jl; p_playerListener : jl) return jl is
     variable l_playerListener : jl;
     variable jdisc : jl;
 begin
     l_playerListener := p_playerListener;
-    jdisc := \BasicPlayer__m_removePlayerListener_1__hO\(this, l_playerListener);
+    jdisc := \BasicPlayer__m_removePlayerListener_1__hO__xPlayerListener\(this, l_playerListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -298,7 +298,7 @@ impure function \AndroidMediaPlayerWrapper__m_update_1__pS\(this : jl; p_event :
     variable jdisc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75437 : boolean;
+    variable jfirst_N75557 : boolean;
     variable l_listener : jl;
 begin
     l_event := p_event;
@@ -311,12 +311,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N75437 := true;
+    jfirst_N75557 := true;
     loop
-        if (not jfirst_N75437) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75557) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75437 := false;
+        jfirst_N75557 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -352,7 +352,7 @@ begin
     return jm_getDuration_0(\AndroidMediaPlayerWrapper__uget_mediaPlayer\(this));
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO\(this : jl; p_mediaPlayer : jl) return jl is
+impure function \AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO__xMediaPlayer\(this : jl; p_mediaPlayer : jl) return jl is
     variable l_mediaPlayer : jl;
     variable jdisc : jl;
 begin

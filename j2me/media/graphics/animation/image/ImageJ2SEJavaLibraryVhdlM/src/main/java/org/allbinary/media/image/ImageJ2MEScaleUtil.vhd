@@ -74,13 +74,13 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageJ2MEScaleUtil__m_scaleArray_3__pAII\(this : jl; p_images : jl; p_width : jl; p_height : jl) return jl is
+impure function \ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int\(this : jl; p_images : jl; p_width : jl; p_height : jl) return jl is
     variable l_images : jl;
     variable l_width : jl;
     variable l_height : jl;
     variable l_scaledImages : jl;
     variable l_index : jl;
-    variable jfirst_N70315 : boolean;
+    variable jfirst_N70342 : boolean;
     variable jdisc : jl;
 begin
     l_images := p_images;
@@ -91,9 +91,9 @@ begin
         return 0;
     end if;
     l_index := jr_alen(l_images);
-    jfirst_N70315 := true;
+    jfirst_N70342 := true;
     loop
-        jfirst_N70315 := false;
+        jfirst_N70342 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -109,7 +109,7 @@ begin
     return l_scaledImages;
     return 0;
 end function;
-impure function \ImageJ2MEScaleUtil__m_scale_3__pOII\(this : jl; p_image : jl; p_width : jl; p_height : jl) return jl is
+impure function \ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int\(this : jl; p_image : jl; p_width : jl; p_height : jl) return jl is
     variable l_image : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -124,11 +124,11 @@ impure function \ImageJ2MEScaleUtil__m_scale_3__pOII\(this : jl; p_image : jl; p
     variable l_dx : jl;
     variable l_dy : jl;
     variable l_index : jl;
-    variable jfirst_N71158 : boolean;
+    variable jfirst_N71185 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N71217 : boolean;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jfirst_N71244 : boolean;
+    variable jtmp_N71313 : jl;
+    variable jtmp_N71326 : jl;
     variable l_scaledImage : jl;
 begin
     l_image := p_image;
@@ -146,7 +146,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_getRGB_7__hAIIIIII\(l_image, l_originalData, 0, jm_getWidth_0(l_image), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
+    jdisc := \jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int\(l_image, l_originalData, 0, jm_getWidth_0(l_image), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -160,27 +160,27 @@ begin
     l_dx := 0;
     l_dy := 0;
     l_index := l_height;
-    jfirst_N71158 := true;
+    jfirst_N71185 := true;
     loop
-        jfirst_N71158 := false;
+        jfirst_N71185 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
         end if;
         l_dy := jishr((ji((l_index * l_heightRatioFactor))), 3);
         l_index2 := l_width;
-        jfirst_N71217 := true;
+        jfirst_N71244 := true;
         loop
-            jfirst_N71217 := false;
+            jfirst_N71244 := false;
             l_index2 := ji(l_index2 - 1);
             if (not (l_index2 >= 0)) then
                 exit;
             end if;
             l_dx := jishr((ji((l_index2 * l_widthRatioFactor))), 3);
-            jtmp2 := l_scaledData;
-            jtmp1 := l_scaledIndex;
+            jtmp_N71313 := l_scaledIndex;
             l_scaledIndex := ji(l_scaledIndex - 1);
-            jdisc := jr_aset(jtmp2, jtmp1, jr_aget(l_originalData, ji(((ji((l_sourceWidth * l_dy))) + l_dx))));
+            jtmp_N71326 := l_scaledData;
+            jdisc := jr_aset(jtmp_N71326, jtmp_N71313, jr_aget(l_originalData, ji(((ji((l_sourceWidth * l_dy))) + l_dx))));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -192,7 +192,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_scaledImage := \Image__s_createRGBImage_4__hAIIZ\(l_scaledData, l_width, l_height, 1);
+    l_scaledImage := \Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean\(l_scaledData, l_width, l_height, 1);
     if (jexc /= 0) then
         return 0;
     end if;

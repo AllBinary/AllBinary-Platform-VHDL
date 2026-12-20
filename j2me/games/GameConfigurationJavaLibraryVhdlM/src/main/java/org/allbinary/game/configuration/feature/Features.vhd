@@ -102,45 +102,45 @@ begin
     end if;
     return this;
 end function;
-impure function \Features__m_addDefault_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \Features__m_addDefault_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable jdisc : jl;
 begin
     l_gameFeature := p_gameFeature;
-    jdisc := \jm_add_1__hO\(this, l_gameFeature);
+    jdisc := \jm_add_1__hO__xFeature\(this, l_gameFeature);
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(jnot(\jm_contains_1__hO\(\Features__uget_defaultList\(this), l_gameFeature))) then
-        jdisc := \jm_add_1__hO\(\Features__uget_defaultList\(this), l_gameFeature);
+    if jt(jnot(\jm_contains_1__hO__xFeature\(\Features__uget_defaultList\(this), l_gameFeature))) then
+        jdisc := \jm_add_1__hO__xFeature\(\Features__uget_defaultList\(this), l_gameFeature);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \Features__m_add_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \Features__m_add_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable jdisc : jl;
 begin
     l_gameFeature := p_gameFeature;
-    if jt(jnot(\jm_contains_1__hO\(\Features__uget_list\(this), l_gameFeature))) then
+    if jt(jnot(\jm_contains_1__hO__xFeature\(\Features__uget_list\(this), l_gameFeature))) then
         jdisc := \jm_putF_3__hSOS\(\Features__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START_LABEL(\CommonLabels__s_getInstance_0\)), jm_toString_0(l_gameFeature))), this, jgetf_ADD(\Features__uget_commonStrings\(this)));
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\Features__uget_list\(this), l_gameFeature);
+        jdisc := \jm_add_1__hO__xFeature\(\Features__uget_list\(this), l_gameFeature);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_fireEvent_1__hO\(\GameFeatureEventHandler__s_getInstance_0\, \GameFeatureEvent__new_2\(l_gameFeature, jm_toString_0(l_gameFeature)));
+        jdisc := \jm_fireEvent_1__hO__xGameFeatureEvent\(\GameFeatureEventHandler__s_getInstance_0\, \GameFeatureEvent__new_2\(l_gameFeature, jm_toString_0(l_gameFeature)));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \Features__m_removeDefault_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \Features__m_removeDefault_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable jdisc : jl;
 begin
@@ -149,31 +149,31 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_remove_1__hO\(this, l_gameFeature);
+    jdisc := \jm_remove_1__hO__xFeature\(this, l_gameFeature);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_remove_1__hO\(\Features__uget_defaultList\(this), l_gameFeature);
+    jdisc := \jm_remove_1__hO__xFeature\(\Features__uget_defaultList\(this), l_gameFeature);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \Features__m_remove_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \Features__m_remove_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable jdisc : jl;
 begin
     l_gameFeature := p_gameFeature;
-    if jt(\jm_contains_1__hO\(\Features__uget_list\(this), l_gameFeature)) then
+    if jt(\jm_contains_1__hO__xFeature\(\Features__uget_list\(this), l_gameFeature)) then
         jdisc := \jm_putF_3__hSOS\(\Features__uget_logUtil\(this), jgetf_START(\Features__uget_commonStrings\(this)), this, jgetf_REMOVE(\Features__uget_commonStrings\(this)));
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_remove_1__hO\(\Features__uget_list\(this), l_gameFeature);
+        jdisc := \jm_remove_1__hO__xFeature\(\Features__uget_list\(this), l_gameFeature);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_fireEvent_1__hO\(\GameFeatureEventHandler__s_getInstance_0\, \GameFeatureEvent__new_2\(l_gameFeature, jm_toString_0(l_gameFeature)));
+        jdisc := \jm_fireEvent_1__hO__xGameFeatureEvent\(\GameFeatureEventHandler__s_getInstance_0\, \GameFeatureEvent__new_2\(l_gameFeature, jm_toString_0(l_gameFeature)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -288,32 +288,32 @@ begin
     end if;
     return 0;
 end function;
-impure function \Features__m_isDefault_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \Features__m_isDefault_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
 begin
     l_gameFeature := p_gameFeature;
-    return \jm_contains_1__hO\(\Features__uget_defaultList\(this), l_gameFeature);
+    return \jm_contains_1__hO__xFeature\(\Features__uget_defaultList\(this), l_gameFeature);
     return 0;
 end function;
-impure function \Features__m_isFeature_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \Features__m_isFeature_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
 begin
     l_gameFeature := p_gameFeature;
-    return \jm_contains_1__hO\(\Features__uget_list\(this), l_gameFeature);
+    return \jm_contains_1__hO__xFeature\(\Features__uget_list\(this), l_gameFeature);
     return 0;
 end function;
-impure function \Features__m_toggle_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \Features__m_toggle_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable jdisc : jl;
 begin
     l_gameFeature := p_gameFeature;
-    if jt(\jm_isFeature_1__hO\(this, l_gameFeature)) then
-        jdisc := \jm_remove_1__hO\(this, l_gameFeature);
+    if jt(\jm_isFeature_1__hO__xFeature\(this, l_gameFeature)) then
+        jdisc := \jm_remove_1__hO__xFeature\(this, l_gameFeature);
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        jdisc := \jm_add_1__hO\(this, l_gameFeature);
+        jdisc := \jm_add_1__hO__xFeature\(this, l_gameFeature);
         if (jexc /= 0) then
             return 0;
         end if;

@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO\(this : jl; p_sourceLayerInterface : jl; p_x : jl; p_y : jl; p_z : jl; p_angle : jl; p_otherAngle : jl; p_weaponProperties : jl; p_scoreable : jl) return jl is
+impure function \WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface\(this : jl; p_sourceLayerInterface : jl; p_x : jl; p_y : jl; p_z : jl; p_angle : jl; p_otherAngle : jl; p_weaponProperties : jl; p_scoreable : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -80,7 +80,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_5__hOIIOO\(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable);
+    jdisc := \jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface\(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable);
     if (jexc /= 0) then
         return 0;
     end if;

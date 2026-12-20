@@ -64,7 +64,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AdvertisementAreaView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \AdvertisementAreaView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_advertisementAreasEntityInterface : jl;
     variable l_advertisementAreaInterface : jl;
@@ -106,7 +106,7 @@ end function;
 impure function \AdvertisementAreaView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

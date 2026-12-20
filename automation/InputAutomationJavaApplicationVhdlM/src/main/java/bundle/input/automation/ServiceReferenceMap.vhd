@@ -58,7 +58,7 @@ begin
 end function;
 impure function \ServiceReferenceMap__m_size_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \ServiceReferenceMap__m_isEmpty_0\(this : jl) return jl is
@@ -66,28 +66,28 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ServiceReferenceMap__m_containsKey_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ServiceReferenceMap__m_containsKey_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
 begin
     l_key := p_key;
     return 0;
     return 0;
 end function;
-impure function \ServiceReferenceMap__m_containsValue_1__pO\(this : jl; p_value : jl) return jl is
+impure function \ServiceReferenceMap__m_containsValue_1__pO__xAny\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
 begin
     l_value := p_value;
     return 0;
     return 0;
 end function;
-impure function \ServiceReferenceMap__m_get_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ServiceReferenceMap__m_get_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
 begin
     l_key := p_key;
-    return \jm_getProperty_1__hO\(\ServiceReferenceMap__uget_serviceReference\(this), l_key);
+    return \jm_getProperty_1__hO__xString\(\ServiceReferenceMap__uget_serviceReference\(this), l_key);
     return 0;
 end function;
-impure function \ServiceReferenceMap__m_put_2__pOO\(this : jl; p_key : jl; p_value : jl) return jl is
+impure function \ServiceReferenceMap__m_put_2__pOO__xAny_Any\(this : jl; p_key : jl; p_value : jl) return jl is
     variable l_key : jl;
     variable l_value : jl;
 begin
@@ -96,14 +96,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ServiceReferenceMap__m_remove_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ServiceReferenceMap__m_remove_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
 begin
     l_key := p_key;
     return 0;
     return 0;
 end function;
-impure function \ServiceReferenceMap__m_putAll_1__pO\(this : jl; p_m : jl) return jl is
+impure function \ServiceReferenceMap__m_putAll_1__pO__xMap\(this : jl; p_m : jl) return jl is
     variable l_m : jl;
 begin
     l_m := p_m;

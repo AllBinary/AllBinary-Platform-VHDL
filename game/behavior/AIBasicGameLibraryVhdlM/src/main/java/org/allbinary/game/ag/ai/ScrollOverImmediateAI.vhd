@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScrollOverImmediateAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \ScrollOverImmediateAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_ownerLayerInterface : jl;
     variable l_x : jl;

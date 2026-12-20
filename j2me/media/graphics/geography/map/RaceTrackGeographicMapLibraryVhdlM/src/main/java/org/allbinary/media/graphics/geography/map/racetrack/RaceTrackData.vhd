@@ -115,7 +115,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RaceTrackData__m_setMapArray_1__pA\(this : jl; p_mapArray : jl) return jl is
+impure function \RaceTrackData__m_setMapArray_1__pA__xintAA\(this : jl; p_mapArray : jl) return jl is
     variable l_mapArray : jl;
     variable jdisc : jl;
 begin
@@ -128,7 +128,7 @@ begin
     return \RaceTrackData__uget_mapArray\(this);
     return 0;
 end function;
-impure function \RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA\(this : jl; p_cellTypeIdToGeographicMapCellTypeArray : jl) return jl is
+impure function \RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA\(this : jl; p_cellTypeIdToGeographicMapCellTypeArray : jl) return jl is
     variable l_cellTypeIdToGeographicMapCellTypeArray : jl;
     variable jdisc : jl;
 begin
@@ -172,7 +172,7 @@ begin
     return \RaceTrackData__uget_overPassGeographicMapCellPositionArray\(this);
     return 0;
 end function;
-impure function \RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA\(this : jl; p_overPassGeographicMapCellPositionArray : jl) return jl is
+impure function \RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA\(this : jl; p_overPassGeographicMapCellPositionArray : jl) return jl is
     variable l_overPassGeographicMapCellPositionArray : jl;
     variable jdisc : jl;
 begin
@@ -185,7 +185,7 @@ begin
     return \RaceTrackData__uget_tileSetImage\(this);
     return 0;
 end function;
-impure function \RaceTrackData__m_setTileSetImage_1__pO\(this : jl; p_tileSetImage : jl) return jl is
+impure function \RaceTrackData__m_setTileSetImage_1__pO__xImage\(this : jl; p_tileSetImage : jl) return jl is
     variable l_tileSetImage : jl;
     variable jdisc : jl;
 begin
@@ -198,7 +198,7 @@ begin
     return \RaceTrackData__uget_miniTileSetImage\(this);
     return 0;
 end function;
-impure function \RaceTrackData__m_setMiniTileSetImage_1__pO\(this : jl; p_miniTileSetImage : jl) return jl is
+impure function \RaceTrackData__m_setMiniTileSetImage_1__pO__xImage\(this : jl; p_miniTileSetImage : jl) return jl is
     variable l_miniTileSetImage : jl;
     variable jdisc : jl;
 begin
@@ -232,7 +232,7 @@ begin
     jdisc := \RaceTrackData__uset_miniCellHeight\(this, l_miniCellHeight);
     return 0;
 end function;
-impure function \RaceTrackData__m_setId_1__pO\(this : jl; p_id : jl) return jl is
+impure function \RaceTrackData__m_setId_1__pO__xInteger\(this : jl; p_id : jl) return jl is
     variable l_id : jl;
     variable jdisc : jl;
 begin

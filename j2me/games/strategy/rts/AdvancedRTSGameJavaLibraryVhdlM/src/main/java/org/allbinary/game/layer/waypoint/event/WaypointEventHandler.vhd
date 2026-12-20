@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \WaypointEventHandler__m_process_2__pOO\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
+impure function \WaypointEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventObject : jl;
     variable l_eventListenerInterface : jl;
     variable l_waypointEventListenerInterface : jl;
@@ -60,7 +60,7 @@ begin
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_waypointEventListenerInterface := (l_eventListenerInterface);
-    jdisc := \jm_onWaypointEvent_1__hO\(l_waypointEventListenerInterface, l_eventObject);
+    jdisc := \jm_onWaypointEvent_1__hO__xRTSLayerEvent\(l_waypointEventListenerInterface, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -61,7 +61,7 @@ begin
     jfirst_N67749 := true;
     loop
         if (not jfirst_N67749) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N67749 := false;
         if (not (l_i < jm_length_0(l_d))) then
@@ -117,7 +117,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_toArrayType_1__hA\(l_tokens, l_res);
+    jdisc := \jm_toArrayType_1__hA__xStringA\(l_tokens, l_res);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -138,60 +138,60 @@ impure function \PathParser__s_parsePath_4__pSAAI\(p_d : jl; p_outX : jl; p_outY
     variable l_startX : jl;
     variable l_startY : jl;
     variable l_idx : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N69052 : jl;
+    variable jtmp_N69065 : jl;
     variable l_tok : jl;
     variable l_cmd : jl;
-    variable jtmp3 : jl;
-    variable jtmp4 : jl;
-    variable jtmp5 : jl;
+    variable jtmp_N71131 : jl;
+    variable jtmp_N71161 : jl;
+    variable jtmp_N71174 : jl;
     variable l_x : jl;
-    variable jtmp6 : jl;
-    variable jtmp7 : jl;
-    variable jtmp8 : jl;
+    variable jtmp_N71217 : jl;
+    variable jtmp_N71247 : jl;
+    variable jtmp_N71260 : jl;
     variable l_y : jl;
-    variable jtmp9 : jl;
-    variable jtmp10 : jl;
-    variable jtmp11 : jl;
-    variable jtmp12 : jl;
-    variable jtmp13 : jl;
-    variable jtmp14 : jl;
-    variable jtmp15 : jl;
-    variable jtmp16 : jl;
-    variable jtmp17 : jl;
-    variable jtmp18 : jl;
-    variable jtmp19 : jl;
-    variable jtmp20 : jl;
+    variable jtmp_N70708 : jl;
+    variable jtmp_N70738 : jl;
+    variable jtmp_N70751 : jl;
+    variable jtmp_N70794 : jl;
+    variable jtmp_N70824 : jl;
+    variable jtmp_N70837 : jl;
+    variable jtmp_N70421 : jl;
+    variable jtmp_N70451 : jl;
+    variable jtmp_N70464 : jl;
+    variable jtmp_N69542 : jl;
+    variable jtmp_N69572 : jl;
+    variable jtmp_N69585 : jl;
     variable l_x1 : jl;
-    variable jtmp21 : jl;
-    variable jtmp22 : jl;
-    variable jtmp23 : jl;
+    variable jtmp_N69628 : jl;
+    variable jtmp_N69658 : jl;
+    variable jtmp_N69671 : jl;
     variable l_y1 : jl;
-    variable jtmp24 : jl;
-    variable jtmp25 : jl;
-    variable jtmp26 : jl;
+    variable jtmp_N69714 : jl;
+    variable jtmp_N69744 : jl;
+    variable jtmp_N69757 : jl;
     variable l_x2 : jl;
-    variable jtmp27 : jl;
-    variable jtmp28 : jl;
-    variable jtmp29 : jl;
+    variable jtmp_N69800 : jl;
+    variable jtmp_N69830 : jl;
+    variable jtmp_N69843 : jl;
     variable l_y2 : jl;
-    variable jtmp30 : jl;
-    variable jtmp31 : jl;
-    variable jtmp32 : jl;
+    variable jtmp_N69886 : jl;
+    variable jtmp_N69916 : jl;
+    variable jtmp_N69929 : jl;
     variable l_x3 : jl;
-    variable jtmp33 : jl;
-    variable jtmp34 : jl;
-    variable jtmp35 : jl;
+    variable jtmp_N69972 : jl;
+    variable jtmp_N70002 : jl;
+    variable jtmp_N70015 : jl;
     variable l_y3 : jl;
-    variable jtmp36 : jl;
-    variable jtmp37 : jl;
-    variable jtmp38 : jl;
-    variable jtmp39 : jl;
-    variable jtmp40 : jl;
-    variable jtmp41 : jl;
-    variable jtmp42 : jl;
-    variable jtmp43 : jl;
-    variable jtmp44 : jl;
+    variable jtmp_N72027 : jl;
+    variable jtmp_N72057 : jl;
+    variable jtmp_N72070 : jl;
+    variable jtmp_N72113 : jl;
+    variable jtmp_N72143 : jl;
+    variable jtmp_N72156 : jl;
+    variable jtmp_N71740 : jl;
+    variable jtmp_N71770 : jl;
+    variable jtmp_N71783 : jl;
 begin
     jdisc := \PathParser__clinit\;
     l_d := p_d;
@@ -216,10 +216,10 @@ begin
     l_startY := 0;
     l_idx := 0;
     while (l_idx < jr_alen(l_tokens)) loop
-        jtmp2 := l_tokens;
-        jtmp1 := l_idx;
+        jtmp_N69052 := l_idx;
         l_idx := ji(l_idx + 1);
-        l_tok := jr_aget(jtmp2, jtmp1);
+        jtmp_N69065 := l_tokens;
+        l_tok := jr_aget(jtmp_N69065, jtmp_N69052);
         if (jexc /= 0) then
             exit;
         end if;
@@ -228,19 +228,19 @@ begin
             exit;
         end if;
         if ((l_cmd = 77) or (l_cmd = 109)) then
-            jtmp5 := l_fixedPoint;
-            jtmp4 := l_tokens;
-            jtmp3 := l_idx;
+            jtmp_N71131 := l_fixedPoint;
+            jtmp_N71161 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_x := \jm_toFixed_1__hD\(jtmp5, \Double__s_parseDouble_1__hS\(jr_aget(jtmp4, jtmp3)));
+            jtmp_N71174 := l_tokens;
+            l_x := \jm_toFixed_1__hD\(jtmp_N71131, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N71174, jtmp_N71161)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jtmp8 := l_fixedPoint;
-            jtmp7 := l_tokens;
-            jtmp6 := l_idx;
+            jtmp_N71217 := l_fixedPoint;
+            jtmp_N71247 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_y := \jm_toFixed_1__hD\(jtmp8, \Double__s_parseDouble_1__hS\(jr_aget(jtmp7, jtmp6)));
+            jtmp_N71260 := l_tokens;
+            l_y := \jm_toFixed_1__hD\(jtmp_N71217, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N71260, jtmp_N71247)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -260,24 +260,24 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := jr_aset(l_count, 0, ji((jr_aget(l_count, 0) + 1)));
+            jdisc := jr_aset(l_count, 0, ji(jr_aget(l_count, 0) + 1));
             if (jexc /= 0) then
                 exit;
             end if;
         elsif ((l_cmd = 76) or (l_cmd = 108)) then
-            jtmp11 := l_fixedPoint;
-            jtmp10 := l_tokens;
-            jtmp9 := l_idx;
+            jtmp_N70708 := l_fixedPoint;
+            jtmp_N70738 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_x := \jm_toFixed_1__hD\(jtmp11, \Double__s_parseDouble_1__hS\(jr_aget(jtmp10, jtmp9)));
+            jtmp_N70751 := l_tokens;
+            l_x := \jm_toFixed_1__hD\(jtmp_N70708, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N70751, jtmp_N70738)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jtmp14 := l_fixedPoint;
-            jtmp13 := l_tokens;
-            jtmp12 := l_idx;
+            jtmp_N70794 := l_fixedPoint;
+            jtmp_N70824 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_y := \jm_toFixed_1__hD\(jtmp14, \Double__s_parseDouble_1__hS\(jr_aget(jtmp13, jtmp12)));
+            jtmp_N70837 := l_tokens;
+            l_y := \jm_toFixed_1__hD\(jtmp_N70794, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N70837, jtmp_N70824)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -295,16 +295,16 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := jr_aset(l_count, 0, ji((jr_aget(l_count, 0) + 1)));
+            jdisc := jr_aset(l_count, 0, ji(jr_aget(l_count, 0) + 1));
             if (jexc /= 0) then
                 exit;
             end if;
         elsif ((l_cmd = 86) or (l_cmd = 118)) then
-            jtmp17 := l_fixedPoint;
-            jtmp16 := l_tokens;
-            jtmp15 := l_idx;
+            jtmp_N70421 := l_fixedPoint;
+            jtmp_N70451 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_y := \jm_toFixed_1__hD\(jtmp17, \Double__s_parseDouble_1__hS\(jr_aget(jtmp16, jtmp15)));
+            jtmp_N70464 := l_tokens;
+            l_y := \jm_toFixed_1__hD\(jtmp_N70421, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N70464, jtmp_N70451)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -320,56 +320,56 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := jr_aset(l_count, 0, ji((jr_aget(l_count, 0) + 1)));
+            jdisc := jr_aset(l_count, 0, ji(jr_aget(l_count, 0) + 1));
             if (jexc /= 0) then
                 exit;
             end if;
         elsif ((l_cmd = 67) or (l_cmd = 99)) then
-            jtmp20 := l_fixedPoint;
-            jtmp19 := l_tokens;
-            jtmp18 := l_idx;
+            jtmp_N69542 := l_fixedPoint;
+            jtmp_N69572 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_x1 := \jm_toFixed_1__hD\(jtmp20, \Double__s_parseDouble_1__hS\(jr_aget(jtmp19, jtmp18)));
+            jtmp_N69585 := l_tokens;
+            l_x1 := \jm_toFixed_1__hD\(jtmp_N69542, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N69585, jtmp_N69572)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jtmp23 := l_fixedPoint;
-            jtmp22 := l_tokens;
-            jtmp21 := l_idx;
+            jtmp_N69628 := l_fixedPoint;
+            jtmp_N69658 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_y1 := \jm_toFixed_1__hD\(jtmp23, \Double__s_parseDouble_1__hS\(jr_aget(jtmp22, jtmp21)));
+            jtmp_N69671 := l_tokens;
+            l_y1 := \jm_toFixed_1__hD\(jtmp_N69628, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N69671, jtmp_N69658)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jtmp26 := l_fixedPoint;
-            jtmp25 := l_tokens;
-            jtmp24 := l_idx;
+            jtmp_N69714 := l_fixedPoint;
+            jtmp_N69744 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_x2 := \jm_toFixed_1__hD\(jtmp26, \Double__s_parseDouble_1__hS\(jr_aget(jtmp25, jtmp24)));
+            jtmp_N69757 := l_tokens;
+            l_x2 := \jm_toFixed_1__hD\(jtmp_N69714, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N69757, jtmp_N69744)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jtmp29 := l_fixedPoint;
-            jtmp28 := l_tokens;
-            jtmp27 := l_idx;
+            jtmp_N69800 := l_fixedPoint;
+            jtmp_N69830 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_y2 := \jm_toFixed_1__hD\(jtmp29, \Double__s_parseDouble_1__hS\(jr_aget(jtmp28, jtmp27)));
+            jtmp_N69843 := l_tokens;
+            l_y2 := \jm_toFixed_1__hD\(jtmp_N69800, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N69843, jtmp_N69830)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jtmp32 := l_fixedPoint;
-            jtmp31 := l_tokens;
-            jtmp30 := l_idx;
+            jtmp_N69886 := l_fixedPoint;
+            jtmp_N69916 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_x3 := \jm_toFixed_1__hD\(jtmp32, \Double__s_parseDouble_1__hS\(jr_aget(jtmp31, jtmp30)));
+            jtmp_N69929 := l_tokens;
+            l_x3 := \jm_toFixed_1__hD\(jtmp_N69886, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N69929, jtmp_N69916)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jtmp35 := l_fixedPoint;
-            jtmp34 := l_tokens;
-            jtmp33 := l_idx;
+            jtmp_N69972 := l_fixedPoint;
+            jtmp_N70002 := l_idx;
             l_idx := ji(l_idx + 1);
-            l_y3 := \jm_toFixed_1__hD\(jtmp35, \Double__s_parseDouble_1__hS\(jr_aget(jtmp34, jtmp33)));
+            jtmp_N70015 := l_tokens;
+            l_y3 := \jm_toFixed_1__hD\(jtmp_N69972, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N70015, jtmp_N70002)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -381,7 +381,7 @@ begin
                 l_x3 := ji((l_x3 + l_curX));
                 l_y3 := ji((l_y3 + l_curY));
             end if;
-            jdisc := \jm_flattenCubicBezier_12__hIIIIIIIIAAAI\(\PGUtil__s_getInstance_0\, l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints);
+            jdisc := \jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int\(\PGUtil__s_getInstance_0\, l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -398,26 +398,26 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := jr_aset(l_count, 0, ji((jr_aget(l_count, 0) + 1)));
+            jdisc := jr_aset(l_count, 0, ji(jr_aget(l_count, 0) + 1));
             if (jexc /= 0) then
                 exit;
             end if;
         end if;
         while ((l_idx < jr_alen(l_tokens)) and jt(jnot(\PathParser__s_isCommand_1__hS\(jr_aget(l_tokens, l_idx))))) loop
             if ((((l_cmd = 77) or (l_cmd = 109)) or (l_cmd = 76)) or (l_cmd = 108)) then
-                jtmp38 := l_fixedPoint;
-                jtmp37 := l_tokens;
-                jtmp36 := l_idx;
+                jtmp_N72027 := l_fixedPoint;
+                jtmp_N72057 := l_idx;
                 l_idx := ji(l_idx + 1);
-                l_x := \jm_toFixed_1__hD\(jtmp38, \Double__s_parseDouble_1__hS\(jr_aget(jtmp37, jtmp36)));
+                jtmp_N72070 := l_tokens;
+                l_x := \jm_toFixed_1__hD\(jtmp_N72027, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N72070, jtmp_N72057)));
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jtmp41 := l_fixedPoint;
-                jtmp40 := l_tokens;
-                jtmp39 := l_idx;
+                jtmp_N72113 := l_fixedPoint;
+                jtmp_N72143 := l_idx;
                 l_idx := ji(l_idx + 1);
-                l_y := \jm_toFixed_1__hD\(jtmp41, \Double__s_parseDouble_1__hS\(jr_aget(jtmp40, jtmp39)));
+                jtmp_N72156 := l_tokens;
+                l_y := \jm_toFixed_1__hD\(jtmp_N72113, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N72156, jtmp_N72143)));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -435,16 +435,16 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := jr_aset(l_count, 0, ji((jr_aget(l_count, 0) + 1)));
+                jdisc := jr_aset(l_count, 0, ji(jr_aget(l_count, 0) + 1));
                 if (jexc /= 0) then
                     exit;
                 end if;
             elsif ((l_cmd = 86) or (l_cmd = 118)) then
-                jtmp44 := l_fixedPoint;
-                jtmp43 := l_tokens;
-                jtmp42 := l_idx;
+                jtmp_N71740 := l_fixedPoint;
+                jtmp_N71770 := l_idx;
                 l_idx := ji(l_idx + 1);
-                l_y := \jm_toFixed_1__hD\(jtmp44, \Double__s_parseDouble_1__hS\(jr_aget(jtmp43, jtmp42)));
+                jtmp_N71783 := l_tokens;
+                l_y := \jm_toFixed_1__hD\(jtmp_N71740, \Double__s_parseDouble_1__hS\(jr_aget(jtmp_N71783, jtmp_N71770)));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -460,7 +460,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := jr_aset(l_count, 0, ji((jr_aget(l_count, 0) + 1)));
+                jdisc := jr_aset(l_count, 0, ji(jr_aget(l_count, 0) + 1));
                 if (jexc /= 0) then
                     exit;
                 end if;

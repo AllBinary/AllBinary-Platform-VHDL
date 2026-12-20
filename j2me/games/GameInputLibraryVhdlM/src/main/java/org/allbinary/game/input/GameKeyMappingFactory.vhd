@@ -194,7 +194,7 @@ begin
     return jr_aget(\GameKeyMappingFactory__uget_intKeyToGameKey\(this), l_key);
     return 0;
 end function;
-impure function \GameKeyMappingFactory__m_setGameKey_1__pO\(this : jl; p_gameKey : jl) return jl is
+impure function \GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey\(this : jl; p_gameKey : jl) return jl is
     variable l_gameKey : jl;
     variable jdisc : jl;
 begin

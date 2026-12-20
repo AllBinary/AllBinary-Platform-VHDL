@@ -91,8 +91,8 @@ begin
                     l_offset := 0;
                     l_i := 0;
                     loop
-                        l_i := \jm_read_3__hAII\(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset)));
-                        exit when not ((l_i) /= ((-1)));
+                        l_i := \jm_read_3__hAII__xbyteA_int_int\(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset)));
+                        exit when not ((l_i) /= (-1));
                         l_offset := ji((l_offset + l_i));
                         if (l_offset >= jr_alen(l_cache)) then
                             l_newcache := jr_newArray(ji((jr_alen(l_cache) + 1024)));

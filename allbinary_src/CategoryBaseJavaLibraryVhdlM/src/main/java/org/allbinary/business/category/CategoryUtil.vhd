@@ -91,7 +91,7 @@ begin
             return 0;
         end if;
         if (l_labelNode /= 0) then
-            return \DomNodeHelper__s_getTextNodeValue_1__hO\(l_labelNode);
+            return \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_labelNode);
         end if;
     end if;
     return jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\);

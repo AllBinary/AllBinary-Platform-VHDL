@@ -64,7 +64,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ColorChooser__u_setLayout_1__hO\(this, \BorderLayout__new_0\);
+    jdisc := \ColorChooser__u_setLayout_1__hO__xBorderLayout\(this, \BorderLayout__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

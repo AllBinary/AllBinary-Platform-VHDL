@@ -106,7 +106,7 @@ impure function \GameStateFactory__m_createGameState_1__pS\(this : jl; p_name : 
     variable l_name : jl;
 begin
     l_name := p_name;
-    return \GameState__new_2\(l_name, ji((\GameStateFactory__uset_index\(this, ji((\GameStateFactory__uget_index\(this) + 1))) - 1)));
+    return \GameState__new_2\(l_name, ji(\GameStateFactory__uset_index\(this, ji(\GameStateFactory__uget_index\(this) + 1)) - 1));
     return 0;
 end function;
 

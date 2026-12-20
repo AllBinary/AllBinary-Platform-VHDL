@@ -58,7 +58,7 @@ impure function \DomSearchHelper__s_getNodeNoThrow_2__pSO\(p_nodeName : jl; p_no
     variable l_nodeList : jl;
     variable l_numberOfNodes : jl;
     variable l_index : jl;
-    variable jfirst_N67134 : boolean;
+    variable jfirst_N68262 : boolean;
     variable l_node : jl;
 begin
     jdisc := \DomSearchHelper__clinit\;
@@ -69,12 +69,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N67134 := true;
+    jfirst_N68262 := true;
     loop
-        if (not jfirst_N67134) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68262) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N67134 := false;
+        jfirst_N68262 := false;
         if (not (l_index < l_numberOfNodes)) then
             exit;
         end if;
@@ -101,7 +101,7 @@ begin
     jdisc := \DomSearchHelper__clinit\;
     l_nodeName := p_nodeName;
     l_nodeList := p_nodeList;
-    l_node := \DomSearchHelper__s_getNodeNoThrow_2__hSO\(l_nodeName, l_nodeList);
+    l_node := \DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList\(l_nodeName, l_nodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -124,7 +124,7 @@ begin
     jdisc := \DomSearchHelper__clinit\;
     l_nodeName := p_nodeName;
     l_nodeList := p_nodeList;
-    l_node := \DomSearchHelper__s_getNode_2__hSO\(l_nodeName, l_nodeList);
+    l_node := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(l_nodeName, l_nodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -140,7 +140,7 @@ begin
     jdisc := \DomSearchHelper__clinit\;
     l_nodeName := p_nodeName;
     l_nodeList := p_nodeList;
-    l_vector := \DomSearchHelper__s_getAllNodesNoThrow_2__hSO\(l_nodeName, l_nodeList);
+    l_vector := \DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList\(l_nodeName, l_nodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -161,7 +161,7 @@ impure function \DomSearchHelper__s_getAllNodesNoThrow_2__pSO\(p_nodeName : jl; 
     variable l_nodeVector : jl;
     variable l_numberOfNodes : jl;
     variable l_index : jl;
-    variable jfirst_N68120 : boolean;
+    variable jfirst_N69248 : boolean;
     variable l_node : jl;
 begin
     jdisc := \DomSearchHelper__clinit\;
@@ -176,12 +176,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N68120 := true;
+    jfirst_N69248 := true;
     loop
-        if (not jfirst_N68120) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69248) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68120 := false;
+        jfirst_N69248 := false;
         if (not (l_index < l_numberOfNodes)) then
             exit;
         end if;
@@ -190,7 +190,7 @@ begin
             exit;
         end if;
         if (\jm_compareTo_1__hS\(jm_getNodeName_0(l_node), l_nodeName) = 0) then
-            jdisc := \jm_add_1__hO\(l_nodeVector, l_node);
+            jdisc := \jm_add_1__hO__xNode\(l_nodeVector, l_node);
             if (jexc /= 0) then
                 exit;
             end if;

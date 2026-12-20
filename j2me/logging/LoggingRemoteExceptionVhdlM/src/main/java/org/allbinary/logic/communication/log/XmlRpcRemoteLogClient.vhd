@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \XmlRpcRemoteLogClient__m_get_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \XmlRpcRemoteLogClient__m_get_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_param : jl;
     variable l_serverUrl : jl;
@@ -93,7 +93,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setClient_1__hO\(this, l_xmlRpcClient);
+        jdisc := \jm_setClient_1__hO__xXmlRpcClient\(this, l_xmlRpcClient);
         if (jexc /= 0) then
             exit;
         end if;
@@ -102,7 +102,7 @@ begin
             exit;
         end if;
         l_hashtable := l_anyType;
-        jdisc := \jm_add_1__hO\(l_param, l_hashtable);
+        jdisc := \jm_add_1__hO__xABHashtable\(l_param, l_hashtable);
         if (jexc /= 0) then
             exit;
         end if;
@@ -125,7 +125,7 @@ begin
             return 0;
         end if;
         if jt(jnot(\jm_startsWith_1__hU\(jm_getMessage_0(l_e), \XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED\(this)))) then
-            return \jm_tryAnother_1__hO\(this, l_anyType);
+            return \jm_tryAnother_1__hO__xAny\(this, l_anyType);
         else
             jdisc := jthrow(\Exception__new_1\(\XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG\(this)));
             if (jexc /= 0) then
@@ -135,11 +135,11 @@ begin
     elsif ((jexc /= 0) and (jr_catch(jcid_XmlRpcException))) then
         l_e := jexc;
         jexc := 0;
-        return \jm_tryAnother_1__hO\(this, l_anyType);
+        return \jm_tryAnother_1__hO__xAny\(this, l_anyType);
     elsif ((jexc /= 0) and (jr_catch(jcid_Exception))) then
         l_e := jexc;
         jexc := 0;
-        return \jm_tryAnother_1__hO\(this, l_anyType);
+        return \jm_tryAnother_1__hO__xAny\(this, l_anyType);
     end if;
     if (jexc /= 0) then
         return 0;

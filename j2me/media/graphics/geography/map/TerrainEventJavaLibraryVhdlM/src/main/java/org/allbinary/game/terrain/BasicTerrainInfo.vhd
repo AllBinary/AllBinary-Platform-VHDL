@@ -76,7 +76,7 @@ begin
     return \BasicTerrainInfo__uget_angle\(this);
     return 0;
 end function;
-impure function \BasicTerrainInfo__m_setAngle_1__pO\(this : jl; p_angle : jl) return jl is
+impure function \BasicTerrainInfo__m_setAngle_1__pO__xAngle\(this : jl; p_angle : jl) return jl is
     variable l_angle : jl;
     variable jdisc : jl;
 begin

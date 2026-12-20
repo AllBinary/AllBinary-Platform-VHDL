@@ -85,14 +85,14 @@ begin
     return jr_str("No Hardware");
     return 0;
 end function;
-impure function \NoHardware__m_compareTo_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \NoHardware__m_compareTo_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;
     return 1;
     return 0;
 end function;
-impure function \NoHardware__m_difference_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \NoHardware__m_difference_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;

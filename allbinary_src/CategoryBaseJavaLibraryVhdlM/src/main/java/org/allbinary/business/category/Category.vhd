@@ -242,7 +242,7 @@ begin
     return \jm_getPath_1__hO\(\Category__uget_categoryPropertiesInterface\(this), \Category__uget_categoryHierarchyInterface\(this));
     return 0;
 end function;
-impure function \Category__m_addChildProperty_1__pO\(this : jl; p_categoryPropertiesInterface : jl) return jl is
+impure function \Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface\(this : jl; p_categoryPropertiesInterface : jl) return jl is
     variable l_categoryPropertiesInterface : jl;
     variable jdisc : jl;
 begin
@@ -251,16 +251,16 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_add_1__hO\(\Category__uget_childCategoryVector\(this), l_categoryPropertiesInterface);
+    return \jm_add_1__hO__xCategoryPropertiesInterface\(\Category__uget_childCategoryVector\(this), l_categoryPropertiesInterface);
     return 0;
 end function;
-impure function \Category__m_addChild_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \Category__m_addChild_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable jdisc : jl;
     variable l_childCategoryHierarchyInterface : jl;
 begin
     l_categoryInterface := p_categoryInterface;
-    jdisc := \jm_removeDuplicateChild_1__hO\(this, l_categoryInterface);
+    jdisc := \jm_removeDuplicateChild_1__hO__xCategoryInterface\(this, l_categoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -282,7 +282,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHierarchy_1__hO\(l_categoryInterface, l_childCategoryHierarchyInterface);
+    jdisc := \jm_setHierarchy_1__hO__xCategoryHierarchyInterface\(l_categoryInterface, l_childCategoryHierarchyInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -290,7 +290,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_add_1__hO\(\Category__uget_childCategoryVector\(this), l_categoryInterface);
+    return \jm_add_1__hO__xCategoryInterface\(\Category__uget_childCategoryVector\(this), l_categoryInterface);
     return 0;
 end function;
 impure function \Category__m_getChildNodes_0\(this : jl) return jl is
@@ -298,13 +298,13 @@ begin
     return \Category__uget_childCategoryVector\(this);
     return 0;
 end function;
-impure function \Category__m_removeChild_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \Category__m_removeChild_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable l_removalVector : jl;
     variable l_bool_return : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73825 : boolean;
+    variable jfirst_N75123 : boolean;
     variable l_anyType : jl;
     variable l_currentCategoryInterface : jl;
     variable jdisc : jl;
@@ -320,12 +320,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73825 := true;
+    jfirst_N75123 := true;
     loop
-        if (not jfirst_N73825) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75123) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73825 := false;
+        jfirst_N75123 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -336,7 +336,7 @@ begin
             end if;
             l_currentCategoryInterface := l_anyType;
             if (\jm_compareTo_1__hS\(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface)), jm_getValue_0(jm_getProperties_0(l_categoryInterface))) = 0) then
-                jdisc := \jm_add_1__hO\(l_removalVector, l_currentCategoryInterface);
+                jdisc := \jm_add_1__hO__xCategoryInterface\(l_removalVector, l_currentCategoryInterface);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -347,18 +347,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removal_1__hO\(this, l_removalVector);
+    jdisc := \jm_removal_1__hO__xBasicArrayList\(this, l_removalVector);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_bool_return;
     return 0;
 end function;
-impure function \Category__m_removal_1__pO\(this : jl; p_removalVector : jl) return jl is
+impure function \Category__m_removal_1__pO__xBasicArrayList\(this : jl; p_removalVector : jl) return jl is
     variable l_removalVector : jl;
     variable l_removalSize : jl;
     variable l_index : jl;
-    variable jfirst_N74329 : boolean;
+    variable jfirst_N75627 : boolean;
     variable l_anyType : jl;
     variable l_objectIndex : jl;
     variable jdisc : jl;
@@ -369,12 +369,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N74329 := true;
+    jfirst_N75627 := true;
     loop
-        if (not jfirst_N74329) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75627) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74329 := false;
+        jfirst_N75627 := false;
         if (not (l_index < l_removalSize)) then
             exit;
         end if;
@@ -382,7 +382,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_objectIndex := \jm_indexOf_1__hO\(\Category__uget_childCategoryVector\(this), l_anyType);
+        l_objectIndex := \jm_indexOf_1__hO__xAny\(\Category__uget_childCategoryVector\(this), l_anyType);
         if (jexc /= 0) then
             exit;
         end if;
@@ -400,13 +400,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \Category__m_removeDuplicateChild_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \Category__m_removeDuplicateChild_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable l_removalVector : jl;
     variable l_bool_return : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N74749 : boolean;
+    variable jfirst_N76047 : boolean;
     variable l_anyType : jl;
     variable l_categoryPropertiesInterface : jl;
     variable jdisc : jl;
@@ -423,12 +423,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N74749 := true;
+    jfirst_N76047 := true;
     loop
-        if (not jfirst_N74749) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N76047) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74749 := false;
+        jfirst_N76047 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -439,7 +439,7 @@ begin
         if (\Category__uget_PROPERTIES\(this) = \jm_get_1__hI\(\Category__uget_typeVector\(this), l_index)) then
             l_categoryPropertiesInterface := l_anyType;
             if (\jm_compareTo_1__hS\(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) = 0) then
-                jdisc := \jm_add_1__hO\(l_removalVector, l_categoryPropertiesInterface);
+                jdisc := \jm_add_1__hO__xCategoryPropertiesInterface\(l_removalVector, l_categoryPropertiesInterface);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -453,7 +453,7 @@ begin
                 exit;
             end if;
             if (\jm_compareTo_1__hS\(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) = 0) then
-                jdisc := \jm_add_1__hO\(l_removalVector, l_existingCategoryInterface);
+                jdisc := \jm_add_1__hO__xCategoryInterface\(l_removalVector, l_existingCategoryInterface);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -465,7 +465,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removal_1__hO\(this, l_removalVector);
+    jdisc := \jm_removal_1__hO__xBasicArrayList\(this, l_removalVector);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -493,7 +493,7 @@ begin
     return \Category__uget_categoryPropertiesInterface\(this);
     return 0;
 end function;
-impure function \Category__m_setProperties_1__pO\(this : jl; p_categoryPropertiesInterface : jl) return jl is
+impure function \Category__m_setProperties_1__pO__xCategoryPropertiesInterface\(this : jl; p_categoryPropertiesInterface : jl) return jl is
     variable l_categoryPropertiesInterface : jl;
     variable jdisc : jl;
 begin
@@ -506,7 +506,7 @@ begin
     return \Category__uget_categoryHierarchyInterface\(this);
     return 0;
 end function;
-impure function \Category__m_setHierarchy_1__pO\(this : jl; p_categoryHierarchyInterface : jl) return jl is
+impure function \Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface\(this : jl; p_categoryHierarchyInterface : jl) return jl is
     variable l_categoryHierarchyInterface : jl;
     variable jdisc : jl;
 begin
@@ -517,7 +517,7 @@ end function;
 impure function \Category__m_isValid_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75971 : boolean;
+    variable jfirst_N77269 : boolean;
     variable l_anyType : jl;
     variable l_categoryPropertiesInterface : jl;
     variable l_categoryInterface : jl;
@@ -530,12 +530,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N75971 := true;
+    jfirst_N77269 := true;
     loop
-        if (not jfirst_N75971) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77269) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75971 := false;
+        jfirst_N77269 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -566,7 +566,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \Category__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \Category__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

@@ -91,7 +91,7 @@ begin
     return \InventorySearchUtil__sget_instance\;
     return 0;
 end function;
-impure function \InventorySearchUtil__m_getBasicItemIdColumn_1__pO\(this : jl; p_searchRequest : jl) return jl is
+impure function \InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest\(this : jl; p_searchRequest : jl) return jl is
     variable l_searchRequest : jl;
     variable l_inventoryEntityInterface : jl;
     variable l_storeFrontInterface : jl;
@@ -101,7 +101,7 @@ impure function \InventorySearchUtil__m_getBasicItemIdColumn_1__pO\(this : jl; p
     variable l_subStoreVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N78050 : boolean;
+    variable jfirst_N79178 : boolean;
     variable l_subStore : jl;
     variable l_substoreIdColumn : jl;
 begin
@@ -118,7 +118,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_column := \jm_getColumnWhereLike_3__hOSS\(l_inventorySearchUtil, l_inventoryEntityInterface, jm_getCategoryPath_0(l_storeFrontInterface), jgetf_ID(\InventorySearchUtil__uget_basicItemData\(this)));
+    l_column := \jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String\(l_inventorySearchUtil, l_inventoryEntityInterface, jm_getCategoryPath_0(l_storeFrontInterface), jgetf_ID(\InventorySearchUtil__uget_basicItemData\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -137,12 +137,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N78050 := true;
+    jfirst_N79178 := true;
     loop
-        if (not jfirst_N78050) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79178) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78050 := false;
+        jfirst_N79178 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -150,11 +150,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_substoreIdColumn := \jm_getColumnWhereLike_3__hOSS\(l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, jgetf_ID(\InventorySearchUtil__uget_basicItemData\(this)));
+        l_substoreIdColumn := \jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String\(l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, jgetf_ID(\InventorySearchUtil__uget_basicItemData\(this)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addAllList_1__hO\(l_column, l_substoreIdColumn);
+        jdisc := \jm_addAllList_1__hO__xBasicArrayList\(l_column, l_substoreIdColumn);
         if (jexc /= 0) then
             exit;
         end if;
@@ -171,7 +171,7 @@ begin
     return l_column;
     return 0;
 end function;
-impure function \InventorySearchUtil__m_getNoResults_2__pOO\(this : jl; p_viewDocumentInterface : jl; p_inventoryNode : jl) return jl is
+impure function \InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node\(this : jl; p_viewDocumentInterface : jl; p_inventoryNode : jl) return jl is
     variable l_viewDocumentInterface : jl;
     variable l_inventoryNode : jl;
     variable jdisc : jl;
@@ -200,7 +200,7 @@ begin
     return l_success;
     return 0;
 end function;
-impure function \InventorySearchUtil__m_search_3__pOOO\(this : jl; p_abeClientInformation : jl; p_searchRequest : jl; p_column : jl) return jl is
+impure function \InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList\(this : jl; p_abeClientInformation : jl; p_searchRequest : jl; p_column : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_searchRequest : jl;
     variable l_column : jl;
@@ -226,15 +226,15 @@ impure function \InventorySearchUtil__m_search_3__pOOO\(this : jl; p_abeClientIn
     variable l_currentPage : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N80381 : boolean;
+    variable jfirst_N81509 : boolean;
     variable l_product : jl;
     variable l_itemInterface : jl;
     variable l_keywords : jl;
     variable l_itemNode : jl;
-    variable jfirst_N82343 : boolean;
+    variable jfirst_N83471 : boolean;
     variable l_tempDocument : jl;
     variable l_pageIndex : jl;
-    variable jfirst_N82658 : boolean;
+    variable jfirst_N83786 : boolean;
     variable l_success : jl;
     variable l_result : jl;
     variable l_e : jl;
@@ -268,7 +268,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_keyword := \jm_all_1__hO\(\Replace__new_2\(jr_str("-"), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), \jm_get_1__hS\(l_columnValueHashMap, jgetf_KEYWORDS(\InventorySearchUtil__uget_basicItemData\(this))));
+        l_keyword := \jm_all_1__hO__xString\(\Replace__new_2\(jr_str("-"), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), \jm_get_1__hS\(l_columnValueHashMap, jgetf_KEYWORDS(\InventorySearchUtil__uget_basicItemData\(this))));
         if (jexc /= 0) then
             exit;
         end if;
@@ -300,10 +300,10 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_lastPage := ((-1));
+            l_lastPage := (-1);
             l_numberOfResultsOnCurrentPage := 0;
             l_numberOfResults := 0;
-            l_viewDocumentInterface := \TransformStoreDocumentFactory__s_getInstance_1__hO\(l_searchRequest);
+            l_viewDocumentInterface := \TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest\(l_searchRequest);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -311,7 +311,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hO\(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode);
+            jdisc := \jm_appendChild_1__hO__xNode\(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -325,18 +325,18 @@ begin
                     exit;
                 end if;
             end if;
-            l_currentPage := ((-1));
+            l_currentPage := (-1);
             l_size := jm_size_0(l_column);
             if (jexc /= 0) then
                 exit;
             end if;
             l_index := 0;
-            jfirst_N80381 := true;
+            jfirst_N81509 := true;
             loop
-                if (not jfirst_N80381) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N81509) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N80381 := false;
+                jfirst_N81509 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -356,7 +356,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                if (\jm_indexOf_1__hS\(l_keywords, l_keyword) /= ((-1))) then
+                if (\jm_indexOf_1__hS\(l_keywords, l_keyword) /= (-1)) then
                     if ((ji((l_currentPage + 1)) >= l_startPage) and (ji((l_currentPage + 1)) <= l_endPage)) then
                         l_itemNode := \jm_toXmlNode_1__hU\(\BasicItemView__new_2\(l_itemInterface, \BasicArrayListD__new_0\), jm_getDoc_0(l_viewDocumentInterface));
                         if (jexc /= 0) then
@@ -372,7 +372,7 @@ begin
                         end if;
                     end if;
                     l_currentPage := ji(((jidiv((ji((l_numberOfResults + 1))), l_pageLength)) - 1));
-                    l_numberOfResultsOnCurrentPage := ji((l_numberOfResultsOnCurrentPage + 1));
+                    l_numberOfResultsOnCurrentPage := ji(l_numberOfResultsOnCurrentPage + 1);
                     if (l_lastPage < l_currentPage) then
                         if ((l_currentPage >= l_startPage) and (l_currentPage <= l_endPage)) then
                             jdisc := \jm_appendChild_1__hU\(l_inventoryNode, \ModDomHelper__s_createNameValueNodes_3__hUSS\(jm_getDoc_0(l_viewDocumentInterface), \SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE\, jm_toString_0(\Integer__new_1\(l_numberOfResultsOnCurrentPage))));
@@ -387,8 +387,8 @@ begin
                             if (jexc /= 0) then
                                 exit;
                             end if;
-                            l_savedPagesInRange := ji((l_savedPagesInRange + 1));
-                            l_viewDocumentInterface := \TransformStoreDocumentFactory__s_getInstance_1__hO\(l_searchRequest);
+                            l_savedPagesInRange := ji(l_savedPagesInRange + 1);
+                            l_viewDocumentInterface := \TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest\(l_searchRequest);
                             if (jexc /= 0) then
                                 exit;
                             end if;
@@ -396,7 +396,7 @@ begin
                             if (jexc /= 0) then
                                 exit;
                             end if;
-                            jdisc := \jm_appendChild_1__hO\(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode);
+                            jdisc := \jm_appendChild_1__hO__xNode\(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode);
                             if (jexc /= 0) then
                                 exit;
                             end if;
@@ -414,7 +414,7 @@ begin
                         l_lastPage := l_currentPage;
                         l_numberOfResultsOnCurrentPage := 0;
                     end if;
-                    l_numberOfResults := ji((l_numberOfResults + 1));
+                    l_numberOfResults := ji(l_numberOfResults + 1);
                     if (l_lastPage >= ji((l_MAXPAGES - 1))) then
                         exit;
                     end if;
@@ -423,7 +423,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if ((l_numberOfResultsOnCurrentPage > 0) and ((ji((l_currentPage + 1)) >= l_startPage) and (ji((l_currentPage + 1)) <= l_endPage))) then
+            if ((l_numberOfResultsOnCurrentPage > 0) and (((ji((l_currentPage + 1)) >= l_startPage) and (ji((l_currentPage + 1)) <= l_endPage)))) then
                 jdisc := \jm_appendChild_1__hU\(l_inventoryNode, \ModDomHelper__s_createNameValueNodes_3__hUSS\(jm_getDoc_0(l_viewDocumentInterface), \SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE\, jm_toString_0(\Integer__new_1\(ji((l_numberOfResultsOnCurrentPage - 1))))));
                 if (jexc /= 0) then
                     exit;
@@ -436,21 +436,21 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_savedPagesInRange := ji((l_savedPagesInRange + 1));
+                l_savedPagesInRange := ji(l_savedPagesInRange + 1);
             end if;
             if (l_numberOfResultsOnCurrentPage > 0) then
-                l_lastPage := ji((l_lastPage + 1));
+                l_lastPage := ji(l_lastPage + 1);
             end if;
             if (l_endPage > ji((l_MAXPAGES - 1))) then
                 l_endPage := ji((l_MAXPAGES - 1));
             end if;
             l_index := l_startPage;
-            jfirst_N82343 := true;
+            jfirst_N83471 := true;
             loop
-                if (not jfirst_N82343) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N83471) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N82343 := false;
+                jfirst_N83471 := false;
                 if (not (l_index <= l_endPage)) then
                     exit;
                 end if;
@@ -459,21 +459,21 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_appendChild_1__hU\(jr_aget(l_inventoryNodes, l_index), \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_tempDocument, \SearchData__sget_TOTAL_NUMBER_PAGES\, jm_toString_0(\Integer__new_1\(ji((l_lastPage + 1))))));
+                    jdisc := \jm_appendChild_1__hU\(jr_aget(l_inventoryNodes, l_index), \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_tempDocument, \SearchData__sget_TOTAL_NUMBER_PAGES\, jm_toString_0(\Integer__new_1\(ji((l_lastPage + 1))))));
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_appendChild_1__hU\(jr_aget(l_inventoryNodes, l_index), \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_tempDocument, \SearchData__sget_TOTAL_NUMBER_ITEMS\, jm_toString_0(\Integer__new_1\(l_numberOfResults))));
+                    jdisc := \jm_appendChild_1__hU\(jr_aget(l_inventoryNodes, l_index), \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_tempDocument, \SearchData__sget_TOTAL_NUMBER_ITEMS\, jm_toString_0(\Integer__new_1\(l_numberOfResults))));
                     if (jexc /= 0) then
                         exit;
                     end if;
                     l_pageIndex := 0;
-                    jfirst_N82658 := true;
+                    jfirst_N83786 := true;
                     loop
-                        if (not jfirst_N82658) then
-                            l_pageIndex := ji((l_pageIndex + 1));
+                        if (not jfirst_N83786) then
+                            l_pageIndex := ji(l_pageIndex + 1);
                         end if;
-                        jfirst_N82658 := false;
+                        jfirst_N83786 := false;
                         if (not (l_pageIndex <= l_lastPage)) then
                             exit;
                         end if;
@@ -492,12 +492,12 @@ begin
                                     exit;
                                 end if;
                             end if;
-                            jdisc := \jm_appendChild_1__hU\(jr_aget(l_inventoryNodes, l_index), \ModDomHelper__s_createNameValueNodes_4__hOSSS\(l_tempDocument, \SearchData__sget_PAGE_INFO\, jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)));
+                            jdisc := \jm_appendChild_1__hU\(jr_aget(l_inventoryNodes, l_index), \ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String\(l_tempDocument, \SearchData__sget_PAGE_INFO\, jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)));
                             if (jexc /= 0) then
                                 exit;
                             end if;
                         else
-                            jdisc := \jm_appendChild_1__hU\(jr_aget(l_inventoryNodes, l_index), \ModDomHelper__s_createNameValueNodes_4__hOSSS\(l_tempDocument, \SearchData__sget_PAGE_INFO\, jr_strOfLong(l_pageIndex), \SearchData__sget_SEARCH\));
+                            jdisc := \jm_appendChild_1__hU\(jr_aget(l_inventoryNodes, l_index), \ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String\(l_tempDocument, \SearchData__sget_PAGE_INFO\, jr_strOfLong(l_pageIndex), \SearchData__sget_SEARCH\));
                             if (jexc /= 0) then
                                 exit;
                             end if;
@@ -506,7 +506,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    l_success := \XmlDocumentHelper__s_toString_1__hO\(l_tempDocument);
+                    l_success := \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_tempDocument);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -520,7 +520,7 @@ begin
                 exit;
             end if;
             if (l_savedPagesInRange = 0) then
-                l_result := \jm_getNoResults_2__hOO\(this, l_viewDocumentInterface, l_inventoryNode);
+                l_result := \jm_getNoResults_2__hOO__xTransformDocumentInterface_Node\(this, l_viewDocumentInterface, l_inventoryNode);
                 if (jexc /= 0) then
                     exit;
                 end if;

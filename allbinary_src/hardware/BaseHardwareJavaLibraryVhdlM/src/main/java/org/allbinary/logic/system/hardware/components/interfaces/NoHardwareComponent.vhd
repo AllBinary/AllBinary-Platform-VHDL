@@ -73,7 +73,7 @@ begin
     return \NoHardwareComponent__sget_instance\;
     return 0;
 end function;
-impure function \NoHardwareComponent__m_compareTo_1__pO\(this : jl; p_componentInterface : jl) return jl is
+impure function \NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface\(this : jl; p_componentInterface : jl) return jl is
     variable l_componentInterface : jl;
 begin
     l_componentInterface := p_componentInterface;

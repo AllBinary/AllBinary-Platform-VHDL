@@ -86,14 +86,14 @@ begin
     end if;
     return this;
 end function;
-impure function \MotionGestureConfiguration__m_addMotionGestureAction_2__pOO\(this : jl; p_list : jl; p_commandAction : jl) return jl is
+impure function \MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent\(this : jl; p_list : jl; p_commandAction : jl) return jl is
     variable l_list : jl;
     variable l_commandAction : jl;
     variable jdisc : jl;
 begin
     l_list := p_list;
     l_commandAction := p_commandAction;
-    jdisc := \jm_add_1__hO\(\MotionGestureConfiguration__uget_activeCommands\(this), \MotionGestureToMotionGestureActionAssociation__new_2\(l_list, l_commandAction));
+    jdisc := \jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation\(\MotionGestureConfiguration__uget_activeCommands\(this), \MotionGestureToMotionGestureActionAssociation__new_2\(l_list, l_commandAction));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -183,7 +183,7 @@ begin
     return \MotionGestureConfiguration__uget_color\(this);
     return 0;
 end function;
-impure function \MotionGestureConfiguration__m_setColor_1__pO\(this : jl; p_color : jl) return jl is
+impure function \MotionGestureConfiguration__m_setColor_1__pO__xBasicColor\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
     variable jdisc : jl;
 begin

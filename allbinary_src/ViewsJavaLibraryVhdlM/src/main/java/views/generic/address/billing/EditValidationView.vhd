@@ -70,7 +70,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \EditValidationView__uset_streetAddress\(this, \jm_get_1__hO\(l_billingAddressesEntity, \Integer__new_1\(\EditValidationView__uget_value\(this))));
+    jdisc := \EditValidationView__uset_streetAddress\(this, \jm_get_1__hO__xInteger\(l_billingAddressesEntity, \Integer__new_1\(\EditValidationView__uget_value\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -90,7 +90,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \EditValidationView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \EditValidationView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

@@ -73,7 +73,7 @@ begin
     return \ItemIndexPaintable__sget_instance\;
     return 0;
 end function;
-impure function \ItemIndexPaintable__m_paint_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;

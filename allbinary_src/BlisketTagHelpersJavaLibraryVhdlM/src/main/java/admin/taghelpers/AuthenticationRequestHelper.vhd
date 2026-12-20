@@ -186,7 +186,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_2__hSO\(\UserEntityFactory__s_getInstance_0\, l_userName, l_newPasswordHashMap);
+        jdisc := \jm_update_2__hSO__xString_HashMap\(\UserEntityFactory__s_getInstance_0\, l_userName, l_newPasswordHashMap);
         if (jexc /= 0) then
             exit;
         end if;
@@ -305,7 +305,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_update_2__hSO\(\UserEntityFactory__s_getInstance_0\, l_userName, l_newPasswordHashMap);
+            jdisc := \jm_update_2__hSO__xString_HashMap\(\UserEntityFactory__s_getInstance_0\, l_userName, l_newPasswordHashMap);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -340,7 +340,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AuthenticationRequestHelper__m_isRoleValid_3__pSSO\(this : jl; p_userName : jl; p_password : jl; p_roles : jl) return jl is
+impure function \AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList\(this : jl; p_userName : jl; p_password : jl; p_roles : jl) return jl is
     variable l_userName : jl;
     variable l_password : jl;
     variable l_roles : jl;
@@ -350,7 +350,7 @@ impure function \AuthenticationRequestHelper__m_isRoleValid_3__pSSO\(this : jl; 
     variable l_basicUserRoleArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N76388 : boolean;
+    variable jfirst_N76490 : boolean;
     variable l_nextRole : jl;
     variable l_stringBuffer : jl;
     variable l_e : jl;
@@ -382,12 +382,12 @@ begin
         end if;
         l_size := jr_alen(l_basicUserRoleArray);
         l_index := 0;
-        jfirst_N76388 := true;
+        jfirst_N76490 := true;
         loop
-            if (not jfirst_N76388) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N76490) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N76388 := false;
+            jfirst_N76490 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -395,8 +395,8 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if jt(\jm_equals_1__hO\(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole)) then
-                jdisc := \jm_validateSession_1__hO\(l_userInterface, \AuthenticationRequestHelper__uget_weblisketSession\(this));
+            if jt(\jm_equals_1__hO__xBasicUserRole\(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole)) then
+                jdisc := \jm_validateSession_1__hO__xWeblisketSessionInterface\(l_userInterface, \AuthenticationRequestHelper__uget_weblisketSession\(this));
                 if (jexc /= 0) then
                     exit;
                 end if;

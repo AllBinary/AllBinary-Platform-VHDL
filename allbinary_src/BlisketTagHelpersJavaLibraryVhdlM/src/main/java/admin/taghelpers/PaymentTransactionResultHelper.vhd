@@ -188,7 +188,7 @@ impure function \PaymentTransactionResultHelper__m_backup_0\(this : jl) return j
 begin
     loop
         l_success := jr_str("Restore Successful");
-        l_result := \jm_backupTable_1__hO\(\AbSqlTableUtil__s_getInstance_0\, \TransactionResultEntity__new_0\);
+        l_result := \jm_backupTable_1__hO__xTransactionResultEntity\(\AbSqlTableUtil__s_getInstance_0\, \TransactionResultEntity__new_0\);
         if (jexc /= 0) then
             exit;
         end if;

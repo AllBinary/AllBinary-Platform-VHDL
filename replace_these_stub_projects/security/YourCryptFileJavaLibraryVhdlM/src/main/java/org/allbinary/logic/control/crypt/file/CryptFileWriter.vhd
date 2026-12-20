@@ -42,7 +42,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CryptFileWriter__m_write_2__pOO\(this : jl; p_fileAbPath : jl; p_document : jl) return jl is
+impure function \CryptFileWriter__m_write_2__pOO__xAbPath_Document\(this : jl; p_fileAbPath : jl; p_document : jl) return jl is
     variable l_fileAbPath : jl;
     variable l_document : jl;
 begin

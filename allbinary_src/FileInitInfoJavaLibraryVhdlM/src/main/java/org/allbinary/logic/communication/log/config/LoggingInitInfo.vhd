@@ -128,11 +128,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_FILEABPATH);
+    l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_FILEABPATH);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_document := \DomDocumentHelper__s_create_1__hO\(\AbFileLocalInputStream__new_1\(l_file));
+    l_document := \DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream\(\AbFileLocalInputStream__new_1\(l_file));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -169,7 +169,7 @@ impure function \LoggingInitInfo__s_read_0\ return jl is
     variable l_logConfigNodeVector : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N71818 : boolean;
+    variable jfirst_N73116 : boolean;
     variable l_node : jl;
     variable l_logConfigInfo : jl;
     variable l_e : jl;
@@ -201,12 +201,12 @@ begin
             exit;
         end if;
         l_i := 0;
-        jfirst_N71818 := true;
+        jfirst_N73116 := true;
         loop
-            if (not jfirst_N71818) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N73116) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N71818 := false;
+            jfirst_N73116 := false;
             if (not (l_i < l_size)) then
                 exit;
             end if;
@@ -218,7 +218,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(\LoggingInitInfo__sget_logConfigInfoList\, l_logConfigInfo);
+            jdisc := \jm_add_1__hO__xLogConfig\(\LoggingInitInfo__sget_logConfigInfoList\, l_logConfigInfo);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -308,7 +308,7 @@ impure function \LoggingInitInfo__s_getTypeNameList_0\ return jl is
     variable l_allLogTypeVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72777 : boolean;
+    variable jfirst_N74075 : boolean;
     variable l_logConfigInfo : jl;
     variable l_logTypeVector : jl;
 begin
@@ -326,12 +326,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N72777 := true;
+    jfirst_N74075 := true;
     loop
-        if (not jfirst_N72777) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74075) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72777 := false;
+        jfirst_N74075 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -344,7 +344,7 @@ begin
             exit;
         end if;
         if jt(jm_isEnabled_0(l_logConfigInfo)) then
-            jdisc := \jm_addAllList_1__hO\(l_allLogTypeVector, l_logTypeVector);
+            jdisc := \jm_addAllList_1__hO__xBasicArrayList\(l_allLogTypeVector, l_logTypeVector);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -361,7 +361,7 @@ impure function \LoggingInitInfo__s_getTypeList_0\ return jl is
     variable l_allLogTypeVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73211 : boolean;
+    variable jfirst_N74509 : boolean;
     variable l_logConfigInfo : jl;
     variable l_logTypeVector : jl;
 begin
@@ -379,12 +379,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73211 := true;
+    jfirst_N74509 := true;
     loop
-        if (not jfirst_N73211) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74509) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73211 := false;
+        jfirst_N74509 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -397,7 +397,7 @@ begin
             exit;
         end if;
         if jt(jm_isEnabled_0(l_logConfigInfo)) then
-            jdisc := \jm_addAllList_1__hO\(l_allLogTypeVector, l_logTypeVector);
+            jdisc := \jm_addAllList_1__hO__xBasicArrayList\(l_allLogTypeVector, l_logTypeVector);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -423,7 +423,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        return \XmlDocumentHelper__s_toString_1__hO\(l_document);
+        return \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

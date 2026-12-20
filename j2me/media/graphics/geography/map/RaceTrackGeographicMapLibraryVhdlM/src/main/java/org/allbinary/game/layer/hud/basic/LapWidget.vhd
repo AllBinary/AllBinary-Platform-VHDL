@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LapWidget__m_update_1__pO\(this : jl; p_lapInfo : jl) return jl is
+impure function \LapWidget__m_update_1__pO__xLapInfo\(this : jl; p_lapInfo : jl) return jl is
     variable l_lapInfo : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
@@ -110,12 +110,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \LapWidget__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LapWidget__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \BasicHud__m_paintString_2__hOS\(this, l_graphics, \LapWidget__uget_string\(this));
+    jdisc := \BasicHud__m_paintString_2__hOS__xGraphics_String\(this, l_graphics, \LapWidget__uget_string\(this));
     if (jexc /= 0) then
         return 0;
     end if;

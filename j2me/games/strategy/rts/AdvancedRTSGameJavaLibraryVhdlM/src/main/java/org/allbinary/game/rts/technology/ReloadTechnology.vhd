@@ -113,7 +113,7 @@ impure function \ReloadTechnology__m_upgrade_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_unitTechnologySingletonFactory : jl;
 begin
-    jdisc := \ReloadTechnology__uset_level\(this, ji((\ReloadTechnology__uget_level\(this) + 1)));
+    jdisc := \ReloadTechnology__uset_level\(this, ji(\ReloadTechnology__uget_level\(this) + 1));
     l_unitTechnologySingletonFactory := \UnitTechnologySingletonFactory__s_getInstance_0\;
     if (jexc /= 0) then
         return 0;

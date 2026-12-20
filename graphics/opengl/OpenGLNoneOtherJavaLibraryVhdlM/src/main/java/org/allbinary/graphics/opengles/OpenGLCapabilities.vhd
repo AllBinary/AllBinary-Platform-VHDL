@@ -129,7 +129,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \OpenGLCapabilities__m_initCapabilities_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLCapabilities__m_initCapabilities_1__pO__xAny\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
 begin
     l_gl := p_gl;

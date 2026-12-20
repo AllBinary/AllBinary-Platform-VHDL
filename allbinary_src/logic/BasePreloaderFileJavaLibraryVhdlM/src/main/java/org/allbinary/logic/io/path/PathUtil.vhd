@@ -84,28 +84,28 @@ begin
     end if;
     return this;
 end function;
-impure function \PathUtil__m_getExtensionWithAbFilePath_1__pO\(this : jl; p_abFilePath : jl) return jl is
+impure function \PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath\(this : jl; p_abFilePath : jl) return jl is
     variable l_abFilePath : jl;
 begin
     l_abFilePath := p_abFilePath;
     return \jm_getExtension_1__hS\(\PathUtil__uget_abPathData\(this), jm_toString_0(l_abFilePath));
     return 0;
 end function;
-impure function \PathUtil__m_getExtensionWithAbPath_1__pO\(this : jl; p_abPath : jl) return jl is
+impure function \PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath\(this : jl; p_abPath : jl) return jl is
     variable l_abPath : jl;
 begin
     l_abPath := p_abPath;
     return \jm_getExtension_1__hS\(\PathUtil__uget_abPathData\(this), jm_toString_0(l_abPath));
     return 0;
 end function;
-impure function \PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO\(this : jl; p_abFilePath : jl) return jl is
+impure function \PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath\(this : jl; p_abFilePath : jl) return jl is
     variable l_abFilePath : jl;
 begin
     l_abFilePath := p_abFilePath;
     return \jm_getWithoutExtension_1__hS\(this, jm_toString_0(l_abFilePath));
     return 0;
 end function;
-impure function \PathUtil__m_getWithoutExtensionWithAbPath_1__pO\(this : jl; p_abPath : jl) return jl is
+impure function \PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath\(this : jl; p_abPath : jl) return jl is
     variable l_abPath : jl;
 begin
     l_abPath := p_abPath;

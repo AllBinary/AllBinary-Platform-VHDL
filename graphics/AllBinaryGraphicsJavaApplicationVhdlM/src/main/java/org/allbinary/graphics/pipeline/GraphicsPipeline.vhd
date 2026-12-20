@@ -79,7 +79,7 @@ begin
     jfirst_N67010 := true;
     loop
         if (not jfirst_N67010) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67010 := false;
         if (not (l_index < l_size)) then
@@ -101,7 +101,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_newVector, l_point);
+        jdisc := \jm_add_1__hO__xGPoint\(l_newVector, l_point);
         if (jexc /= 0) then
             exit;
         end if;

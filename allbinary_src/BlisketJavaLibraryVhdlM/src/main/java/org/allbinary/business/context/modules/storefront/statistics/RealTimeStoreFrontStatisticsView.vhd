@@ -59,7 +59,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_storeFrontAdvertisementsStatisticsInterface : jl;
@@ -85,7 +85,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -97,7 +97,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_storeFrontInventoryStatisticsDomNodeInterface, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_storeFrontInventoryStatisticsDomNodeInterface, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -109,7 +109,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -122,7 +122,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_storeFrontUsersStatisticsDomNodeInterface, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_storeFrontUsersStatisticsDomNodeInterface, l_document));
         if (jexc /= 0) then
             return 0;
         end if;

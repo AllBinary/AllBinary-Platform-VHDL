@@ -52,11 +52,11 @@ begin
         return 0;
     end if;
     jdisc := \VectorBaseRotationAnimation__initFields\(this);
-    jdisc := \jm_setPoints_1__hA\(this, l_currentPoints);
+    jdisc := \jm_setPoints_1__hA__xintAAA\(this, l_currentPoints);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
     return jr_alen(\VectorBaseRotationAnimation__uget_currentPoints\(this));
     return 0;
 end function;
-impure function \VectorBaseRotationAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \VectorBaseRotationAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -129,7 +129,7 @@ begin
     return \PrimitiveIntUtil__s_getArrayInstance_0\;
     return 0;
 end function;
-impure function \VectorBaseRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -186,7 +186,7 @@ begin
                     exit;
                 end if;
             else
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
         end loop;
         if (jexc /= 0) then
@@ -214,7 +214,7 @@ begin
     return jr_aget(\VectorBaseRotationAnimation__uget_currentPoints\(this), l_frame);
     return 0;
 end function;
-impure function \VectorBaseRotationAnimation__m_setPoints_1__pA\(this : jl; p_currentPoints : jl) return jl is
+impure function \VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA\(this : jl; p_currentPoints : jl) return jl is
     variable l_currentPoints : jl;
     variable jdisc : jl;
 begin
@@ -231,12 +231,12 @@ begin
     return \RotationAnimation__m_getBasicColorP_0\(this);
     return 0;
 end function;
-impure function \VectorBaseRotationAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_basicColor := p_basicColor;
-    jdisc := \RotationAnimation__m_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \RotationAnimation__m_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;

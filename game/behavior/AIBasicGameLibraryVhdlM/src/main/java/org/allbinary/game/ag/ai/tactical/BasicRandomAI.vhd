@@ -76,7 +76,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicRandomAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
     variable l_repeat : jl;
@@ -85,7 +85,7 @@ impure function \BasicRandomAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerMa
     variable l_size : jl;
     variable l_likelyhoodIntegerKeyArray : jl;
     variable l_index : jl;
-    variable jfirst_N78216 : boolean;
+    variable jfirst_N78309 : boolean;
     variable l_key : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -99,7 +99,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if ((jm_getLastKey_0(this) /= ((-1))) and (jm_intValue_0(jr_aget(l_repeatLikelyhoodIntegerArray, jm_getLastKey_0(this))) >= \BasicRandomAI__uget_i_random\(this))) then
+        if ((jm_getLastKey_0(this) /= (-1)) and (jm_intValue_0(jr_aget(l_repeatLikelyhoodIntegerArray, jm_getLastKey_0(this))) >= \BasicRandomAI__uget_i_random\(this))) then
             l_repeat := 1;
         end if;
         if jt(jnot(l_repeat)) then
@@ -114,12 +114,12 @@ begin
             l_size := jr_alen(\BasicRandomAI__uget_keyArray\(this));
             l_likelyhoodIntegerKeyArray := 0;
             l_index := 0;
-            jfirst_N78216 := true;
+            jfirst_N78309 := true;
             loop
-                if (not jfirst_N78216) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N78309) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N78216 := false;
+                jfirst_N78309 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;

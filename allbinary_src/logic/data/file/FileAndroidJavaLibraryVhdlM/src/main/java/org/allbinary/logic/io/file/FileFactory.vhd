@@ -114,13 +114,13 @@ begin
     return \AbFile__s_createAbFileFromRawPath_1__hS\(l_filePath);
     return 0;
 end function;
-impure function \FileFactory__m_getInstance_2__pOS\(this : jl; p_file : jl; p_childFilePath : jl) return jl is
+impure function \FileFactory__m_getInstance_2__pOS__xAbFile_String\(this : jl; p_file : jl; p_childFilePath : jl) return jl is
     variable l_file : jl;
     variable l_childFilePath : jl;
 begin
     l_file := p_file;
     l_childFilePath := p_childFilePath;
-    return \AbFile__s_createAbFileWithChild_2__hOS\(l_file, l_childFilePath);
+    return \AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String\(l_file, l_childFilePath);
     return 0;
 end function;
 

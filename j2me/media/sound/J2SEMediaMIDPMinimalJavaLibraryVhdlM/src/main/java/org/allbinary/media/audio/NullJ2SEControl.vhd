@@ -14,7 +14,7 @@
 -- 
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.media.audio
--- jclass NullJ2SEControl extends Control
+-- jclass NullJ2SEControl extends SoundControl
 variable \NullJ2SEControl__sinit\ : jl := 0;
 impure function \NullJ2SEControl__clinit\ return jl is
     variable jdisc : jl;
@@ -23,7 +23,7 @@ begin
         return 0;
     end if;
     \NullJ2SEControl__sinit\ := 1;
-    jdisc := \Control__clinit\;
+    jdisc := \SoundControl__clinit\;
     return 0;
 end function;
 impure function \NullJ2SEControl__initFields\(this : jl) return jl is
@@ -35,7 +35,7 @@ impure function \NullJ2SEControl__init_1\(this : jl; p_type : jl) return jl is
     variable jdisc : jl;
 begin
     l_type := p_type;
-    jdisc := \Control__init_1\(this, l_type);
+    jdisc := \SoundControl__init_1\(this, l_type);
     if (jexc /= 0) then
         return 0;
     end if;

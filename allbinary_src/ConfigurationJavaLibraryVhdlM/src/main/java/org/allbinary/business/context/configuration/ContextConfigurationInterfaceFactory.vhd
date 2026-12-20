@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ContextConfigurationInterfaceFactory__m_getInstance_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_contextConfigurationData : jl;
     variable l_contextConfigurationNode : jl;
@@ -107,7 +107,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_documentString := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath);
+    l_documentString := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -115,7 +115,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getInstance_1__hO\(this, l_document);
+    return \jm_getInstance_1__hO__xDocument\(this, l_document);
     return 0;
 end function;
 

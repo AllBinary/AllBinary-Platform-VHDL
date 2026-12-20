@@ -93,7 +93,7 @@ begin
     end if;
     jdisc := \MotionGestureEvent__initFields\(this);
     jdisc := \MotionGestureEvent__uset_id\(this, l_id);
-    jdisc := \jm_setMotionGesture_1__hO\(this, l_motionGesture);
+    jdisc := \jm_setMotionGesture_1__hO__xMotionGestureInput\(this, l_motionGesture);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -116,7 +116,7 @@ begin
     return \MotionGestureEvent__uget_motionGesture\(this);
     return 0;
 end function;
-impure function \MotionGestureEvent__m_setMotionGesture_1__pO\(this : jl; p_motionGesture : jl) return jl is
+impure function \MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput\(this : jl; p_motionGesture : jl) return jl is
     variable l_motionGesture : jl;
     variable jdisc : jl;
 begin
@@ -129,7 +129,7 @@ begin
     return \MotionGestureEvent__uget_previousPoint\(this);
     return 0;
 end function;
-impure function \MotionGestureEvent__m_setPreviousPoint_1__pO\(this : jl; p_previousPoint : jl) return jl is
+impure function \MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint\(this : jl; p_previousPoint : jl) return jl is
     variable l_previousPoint : jl;
     variable jdisc : jl;
 begin
@@ -142,7 +142,7 @@ begin
     return \MotionGestureEvent__uget_currentPoint\(this);
     return 0;
 end function;
-impure function \MotionGestureEvent__m_setCurrentPoint_1__pO\(this : jl; p_currentPoint : jl) return jl is
+impure function \MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint\(this : jl; p_currentPoint : jl) return jl is
     variable l_currentPoint : jl;
     variable jdisc : jl;
 begin

@@ -57,7 +57,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_itemVector := \jm_getItems_1__hO\(l_inventoryEntityInterface, l_storeFrontInterface);
+    l_itemVector := \jm_getItems_1__hO__xStoreFrontInterface\(l_inventoryEntityInterface, l_storeFrontInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -69,7 +69,7 @@ begin
     jfirst_N69906 := true;
     loop
         if (not jfirst_N69906) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69906 := false;
         if (not (l_index < l_size)) then

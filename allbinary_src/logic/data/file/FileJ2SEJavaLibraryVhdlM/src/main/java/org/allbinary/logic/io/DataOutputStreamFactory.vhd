@@ -73,13 +73,13 @@ begin
     return \DataOutputStreamFactory__sget_instance\;
     return 0;
 end function;
-impure function \DataOutputStreamFactory__m_getInstanceForAbFile_1__pO\(this : jl; p_file : jl) return jl is
+impure function \DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable l_idFileOutputStream : jl;
     variable l_idOutData : jl;
 begin
     l_file := p_file;
-    l_idFileOutputStream := \AbFileOutputStream__s_createFromAbFile_1__hO\(l_file);
+    l_idFileOutputStream := \AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
     if (jexc /= 0) then
         return 0;
     end if;

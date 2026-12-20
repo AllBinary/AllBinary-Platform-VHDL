@@ -120,19 +120,19 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ThemesValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ThemesValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
     return 0;
     return 0;
 end function;
-impure function \ThemesValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ThemesValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N68921 : boolean;
+    variable jfirst_N70219 : boolean;
     variable l_themeDomNodeInterface : jl;
     variable jdisc : jl;
 begin
@@ -146,12 +146,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N68921 := true;
+    jfirst_N70219 := true;
     loop
-        if (not jfirst_N68921) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N70219) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N68921 := false;
+        jfirst_N70219 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -159,7 +159,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_themeDomNodeInterface, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_themeDomNodeInterface, l_document));
         if (jexc /= 0) then
             exit;
         end if;

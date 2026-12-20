@@ -98,7 +98,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \TitleView__uset_title\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_valueNode));
+    jdisc := \TitleView__uset_title\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_valueNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -141,7 +141,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_getFormData_1__hO\(this, l_hashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -164,7 +164,7 @@ begin
     return \TitleView__uget_title\(this);
     return 0;
 end function;
-impure function \TitleView__m_getFormData_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \TitleView__m_getFormData_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
 begin
@@ -193,7 +193,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \TitleView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \TitleView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable jdisc : jl;
@@ -209,7 +209,7 @@ begin
             return 0;
         end if;
     end if;
-    return \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, jgetf_NAME(\TitleData__s_getInstance_0\), l_hashMap);
+    return \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, jgetf_NAME(\TitleData__s_getInstance_0\), l_hashMap);
     return 0;
 end function;
 

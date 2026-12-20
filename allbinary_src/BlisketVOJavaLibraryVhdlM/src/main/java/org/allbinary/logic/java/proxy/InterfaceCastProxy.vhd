@@ -65,7 +65,7 @@ begin
     return \Proxy__s_newProxyInstance_3__hUUO\(jm_getClassLoader_0(jr_classNameOf(l_anyType)), jm_getInterfaces_0(jr_classNameOf(l_anyType)), \InterfaceCastProxy__new_1\(l_anyType));
     return 0;
 end function;
-impure function \InterfaceCastProxy__m_invoke_3__pOOA\(this : jl; p_proxyObject : jl; p_proxyMethod : jl; p_proxyArgs : jl) return jl is
+impure function \InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA\(this : jl; p_proxyObject : jl; p_proxyMethod : jl; p_proxyArgs : jl) return jl is
     variable l_proxyObject : jl;
     variable l_proxyMethod : jl;
     variable l_proxyArgs : jl;

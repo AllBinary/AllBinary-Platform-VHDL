@@ -109,14 +109,14 @@ begin
     end if;
     return this;
 end function;
-impure function \BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
     variable l_geographicMapCompositeInterface : jl;
     variable l_geographicMapInterface : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \RTSFormInput__m_setAllBinaryGameLayerManager_1__hO\(this, l_allBinaryGameLayerManager);
+    jdisc := \RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(this, l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -163,7 +163,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI\(this : jl; p_associatedRtsLayer : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_item : jl; p_itemIndex : jl) return jl is
+impure function \BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int\(this : jl; p_associatedRtsLayer : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_item : jl; p_itemIndex : jl) return jl is
     variable l_associatedRtsLayer : jl;
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerManager : jl;
@@ -176,11 +176,11 @@ begin
     l_layerManager := p_layerManager;
     l_item := p_item;
     l_itemIndex := p_itemIndex;
-    jdisc := \RTSFormInput__m_process_1__hO\(this, l_layerManager);
+    jdisc := \RTSFormInput__m_process_1__hO__xAllBinaryLayerManager\(this, l_layerManager);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_buildFromMotionInput_4__hOOOI\(this, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex);
+    jdisc := \jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int\(this, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -191,7 +191,7 @@ begin
     return \jm_isCellPositionWithDrop_1__hU\(\BuildingRTSFormInput__uget_dropCellPositionHistory\(this), jm_getSelectedGeographicCellPosition_0(this));
     return 0;
 end function;
-impure function \BuildingRTSFormInput__m_isDemoLocked_1__pO\(this : jl; p_item : jl) return jl is
+impure function \BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
     variable l_factoryItem : jl;
     variable l_layerInterfaceFactoryInterface : jl;
@@ -209,7 +209,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_item : jl; p_itemIndex : jl) return jl is
+impure function \BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_item : jl; p_itemIndex : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerManager : jl;
     variable l_item : jl;
@@ -248,7 +248,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_isDemoLocked_1__hO\(this, l_item)) then
+    if jt(\jm_isDemoLocked_1__hO__xABCustomItem\(this, l_item)) then
         jdisc := \jm_add_1__hU\(l_rtsPlayerLayerInterface, \ErrorSound__s_getInstance_0\);
         if (jexc /= 0) then
             return 0;
@@ -265,7 +265,7 @@ begin
     end if;
     if (l_geographicMapCellPosition /= \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\) then
         if jt(jnot(jm_isPositionBlocked_0(this))) then
-            l_geographicMapCellType := \jm_getCellTypeAt_1__hO\(l_geographicMapInterface, l_geographicMapCellPosition);
+            l_geographicMapCellType := \jm_getCellTypeAt_1__hO__xGeographicMapCellPosition\(l_geographicMapInterface, l_geographicMapCellPosition);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -273,9 +273,9 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            if jt(jnot(\jm_isPath_1__hO\(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType))) then
+            if jt(jnot(\jm_isPath_1__hO__xGeographicMapCellType\(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType))) then
                 if (jr_aget(\BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray\(this), l_itemIndex) = \CollidableDestroyableDamageableLayer__s_getNullInstance_0\) then
-                    jdisc := jr_aset(\BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray\(this), l_itemIndex, \jm_getInstance_3__hOOO\(this, l_layerManager, l_item, l_geographicMapCellPosition));
+                    jdisc := jr_aset(\BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray\(this), l_itemIndex, \jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition\(this, l_layerManager, l_item, l_geographicMapCellPosition));
                     if (jexc /= 0) then
                         return 0;
                     end if;
@@ -292,7 +292,7 @@ begin
                     if (jexc /= 0) then
                         return 0;
                     end if;
-                    jdisc := \jm_update_1__hO\(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface);
+                    jdisc := \jm_update_1__hO__xBasicGeographicMap\(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface);
                     if (jexc /= 0) then
                         return 0;
                     end if;
@@ -301,7 +301,7 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                jdisc := \jm_attemptBuild_4__hOOOI\(this, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex);
+                jdisc := \jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int\(this, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -343,7 +343,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingRTSFormInput__m_attemptBuild_4__pOOOI\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_layerInterface : jl; p_itemIndex : jl) return jl is
+impure function \BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_layerInterface : jl; p_itemIndex : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerManager : jl;
     variable l_layerInterface : jl;
@@ -353,7 +353,7 @@ impure function \BuildingRTSFormInput__m_attemptBuild_4__pOOOI\(this : jl; p_rts
     variable l_occupyList : jl;
     variable l_geographicMapCellType : jl;
     variable l_index : jl;
-    variable jfirst_N92558 : boolean;
+    variable jfirst_N93322 : boolean;
     variable l_geographicMapCompositeInterface : jl;
     variable l_geographicMapInterface : jl;
     variable l_raceTrackGeographicMapCellTypeFactory : jl;
@@ -365,7 +365,7 @@ begin
     l_layerManager := p_layerManager;
     l_layerInterface := p_layerInterface;
     l_itemIndex := p_itemIndex;
-    jdisc := \jm_putF_3__hSOS\(\BuildingRTSFormInput__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Layer: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_layerInterface))), this, jr_str("attemptBuild"));
+    jdisc := \jm_putF_3__hSOS\(\BuildingRTSFormInput__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Layer: ")), \jm_toString_1__hO__xRTSLayer\(\StringUtil__s_getInstance_0\, l_layerInterface))), this, jr_str("attemptBuild"));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -374,17 +374,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(jnot(\jm_isBuildAttemptValid_2__hOO\(this, l_rtsPlayerLayerInterface, l_layerInterface))) then
+    if jt(jnot(\jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer\(this, l_rtsPlayerLayerInterface, l_layerInterface))) then
         return 0;
     end if;
     l_geographicMapCellType := 0;
     l_index := ji((jm_size_0(l_occupyList) - 1));
-    jfirst_N92558 := true;
+    jfirst_N93322 := true;
     loop
-        if (not jfirst_N92558) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N93322) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N92558 := false;
+        jfirst_N93322 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -393,7 +393,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_geographicMapCellType := \jm_getCellTypeAt_1__hO\(l_geographicMapInterface, \jm_get_1__hI\(l_occupyList, l_index));
+        l_geographicMapCellType := \jm_getCellTypeAt_1__hO__xGeographicMapCellPosition\(l_geographicMapInterface, \jm_get_1__hI\(l_occupyList, l_index));
         if (jexc /= 0) then
             exit;
         end if;
@@ -401,7 +401,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_isPath_1__hO\(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) then
+        if jt(\jm_isPath_1__hO__xGeographicMapCellType\(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) then
             jdisc := \jm_add_1__hU\(l_rtsPlayerLayerInterface, \ErrorSound__s_getInstance_0\);
             if (jexc /= 0) then
                 exit;
@@ -459,7 +459,7 @@ begin
         return 0;
     end if;
     if (l_cost <= jm_getTotalMoney_0(l_capital)) then
-        jdisc := \jm_construct_1__hO\(l_layerInterface, l_rtsPlayerLayerInterface);
+        jdisc := \jm_construct_1__hO__xRTSPlayerLayerInterface\(l_layerInterface, l_rtsPlayerLayerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -471,7 +471,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_3__hOOO\(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
+        jdisc := \jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer\(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -491,7 +491,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerInterface : jl) return jl is
+impure function \BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerInterface : jl;
     variable l_geographicMapCellPositionArea : jl;
@@ -505,7 +505,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_anyCellPositionWithDrop_1__hO\(\BuildingRTSFormInput__uget_dropCellPositionHistory\(this), l_occupyList)) then
+    if jt(\jm_anyCellPositionWithDrop_1__hO__xBasicArrayList\(\BuildingRTSFormInput__uget_dropCellPositionHistory\(this), l_occupyList)) then
         jdisc := \jm_add_1__hU\(l_rtsPlayerLayerInterface, \ErrorSound__s_getInstance_0\);
         if (jexc /= 0) then
             return 0;
@@ -531,7 +531,7 @@ begin
         end if;
         return 0;
     else
-        if jt(\jm_isSurroundingCellsOffMap_1__hO\(this, l_layerInterface)) then
+        if jt(\jm_isSurroundingCellsOffMap_1__hO__xRTSLayer\(this, l_layerInterface)) then
             jdisc := \jm_add_1__hU\(l_rtsPlayerLayerInterface, \ErrorSound__s_getInstance_0\);
             if (jexc /= 0) then
                 return 0;
@@ -548,7 +548,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \BuildingRTSFormInput__m_add_3__pOOO\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_layerInterface : jl) return jl is
+impure function \BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_layerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerManager : jl;
     variable l_layerInterface : jl;
@@ -565,7 +565,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addAll_2__hOO\(\BuildingRTSFormInput__uget_dropCellPositionHistory\(this), l_occupyList, l_layerInterface);
+    jdisc := \jm_addAll_2__hOO__xBasicArrayList_RTSLayer\(\BuildingRTSFormInput__uget_dropCellPositionHistory\(this), l_occupyList, l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -593,7 +593,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable l_geographicMapCellPositionArea : jl;
     variable l_occupyList : jl;
@@ -646,7 +646,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_surroundList));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xBasicArrayList\(\StringUtil__s_getInstance_0\, l_surroundList));
     if (jexc /= 0) then
         return 0;
     end if;

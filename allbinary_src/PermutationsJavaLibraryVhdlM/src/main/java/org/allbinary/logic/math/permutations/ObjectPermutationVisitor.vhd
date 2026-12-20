@@ -47,7 +47,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ObjectPermutationVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \ObjectPermutationVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
@@ -63,7 +63,7 @@ begin
     return jgetf_NULL_OBJECT(\NullUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \ObjectPermutationVisitor__m_print_1__pA\(this : jl; p_data : jl) return jl is
+impure function \ObjectPermutationVisitor__m_print_1__pA__xAnyA\(this : jl; p_data : jl) return jl is
     variable l_data : jl;
     variable l_stringBuilder : jl;
     variable jdisc : jl;
@@ -73,13 +73,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_print_2__hAO\(this, l_data, l_stringBuilder);
+    jdisc := \jm_print_2__hAO__xAnyA_StringMaker\(this, l_data, l_stringBuilder);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ObjectPermutationVisitor__m_print_2__pAO\(this : jl; p_data : jl; p_stringBuilder : jl) return jl is
+impure function \ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker\(this : jl; p_data : jl; p_stringBuilder : jl) return jl is
     variable l_data : jl;
     variable l_stringBuilder : jl;
     variable l_tsUtil : jl;
@@ -99,7 +99,7 @@ begin
     jfirst_N67577 := true;
     loop
         if (not jfirst_N67577) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N67577 := false;
         if (not (l_i < l_size)) then

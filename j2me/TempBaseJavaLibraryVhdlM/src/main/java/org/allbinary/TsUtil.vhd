@@ -87,14 +87,14 @@ begin
     return \Float__s_intBitsToFloat_1__hI\(l_bits);
     return 0;
 end function;
-impure function \TsUtil__m_hashCode_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \TsUtil__m_hashCode_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
     return jm_hashCode_0(l_anyType);
     return 0;
 end function;
-impure function \TsUtil__m_waitFor_2__pOL\(this : jl; p_any : jl; p_timeoutMillis : jl) return jl is
+impure function \TsUtil__m_waitFor_2__pOL__xAny_long\(this : jl; p_any : jl; p_timeoutMillis : jl) return jl is
     variable l_any : jl;
     variable l_timeoutMillis : jl;
     variable l_anyType : jl;

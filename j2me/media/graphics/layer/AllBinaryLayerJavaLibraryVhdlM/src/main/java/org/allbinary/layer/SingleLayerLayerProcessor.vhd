@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SingleLayerLayerProcessor__m_process_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_layerManager : jl;
     variable jdisc : jl;
@@ -62,7 +62,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_processAt_3__hOOI\(this, l_allBinaryLayerManager, \jm_getLayerAt_1__hI\(l_layerManager, 0), 0);
+    jdisc := \jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int\(this, l_allBinaryLayerManager, \jm_getLayerAt_1__hI\(l_layerManager, 0), 0);
     if (jexc /= 0) then
         return 0;
     end if;

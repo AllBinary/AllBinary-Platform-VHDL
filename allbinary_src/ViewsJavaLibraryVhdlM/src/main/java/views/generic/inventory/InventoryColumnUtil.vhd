@@ -83,7 +83,7 @@ begin
     return \InventoryColumnUtil__sget_instance\;
     return 0;
 end function;
-impure function \InventoryColumnUtil__m_getColumnWhereLike_3__pOSS\(this : jl; p_inventoryEntity : jl; p_category : jl; p_column : jl) return jl is
+impure function \InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String\(this : jl; p_inventoryEntity : jl; p_category : jl; p_column : jl) return jl is
     variable l_inventoryEntity : jl;
     variable l_category : jl;
     variable l_column : jl;
@@ -119,7 +119,7 @@ begin
     jfirst_N71716 := true;
     loop
         if (not jfirst_N71716) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71716 := false;
         if (not (l_index < l_size)) then

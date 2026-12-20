@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DamageUtil__m_process_2__pOO\(this : jl; p_damageableInterface : jl; p_damageableInterface2 : jl) return jl is
+impure function \DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface\(this : jl; p_damageableInterface : jl; p_damageableInterface2 : jl) return jl is
     variable l_damageableInterface : jl;
     variable l_damageableInterface2 : jl;
     variable jdisc : jl;
@@ -97,7 +97,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DamageUtil__m_debugDamage_2__pOO\(this : jl; p_collidableInterfaceCompositeInterface1 : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_collidableInterfaceCompositeInterface1 : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_collidableInterfaceCompositeInterface1 : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable l_collidableDestroyableDamageableLayer : jl;
@@ -141,7 +141,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\DamageUtil__uget_logUtil\(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, \DamageUtil__uget_COLLIDE\(this));
+        jdisc := \jm_putF_3__hSOS__xString_CollidableCompositeLayer_String\(\DamageUtil__uget_logUtil\(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, \DamageUtil__uget_COLLIDE\(this));
         if (jexc /= 0) then
             return 0;
         end if;

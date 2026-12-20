@@ -151,7 +151,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI\(this : jl; p_mediaPlayer : jl; p_i : jl) return jl is
+impure function \MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int\(this : jl; p_mediaPlayer : jl; p_i : jl) return jl is
     variable l_mediaPlayer : jl;
     variable l_i : jl;
 begin
@@ -199,7 +199,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO\(this : jl; p_mp : jl) return jl is
+impure function \MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer\(this : jl; p_mp : jl) return jl is
     variable l_mp : jl;
 begin
     l_mp := p_mp;
@@ -245,7 +245,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__m_onError_3__pOII\(this : jl; p_mp : jl; p_what : jl; p_extra : jl) return jl is
+impure function \MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int\(this : jl; p_mp : jl; p_what : jl; p_extra : jl) return jl is
     variable l_mp : jl;
     variable l_what : jl;
     variable l_extra : jl;
@@ -296,13 +296,13 @@ begin
     end if;
     return this;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO\(this : jl; p_mp : jl) return jl is
+impure function \MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer\(this : jl; p_mp : jl) return jl is
     variable l_mp : jl;
 begin
     l_mp := p_mp;
     return 0;
 end function;
--- jclass AndroidMediaPlayerOnBufferingUpdateListener extends Object
+-- jclass AndroidMediaPlayerOnBufferingUpdateListener extends MediaPlayerOnBufferingUpdateListener
 -- jfield AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
 -- jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 variable \AndroidMediaPlayerOnBufferingUpdateListener__sinit\ : jl := 0;
@@ -313,7 +313,7 @@ begin
         return 0;
     end if;
     \AndroidMediaPlayerOnBufferingUpdateListener__sinit\ := 1;
-    jdisc := \Object__clinit\;
+    jdisc := \MediaPlayerOnBufferingUpdateListener__clinit\;
     return 0;
 end function;
 impure function \AndroidMediaPlayerOnBufferingUpdateListener__initFields\(this : jl) return jl is
@@ -325,32 +325,33 @@ begin
     end if;
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__init_1\(this : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
-    variable l_androidMediaPlayerWrapperListener : jl;
+impure function \AndroidMediaPlayerOnBufferingUpdateListener__init_2\(this : jl; p_jouter : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
     variable jdisc : jl;
+    variable l_androidMediaPlayerWrapperListener : jl;
 begin
+    jdisc := \AndroidMediaPlayerOnBufferingUpdateListener__uset_jouter\(this, p_jouter);
     l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener;
-    jdisc := \Object__init_0\(this);
+    jdisc := \MediaPlayerOnBufferingUpdateListener__init_1\(this, p_jouter);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AndroidMediaPlayerWrapperListener__initFields\(this);
-    jdisc := \AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener\(this, l_androidMediaPlayerWrapperListener);
+    jdisc := \AndroidMediaPlayerOnBufferingUpdateListener__initFields\(this);
+    jdisc := \AndroidMediaPlayerOnBufferingUpdateListener__uset_androidMediaPlayerWrapperListener\(this, l_androidMediaPlayerWrapperListener);
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__new_1\(p_androidMediaPlayerWrapperListener : jl) return jl is
+impure function \AndroidMediaPlayerOnBufferingUpdateListener__new_2\(p_jouter : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \AndroidMediaPlayerWrapperListener__clinit\;
-    this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
-    jdisc := \AndroidMediaPlayerWrapperListener__init_1\(this, p_androidMediaPlayerWrapperListener);
+    jdisc := \AndroidMediaPlayerOnBufferingUpdateListener__clinit\;
+    this := jnew(jcid_AndroidMediaPlayerOnBufferingUpdateListener, jsize_AndroidMediaPlayerOnBufferingUpdateListener);
+    jdisc := \AndroidMediaPlayerOnBufferingUpdateListener__init_2\(this, p_jouter, p_androidMediaPlayerWrapperListener);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI\(this : jl; p_mediaPlayer : jl; p_i : jl) return jl is
+impure function \AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int\(this : jl; p_mediaPlayer : jl; p_i : jl) return jl is
     variable l_mediaPlayer : jl;
     variable l_i : jl;
     variable l_logUtil : jl;
@@ -362,17 +363,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(l_logUtil, jm_toString_0(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Update buffer: ")), l_i), jr_str("%"))), this, \AndroidMediaPlayerWrapperListener__uget_ON_BUFFERING_UPDATE\(this));
+    jdisc := \jm_putF_3__hSOS\(l_logUtil, jm_toString_0(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Update buffer: ")), l_i), jr_str("%"))), this, \AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_update_1__hS\(jgetf_androidMediaPlayerWrapper(\AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener\(this)), \PlayerListener__sget_DEVICE_UNAVAILABLE\);
+    jdisc := \jm_update_1__hS\(jgetf_androidMediaPlayerWrapper(\AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener\(this)), \PlayerListener__sget_DEVICE_UNAVAILABLE\);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
--- jclass AndroidMediaPlayerOnPreparedListener extends Object
+-- jclass AndroidMediaPlayerOnPreparedListener extends MediaPlayerOnPreparedListener
 -- jfield AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
 -- jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 variable \AndroidMediaPlayerOnPreparedListener__sinit\ : jl := 0;
@@ -383,7 +384,7 @@ begin
         return 0;
     end if;
     \AndroidMediaPlayerOnPreparedListener__sinit\ := 1;
-    jdisc := \Object__clinit\;
+    jdisc := \MediaPlayerOnPreparedListener__clinit\;
     return 0;
 end function;
 impure function \AndroidMediaPlayerOnPreparedListener__initFields\(this : jl) return jl is
@@ -395,32 +396,33 @@ begin
     end if;
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__init_1\(this : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
-    variable l_androidMediaPlayerWrapperListener : jl;
+impure function \AndroidMediaPlayerOnPreparedListener__init_2\(this : jl; p_jouter : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
     variable jdisc : jl;
+    variable l_androidMediaPlayerWrapperListener : jl;
 begin
+    jdisc := \AndroidMediaPlayerOnPreparedListener__uset_jouter\(this, p_jouter);
     l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener;
-    jdisc := \Object__init_0\(this);
+    jdisc := \MediaPlayerOnPreparedListener__init_1\(this, p_jouter);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AndroidMediaPlayerWrapperListener__initFields\(this);
-    jdisc := \AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener\(this, l_androidMediaPlayerWrapperListener);
+    jdisc := \AndroidMediaPlayerOnPreparedListener__initFields\(this);
+    jdisc := \AndroidMediaPlayerOnPreparedListener__uset_androidMediaPlayerWrapperListener\(this, l_androidMediaPlayerWrapperListener);
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__new_1\(p_androidMediaPlayerWrapperListener : jl) return jl is
+impure function \AndroidMediaPlayerOnPreparedListener__new_2\(p_jouter : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \AndroidMediaPlayerWrapperListener__clinit\;
-    this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
-    jdisc := \AndroidMediaPlayerWrapperListener__init_1\(this, p_androidMediaPlayerWrapperListener);
+    jdisc := \AndroidMediaPlayerOnPreparedListener__clinit\;
+    this := jnew(jcid_AndroidMediaPlayerOnPreparedListener, jsize_AndroidMediaPlayerOnPreparedListener);
+    jdisc := \AndroidMediaPlayerOnPreparedListener__init_2\(this, p_jouter, p_androidMediaPlayerWrapperListener);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO\(this : jl; p_mp : jl) return jl is
+impure function \AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer\(this : jl; p_mp : jl) return jl is
     variable l_mp : jl;
     variable l_logUtil : jl;
     variable l_commonStrings : jl;
@@ -435,17 +437,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(l_logUtil, jgetf_START(l_commonStrings), this, \AndroidMediaPlayerWrapperListener__uget_ON_PREPARE\(this));
+    jdisc := \jm_putF_3__hSOS\(l_logUtil, jgetf_START(l_commonStrings), this, \AndroidMediaPlayerOnPreparedListener__uget_ON_PREPARE\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_update_1__hS\(jgetf_androidMediaPlayerWrapper(\AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener\(this)), \PlayerListener__sget_DEVICE_AVAILABLE\);
+    jdisc := \jm_update_1__hS\(jgetf_androidMediaPlayerWrapper(\AndroidMediaPlayerOnPreparedListener__uget_androidMediaPlayerWrapperListener\(this)), \PlayerListener__sget_DEVICE_AVAILABLE\);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
--- jclass AndroidMediaPlayerOnErrorListener extends Object
+-- jclass AndroidMediaPlayerOnErrorListener extends MediaPlayerOnErrorListener
 -- jfield AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
 -- jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 variable \AndroidMediaPlayerOnErrorListener__sinit\ : jl := 0;
@@ -456,7 +458,7 @@ begin
         return 0;
     end if;
     \AndroidMediaPlayerOnErrorListener__sinit\ := 1;
-    jdisc := \Object__clinit\;
+    jdisc := \MediaPlayerOnErrorListener__clinit\;
     return 0;
 end function;
 impure function \AndroidMediaPlayerOnErrorListener__initFields\(this : jl) return jl is
@@ -468,32 +470,33 @@ begin
     end if;
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__init_1\(this : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
-    variable l_androidMediaPlayerWrapperListener : jl;
+impure function \AndroidMediaPlayerOnErrorListener__init_2\(this : jl; p_jouter : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
     variable jdisc : jl;
+    variable l_androidMediaPlayerWrapperListener : jl;
 begin
+    jdisc := \AndroidMediaPlayerOnErrorListener__uset_jouter\(this, p_jouter);
     l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener;
-    jdisc := \Object__init_0\(this);
+    jdisc := \MediaPlayerOnErrorListener__init_1\(this, p_jouter);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AndroidMediaPlayerWrapperListener__initFields\(this);
-    jdisc := \AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener\(this, l_androidMediaPlayerWrapperListener);
+    jdisc := \AndroidMediaPlayerOnErrorListener__initFields\(this);
+    jdisc := \AndroidMediaPlayerOnErrorListener__uset_androidMediaPlayerWrapperListener\(this, l_androidMediaPlayerWrapperListener);
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__new_1\(p_androidMediaPlayerWrapperListener : jl) return jl is
+impure function \AndroidMediaPlayerOnErrorListener__new_2\(p_jouter : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \AndroidMediaPlayerWrapperListener__clinit\;
-    this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
-    jdisc := \AndroidMediaPlayerWrapperListener__init_1\(this, p_androidMediaPlayerWrapperListener);
+    jdisc := \AndroidMediaPlayerOnErrorListener__clinit\;
+    this := jnew(jcid_AndroidMediaPlayerOnErrorListener, jsize_AndroidMediaPlayerOnErrorListener);
+    jdisc := \AndroidMediaPlayerOnErrorListener__init_2\(this, p_jouter, p_androidMediaPlayerWrapperListener);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__m_onError_3__pOII\(this : jl; p_mp : jl; p_what : jl; p_extra : jl) return jl is
+impure function \AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int\(this : jl; p_mp : jl; p_what : jl; p_extra : jl) return jl is
     variable l_mp : jl;
     variable l_what : jl;
     variable l_extra : jl;
@@ -507,18 +510,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(l_logUtil, jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START_LABEL(\CommonLabels__s_getInstance_0\)), jr_str("What: ")), l_what), jr_str(" Extra: ")), l_extra)), this, \AndroidMediaPlayerWrapperListener__uget_ON_ERROR\(this));
+    jdisc := \jm_putF_3__hSOS\(l_logUtil, jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START_LABEL(\CommonLabels__s_getInstance_0\)), jr_str("What: ")), l_what), jr_str(" Extra: ")), l_extra)), this, \AndroidMediaPlayerOnErrorListener__uget_ON_ERROR\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_update_1__hS\(jgetf_androidMediaPlayerWrapper(\AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener\(this)), \PlayerListener__sget_ERROR\);
+    jdisc := \jm_update_1__hS\(jgetf_androidMediaPlayerWrapper(\AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener\(this)), \PlayerListener__sget_ERROR\);
     if (jexc /= 0) then
         return 0;
     end if;
     return 1;
     return 0;
 end function;
--- jclass AndroidMediaPlayerOnCompletionListener extends Object
+-- jclass AndroidMediaPlayerOnCompletionListener extends MediaPlayerOnCompletionListener
 -- jfield AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
 -- jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 variable \AndroidMediaPlayerOnCompletionListener__sinit\ : jl := 0;
@@ -529,7 +532,7 @@ begin
         return 0;
     end if;
     \AndroidMediaPlayerOnCompletionListener__sinit\ := 1;
-    jdisc := \Object__clinit\;
+    jdisc := \MediaPlayerOnCompletionListener__clinit\;
     return 0;
 end function;
 impure function \AndroidMediaPlayerOnCompletionListener__initFields\(this : jl) return jl is
@@ -541,32 +544,33 @@ begin
     end if;
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__init_1\(this : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
-    variable l_androidMediaPlayerWrapperListener : jl;
+impure function \AndroidMediaPlayerOnCompletionListener__init_2\(this : jl; p_jouter : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
     variable jdisc : jl;
+    variable l_androidMediaPlayerWrapperListener : jl;
 begin
+    jdisc := \AndroidMediaPlayerOnCompletionListener__uset_jouter\(this, p_jouter);
     l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener;
-    jdisc := \Object__init_0\(this);
+    jdisc := \MediaPlayerOnCompletionListener__init_1\(this, p_jouter);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AndroidMediaPlayerWrapperListener__initFields\(this);
-    jdisc := \AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener\(this, l_androidMediaPlayerWrapperListener);
+    jdisc := \AndroidMediaPlayerOnCompletionListener__initFields\(this);
+    jdisc := \AndroidMediaPlayerOnCompletionListener__uset_androidMediaPlayerWrapperListener\(this, l_androidMediaPlayerWrapperListener);
     return 0;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__new_1\(p_androidMediaPlayerWrapperListener : jl) return jl is
+impure function \AndroidMediaPlayerOnCompletionListener__new_2\(p_jouter : jl; p_androidMediaPlayerWrapperListener : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \AndroidMediaPlayerWrapperListener__clinit\;
-    this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
-    jdisc := \AndroidMediaPlayerWrapperListener__init_1\(this, p_androidMediaPlayerWrapperListener);
+    jdisc := \AndroidMediaPlayerOnCompletionListener__clinit\;
+    this := jnew(jcid_AndroidMediaPlayerOnCompletionListener, jsize_AndroidMediaPlayerOnCompletionListener);
+    jdisc := \AndroidMediaPlayerOnCompletionListener__init_2\(this, p_jouter, p_androidMediaPlayerWrapperListener);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO\(this : jl; p_mp : jl) return jl is
+impure function \AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer\(this : jl; p_mp : jl) return jl is
     variable l_mp : jl;
     variable l_logUtil : jl;
     variable l_commonStrings : jl;
@@ -581,11 +585,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(l_logUtil, jgetf_START(l_commonStrings), this, \AndroidMediaPlayerWrapperListener__uget_ON_COMPLETE\(this));
+    jdisc := \jm_putF_3__hSOS\(l_logUtil, jgetf_START(l_commonStrings), this, \AndroidMediaPlayerOnCompletionListener__uget_ON_COMPLETE\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_update_1__hS\(jgetf_androidMediaPlayerWrapper(\AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener\(this)), \PlayerListener__sget_END_OF_MEDIA\);
+    jdisc := \jm_update_1__hS\(jgetf_androidMediaPlayerWrapper(\AndroidMediaPlayerOnCompletionListener__uget_androidMediaPlayerWrapperListener\(this)), \PlayerListener__sget_END_OF_MEDIA\);
     if (jexc /= 0) then
         return 0;
     end if;

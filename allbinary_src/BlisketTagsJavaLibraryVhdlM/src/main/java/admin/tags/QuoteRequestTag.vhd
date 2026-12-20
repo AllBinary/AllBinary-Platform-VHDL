@@ -44,11 +44,11 @@ begin
         return 0;
     end if;
     jdisc := \QuoteRequestTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \QuoteHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xQuoteHelperFactory\(this, \QuoteHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \QuoteRequestHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xQuoteRequestHelperFactory\(this, \QuoteRequestHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

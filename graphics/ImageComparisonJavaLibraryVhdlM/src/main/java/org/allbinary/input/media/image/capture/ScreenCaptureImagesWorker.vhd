@@ -97,7 +97,7 @@ begin
     jdisc := \ScreenCaptureImagesWorker__uset_running\(this, l_running);
     return 0;
 end function;
-impure function \ScreenCaptureImagesWorker__m_setThread_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \ScreenCaptureImagesWorker__m_setThread_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
 begin
     l_thread := p_thread;
@@ -138,7 +138,7 @@ begin
                 exit;
             end if;
             jdisc := \ScreenCaptureImagesWorker__sset_index\(jladd(\ScreenCaptureImagesWorker__sget_index\, 1));
-            jdisc := \jm_add_1__hO\(\CapturedBufferedImagesCacheSingleton__s_getInstance_0\, \BufferedImageFrameCacheable__new_2\(l_bufferedImage, l_frame));
+            jdisc := \jm_add_1__hO__xBufferedImageFrameCacheable\(\CapturedBufferedImagesCacheSingleton__s_getInstance_0\, \BufferedImageFrameCacheable__new_2\(l_bufferedImage, l_frame));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -146,7 +146,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \ScreenCaptureImagesWorker__u_fireEvent_1__hO\(this, l_capturedImageEvent);
+            jdisc := \ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent\(this, l_capturedImageEvent);
             if (jexc /= 0) then
                 exit;
             end if;

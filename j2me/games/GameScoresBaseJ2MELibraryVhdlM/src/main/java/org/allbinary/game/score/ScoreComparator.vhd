@@ -62,17 +62,17 @@ begin
     return this;
 end function;
 impure function \ScoreComparator__m_getBestScore_0\(this : jl) return jl is
-    variable jtmp1 : jl;
+    variable jtmp_N69378 : jl;
 begin
     if jt(\ScoreComparator__uget_isHighestBest\(this)) then
-        jtmp1 := \Long__sget_MAX_VALUE\;
+        jtmp_N69378 := \Long__sget_MAX_VALUE\;
     else
-        jtmp1 := 0;
+        jtmp_N69378 := 0;
     end if;
-    return jtmp1;
+    return jtmp_N69378;
     return 0;
 end function;
-impure function \ScoreComparator__m_compare_2__pAA\(this : jl; p_recordOne : jl; p_recordTwo : jl) return jl is
+impure function \ScoreComparator__m_compare_2__pAA__xbyteA_byteA\(this : jl; p_recordOne : jl; p_recordTwo : jl) return jl is
     variable l_recordOne : jl;
     variable l_recordTwo : jl;
     variable l_byteArrayInputStreamOne : jl;

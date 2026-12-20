@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CryptService__m_getDecryptedInputStream_3__pOSO\(this : jl; p_abeClientInformation : jl; p_name : jl; p_inputStream : jl) return jl is
+impure function \CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream\(this : jl; p_abeClientInformation : jl; p_name : jl; p_inputStream : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_name : jl;
     variable l_inputStream : jl;
@@ -87,11 +87,11 @@ begin
     l_name := p_name;
     l_inputStream := p_inputStream;
     loop
-        l_key := \jm_getKey_2__hOS\(\AbKeys__s_getInstance_0\, l_abeClientInformation, l_name);
+        l_key := \jm_getKey_2__hOS__xAbeClientInformationInterface_String\(\AbKeys__s_getInstance_0\, l_abeClientInformation, l_name);
         if (jexc /= 0) then
             exit;
         end if;
-        l_decrypted := \jm_decrypt_2__hOS\(\CryptService__uget_abCryptUtil\(this), l_inputStream, l_key);
+        l_decrypted := \jm_decrypt_2__hOS__xInputStream_String\(\CryptService__uget_abCryptUtil\(this), l_inputStream, l_key);
         if (jexc /= 0) then
             exit;
         end if;
@@ -101,14 +101,14 @@ begin
     if ((jexc /= 0) and (jr_catch(jcid_LicensingException))) then
         l_e := jexc;
         jexc := 0;
-        jdisc := \jm_showLicenseDialog_2__hOU\(this, l_abeClientInformation, l_e);
+        jdisc := \jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception\(this, l_abeClientInformation, l_e);
         if (jexc /= 0) then
             return 0;
         end if;
     elsif ((jexc /= 0) and (jr_catch(jcid_Exception))) then
         l_e := jexc;
         jexc := 0;
-        jdisc := \jm_showLicenseDialog_2__hOU\(this, l_abeClientInformation, l_e);
+        jdisc := \jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception\(this, l_abeClientInformation, l_e);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -119,7 +119,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CryptService__m_showLicenseDialog_2__pOO\(this : jl; p_abeClientInformation : jl; p_e : jl) return jl is
+impure function \CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception\(this : jl; p_abeClientInformation : jl; p_e : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_e : jl;
     variable jdisc : jl;
@@ -140,7 +140,7 @@ begin
             exit;
         end if;
         loop
-            l_abeLicenseInterface := \jm_getLicenseInstance_1__hO\(\AbeLicenseInterfaceFactory__s_getInstance_0\, l_abeClientInformation);
+            l_abeLicenseInterface := \jm_getLicenseInstance_1__hO__xAbeClientInformationInterface\(\AbeLicenseInterfaceFactory__s_getInstance_0\, l_abeClientInformation);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -165,7 +165,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addCloseListener_1__hO\(l_basicTextJDialog, \ExitCloseListener__new_0\);
+        jdisc := \jm_addCloseListener_1__hO__xExitCloseListener\(l_basicTextJDialog, \ExitCloseListener__new_0\);
         if (jexc /= 0) then
             exit;
         end if;

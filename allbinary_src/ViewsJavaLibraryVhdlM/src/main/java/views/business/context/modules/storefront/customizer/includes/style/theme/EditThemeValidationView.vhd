@@ -78,7 +78,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_categoryLoaderInterface := \CategoryLoaderFactory__s_getInstance_1__hO\(l_categoryFactoryInterface);
+        l_categoryLoaderInterface := \CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface\(l_categoryFactoryInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -86,7 +86,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_storeThemeCategoryInterface := \jm_getAll_1__hO\(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface);
+        l_storeThemeCategoryInterface := \jm_getAll_1__hO__xCategoryInterface\(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -103,11 +103,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_document, \jm_toXmlNode_1__hO\(l_domNodeInterface, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_document, \jm_toXmlNode_1__hO__xDocument\(l_domNodeInterface, l_document));
         if (jexc /= 0) then
             exit;
         end if;
-        l_documentString := \XmlDocumentHelper__s_toString_1__hO\(l_document);
+        l_documentString := \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document);
         if (jexc /= 0) then
             exit;
         end if;
@@ -178,7 +178,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \EditThemeValidationView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

@@ -89,13 +89,13 @@ begin
     jfirst_N67697 := true;
     loop
         if (not jfirst_N67697) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N67697 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := jr_aset(\LocalPlayerInputIdFactory__uget_deviceIdToplayerId\(this), l_index, ((-1)));
+        jdisc := jr_aset(\LocalPlayerInputIdFactory__uget_deviceIdToplayerId\(this), l_index, (-1));
         if (jexc /= 0) then
             exit;
         end if;
@@ -145,7 +145,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if (l_playerInputId /= ((-1))) then
+        if (l_playerInputId /= (-1)) then
             return l_playerInputId;
         end if;
     else
@@ -153,7 +153,7 @@ begin
         jfirst_N68032 := true;
         loop
             if (not jfirst_N68032) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N68032 := false;
             if (not (l_index >= 0)) then
@@ -187,7 +187,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LocalPlayerInputIdFactory__uset_totalDevicesMapped\(this, ji((\LocalPlayerInputIdFactory__uget_totalDevicesMapped\(this) + 1)));
+    jdisc := \LocalPlayerInputIdFactory__uset_totalDevicesMapped\(this, ji(\LocalPlayerInputIdFactory__uget_totalDevicesMapped\(this) + 1));
     jdisc := \jm_putF_3__hSOS\(\LocalPlayerInputIdFactory__uget_logUtil\(this), jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Added DeviceId: ")), l_deviceId), jr_str(" at: ")), l_index), jr_str(" Total: ")), \LocalPlayerInputIdFactory__uget_totalDevicesMapped\(this))), this, jr_str("getPlayerForDevice"));
     if (jexc /= 0) then
         return 0;
@@ -205,14 +205,14 @@ begin
     jfirst_N68841 := true;
     loop
         if (not jfirst_N68841) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N68841 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
         if (jr_aget(\LocalPlayerInputIdFactory__uget_playersInPlay\(this), l_index) = 1) then
-            l_total := ji((l_total + 1));
+            l_total := ji(l_total + 1);
         end if;
     end loop;
     if (jexc /= 0) then

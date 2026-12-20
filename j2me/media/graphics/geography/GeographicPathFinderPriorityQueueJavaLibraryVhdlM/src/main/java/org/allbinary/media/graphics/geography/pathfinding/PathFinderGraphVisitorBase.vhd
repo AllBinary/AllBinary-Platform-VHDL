@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PathFinderGraphVisitorBase__m_visit_3__pOOO\(this : jl; p_graph : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl) return jl is
+impure function \PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList\(this : jl; p_graph : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl) return jl is
     variable l_graph : jl;
     variable l_startPathFindingNodeList : jl;
     variable l_endPathFindingNodeList : jl;
@@ -66,7 +66,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathFinderGraphVisitorBase__m_fixPath_3__pOOO\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_pathList : jl) return jl is
+impure function \PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_pathList : jl) return jl is
     variable l_startPathFindingNodeList : jl;
     variable l_endPathFindingNodeList : jl;
     variable l_pathList : jl;
@@ -81,7 +81,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathFinderGraphVisitorBase__m_isValid_1__pO\(this : jl; p_graphPath : jl) return jl is
+impure function \PathFinderGraphVisitorBase__m_isValid_1__pO__xAny\(this : jl; p_graphPath : jl) return jl is
     variable l_graphPath : jl;
     variable jdisc : jl;
 begin
@@ -92,7 +92,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathFinderGraphVisitorBase__m_getInvalidReason_1__pO\(this : jl; p_graphPath : jl) return jl is
+impure function \PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny\(this : jl; p_graphPath : jl) return jl is
     variable l_graphPath : jl;
     variable jdisc : jl;
 begin

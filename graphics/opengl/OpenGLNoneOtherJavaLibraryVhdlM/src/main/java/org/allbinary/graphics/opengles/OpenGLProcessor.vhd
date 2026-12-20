@@ -47,7 +47,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLProcessor__m_process_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLProcessor__m_process_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
 begin
     l_gl := p_gl;

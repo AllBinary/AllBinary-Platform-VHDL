@@ -46,7 +46,7 @@ begin
     end if;
     jdisc := \MotionRectanglesResultsEvent__initFields\(this);
     jdisc := \MotionRectanglesResultsEvent__uset_frame\(this, l_frame);
-    jdisc := \jm_setMotionRectangles_1__hO\(this, l_motionRectangles);
+    jdisc := \jm_setMotionRectangles_1__hO__xMotionRectangles\(this, l_motionRectangles);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -69,7 +69,7 @@ begin
     return \MotionRectanglesResultsEvent__uget_motionRectangles\(this);
     return 0;
 end function;
-impure function \MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO\(this : jl; p_motionRectangles : jl) return jl is
+impure function \MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles\(this : jl; p_motionRectangles : jl) return jl is
     variable l_motionRectangles : jl;
     variable jdisc : jl;
 begin

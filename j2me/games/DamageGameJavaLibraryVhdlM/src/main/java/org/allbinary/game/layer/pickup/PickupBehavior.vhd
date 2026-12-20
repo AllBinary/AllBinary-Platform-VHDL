@@ -92,7 +92,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PickupBehavior__m_doPickup_1__pO\(this : jl; p_pickupProcessorInterface : jl) return jl is
+impure function \PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface\(this : jl; p_pickupProcessorInterface : jl) return jl is
     variable l_pickupProcessorInterface : jl;
     variable l_healthInterfaceCompositeInterface : jl;
     variable jdisc : jl;
@@ -127,7 +127,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PickupBehavior__m_doPickupLayer_1__pO\(this : jl; p_pickupLayerInterface : jl) return jl is
+impure function \PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface\(this : jl; p_pickupLayerInterface : jl) return jl is
     variable l_pickupLayerInterface : jl;
     variable l_pickedUpLayerInterfaceFactoryInterface : jl;
     variable l_pickedUpLayerType : jl;
@@ -153,20 +153,20 @@ begin
             exit;
         end if;
         if ((((l_pickedUpLayerType = jgetf_BEAM(l_pickedUpLayerTypeFactory)) or (l_pickedUpLayerType = jgetf_MINE(l_pickedUpLayerTypeFactory))) or (l_pickedUpLayerType = jgetf_PROJECTILE(l_pickedUpLayerTypeFactory))) or (l_pickedUpLayerType = jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory))) then
-            jdisc := \jm_add_1__hO\(this, l_pickedUpLayerInterfaceFactoryInterface);
+            jdisc := \jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface\(this, l_pickedUpLayerInterfaceFactoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
         elsif (jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) = jgetf_PART(l_pickedUpLayerTypeFactory)) then
             l_collidableDestroyableDamageableLayer := \PickupBehavior__uget_ownerLayerInterface\(this);
-            jdisc := \jm_addPart_1__hO\(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
+            jdisc := \jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface\(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
         elsif (l_pickedUpLayerType = jgetf_NONE(l_pickedUpLayerTypeFactory)) then
         else
             l_pickupProcessorInterface := l_pickedUpLayerInterfaceFactoryInterface;
-            jdisc := \jm_doPickup_1__hO\(this, l_pickupProcessorInterface);
+            jdisc := \jm_doPickup_1__hO__xPickupProcessorInterface\(this, l_pickupProcessorInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -194,7 +194,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PickupBehavior__m_add_1__pO\(this : jl; p_countedPickedUpLayerInterfaceFactoryInterface : jl) return jl is
+impure function \PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface\(this : jl; p_countedPickedUpLayerInterfaceFactoryInterface : jl) return jl is
     variable l_countedPickedUpLayerInterfaceFactoryInterface : jl;
     variable l_partIndex : jl;
     variable jdisc : jl;
@@ -204,13 +204,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addAt_2__hOI\(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
+    jdisc := \jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int\(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PickupBehavior__m_addAt_2__pOI\(this : jl; p_countedPickedUpLayerInterfaceFactoryInterface : jl; p_partIndex : jl) return jl is
+impure function \PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int\(this : jl; p_countedPickedUpLayerInterfaceFactoryInterface : jl; p_partIndex : jl) return jl is
     variable l_countedPickedUpLayerInterfaceFactoryInterface : jl;
     variable l_partIndex : jl;
     variable l_collidableDestroyableDamageableLayer : jl;
@@ -230,7 +230,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA\(this : jl; p_pickedUpLayerTypeArray : jl) return jl is
+impure function \PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA\(this : jl; p_pickedUpLayerTypeArray : jl) return jl is
     variable l_pickedUpLayerTypeArray : jl;
     variable l_collidableDestroyableDamageableLayer : jl;
     variable l_partInterfaceArray : jl;
@@ -238,9 +238,9 @@ impure function \PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory
     variable l_nextCountedLayerInterfaceFactory : jl;
     variable l_countedPickedUpLayerInterfaceFactory : jl;
     variable l_index : jl;
-    variable jfirst_N74677 : boolean;
+    variable jfirst_N74692 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N74775 : boolean;
+    variable jfirst_N74790 : boolean;
 begin
     l_pickedUpLayerTypeArray := p_pickedUpLayerTypeArray;
     l_collidableDestroyableDamageableLayer := \PickupBehavior__uget_ownerLayerInterface\(this);
@@ -252,12 +252,12 @@ begin
     l_nextCountedLayerInterfaceFactory := 0;
     l_countedPickedUpLayerInterfaceFactory := 0;
     l_index := \PickupBehavior__uget_countedIndex\(this);
-    jfirst_N74677 := true;
+    jfirst_N74692 := true;
     loop
-        if (not jfirst_N74677) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74692) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74677 := false;
+        jfirst_N74692 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -270,9 +270,9 @@ begin
             exit;
         end if;
         l_index2 := jr_alen(l_pickedUpLayerTypeArray);
-        jfirst_N74775 := true;
+        jfirst_N74790 := true;
         loop
-            jfirst_N74775 := false;
+            jfirst_N74790 := false;
             l_index2 := ji(l_index2 - 1);
             if (not (l_index2 >= 0)) then
                 exit;
@@ -301,7 +301,7 @@ impure function \PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI\
     variable l_size : jl;
     variable l_nextCountedLayerInterfaceFactory : jl;
     variable l_index : jl;
-    variable jfirst_N75310 : boolean;
+    variable jfirst_N75325 : boolean;
 begin
     l_slotIndex := p_slotIndex;
     l_currentSlot := 0;
@@ -313,12 +313,12 @@ begin
     l_size := jr_alen(l_partInterfaceArray);
     l_nextCountedLayerInterfaceFactory := 0;
     l_index := \PickupBehavior__uget_countedIndex\(this);
-    jfirst_N75310 := true;
+    jfirst_N75325 := true;
     loop
-        if (not jfirst_N75310) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75325) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75310 := false;
+        jfirst_N75325 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -330,7 +330,7 @@ begin
             if (l_currentSlot = l_slotIndex) then
                 return l_nextCountedLayerInterfaceFactory;
             else
-                l_currentSlot := ji((l_currentSlot + 1));
+                l_currentSlot := ji(l_currentSlot + 1);
             end if;
         end if;
     end loop;

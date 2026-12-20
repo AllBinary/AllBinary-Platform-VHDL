@@ -51,7 +51,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \TransformInfoPropertiesDocument__uset_document\(this, \DomDocumentFileHelper__s_createDocument_1__hO\(l_xmlFile));
+    jdisc := \TransformInfoPropertiesDocument__uset_document\(this, \DomDocumentFileHelper__s_createDocument_1__hO__xAbFile\(l_xmlFile));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -79,7 +79,7 @@ impure function \TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHas
     variable l_node : jl;
     variable l_transformInfoProperties : jl;
     variable l_index : jl;
-    variable jfirst_N71845 : boolean;
+    variable jfirst_N73143 : boolean;
     variable l_e : jl;
     variable l_commonStrings : jl;
 begin
@@ -96,7 +96,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_transformInfoNodeVector := \DomSearchHelper__s_getAllNodes_2__hSO\(jgetf_NAME(\TransformInfoData__s_getInstance_0\), l_transformInfosChildNodeList);
+        l_transformInfoNodeVector := \DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList\(jgetf_NAME(\TransformInfoData__s_getInstance_0\), l_transformInfosChildNodeList);
         if (jexc /= 0) then
             exit;
         end if;
@@ -113,12 +113,12 @@ begin
         l_node := 0;
         l_transformInfoProperties := 0;
         l_index := 0;
-        jfirst_N71845 := true;
+        jfirst_N73143 := true;
         loop
-            if (not jfirst_N71845) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N73143) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71845 := false;
+            jfirst_N73143 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -126,11 +126,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_transformInfoProperties := \jm_getInstance_1__hO\(\TransformInfoPropertiesFactory__s_getInstance_0\, l_node);
+            l_transformInfoProperties := \jm_getInstance_1__hO__xNode\(\TransformInfoPropertiesFactory__s_getInstance_0\, l_node);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_put_2__hSO\(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties);
+            jdisc := \jm_put_2__hSO__xString_TransformInfoProperties\(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties);
             if (jexc /= 0) then
                 exit;
             end if;

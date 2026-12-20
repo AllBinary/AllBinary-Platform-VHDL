@@ -53,7 +53,7 @@ begin
     end if;
     l_STATIC_BLOCK := jr_str("Static Block");
     loop
-        jdisc := \jm_putF_3__hSUS\(l_logUtil, jgetf_START(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK);
+        jdisc := \jm_putF_3__hSUS__xString_Class_String\(l_logUtil, jgetf_START(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK);
         if (jexc /= 0) then
             exit;
         end if;
@@ -61,7 +61,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_putF_3__hSUS\(l_logUtil, jgetf_END(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK);
+        jdisc := \jm_putF_3__hSUS__xString_Class_String\(l_logUtil, jgetf_END(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK);
         if (jexc /= 0) then
             exit;
         end if;

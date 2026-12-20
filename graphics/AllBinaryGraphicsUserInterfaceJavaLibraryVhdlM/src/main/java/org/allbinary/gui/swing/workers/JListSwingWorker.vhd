@@ -43,11 +43,11 @@ begin
         return 0;
     end if;
     jdisc := \JListSwingWorker__initFields\(this);
-    jdisc := \jm_setJList_1__hO\(this, l_jList);
+    jdisc := \jm_setJList_1__hO__xJList\(this, l_jList);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setListModel_1__hO\(this, l_listModel);
+    jdisc := \jm_setListModel_1__hO__xListModel\(this, l_listModel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -84,7 +84,7 @@ begin
     return \JListSwingWorker__uget_jList\(this);
     return 0;
 end function;
-impure function \JListSwingWorker__m_setJList_1__pO\(this : jl; p_jList : jl) return jl is
+impure function \JListSwingWorker__m_setJList_1__pO__xJList\(this : jl; p_jList : jl) return jl is
     variable l_jList : jl;
     variable jdisc : jl;
 begin
@@ -97,7 +97,7 @@ begin
     return \JListSwingWorker__uget_listModel\(this);
     return 0;
 end function;
-impure function \JListSwingWorker__m_setListModel_1__pO\(this : jl; p_listModel : jl) return jl is
+impure function \JListSwingWorker__m_setListModel_1__pO__xListModel\(this : jl; p_listModel : jl) return jl is
     variable l_listModel : jl;
     variable jdisc : jl;
 begin

@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl; p_yAnalogValue : jl) return jl is
+impure function \SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl; p_yAnalogValue : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable l_yAnalogValue : jl;
@@ -63,7 +63,7 @@ begin
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_gameKeyEvent := p_gameKeyEvent;
     l_yAnalogValue := p_yAnalogValue;
-    jdisc := \jm_leftTrigger_3__hOOI\(\SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer\(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue);
+    jdisc := \jm_leftTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int\(\SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer\(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue);
     if (jexc /= 0) then
         return 0;
     end if;

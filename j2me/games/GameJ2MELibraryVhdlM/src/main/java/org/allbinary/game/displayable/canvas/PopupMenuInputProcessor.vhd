@@ -75,7 +75,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PopupMenuInputProcessor__m_init_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \PopupMenuInputProcessor__m_init_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
     variable jdisc : jl;
 begin
@@ -110,7 +110,7 @@ impure function \PopupMenuInputProcessor__m_processInputList_0\(this : jl) retur
     variable l_key : jl;
     variable l_gameKeyEvent : jl;
     variable l_index : jl;
-    variable jfirst_N82819 : boolean;
+    variable jfirst_N82909 : boolean;
     variable jdisc : jl;
     variable l_e : jl;
 begin
@@ -130,12 +130,12 @@ begin
         l_key := 0;
         l_gameKeyEvent := 0;
         l_index := 0;
-        jfirst_N82819 := true;
+        jfirst_N82909 := true;
         loop
-            if (not jfirst_N82819) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N82909) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N82819 := false;
+            jfirst_N82909 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -163,7 +163,7 @@ begin
         if ((l_size > 0) or (l_motionInputsIndex >= 0)) then
             return 1;
         else
-            return ((-1));
+            return (-1);
         end if;
         exit;
     end loop;
@@ -174,7 +174,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        return ((-1));
+        return (-1);
     end if;
     if (jexc /= 0) then
         return 0;
@@ -195,7 +195,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_processMotionInput_1__hO\(this, l_motionGestureEvent);
+        jdisc := \jm_processMotionInput_1__hO__xMotionGestureEvent\(this, l_motionGestureEvent);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -207,7 +207,7 @@ begin
     return l_lastIndex;
     return 0;
 end function;
-impure function \PopupMenuInputProcessor__m_processMotionInput_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
     variable jdisc : jl;
     variable l_touchMotionGestureFactory : jl;

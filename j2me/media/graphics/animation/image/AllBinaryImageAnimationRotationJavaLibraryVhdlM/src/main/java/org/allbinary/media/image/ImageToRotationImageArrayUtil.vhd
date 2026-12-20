@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageToRotationImageArrayUtil__m_generate_3__pOII\(this : jl; p_image : jl; p_angleIncrement : jl; p_totalAngle : jl) return jl is
+impure function \ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int\(this : jl; p_image : jl; p_angleIncrement : jl; p_totalAngle : jl) return jl is
     variable l_image : jl;
     variable l_angleIncrement : jl;
     variable l_totalAngle : jl;
@@ -83,7 +83,7 @@ impure function \ImageToRotationImageArrayUtil__m_generate_3__pOII\(this : jl; p
     variable l_imageArray : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N70815 : boolean;
+    variable jfirst_N70842 : boolean;
 begin
     l_image := p_image;
     l_angleIncrement := p_angleIncrement;
@@ -102,16 +102,16 @@ begin
         return 0;
     end if;
     l_index := 1;
-    jfirst_N70815 := true;
+    jfirst_N70842 := true;
     loop
-        if (not jfirst_N70815) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70842) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70815 := false;
+        jfirst_N70842 := false;
         if (not (l_index < l_totalFrames)) then
             exit;
         end if;
-        jdisc := jr_aset(l_imageArray, l_index, \jm_createRotatedImage_2__hOI\(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))));
+        jdisc := jr_aset(l_imageArray, l_index, \jm_createRotatedImage_2__hOI__xImage_int\(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))));
         if (jexc /= 0) then
             exit;
         end if;

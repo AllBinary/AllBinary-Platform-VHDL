@@ -94,12 +94,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGameDemoPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BasicGameDemoPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(jm_getCurrentStatePaintable_0(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(jm_getCurrentStatePaintable_0(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -110,7 +110,7 @@ begin
     return \BasicGameDemoPaintable__uget_helpPaintableInterface\(this);
     return 0;
 end function;
-impure function \BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO\(this : jl; p_currentStatePaintable : jl) return jl is
+impure function \BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable\(this : jl; p_currentStatePaintable : jl) return jl is
     variable l_currentStatePaintable : jl;
     variable jdisc : jl;
 begin

@@ -192,7 +192,7 @@ begin
                     exit;
                 end if;
             end if;
-            l_myClass := \AbeClassLoader__u_defineClass_4__hSAII\(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
+            l_myClass := \AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int\(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -202,7 +202,7 @@ begin
                     exit;
                 end if;
             end if;
-            jdisc := \jm_put_2__hSO\(\AbeClassLoader__sget_classes\, l_name, l_myClass);
+            jdisc := \jm_put_2__hSO__xString_Class\(\AbeClassLoader__sget_classes\, l_name, l_myClass);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -212,7 +212,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \AbeClassLoader__u_resolveClass_1__hO\(this, l_myClass);
+        jdisc := \AbeClassLoader__u_resolveClass_1__hO__xClass\(this, l_myClass);
         if (jexc /= 0) then
             exit;
         end if;
@@ -263,7 +263,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_decrypted := \jm_decrypt_2__hOS\(\AbeClassLoader__uget_abCryptUtil\(this), l_in, \AbeClassLoader__uget_key\(this));
+        l_decrypted := \jm_decrypt_2__hOS__xFileInputStream_String\(\AbeClassLoader__uget_abCryptUtil\(this), l_in, \AbeClassLoader__uget_key\(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -279,7 +279,7 @@ begin
                 return 0;
             end if;
         end if;
-        jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_in);
+        jdisc := \jm_close_1__hO__xFileInputStream\(\StreamUtil__s_getInstance_0\, l_in);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -382,7 +382,7 @@ begin
                     exit;
                 end if;
             end if;
-            l_myClass := \AbeClassLoader__u_defineClass_4__hSAII\(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
+            l_myClass := \AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int\(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -392,7 +392,7 @@ begin
                     exit;
                 end if;
             end if;
-            jdisc := \jm_put_2__hSO\(\AbeClassLoader__sget_classes\, l_name, l_myClass);
+            jdisc := \jm_put_2__hSO__xString_Class\(\AbeClassLoader__sget_classes\, l_name, l_myClass);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -404,7 +404,7 @@ begin
                 end if;
             end if;
         end if;
-        jdisc := \AbeClassLoader__u_resolveClass_1__hO\(this, l_myClass);
+        jdisc := \AbeClassLoader__u_resolveClass_1__hO__xClass\(this, l_myClass);
         if (jexc /= 0) then
             exit;
         end if;

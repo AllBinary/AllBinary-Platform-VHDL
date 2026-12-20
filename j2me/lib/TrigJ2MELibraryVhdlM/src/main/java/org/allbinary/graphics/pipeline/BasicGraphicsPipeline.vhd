@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicGraphicsPipeline__m_setInitMatrix_1__pO\(this : jl; p_points : jl) return jl is
+impure function \BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList\(this : jl; p_points : jl) return jl is
     variable l_points : jl;
     variable jdisc : jl;
 begin
@@ -103,7 +103,7 @@ begin
     jfirst_N67185 := true;
     loop
         if (not jfirst_N67185) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67185 := false;
         if (not (l_index < l_size)) then
@@ -119,7 +119,7 @@ begin
                 exit;
             end if;
         else
-            jdisc := \jm_add_1__hO\(l_newBasicArrayList, l_secondPoint);
+            jdisc := \jm_add_1__hO__xGPoint\(l_newBasicArrayList, l_secondPoint);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -131,7 +131,7 @@ begin
     jdisc := \BasicGraphicsPipeline__uset_pointBasicArrayList\(this, l_newBasicArrayList);
     return 0;
 end function;
-impure function \BasicGraphicsPipeline__m_rotateToAngle_1__pO\(this : jl; p_angle : jl) return jl is
+impure function \BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle\(this : jl; p_angle : jl) return jl is
     variable l_angle : jl;
     variable jdisc : jl;
 begin
@@ -182,7 +182,7 @@ begin
     jfirst_N68031 := true;
     loop
         if (not jfirst_N68031) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68031 := false;
         if (not (l_index < l_size)) then
@@ -217,12 +217,12 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_newBasicArrayList, l_point);
+            jdisc := \jm_add_1__hO__xGPoint\(l_newBasicArrayList, l_point);
             if (jexc /= 0) then
                 exit;
             end if;
         else
-            jdisc := \jm_add_1__hO\(l_newBasicArrayList, l_secondPoint);
+            jdisc := \jm_add_1__hO__xGPoint\(l_newBasicArrayList, l_secondPoint);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -268,7 +268,7 @@ begin
     jfirst_N69012 := true;
     loop
         if (not jfirst_N69012) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69012 := false;
         if (not (l_index < l_size)) then
@@ -295,12 +295,12 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_newBasicArrayList, l_point);
+            jdisc := \jm_add_1__hO__xGPoint\(l_newBasicArrayList, l_point);
             if (jexc /= 0) then
                 exit;
             end if;
         else
-            jdisc := \jm_add_1__hO\(l_newBasicArrayList, l_secondPoint);
+            jdisc := \jm_add_1__hO__xGPoint\(l_newBasicArrayList, l_secondPoint);
             if (jexc /= 0) then
                 exit;
             end if;

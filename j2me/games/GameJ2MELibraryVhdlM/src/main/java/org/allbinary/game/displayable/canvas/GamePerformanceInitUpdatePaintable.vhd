@@ -73,7 +73,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -83,7 +83,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GamePerformanceInitUpdatePaintable__uset_defaultStringWidth\(this, \MyFontProcessor__s_defaultStringWidth_2__hOI\(l_font, 2));
+    jdisc := \GamePerformanceInitUpdatePaintable__uset_defaultStringWidth\(this, \MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int\(l_font, 2));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -106,7 +106,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GamePerformanceInitUpdatePaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_charArray : jl;
@@ -118,7 +118,7 @@ impure function \GamePerformanceInitUpdatePaintable__m_paint_1__pO\(this : jl; p
     variable jfirst_N71240 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\GamePerformanceInitUpdatePaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\GamePerformanceInitUpdatePaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -151,11 +151,11 @@ begin
         end if;
         l_size2 := jr_alen(l_charArray);
         l_size3 := jr_alen(l_charArray2);
-        jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(\GamePerformanceInitUpdatePaintable__uget_yArray\(this), l_index), 0);
+        jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(\GamePerformanceInitUpdatePaintable__uget_yArray\(this), l_index), 0);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray2, 0, l_size3, ji((l_size2 * \GamePerformanceInitUpdatePaintable__uget_defaultStringWidth\(this))), jr_aget(\GamePerformanceInitUpdatePaintable__uget_yArray\(this), ji((l_index + 1))), 0);
+        jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray2, 0, l_size3, ji((l_size2 * \GamePerformanceInitUpdatePaintable__uget_defaultStringWidth\(this))), jr_aget(\GamePerformanceInitUpdatePaintable__uget_yArray\(this), ji((l_index + 1))), 0);
         if (jexc /= 0) then
             exit;
         end if;

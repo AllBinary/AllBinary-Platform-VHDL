@@ -121,7 +121,7 @@ begin
     return \BaseImageAnimationFactory__uget_sequenceArray\(this);
     return 0;
 end function;
-impure function \BaseImageAnimationFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
     variable jdisc : jl;
 begin

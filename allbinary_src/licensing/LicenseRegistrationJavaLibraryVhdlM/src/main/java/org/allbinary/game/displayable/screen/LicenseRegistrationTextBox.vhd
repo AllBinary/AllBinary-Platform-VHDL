@@ -102,7 +102,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LicenseRegistrationTextBox__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable jdisc : jl;
 begin
@@ -119,11 +119,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addCommand_1__hO\(this, \LicenseRegistrationTextBox__uget_SUBMIT_COMMAND\(this));
+    jdisc := \jm_addCommand_1__hO__xCommand\(this, \LicenseRegistrationTextBox__uget_SUBMIT_COMMAND\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -208,16 +208,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \LicenseRegistrationTextBox__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LicenseRegistrationTextBox__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \CustomTextBox__m_paint_1__hO\(this, l_graphics);
+    jdisc := \CustomTextBox__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\LicenseRegistrationTextBox__uget_paintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\LicenseRegistrationTextBox__uget_paintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

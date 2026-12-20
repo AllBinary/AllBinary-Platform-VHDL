@@ -73,7 +73,7 @@ begin
     return \OpenGLESImageProcessor__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLESImageProcessor__m_translate_3__pODD\(this : jl; p_gl : jl; p_translateX : jl; p_translateY : jl) return jl is
+impure function \OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float\(this : jl; p_gl : jl; p_translateX : jl; p_translateY : jl) return jl is
     variable l_gl : jl;
     variable l_translateX : jl;
     variable l_translateY : jl;
@@ -88,20 +88,20 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLESImageProcessor__m_rotate_2__pOD\(this : jl; p_gl : jl; p_angle : jl) return jl is
+impure function \OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float\(this : jl; p_gl : jl; p_angle : jl) return jl is
     variable l_gl : jl;
     variable l_angle : jl;
     variable jdisc : jl;
 begin
     l_gl := p_gl;
     l_angle := p_angle;
-    jdisc := \jm_glRotatef_4__hDIII\(l_gl, jd((0.0 - jf(l_angle))), 0, 0, 1);
+    jdisc := \jm_glRotatef_4__hDIII\(l_gl, jd(0.0 - jf(l_angle)), 0, 0, 1);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \OpenGLESImageProcessor__m_scale_3__pODD\(this : jl; p_gl : jl; p_scaleX : jl; p_scaleY : jl) return jl is
+impure function \OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float\(this : jl; p_gl : jl; p_scaleX : jl; p_scaleY : jl) return jl is
     variable l_gl : jl;
     variable l_scaleX : jl;
     variable l_scaleY : jl;
@@ -116,7 +116,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLESImageProcessor__m_colorMask_5__pODDDD\(this : jl; p_gl : jl; p_red : jl; p_green : jl; p_blue : jl; p_alpha : jl) return jl is
+impure function \OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float\(this : jl; p_gl : jl; p_red : jl; p_green : jl; p_blue : jl; p_alpha : jl) return jl is
     variable l_gl : jl;
     variable l_red : jl;
     variable l_green : jl;

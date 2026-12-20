@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScrollOverAtHalfAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \ScrollOverAtHalfAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_ownerLayerInterface : jl;
     variable l_x : jl;
@@ -103,13 +103,13 @@ begin
             return 0;
         end if;
     end if;
-    if (l_x < ji((0 - l_halfWidth))) then
+    if (l_x < ji(0 - l_halfWidth)) then
         jdisc := \jm_setPosition_3__hIII\(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) - l_halfWidth)), l_y, jm_getZP_0(l_ownerLayerInterface));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    if (l_y < ji((0 - l_halfHeight))) then
+    if (l_y < ji(0 - l_halfHeight)) then
         jdisc := \jm_setPosition_3__hIII\(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) - l_halfHeight)), jm_getZP_0(l_ownerLayerInterface));
         if (jexc /= 0) then
             return 0;

@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PlatformTextureBaseFactory__m_load_6__pOIIOIZ\(this : jl; p_gl : jl; p_target : jl; p_level : jl; p_image : jl; p_border : jl; p_flip : jl) return jl is
+impure function \PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean\(this : jl; p_gl : jl; p_target : jl; p_level : jl; p_image : jl; p_border : jl; p_flip : jl) return jl is
     variable l_gl : jl;
     variable l_target : jl;
     variable l_level : jl;

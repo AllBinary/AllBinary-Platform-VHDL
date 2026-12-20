@@ -87,7 +87,7 @@ begin
     return \ImageArrayRotationUtil__sget_instance\;
     return 0;
 end function;
-impure function \ImageArrayRotationUtil__m_process_3__pOSO\(this : jl; p_imageProcessorInput : jl; p_input : jl; p_visitor : jl) return jl is
+impure function \ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor\(this : jl; p_imageProcessorInput : jl; p_input : jl; p_visitor : jl) return jl is
     variable l_imageProcessorInput : jl;
     variable l_input : jl;
     variable l_visitor : jl;
@@ -103,7 +103,7 @@ begin
     l_visitor := p_visitor;
     l_totalAngle := 0;
     if (l_input = jgetf_UP(\ImageArrayRotationUtil__uget_commonStrings\(this))) then
-        l_totalAngle := \Integer__s_valueOf_1__hI\(((-90)));
+        l_totalAngle := \Integer__s_valueOf_1__hI\((-90));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -127,7 +127,7 @@ begin
     jfirst_N68476 := true;
     loop
         if (not jfirst_N68476) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68476 := false;
         if (not (l_index < jr_alen(l_bufferedImageArray))) then
@@ -141,7 +141,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_visit_3__hOSI\(l_visitor, l_generatedBufferedImage, l_input, l_index);
+        jdisc := \jm_visit_3__hOSI__xBufferedImage_String_int\(l_visitor, l_generatedBufferedImage, l_input, l_index);
         if (jexc /= 0) then
             exit;
         end if;

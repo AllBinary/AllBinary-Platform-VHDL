@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UniformTextureOpenGLProcessor__m_process_3__pOOI\(this : jl; p_gl : jl; p_unused : jl; p_index : jl) return jl is
+impure function \UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int\(this : jl; p_gl : jl; p_unused : jl; p_index : jl) return jl is
     variable l_gl : jl;
     variable l_unused : jl;
     variable l_index : jl;

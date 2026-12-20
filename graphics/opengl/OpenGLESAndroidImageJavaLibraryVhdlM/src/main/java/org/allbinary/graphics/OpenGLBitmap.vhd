@@ -42,7 +42,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLBitmap__m_getPixels_7__pAIIIIII\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
+impure function \OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
     variable l_pixels : jl;
     variable l_offset : jl;
     variable l_stride : jl;
@@ -59,13 +59,13 @@ begin
     l_y := p_y;
     l_width := p_width;
     l_height := p_height;
-    jdisc := \jm_getPixels_7__hAIIIIII\(\OpenGLBitmap__uget_bitmap\(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+    jdisc := \jm_getPixels_7__hAIIIIII__xintA_int_int_int_int_int_int\(\OpenGLBitmap__uget_bitmap\(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \OpenGLBitmap__m_setPixels_7__pAIIIIII\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
+impure function \OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
     variable l_pixels : jl;
     variable l_offset : jl;
     variable l_stride : jl;
@@ -82,7 +82,7 @@ begin
     l_y := p_y;
     l_width := p_width;
     l_height := p_height;
-    jdisc := \jm_setPixels_7__hAIIIIII\(\OpenGLBitmap__uget_bitmap\(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+    jdisc := \jm_setPixels_7__hAIIIIII__xintA_int_int_int_int_int_int\(\OpenGLBitmap__uget_bitmap\(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
     if (jexc /= 0) then
         return 0;
     end if;

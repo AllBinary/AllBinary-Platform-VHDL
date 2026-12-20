@@ -56,19 +56,19 @@ begin
     end if;
     return this;
 end function;
-impure function \CategoriesView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CategoriesView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_childArray : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N67865 : boolean;
+    variable jfirst_N68993 : boolean;
     variable l_childCategoryInterface : jl;
     variable l_childCategoryNode : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_node := \jm_toXmlNode_1__hO\(\CategoryView__new_1\(\CategoriesView__uget_categoryInterface\(this)), l_document);
+    l_node := \jm_toXmlNode_1__hO__xDocument\(\CategoryView__new_1\(\CategoriesView__uget_categoryInterface\(this)), l_document);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,12 +78,12 @@ begin
     end if;
     l_size := jr_alen(l_childArray);
     l_i := 0;
-    jfirst_N67865 := true;
+    jfirst_N68993 := true;
     loop
-        if (not jfirst_N67865) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N68993) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N67865 := false;
+        jfirst_N68993 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -91,11 +91,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_childCategoryNode := \jm_toXmlNode_1__hO\(\CategoriesView__new_1\(l_childCategoryInterface), l_document);
+        l_childCategoryNode := \jm_toXmlNode_1__hO__xDocument\(\CategoriesView__new_1\(l_childCategoryInterface), l_document);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_node, l_childCategoryNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_childCategoryNode);
         if (jexc /= 0) then
             exit;
         end if;

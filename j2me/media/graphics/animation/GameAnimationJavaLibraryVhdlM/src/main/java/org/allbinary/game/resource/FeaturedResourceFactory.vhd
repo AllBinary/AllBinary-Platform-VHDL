@@ -124,7 +124,7 @@ begin
     jfirst_N68986 := true;
     loop
         if (not jfirst_N68986) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68986 := false;
         if (not (l_index < l_size)) then
@@ -241,16 +241,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \FeaturedResourceFactory__m_add_1__pO\(this : jl; p_featureInterface : jl) return jl is
+impure function \FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface\(this : jl; p_featureInterface : jl) return jl is
     variable l_featureInterface : jl;
     variable jdisc : jl;
 begin
     l_featureInterface := p_featureInterface;
-    jdisc := \jm_putF_3__hSOS\(\FeaturedResourceFactory__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START_LABEL(\CommonLabels__s_getInstance_0\)), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_featureInterface))), this, jgetf_ADD(\FeaturedResourceFactory__uget_commonStrings\(this)));
+    jdisc := \jm_putF_3__hSOS\(\FeaturedResourceFactory__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START_LABEL(\CommonLabels__s_getInstance_0\)), \jm_toString_1__hO__xGameFeatureControlledInterface\(\StringUtil__s_getInstance_0\, l_featureInterface))), this, jgetf_ADD(\FeaturedResourceFactory__uget_commonStrings\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\FeaturedResourceFactory__uget_list\(this), l_featureInterface);
+    jdisc := \jm_add_1__hO__xGameFeatureControlledInterface\(\FeaturedResourceFactory__uget_list\(this), l_featureInterface);
     if (jexc /= 0) then
         return 0;
     end if;

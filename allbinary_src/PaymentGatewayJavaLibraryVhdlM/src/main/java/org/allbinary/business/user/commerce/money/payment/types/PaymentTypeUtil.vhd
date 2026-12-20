@@ -162,12 +162,12 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentTypeUtil__m_add_1__pO\(this : jl; p_paymentType : jl) return jl is
+impure function \PaymentTypeUtil__m_add_1__pO__xPaymentType\(this : jl; p_paymentType : jl) return jl is
     variable l_paymentType : jl;
     variable jdisc : jl;
 begin
     l_paymentType := p_paymentType;
-    jdisc := \jm_add_1__hO\(\PaymentTypeUtil__uget_paymentTypeVector\(this), l_paymentType);
+    jdisc := \jm_add_1__hO__xPaymentType\(\PaymentTypeUtil__uget_paymentTypeVector\(this), l_paymentType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -177,7 +177,7 @@ impure function \PaymentTypeUtil__m_get_1__pS\(this : jl; p_paymentTypeString : 
     variable l_paymentTypeString : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N72947 : boolean;
+    variable jfirst_N74245 : boolean;
     variable l_paymentType : jl;
     variable jdisc : jl;
 begin
@@ -187,12 +187,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N72947 := true;
+    jfirst_N74245 := true;
     loop
-        if (not jfirst_N72947) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N74245) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N72947 := false;
+        jfirst_N74245 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -222,7 +222,7 @@ impure function \PaymentTypeUtil__m_initDefault_1__pS\(this : jl; p_storeName : 
     variable l_document : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N73966 : boolean;
+    variable jfirst_N75264 : boolean;
     variable l_node : jl;
     variable l_defaultPaymentGatewayNode : jl;
     variable l_defaultPaymentGatewayNodeValue : jl;
@@ -263,7 +263,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_data := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_abPath);
+        l_data := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_abPath);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -276,12 +276,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N73966 := true;
+        jfirst_N75264 := true;
         loop
-            if (not jfirst_N73966) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N75264) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N73966 := false;
+            jfirst_N75264 := false;
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 exit;
             end if;
@@ -293,7 +293,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_defaultPaymentGatewayNodeValue := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_defaultPaymentGatewayNode);
+            l_defaultPaymentGatewayNodeValue := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_defaultPaymentGatewayNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -337,19 +337,19 @@ begin
     end if;
     return 0;
 end function;
-impure function \PaymentTypeUtil__m_isContain_1__pO\(this : jl; p_paymentType : jl) return jl is
+impure function \PaymentTypeUtil__m_isContain_1__pO__xPaymentType\(this : jl; p_paymentType : jl) return jl is
     variable l_paymentType : jl;
 begin
     l_paymentType := p_paymentType;
-    return \jm_contains_1__hO\(\PaymentTypeUtil__uget_paymentTypeVector\(this), l_paymentType);
+    return \jm_contains_1__hO__xPaymentType\(\PaymentTypeUtil__uget_paymentTypeVector\(this), l_paymentType);
     return 0;
 end function;
-impure function \PaymentTypeUtil__m_difference_1__pO\(this : jl; p_a_PaymentTypeVector : jl) return jl is
+impure function \PaymentTypeUtil__m_difference_1__pO__xBasicArrayList\(this : jl; p_a_PaymentTypeVector : jl) return jl is
     variable l_a_PaymentTypeVector : jl;
     variable l_diff : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N74984 : boolean;
+    variable jfirst_N76282 : boolean;
     variable l_paymentType : jl;
     variable jdisc : jl;
 begin
@@ -363,12 +363,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N74984 := true;
+    jfirst_N76282 := true;
     loop
-        if (not jfirst_N74984) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N76282) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N74984 := false;
+        jfirst_N76282 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -376,8 +376,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(jnot(\jm_contains_1__hO\(l_a_PaymentTypeVector, l_paymentType))) then
-            jdisc := \jm_add_1__hO\(l_diff, l_paymentType);
+        if jt(jnot(\jm_contains_1__hO__xPaymentType\(l_a_PaymentTypeVector, l_paymentType))) then
+            jdisc := \jm_add_1__hO__xPaymentType\(l_diff, l_paymentType);
             if (jexc /= 0) then
                 exit;
             end if;

@@ -82,7 +82,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \StreetAddress__uset_name\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_nameNode));
+    jdisc := \StreetAddress__uset_name\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_nameNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -90,7 +90,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \StreetAddress__uset_street\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_streetNode));
+    jdisc := \StreetAddress__uset_street\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_streetNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -98,7 +98,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \StreetAddress__uset_city\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_cityNode));
+    jdisc := \StreetAddress__uset_city\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_cityNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -106,7 +106,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \StreetAddress__uset_state\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_stateNode));
+    jdisc := \StreetAddress__uset_state\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_stateNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -114,7 +114,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \StreetAddress__uset_code\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_codeNode));
+    jdisc := \StreetAddress__uset_code\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_codeNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -122,7 +122,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \StreetAddress__uset_country\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_countryNode));
+    jdisc := \StreetAddress__uset_country\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_countryNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -588,7 +588,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \StreetAddress__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \StreetAddress__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable jdisc : jl;
@@ -601,7 +601,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_node, \jm_toXmlNode_1__hO\(this, l_document));
+        jdisc := \jm_appendChild_1__hO\(l_node, \jm_toXmlNode_1__hO__xDocument\(this, l_document));
         if (jexc /= 0) then
             exit;
         end if;
@@ -667,7 +667,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \StreetAddress__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \StreetAddress__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_stringUtil : jl;
     variable l_hashMap : jl;
@@ -676,7 +676,7 @@ impure function \StreetAddress__m_toXmlNode_1__pO\(this : jl; p_document : jl) r
     variable l_size : jl;
     variable l_node : jl;
     variable l_i : jl;
-    variable jfirst_N77957 : boolean;
+    variable jfirst_N79255 : boolean;
     variable l_name : jl;
     variable l_value : jl;
     variable jdisc : jl;
@@ -704,12 +704,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N77957 := true;
+    jfirst_N79255 := true;
     loop
-        if (not jfirst_N77957) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N79255) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N77957 := false;
+        jfirst_N79255 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -717,11 +717,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_value := \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashMap, l_name));
+        l_value := \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashMap, l_name));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, l_name, l_value));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, l_name, l_value));
         if (jexc /= 0) then
             exit;
         end if;

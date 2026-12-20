@@ -87,7 +87,7 @@ begin
     return l_value;
     return 0;
 end function;
-impure function \DisplayPointScalar__m_process_1__pO\(this : jl; p_point : jl) return jl is
+impure function \DisplayPointScalar__m_process_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
 begin
     l_point := p_point;

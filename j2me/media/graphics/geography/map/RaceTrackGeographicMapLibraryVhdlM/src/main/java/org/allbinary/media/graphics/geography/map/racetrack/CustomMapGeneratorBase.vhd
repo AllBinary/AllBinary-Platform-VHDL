@@ -68,7 +68,7 @@ begin
     l_column := p_column;
     l_row := p_row;
     l_currentType := p_currentType;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

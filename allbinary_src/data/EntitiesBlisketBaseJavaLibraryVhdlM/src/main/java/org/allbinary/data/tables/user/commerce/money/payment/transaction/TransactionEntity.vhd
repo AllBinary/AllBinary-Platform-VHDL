@@ -80,7 +80,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hSO\(l_whereHashMap, \OrderData__sget_ID\, l_orderNumber);
+        jdisc := \jm_put_2__hSO__xString_String\(l_whereHashMap, \OrderData__sget_ID\, l_orderNumber);
         if (jexc /= 0) then
             exit;
         end if;
@@ -88,7 +88,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_deleteWhere_1__hO\(this, l_whereHashMap);
+        jdisc := \AbSqlBean__m_deleteWhere_1__hO__xHashMap\(this, l_whereHashMap);
         if (jexc /= 0) then
             exit;
         end if;
@@ -115,7 +115,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TransactionEntity__m_add_3__pSSO\(this : jl; p_userName : jl; p_orderNumber : jl; p_paymentTransactionInterface : jl) return jl is
+impure function \TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface\(this : jl; p_userName : jl; p_orderNumber : jl; p_paymentTransactionInterface : jl) return jl is
     variable l_userName : jl;
     variable l_orderNumber : jl;
     variable l_paymentTransactionInterface : jl;
@@ -161,7 +161,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;

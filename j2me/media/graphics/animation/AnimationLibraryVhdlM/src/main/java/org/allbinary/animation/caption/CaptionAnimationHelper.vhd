@@ -100,14 +100,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \CaptionAnimationHelper__m_update_2__pSO\(this : jl; p_message : jl; p_basicColor : jl) return jl is
+impure function \CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor\(this : jl; p_message : jl; p_basicColor : jl) return jl is
     variable l_message : jl;
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_message := p_message;
     l_basicColor := p_basicColor;
-    jdisc := \jm_setBasicColorP_1__hO\(\CaptionAnimationHelper__uget_textAnimation\(this), l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(\CaptionAnimationHelper__uget_textAnimation\(this), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -122,7 +122,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CaptionAnimationHelper__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -131,7 +131,7 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_paintXY_3__hOII\(\CaptionAnimationHelper__uget_animation\(this), l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\CaptionAnimationHelper__uget_animation\(this), l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;

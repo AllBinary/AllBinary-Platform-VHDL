@@ -126,7 +126,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HorizontaRotationManeuverAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_rotationAnimationInterface : jl;
     variable l_angleIncrementInfo : jl;
@@ -258,7 +258,7 @@ impure function \HorizontaRotationManeuverAI__m_accelerate_0\(this : jl) return 
     variable jdisc : jl;
 begin
     if (\HorizontaRotationManeuverAI__uget_currentSpeedDivisor\(this) > 1) then
-        jdisc := \HorizontaRotationManeuverAI__uset_currentSpeedDivisor\(this, ji((\HorizontaRotationManeuverAI__uget_currentSpeedDivisor\(this) - 1)));
+        jdisc := \HorizontaRotationManeuverAI__uset_currentSpeedDivisor\(this, ji(\HorizontaRotationManeuverAI__uget_currentSpeedDivisor\(this) - 1));
     end if;
     return 0;
 end function;

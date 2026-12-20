@@ -115,7 +115,7 @@ impure function \LicenseServerInitFileUtil__m_write_0\(this : jl) return jl is
     variable l_b : jl;
     variable l_index : jl;
     variable l_e : jl;
-    variable jsave_N71670 : jl;
+    variable jsave_N72461 : jl;
 begin
     l_fileOutputStream := \LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM\(this);
     loop
@@ -150,14 +150,14 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if (l_b = ((-1))) then
+            if (l_b = (-1)) then
                 exit;
             end if;
             jdisc := \jm_write_1__hI\(l_fileOutputStream, l_b);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end loop;
         if (jexc /= 0) then
             exit;
@@ -180,14 +180,14 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N71670 := jexc;
+    jsave_N72461 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_fileOutputStream);
+    jdisc := \jm_close_1__hO__xOutputStream\(\StreamUtil__s_getInstance_0\, l_fileOutputStream);
     if (jexc /= 0) then
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N71670;
+        jexc := jsave_N72461;
     end if;
     if (jexc /= 0) then
         return 0;

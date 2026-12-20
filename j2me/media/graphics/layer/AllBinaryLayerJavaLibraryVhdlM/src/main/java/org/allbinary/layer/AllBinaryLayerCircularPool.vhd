@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI\(this : jl; p_allbinaryLayerFactoryInterface : jl; p_total : jl) return jl is
+impure function \AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int\(this : jl; p_allbinaryLayerFactoryInterface : jl; p_total : jl) return jl is
     variable l_allbinaryLayerFactoryInterface : jl;
     variable l_total : jl;
     variable jdisc : jl;
@@ -73,7 +73,7 @@ begin
     jfirst_N66933 := true;
     loop
         if (not jfirst_N66933) then
-            l_localIndex := ji((l_localIndex + 1));
+            l_localIndex := ji(l_localIndex + 1);
         end if;
         jfirst_N66933 := false;
         if (not (l_localIndex < l_total)) then

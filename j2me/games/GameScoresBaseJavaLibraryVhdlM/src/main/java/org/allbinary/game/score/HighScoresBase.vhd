@@ -58,7 +58,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoresBase__m_fetchHighScores_2__pOO\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl) return jl is
+impure function \HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl) return jl is
     variable l_gameInfo : jl;
     variable l_highScoresResultsListener : jl;
     variable jdisc : jl;
@@ -71,7 +71,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresBase__m_fetchHighScoresPreload_3__pOOZ\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl; p_preload : jl) return jl is
+impure function \HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl; p_preload : jl) return jl is
     variable l_gameInfo : jl;
     variable l_highScoresResultsListener : jl;
     variable l_preload : jl;

@@ -90,7 +90,7 @@ begin
     return \BasicEmailInfo__uget_emailServerConfigurationInterface\(this);
     return 0;
 end function;
-impure function \BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO\(this : jl; p_emailServerConfigurationInterface : jl) return jl is
+impure function \BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface\(this : jl; p_emailServerConfigurationInterface : jl) return jl is
     variable l_emailServerConfigurationInterface : jl;
     variable jdisc : jl;
 begin

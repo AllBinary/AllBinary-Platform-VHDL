@@ -88,13 +88,13 @@ begin
     end if;
     return this;
 end function;
-impure function \LayerManagerEventHandler__m_addListener_1__pO\(this : jl; p_layerManagerEventListener : jl) return jl is
+impure function \LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener\(this : jl; p_layerManagerEventListener : jl) return jl is
     variable l_layerManagerEventListener : jl;
     variable jdisc : jl;
 begin
     l_layerManagerEventListener := p_layerManagerEventListener;
-    if jt(jnot(\jm_contains_1__hO\(\LayerManagerEventHandler__uget_list\(this), l_layerManagerEventListener))) then
-        jdisc := \jm_add_1__hO\(\LayerManagerEventHandler__uget_list\(this), l_layerManagerEventListener);
+    if jt(jnot(\jm_contains_1__hO__xLayerManagerEventListener\(\LayerManagerEventHandler__uget_list\(this), l_layerManagerEventListener))) then
+        jdisc := \jm_add_1__hO__xLayerManagerEventListener\(\LayerManagerEventHandler__uget_list\(this), l_layerManagerEventListener);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -114,22 +114,22 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerManagerEventHandler__m_removeListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\LayerManagerEventHandler__uget_list\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xEventListenerInterface\(\LayerManagerEventHandler__uget_list\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_removeListener_1__hO\(this, l_eventListenerInterface);
+    jdisc := \BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface\(this, l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \LayerManagerEventHandler__m_fireEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable l_index : jl;
     variable jfirst_N68378 : boolean;
@@ -151,7 +151,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_onCreateLayerManagerEvent_1__hO\(l_layerManagerEventListener, l_eventObject);
+            jdisc := \jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent\(l_layerManagerEventListener, l_eventObject);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -172,13 +172,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_fireEvent_1__hO\(this, l_eventObject);
+    jdisc := \BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject\(this, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \LayerManagerEventHandler__m_fireDeleteEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable l_index : jl;
     variable jfirst_N68870 : boolean;
@@ -204,7 +204,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_onDeleteLayerManagerEvent_1__hO\(l_layerManagerEventListener, l_eventObject);
+            jdisc := \jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent\(l_layerManagerEventListener, l_eventObject);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -236,7 +236,7 @@ begin
                 exit;
             end if;
             l_layerManagerEventListenerInterface := (l_eventListenerInterface);
-            jdisc := \jm_onDeleteLayerManagerEvent_1__hO\(l_layerManagerEventListenerInterface, l_eventObject);
+            jdisc := \jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent\(l_layerManagerEventListenerInterface, l_eventObject);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -253,14 +253,14 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_listenerIndex := ji((l_listenerIndex + 1));
+        l_listenerIndex := ji(l_listenerIndex + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \LayerManagerEventHandler__m_process_2__pOO\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
+impure function \LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventObject : jl;
     variable l_eventListenerInterface : jl;
     variable l_layerManagerEventListenerInterface : jl;
@@ -269,7 +269,7 @@ begin
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_layerManagerEventListenerInterface := (l_eventListenerInterface);
-    jdisc := \jm_onCreateLayerManagerEvent_1__hO\(l_layerManagerEventListenerInterface, l_eventObject);
+    jdisc := \jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent\(l_layerManagerEventListenerInterface, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -73,7 +73,7 @@ begin
     return \ParentInventoryTagHelper__sget_instance\;
     return 0;
 end function;
-impure function \ParentInventoryTagHelper__m_isValid_2__pOO\(this : jl; p_tagClass : jl; p_parentTag : jl) return jl is
+impure function \ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag\(this : jl; p_tagClass : jl; p_parentTag : jl) return jl is
     variable l_tagClass : jl;
     variable l_parentTag : jl;
     variable jdisc : jl;

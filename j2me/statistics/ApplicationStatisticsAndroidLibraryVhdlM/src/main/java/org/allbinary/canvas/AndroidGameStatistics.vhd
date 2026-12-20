@@ -67,7 +67,7 @@ begin
     jfirst_N66951 := true;
     loop
         if (not jfirst_N66951) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66951 := false;
         if (not (l_index < jr_alen(\AndroidGameStatistics__uget_ANDROID_STRING_ARRAY\(this)))) then
@@ -95,7 +95,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AndroidGameStatistics__m_initView_1__pO\(this : jl; p_view : jl) return jl is
+impure function \AndroidGameStatistics__m_initView_1__pO__xView\(this : jl; p_view : jl) return jl is
     variable l_view : jl;
     variable jdisc : jl;
 begin
@@ -141,7 +141,7 @@ begin
     jfirst_N67467 := true;
     loop
         if (not jfirst_N67467) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67467 := false;
         if (not (l_index < jr_alen(l_stringArray))) then

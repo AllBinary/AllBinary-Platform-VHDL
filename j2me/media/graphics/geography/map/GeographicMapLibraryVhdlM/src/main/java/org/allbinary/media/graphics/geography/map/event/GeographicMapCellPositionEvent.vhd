@@ -63,18 +63,18 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapCellPositionEvent__m_init_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \GeographicMapCellPositionEvent__m_init_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
     l_anyType := p_anyType;
-    jdisc := \jm_setSource_1__hO\(this, l_anyType);
+    jdisc := \jm_setSource_1__hO__xAny\(this, l_anyType);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin

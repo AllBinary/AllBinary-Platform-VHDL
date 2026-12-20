@@ -30,11 +30,11 @@ end function;
 impure function \InventorySearchLoopInfo__initFields\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \InventorySearchLoopInfo__uset_lastPage\(this, ((-1)));
+    jdisc := \InventorySearchLoopInfo__uset_lastPage\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \InventorySearchLoopInfo__uset_currentPage\(this, ((-1)));
+    jdisc := \InventorySearchLoopInfo__uset_currentPage\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;

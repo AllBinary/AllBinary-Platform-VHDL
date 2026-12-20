@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ValidationOnlyTempUtil__m_view_1__pO\(this : jl; p_validationComponentInterface : jl) return jl is
+impure function \ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface\(this : jl; p_validationComponentInterface : jl) return jl is
     variable l_validationComponentInterface : jl;
     variable l_commonStrings : jl;
     variable jdisc : jl;

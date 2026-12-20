@@ -58,11 +58,11 @@ begin
         return 0;
     end if;
     jdisc := \WaypointLayer__initFields\(this);
-    jdisc := \jm_setCollidableInferface_1__hO\(this, \CollidableWaypointBehavior__new_1\(1));
+    jdisc := \jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior\(this, \CollidableWaypointBehavior__new_1\(1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setWaypoint_1__hO\(jm_getWaypointBehavior_0(this), \Waypoint__new_2\(this, \AttackSound__s_getInstance_0\));
+    jdisc := \jm_setWaypoint_1__hO__xWaypoint\(jm_getWaypointBehavior_0(this), \Waypoint__new_2\(this, \AttackSound__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -84,32 +84,32 @@ begin
     end if;
     return this;
 end function;
-impure function \WaypointLayer__m_construct_1__pO\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
+impure function \WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable jdisc : jl;
 begin
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
     jdisc := \WaypointLayer__uset_percentCompleteP\(this, 100);
-    jdisc := \jm_initVisibility_1__hO\(this, l_rtsPlayerLayerInterface);
+    jdisc := \jm_initVisibility_1__hO__xRTSPlayerLayerInterface\(this, l_rtsPlayerLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WaypointLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \WaypointLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
     if jt(jm_isVisible_0(this)) then
-        jdisc := \AdvancedRTSGameLayer__m_paint_1__hO\(this, l_graphics);
+        jdisc := \AdvancedRTSGameLayer__m_paint_1__hO__xGraphics\(this, l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \WaypointLayer__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
     variable l_e : jl;

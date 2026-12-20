@@ -57,7 +57,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO\(this : jl; p_hashtable : jl; p_artificialIntelligenceInterface : jl; p_ownerLayerInterface : jl; p_gameInput : jl) return jl is
+impure function \NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput\(this : jl; p_hashtable : jl; p_artificialIntelligenceInterface : jl; p_ownerLayerInterface : jl; p_gameInput : jl) return jl is
     variable l_hashtable : jl;
     variable l_artificialIntelligenceInterface : jl;
     variable l_ownerLayerInterface : jl;
@@ -65,13 +65,13 @@ impure function \NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO\(this
     variable l_integerArray : jl;
     variable l_list : jl;
     variable l_index : jl;
-    variable jfirst_N71220 : boolean;
+    variable jfirst_N71278 : boolean;
     variable l_integerCanBeNull : jl;
     variable jdisc : jl;
     variable l_stringBuffer : jl;
     variable l_commonStrings : jl;
     variable l_numberOnSameTeam : jl;
-    variable jfirst_N71984 : boolean;
+    variable jfirst_N72042 : boolean;
 begin
     l_hashtable := p_hashtable;
     l_artificialIntelligenceInterface := p_artificialIntelligenceInterface;
@@ -86,23 +86,23 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71220 := true;
+    jfirst_N71278 := true;
     loop
-        if (not jfirst_N71220) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71278) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71220 := false;
+        jfirst_N71278 := false;
         if (not (l_index < jr_alen(l_integerArray))) then
             exit;
         end if;
-        l_integerCanBeNull := \jm_get_1__hO\(l_hashtable, jr_aget(l_integerArray, l_index));
+        l_integerCanBeNull := \jm_get_1__hO__xAny\(l_hashtable, jr_aget(l_integerArray, l_index));
         if (jexc /= 0) then
             exit;
         end if;
         if (l_integerCanBeNull = 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_list, l_integerCanBeNull);
+        jdisc := \jm_add_1__hO__xAny\(l_list, l_integerCanBeNull);
         if (jexc /= 0) then
             exit;
         end if;
@@ -159,12 +159,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71984 := true;
+    jfirst_N72042 := true;
     loop
-        if (not jfirst_N71984) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72042) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71984 := false;
+        jfirst_N72042 := false;
         if (not (l_index < jr_alen(l_numberOnSameTeam))) then
             exit;
         end if;

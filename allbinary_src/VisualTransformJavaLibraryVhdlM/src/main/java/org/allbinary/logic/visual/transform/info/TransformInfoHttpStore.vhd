@@ -109,7 +109,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_setStoreName_1__hO\(this, \jm_get_1__hS\(l_databaseHashMap, jgetf_NAME(\StoreFrontData__s_getInstance_0\)));
+    jdisc := \jm_setStoreName_1__hO__xString\(this, \jm_get_1__hS\(l_databaseHashMap, jgetf_NAME(\StoreFrontData__s_getInstance_0\)));
     if (jexc /= 0) then
         return 0;
     end if;

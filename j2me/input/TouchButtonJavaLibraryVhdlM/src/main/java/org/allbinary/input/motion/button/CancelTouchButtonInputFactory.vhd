@@ -83,7 +83,7 @@ begin
     jfirst_N67580 := true;
     loop
         if (not jfirst_N67580) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N67580 := false;
         if (not (l_index >= 0)) then
@@ -127,7 +127,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CancelTouchButtonInputFactory__m_getCancel_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;

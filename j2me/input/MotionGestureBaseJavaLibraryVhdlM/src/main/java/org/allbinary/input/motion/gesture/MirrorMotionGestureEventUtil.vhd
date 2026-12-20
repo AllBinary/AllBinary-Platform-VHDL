@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI\(this : jl; p_motionGestureEvent : jl; p_halfWidth : jl) return jl is
+impure function \MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int\(this : jl; p_motionGestureEvent : jl; p_halfWidth : jl) return jl is
     variable l_motionGestureEvent : jl;
     variable l_halfWidth : jl;
     variable l_event : jl;
@@ -109,11 +109,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPreviousPoint_1__hO\(l_event, l_mirroredPreviousPoint);
+    jdisc := \jm_setPreviousPoint_1__hO__xGPoint\(l_event, l_mirroredPreviousPoint);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCurrentPoint_1__hO\(l_event, l_mirroredCurrentPoint);
+    jdisc := \jm_setCurrentPoint_1__hO__xGPoint\(l_event, l_mirroredCurrentPoint);
     if (jexc /= 0) then
         return 0;
     end if;

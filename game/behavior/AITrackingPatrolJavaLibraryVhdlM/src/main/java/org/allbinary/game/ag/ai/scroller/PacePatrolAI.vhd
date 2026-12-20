@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PacePatrolAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
     variable l_direction : jl;
@@ -136,7 +136,7 @@ impure function \PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0\(this : 
     variable l_directionCompositeInterface : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79276 : boolean;
+    variable jfirst_N79412 : boolean;
     variable l_x : jl;
     variable l_y : jl;
     variable l_yDistance : jl;
@@ -161,12 +161,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N79276 := true;
+    jfirst_N79412 := true;
     loop
-        if (not jfirst_N79276) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79412) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79276 := false;
+        jfirst_N79412 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -226,7 +226,7 @@ impure function \PacePatrolAI__m_disable_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \PacePatrolAI__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -237,7 +237,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PacePatrolAI__m_onMovement_1__pO\(this : jl; p_trackingEvent : jl) return jl is
+impure function \PacePatrolAI__m_onMovement_1__pO__xTrackingEvent\(this : jl; p_trackingEvent : jl) return jl is
     variable l_trackingEvent : jl;
     variable jdisc : jl;
 begin
@@ -246,7 +246,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\PacePatrolAI__uget_trackingList\(this), l_trackingEvent);
+    jdisc := \jm_add_1__hO__xTrackingEvent\(\PacePatrolAI__uget_trackingList\(this), l_trackingEvent);
     if (jexc /= 0) then
         return 0;
     end if;

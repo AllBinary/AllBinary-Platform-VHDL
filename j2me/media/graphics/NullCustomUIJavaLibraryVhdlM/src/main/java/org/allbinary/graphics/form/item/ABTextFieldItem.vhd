@@ -93,13 +93,13 @@ begin
     return jm_getHeight_0(\ABTextFieldItem__uget_font\(this));
     return 0;
 end function;
-impure function \ABTextFieldItem__m_setBackgroundBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
 begin
     l_basicColor := p_basicColor;
     return 0;
 end function;
-impure function \ABTextFieldItem__m_setForegroundBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
 begin
     l_basicColor := p_basicColor;

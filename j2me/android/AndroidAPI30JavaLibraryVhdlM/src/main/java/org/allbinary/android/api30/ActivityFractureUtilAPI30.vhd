@@ -73,7 +73,7 @@ begin
     return \ActivityFractureUtilAPI30__sget_instance30\;
     return 0;
 end function;
-impure function \ActivityFractureUtilAPI30__m_setFullScreen_1__pO\(this : jl; p_activity : jl) return jl is
+impure function \ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity\(this : jl; p_activity : jl) return jl is
     variable l_activity : jl;
     variable l_window : jl;
     variable l_windowInsetsController : jl;

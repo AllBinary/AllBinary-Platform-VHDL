@@ -43,7 +43,7 @@ impure function \GameInputProcessorComposite__init_2\(this : jl; p_name : jl; p_
 begin
     l_name := p_name;
     l_gameInputProcessorInterface := p_gameInputProcessorInterface;
-    jdisc := \PlayerGameInput__init_3\(this, \BasicArrayListD__new_0\, \BasicArrayListD__new_0\, ((-1)));
+    jdisc := \PlayerGameInput__init_3\(this, \BasicArrayListD__new_0\, \BasicArrayListD__new_0\, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -74,7 +74,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_onInput_1__hO\(\GameInputProcessorComposite__uget_gameInputProcessorInterface\(this), l_list);
+        jdisc := \jm_onInput_1__hO__xBasicArrayList\(\GameInputProcessorComposite__uget_gameInputProcessorInterface\(this), l_list);
         if (jexc /= 0) then
             exit;
         end if;

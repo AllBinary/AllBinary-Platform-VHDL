@@ -58,11 +58,11 @@ begin
         return 0;
     end if;
     loop
-        l_audioInputStream := \AudioSystem__s_getAudioInputStream_1__hO\(l_inputStream);
+        l_audioInputStream := \AudioSystem__s_getAudioInputStream_1__hO__xInputStream\(l_inputStream);
         if (jexc /= 0) then
             exit;
         end if;
-        l_clip := \jm_create_1__hO\(this, l_audioInputStream);
+        l_clip := \jm_create_1__hO__xAudioInputStream\(this, l_audioInputStream);
         if (jexc /= 0) then
             exit;
         end if;
@@ -108,7 +108,7 @@ end function;
 impure function \PCClipWavPlayer__m_close_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_runTask_1__hO\(\MusicThreadPool__s_getInstance_0\, \PCClipWavPlayer_1__new_1\(this));
+    jdisc := \jm_runTask_1__hO__xARunnable\(\MusicThreadPool__s_getInstance_0\, \PCClipWavPlayer_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -139,7 +139,7 @@ end function;
 impure function \PCClipWavPlayer__m_start_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_runTask_1__hO\(\MusicThreadPool__s_getInstance_0\, \PCClipWavPlayer_2__new_1\(this));
+    jdisc := \jm_runTask_1__hO__xARunnable\(\MusicThreadPool__s_getInstance_0\, \PCClipWavPlayer_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -166,7 +166,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PCClipWavPlayer__m_create_1__pO\(this : jl; p_audioInputStream : jl) return jl is
+impure function \PCClipWavPlayer__m_create_1__pO__xAudioInputStream\(this : jl; p_audioInputStream : jl) return jl is
     variable l_audioInputStream : jl;
     variable l_clip : jl;
     variable jdisc : jl;
@@ -180,7 +180,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_open_1__hO\(l_clip, l_audioInputStream);
+    jdisc := \jm_open_1__hO__xAudioInputStream\(l_clip, l_audioInputStream);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -190,7 +190,7 @@ end function;
 impure function \PCClipWavPlayer__m_stop_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_runTask_1__hO\(\MusicThreadPool__s_getInstance_0\, \PCClipWavPlayer_3__new_1\(this));
+    jdisc := \jm_runTask_1__hO__xARunnable\(\MusicThreadPool__s_getInstance_0\, \PCClipWavPlayer_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -271,11 +271,11 @@ begin
     return jldiv(jm_getMicrosecondLength_0(\PCClipWavPlayer__uget_clip\(this)), 1000);
     return 0;
 end function;
-impure function \PCClipWavPlayer__m_update_1__pO\(this : jl; p_event : jl) return jl is
+impure function \PCClipWavPlayer__m_update_1__pO__xLineEvent\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N85687 : boolean;
+    variable jfirst_N85747 : boolean;
     variable l_listener : jl;
     variable jdisc : jl;
 begin
@@ -286,12 +286,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N85687 := true;
+        jfirst_N85747 := true;
         loop
-            if (not jfirst_N85687) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N85747) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N85687 := false;
+            jfirst_N85747 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

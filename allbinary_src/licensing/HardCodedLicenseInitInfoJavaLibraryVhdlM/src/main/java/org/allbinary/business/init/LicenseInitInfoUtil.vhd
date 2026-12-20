@@ -98,7 +98,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LicenseInitInfoUtil__m_write_1__pO\(this : jl; p_initData : jl) return jl is
+impure function \LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo\(this : jl; p_initData : jl) return jl is
     variable l_initData : jl;
 begin
     l_initData := p_initData;

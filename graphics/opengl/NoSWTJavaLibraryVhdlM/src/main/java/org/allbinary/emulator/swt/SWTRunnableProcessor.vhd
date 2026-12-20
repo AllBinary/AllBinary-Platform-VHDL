@@ -73,7 +73,7 @@ begin
     return \SWTRunnableProcessor__sget_instanceR\;
     return 0;
 end function;
-impure function \SWTRunnableProcessor__m_process_1__pO\(this : jl; p_display : jl) return jl is
+impure function \SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay\(this : jl; p_display : jl) return jl is
     variable l_display : jl;
 begin
     l_display := p_display;

@@ -68,7 +68,7 @@ impure function \AddTaxValidationView__m_isValid_0\(this : jl) return jl is
     variable l_streetAddressList : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75681 : boolean;
+    variable jfirst_N76809 : boolean;
     variable l_aStreetAddress : jl;
     variable l_e : jl;
 begin
@@ -107,12 +107,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N75681 := true;
+        jfirst_N76809 := true;
         loop
-            if (not jfirst_N75681) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N76809) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N75681 := false;
+            jfirst_N76809 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -155,7 +155,7 @@ impure function \AddTaxValidationView__m_validationInfo_0\(this : jl) return jl 
     variable l_streetAddressList : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N76638 : boolean;
+    variable jfirst_N77766 : boolean;
     variable l_aStreetAddress : jl;
     variable l_e : jl;
 begin
@@ -198,12 +198,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N76638 := true;
+        jfirst_N77766 := true;
         loop
-            if (not jfirst_N76638) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N77766) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N76638 := false;
+            jfirst_N77766 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -245,7 +245,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \AddTaxValidationView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

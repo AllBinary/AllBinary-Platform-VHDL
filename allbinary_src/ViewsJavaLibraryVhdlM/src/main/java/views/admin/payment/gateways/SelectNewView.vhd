@@ -76,7 +76,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_allGatewaysLessExisting := \jm_difference_1__hO\(\BasicPaymentTypeUtil__s_getInstance_0\, l_existingGateways);
+        l_allGatewaysLessExisting := \jm_difference_1__hO__xBasicArrayList\(\BasicPaymentTypeUtil__s_getInstance_0\, l_existingGateways);
         if (jexc /= 0) then
             exit;
         end if;

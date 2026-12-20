@@ -152,7 +152,7 @@ begin
     return jm_getSize_0(\CaptionIndexedAnimation__uget_movieIndexedAnimationInterface\(this));
     return 0;
 end function;
-impure function \CaptionIndexedAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \CaptionIndexedAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -163,7 +163,7 @@ begin
     return \PrimitiveIntUtil__s_getArrayInstance_0\;
     return 0;
 end function;
-impure function \CaptionIndexedAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -172,17 +172,17 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_paintXY_3__hOII\(\CaptionIndexedAnimation__uget_animationInterface\(this), l_graphics, ji((l_x + \CaptionIndexedAnimation__uget_captionDx\(this))), ji((l_y + \CaptionIndexedAnimation__uget_captionDy\(this))));
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\CaptionIndexedAnimation__uget_animationInterface\(this), l_graphics, ji((l_x + \CaptionIndexedAnimation__uget_captionDx\(this))), ji((l_y + \CaptionIndexedAnimation__uget_captionDy\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(\CaptionIndexedAnimation__uget_movieIndexedAnimationInterface\(this), l_graphics, ji((ji((l_x + \CaptionIndexedAnimation__uget_captionDx\(this))) + \CaptionIndexedAnimation__uget_dx\(this))), ji((ji((l_y + \CaptionIndexedAnimation__uget_captionDy\(this))) + \CaptionIndexedAnimation__uget_dy\(this))));
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\CaptionIndexedAnimation__uget_movieIndexedAnimationInterface\(this), l_graphics, ji((ji((l_x + \CaptionIndexedAnimation__uget_captionDx\(this))) + \CaptionIndexedAnimation__uget_dx\(this))), ji((ji((l_y + \CaptionIndexedAnimation__uget_captionDy\(this))) + \CaptionIndexedAnimation__uget_dy\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -193,11 +193,11 @@ begin
     l_x := p_x;
     l_y := p_y;
     l_z := p_z;
-    jdisc := \jm_paintThreedXYZ_4__hOIII\(\CaptionIndexedAnimation__uget_animationInterface\(this), l_graphics, ji((l_x + \CaptionIndexedAnimation__uget_captionDx\(this))), ji((l_y + \CaptionIndexedAnimation__uget_captionDy\(this))), l_z);
+    jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(\CaptionIndexedAnimation__uget_animationInterface\(this), l_graphics, ji((l_x + \CaptionIndexedAnimation__uget_captionDx\(this))), ji((l_y + \CaptionIndexedAnimation__uget_captionDy\(this))), l_z);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintThreedXYZ_4__hOIII\(\CaptionIndexedAnimation__uget_movieIndexedAnimationInterface\(this), l_graphics, ji((ji((l_x + \CaptionIndexedAnimation__uget_captionDx\(this))) + \CaptionIndexedAnimation__uget_dx\(this))), ji((ji((l_y + \CaptionIndexedAnimation__uget_captionDy\(this))) + \CaptionIndexedAnimation__uget_dy\(this))), l_z);
+    jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(\CaptionIndexedAnimation__uget_movieIndexedAnimationInterface\(this), l_graphics, ji((ji((l_x + \CaptionIndexedAnimation__uget_captionDx\(this))) + \CaptionIndexedAnimation__uget_dx\(this))), ji((ji((l_y + \CaptionIndexedAnimation__uget_captionDy\(this))) + \CaptionIndexedAnimation__uget_dy\(this))), l_z);
     if (jexc /= 0) then
         return 0;
     end if;

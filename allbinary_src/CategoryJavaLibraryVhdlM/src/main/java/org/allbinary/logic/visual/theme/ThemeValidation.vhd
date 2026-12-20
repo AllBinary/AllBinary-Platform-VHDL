@@ -213,7 +213,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ThemeValidation__uset_themeName\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_valueNode));
+    jdisc := \ThemeValidation__uset_themeName\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_valueNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -225,7 +225,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ThemeValidation__uset_themePreviewImageName\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_previewImageNameValueNode));
+    jdisc := \ThemeValidation__uset_themePreviewImageName\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_previewImageNameValueNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -233,7 +233,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_1__hO\(this, l_storeThemeCategoryInterface);
+    jdisc := \jm_init_1__hO__xStoreThemeCategoryInterface\(this, l_storeThemeCategoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -261,7 +261,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_categoryLoaderInterface := \CategoryLoaderFactory__s_getInstance_1__hO\(l_categoryFactoryInterface);
+    l_categoryLoaderInterface := \CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface\(l_categoryFactoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -269,13 +269,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_1__hO\(this, l_rootStoreThemeCategoryInterface);
+    jdisc := \jm_init_1__hO__xStoreThemeCategoryInterface\(this, l_rootStoreThemeCategoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ThemeValidation__m_init_1__pO\(this : jl; p_storeThemeCategoryInterface : jl) return jl is
+impure function \ThemeValidation__m_init_1__pO__xStoreThemeCategoryInterface\(this : jl; p_storeThemeCategoryInterface : jl) return jl is
     variable l_storeThemeCategoryInterface : jl;
     variable jdisc : jl;
 begin
@@ -330,7 +330,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_document := \DomDocumentHelper__s_create_1__hU\(\jm_get_1__hO\(l_cryptFileReader, l_cssStyleFileAbPath));
+        l_document := \DomDocumentHelper__s_create_1__hU\(\jm_get_1__hO__xAbPath\(l_cryptFileReader, l_cssStyleFileAbPath));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -427,7 +427,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ThemeValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ThemeValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
@@ -498,7 +498,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \ThemeValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ThemeValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_domNodeInterface : jl;
@@ -513,7 +513,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_domNodeInterface, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_domNodeInterface, l_document));
     if (jexc /= 0) then
         return 0;
     end if;

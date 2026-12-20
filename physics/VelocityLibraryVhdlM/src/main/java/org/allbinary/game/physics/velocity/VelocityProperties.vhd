@@ -216,8 +216,8 @@ impure function \VelocityProperties__m_limitMaxNegativeYVelocity_1__pI\(this : j
     variable jdisc : jl;
 begin
     l_maxVelocity := p_maxVelocity;
-    if (jm_getUnscaled_0(\VelocityProperties__uget_velocityYBasicDecimal\(this)) < ji((0 - l_maxVelocity))) then
-        jdisc := \jm_setint_1__hI\(\VelocityProperties__uget_velocityYBasicDecimal\(this), ji((0 - l_maxVelocity)));
+    if (jm_getUnscaled_0(\VelocityProperties__uget_velocityYBasicDecimal\(this)) < ji(0 - l_maxVelocity)) then
+        jdisc := \jm_setint_1__hI\(\VelocityProperties__uget_velocityYBasicDecimal\(this), ji(0 - l_maxVelocity));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -250,8 +250,8 @@ begin
             return 0;
         end if;
     end if;
-    if (jm_getUnscaled_0(\VelocityProperties__uget_velocityXBasicDecimal\(this)) < ji((0 - l_maxVelocity))) then
-        jdisc := \jm_setint_1__hI\(\VelocityProperties__uget_velocityXBasicDecimal\(this), ji((0 - l_maxVelocity)));
+    if (jm_getUnscaled_0(\VelocityProperties__uget_velocityXBasicDecimal\(this)) < ji(0 - l_maxVelocity)) then
+        jdisc := \jm_setint_1__hI\(\VelocityProperties__uget_velocityXBasicDecimal\(this), ji(0 - l_maxVelocity));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -265,13 +265,13 @@ begin
     if (jm_getUnscaled_0(\VelocityProperties__uget_velocityXBasicDecimal\(this)) > l_maxVelocity) then
         return 1;
     end if;
-    if (jm_getUnscaled_0(\VelocityProperties__uget_velocityXBasicDecimal\(this)) < ji((0 - l_maxVelocity))) then
+    if (jm_getUnscaled_0(\VelocityProperties__uget_velocityXBasicDecimal\(this)) < ji(0 - l_maxVelocity)) then
         return 1;
     end if;
     if (jm_getUnscaled_0(\VelocityProperties__uget_velocityYBasicDecimal\(this)) > l_maxVelocity) then
         return 1;
     end if;
-    if (jm_getUnscaled_0(\VelocityProperties__uget_velocityYBasicDecimal\(this)) < ji((0 - l_maxVelocity))) then
+    if (jm_getUnscaled_0(\VelocityProperties__uget_velocityYBasicDecimal\(this)) < ji(0 - l_maxVelocity)) then
         return 1;
     end if;
     return 0;

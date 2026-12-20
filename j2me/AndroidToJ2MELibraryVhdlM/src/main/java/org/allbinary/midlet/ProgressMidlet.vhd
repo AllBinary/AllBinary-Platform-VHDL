@@ -94,7 +94,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_runTask_1__hO\(l_primaryThreadPool, l_runnable);
+        jdisc := \jm_runTask_1__hO__xRunnable\(l_primaryThreadPool, l_runnable);
         if (jexc /= 0) then
             exit;
         end if;

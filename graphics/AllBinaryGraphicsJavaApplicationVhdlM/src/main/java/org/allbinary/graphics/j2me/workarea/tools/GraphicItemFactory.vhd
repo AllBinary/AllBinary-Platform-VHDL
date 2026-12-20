@@ -70,7 +70,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hSO\(\GraphicItemFactory__uget_graphicItems\(this), \LinesGraphicItem__s_getStaticName_0\, \LinesGraphicItemFactory__new_0\);
+    jdisc := \jm_put_2__hSO__xString_LinesGraphicItemFactory\(\GraphicItemFactory__uget_graphicItems\(this), \LinesGraphicItem__s_getStaticName_0\, \LinesGraphicItemFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -103,12 +103,12 @@ begin
     return l_graphicsItemInterfaceFactoryInterface;
     return 0;
 end function;
-impure function \GraphicItemFactory__m_getInstance_1__pO\(this : jl; p_graphicItemNodeList : jl) return jl is
+impure function \GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList\(this : jl; p_graphicItemNodeList : jl) return jl is
     variable l_graphicItemNodeList : jl;
     variable l_numberOfItems : jl;
     variable l_graphicItemHashMap : jl;
     variable l_index : jl;
-    variable jfirst_N69971 : boolean;
+    variable jfirst_N71269 : boolean;
     variable l_graphicItem : jl;
     variable jdisc : jl;
 begin
@@ -124,16 +124,16 @@ begin
     if jt(\LOGGING__s_contains_1__hU\(\LOGGING__sget_MENUEVENT\)) then
     end if;
     l_index := 0;
-    jfirst_N69971 := true;
+    jfirst_N71269 := true;
     loop
-        if (not jfirst_N69971) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71269) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69971 := false;
+        jfirst_N71269 := false;
         if (not (l_index < l_numberOfItems)) then
             exit;
         end if;
-        l_graphicItem := \GraphicItemBuilder__s_getInstance_1__hO\(\jm_get_1__hI\(l_graphicItemNodeList, l_index));
+        l_graphicItem := \GraphicItemBuilder__s_getInstance_1__hO__xNode\(\jm_get_1__hI\(l_graphicItemNodeList, l_index));
         if (jexc /= 0) then
             exit;
         end if;

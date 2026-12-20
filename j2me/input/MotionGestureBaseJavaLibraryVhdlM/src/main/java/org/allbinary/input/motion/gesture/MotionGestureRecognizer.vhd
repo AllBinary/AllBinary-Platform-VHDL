@@ -128,7 +128,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII\(this : jl; p_current : jl; p_deviceId : jl; p_button : jl) return jl is
+impure function \MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int\(this : jl; p_current : jl; p_deviceId : jl; p_button : jl) return jl is
     variable l_current : jl;
     variable l_deviceId : jl;
     variable l_button : jl;
@@ -148,18 +148,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCurrentPoint_1__hO\(l_event, l_current);
+    jdisc := \jm_setCurrentPoint_1__hO__xGPoint\(l_event, l_current);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fireEvent_1__hO\(\MotionGestureRecognizer__uget_motionGesturesHandler\(this), l_event);
+    jdisc := \jm_fireEvent_1__hO__xMotionGestureEvent\(\MotionGestureRecognizer__uget_motionGesturesHandler\(this), l_event);
     if (jexc /= 0) then
         return 0;
     end if;
     return 1;
     return 0;
 end function;
-impure function \MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII\(this : jl; p_current : jl; p_deviceId : jl; p_button : jl) return jl is
+impure function \MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int\(this : jl; p_current : jl; p_deviceId : jl; p_button : jl) return jl is
     variable l_current : jl;
     variable l_deviceId : jl;
     variable l_button : jl;
@@ -177,18 +177,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCurrentPoint_1__hO\(l_event, l_current);
+    jdisc := \jm_setCurrentPoint_1__hO__xGPoint\(l_event, l_current);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fireEvent_1__hO\(\MotionGestureRecognizer__uget_motionGesturesHandler\(this), l_event);
+    jdisc := \jm_fireEvent_1__hO__xMotionGestureEvent\(\MotionGestureRecognizer__uget_motionGesturesHandler\(this), l_event);
     if (jexc /= 0) then
         return 0;
     end if;
     return 1;
     return 0;
 end function;
-impure function \MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII\(this : jl; p_current : jl; p_deviceId : jl; p_buttonMask : jl) return jl is
+impure function \MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int\(this : jl; p_current : jl; p_deviceId : jl; p_buttonMask : jl) return jl is
     variable l_current : jl;
     variable l_deviceId : jl;
     variable l_buttonMask : jl;
@@ -215,7 +215,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setP2_1__hO\(\MotionGestureRecognizer__uget_line\(this), l_current);
+    jdisc := \jm_setP2_1__hO__xGPoint\(\MotionGestureRecognizer__uget_line\(this), l_current);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -287,7 +287,7 @@ begin
     end if;
     jdisc := \MotionGestureRecognizer__uset_previous\(this, l_current);
     jdisc := \MotionGestureRecognizer__uset_intermediate\(this, l_current);
-    l_event := \jm_getInstance_1__hO\(\MotionGestureRecognizer__uget_motionEventCircularPool\(this), l_newMotionGesture);
+    l_event := \jm_getInstance_1__hO__xMotionGestureInput\(\MotionGestureRecognizer__uget_motionEventCircularPool\(this), l_newMotionGesture);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -295,18 +295,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCurrentPoint_1__hO\(l_event, l_current);
+    jdisc := \jm_setCurrentPoint_1__hO__xGPoint\(l_event, l_current);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fireEvent_1__hO\(\MotionGestureRecognizer__uget_motionGesturesHandler\(this), l_event);
+    jdisc := \jm_fireEvent_1__hO__xMotionGestureEvent\(\MotionGestureRecognizer__uget_motionGesturesHandler\(this), l_event);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
     return 0;
 end function;
-impure function \MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII\(this : jl; p_current : jl; p_deviceId : jl; p_button : jl) return jl is
+impure function \MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int\(this : jl; p_current : jl; p_deviceId : jl; p_button : jl) return jl is
     variable l_current : jl;
     variable l_deviceId : jl;
     variable l_button : jl;
@@ -324,18 +324,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCurrentPoint_1__hO\(l_event, l_current);
+    jdisc := \jm_setCurrentPoint_1__hO__xGPoint\(l_event, l_current);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fireEvent_1__hO\(\MotionGestureRecognizer__uget_movedMotionGesturesHandler\(this), l_event);
+    jdisc := \jm_fireEvent_1__hO__xMotionGestureEvent\(\MotionGestureRecognizer__uget_movedMotionGesturesHandler\(this), l_event);
     if (jexc /= 0) then
         return 0;
     end if;
     return 1;
     return 0;
 end function;
-impure function \MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII\(this : jl; p_current : jl; p_deviceId : jl; p_button : jl) return jl is
+impure function \MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int\(this : jl; p_current : jl; p_deviceId : jl; p_button : jl) return jl is
     variable l_current : jl;
     variable l_deviceId : jl;
     variable l_button : jl;
@@ -357,7 +357,7 @@ begin
     elsif (l_button < 0) then
         l_newMotionGesture := jgetf_SCROLL_DOWN(l_touchMotionGestureFactory);
     end if;
-    l_event := \jm_getInstance_1__hO\(\MotionGestureRecognizer__uget_motionEventCircularPool\(this), l_newMotionGesture);
+    l_event := \jm_getInstance_1__hO__xMotionGestureInput\(\MotionGestureRecognizer__uget_motionEventCircularPool\(this), l_newMotionGesture);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -365,11 +365,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCurrentPoint_1__hO\(l_event, l_current);
+    jdisc := \jm_setCurrentPoint_1__hO__xGPoint\(l_event, l_current);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fireEvent_1__hO\(\MotionGestureRecognizer__uget_scrolledMotionGesturesHandler\(this), l_event);
+    jdisc := \jm_fireEvent_1__hO__xMotionGestureEvent\(\MotionGestureRecognizer__uget_scrolledMotionGesturesHandler\(this), l_event);
     if (jexc /= 0) then
         return 0;
     end if;

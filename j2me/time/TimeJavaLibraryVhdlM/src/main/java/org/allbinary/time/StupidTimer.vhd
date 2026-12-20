@@ -55,7 +55,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StupidTimer__m_visitBool_1__pO\(this : jl; p_visitorInterface : jl) return jl is
+impure function \StupidTimer__m_visitBool_1__pO__xVisitor\(this : jl; p_visitorInterface : jl) return jl is
     variable l_visitorInterface : jl;
     variable l_result : jl;
     variable l_result2 : jl;
@@ -72,7 +72,7 @@ begin
     return l_result2;
     return 0;
 end function;
-impure function \StupidTimer__m_visit_2__pOO\(this : jl; p_visitorInterface : jl; p_timeDelayHelper : jl) return jl is
+impure function \StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper\(this : jl; p_visitorInterface : jl; p_timeDelayHelper : jl) return jl is
     variable l_visitorInterface : jl;
     variable l_timeDelayHelper : jl;
     variable l_tookTooLong : jl;
@@ -84,19 +84,19 @@ begin
     l_timeDelayHelper := p_timeDelayHelper;
     l_tookTooLong := 0;
     l_WAITING_FOR := jr_str("Waiting for: ");
-    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, l_WAITING_FOR), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_visitorInterface))), this, jgetf_VISIT(\StupidTimer__uget_commonStrings\(this)));
+    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, l_WAITING_FOR), \jm_toString_1__hO__xVisitor\(\StringUtil__s_getInstance_0\, l_visitorInterface))), this, jgetf_VISIT(\StupidTimer__uget_commonStrings\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
     l_index := 0;
-    while jt(\jm_visitBool_1__hO\(this, l_visitorInterface)) loop
+    while jt(\jm_visitBool_1__hO__xVisitor\(this, l_visitorInterface)) loop
         if (jirem(l_index, 10) = 0) then
             jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, l_WAITING_FOR), l_index)), this, jgetf_VISIT(\StupidTimer__uget_commonStrings\(this)));
             if (jexc /= 0) then
                 exit;
             end if;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
         jdisc := \jm_waitObjectFor_2__hOI\(\StupidTimer__uget_threadObjectUtil\(this), this, 1800);
         if (jexc /= 0) then
             exit;
@@ -110,7 +110,7 @@ begin
         return 0;
     end if;
     if jt(l_tookTooLong) then
-        jdisc := \jm_put_4__hSOSO\(\StupidTimer__uget_logUtil\(this), jgetf_EXCEPTION(\StupidTimer__uget_commonStrings\(this)), this, jgetf_VISIT(\StupidTimer__uget_commonStrings\(this)), \Exception__new_1\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Took Too Long: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_visitorInterface)))));
+        jdisc := \jm_put_4__hSOSO\(\StupidTimer__uget_logUtil\(this), jgetf_EXCEPTION(\StupidTimer__uget_commonStrings\(this)), this, jgetf_VISIT(\StupidTimer__uget_commonStrings\(this)), \Exception__new_1\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Took Too Long: ")), \jm_toString_1__hO__xVisitor\(\StringUtil__s_getInstance_0\, l_visitorInterface)))));
         if (jexc /= 0) then
             return 0;
         end if;

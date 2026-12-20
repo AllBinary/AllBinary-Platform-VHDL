@@ -40,15 +40,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BaseMusicService__uset_songId\(this, ((-1)));
+    jdisc := \BaseMusicService__uset_songId\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BaseMusicService__uset_leftVolume\(this, ((-1)));
+    jdisc := \BaseMusicService__uset_leftVolume\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BaseMusicService__uset_rightVolume\(this, ((-1)));
+    jdisc := \BaseMusicService__uset_rightVolume\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -75,7 +75,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BaseMusicService__m_onBind_1__pO\(this : jl; p_intent : jl) return jl is
+impure function \BaseMusicService__m_onBind_1__pO__xIntent\(this : jl; p_intent : jl) return jl is
     variable l_intent : jl;
     variable jdisc : jl;
 begin
@@ -174,14 +174,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseMusicService__m_onStart_2__pOI\(this : jl; p_intent : jl; p_startid : jl) return jl is
+impure function \BaseMusicService__m_onStart_2__pOI__xIntent_int\(this : jl; p_intent : jl; p_startid : jl) return jl is
     variable l_intent : jl;
     variable l_startid : jl;
     variable jdisc : jl;
 begin
     l_intent := p_intent;
     l_startid := p_startid;
-    jdisc := \jm_onStartCommandIntent_1__hO\(this, l_intent);
+    jdisc := \jm_onStartCommandIntent_1__hO__xIntent\(this, l_intent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -191,7 +191,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseMusicService__m_onStartCommand_3__pOII\(this : jl; p_intent : jl; p_flags : jl; p_startId : jl) return jl is
+impure function \BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int\(this : jl; p_intent : jl; p_flags : jl; p_startId : jl) return jl is
     variable l_intent : jl;
     variable l_flags : jl;
     variable l_startId : jl;
@@ -200,14 +200,14 @@ begin
     l_intent := p_intent;
     l_flags := p_flags;
     l_startId := p_startId;
-    jdisc := \jm_onStartCommandIntent_1__hO\(this, l_intent);
+    jdisc := \jm_onStartCommandIntent_1__hO__xIntent\(this, l_intent);
     if (jexc /= 0) then
         return 0;
     end if;
     return \Service__sget_START_STICKY\;
     return 0;
 end function;
-impure function \BaseMusicService__m_onStartCommandIntent_1__pO\(this : jl; p_intent : jl) return jl is
+impure function \BaseMusicService__m_onStartCommandIntent_1__pO__xIntent\(this : jl; p_intent : jl) return jl is
     variable l_intent : jl;
     variable jdisc : jl;
     variable l_musicStrings : jl;
@@ -226,7 +226,7 @@ begin
         return 0;
     end if;
     if (l_intent /= 0) then
-        l_command := \jm_getIntExtra_2__hSI\(l_intent, jgetf_ON_START_COMMAND(\BaseMusicService__uget_commonStateStrings\(this)), ((-1)));
+        l_command := \jm_getIntExtra_2__hSI\(l_intent, jgetf_ON_START_COMMAND(\BaseMusicService__uget_commonStateStrings\(this)), (-1));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -247,15 +247,15 @@ begin
             end if;
             return 0;
         else
-            jdisc := \BaseMusicService__uset_songId\(this, \jm_getIntExtra_2__hSI\(l_intent, jgetf_SONG_EXTRA(l_musicStrings), ((-1))));
+            jdisc := \BaseMusicService__uset_songId\(this, \jm_getIntExtra_2__hSI\(l_intent, jgetf_SONG_EXTRA(l_musicStrings), (-1)));
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \BaseMusicService__uset_leftVolume\(this, \jm_getIntExtra_2__hSI\(l_intent, jgetf_LEFT_VOLUME(l_musicStrings), ((-1))));
+            jdisc := \BaseMusicService__uset_leftVolume\(this, \jm_getIntExtra_2__hSI\(l_intent, jgetf_LEFT_VOLUME(l_musicStrings), (-1)));
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \BaseMusicService__uset_rightVolume\(this, \jm_getIntExtra_2__hSI\(l_intent, jgetf_RIGHT_VOLUME(l_musicStrings), ((-1))));
+            jdisc := \BaseMusicService__uset_rightVolume\(this, \jm_getIntExtra_2__hSI\(l_intent, jgetf_RIGHT_VOLUME(l_musicStrings), (-1)));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -266,7 +266,7 @@ begin
             return 0;
         end if;
     end if;
-    if (\BaseMusicService__uget_songId\(this) /= ((-1))) then
+    if (\BaseMusicService__uget_songId\(this) /= (-1)) then
         jdisc := \System__s_gc_0\;
         if (jexc /= 0) then
             return 0;
@@ -298,7 +298,7 @@ begin
     end if;
     return 0;
 end function;
--- jclass MusicRunnable extends Service
+-- jclass MusicRunnable extends ARunnable
 -- jfield MusicRunnable baseMusicService player intent
 -- jouter MusicRunnable BaseMusicService
 variable \MusicRunnable__sinit\ : jl := 0;
@@ -309,14 +309,14 @@ begin
         return 0;
     end if;
     \MusicRunnable__sinit\ := 1;
-    jdisc := \Service__clinit\;
+    jdisc := \ARunnable__clinit\;
     return 0;
 end function;
 impure function \MusicRunnable__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \BaseMusicService__init_3\(this : jl; p_baseMusicService : jl; p_player : jl; p_intent : jl) return jl is
+impure function \MusicRunnable__init_3\(this : jl; p_baseMusicService : jl; p_player : jl; p_intent : jl) return jl is
     variable l_baseMusicService : jl;
     variable l_player : jl;
     variable l_intent : jl;
@@ -325,29 +325,29 @@ begin
     l_baseMusicService := p_baseMusicService;
     l_player := p_player;
     l_intent := p_intent;
-    jdisc := \Service__init_0\(this);
+    jdisc := \ARunnable__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BaseMusicService__initFields\(this);
-    jdisc := \BaseMusicService__uset_baseMusicService\(this, l_baseMusicService);
-    jdisc := \BaseMusicService__uset_player\(this, l_player);
-    jdisc := \BaseMusicService__uset_intent\(this, l_intent);
+    jdisc := \MusicRunnable__initFields\(this);
+    jdisc := \MusicRunnable__uset_baseMusicService\(this, l_baseMusicService);
+    jdisc := \MusicRunnable__uset_player\(this, l_player);
+    jdisc := \MusicRunnable__uset_intent\(this, l_intent);
     return 0;
 end function;
-impure function \BaseMusicService__new_3\(p_baseMusicService : jl; p_player : jl; p_intent : jl) return jl is
+impure function \MusicRunnable__new_3\(p_baseMusicService : jl; p_player : jl; p_intent : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \BaseMusicService__clinit\;
-    this := jnew(jcid_BaseMusicService, jsize_BaseMusicService);
-    jdisc := \BaseMusicService__init_3\(this, p_baseMusicService, p_player, p_intent);
+    jdisc := \MusicRunnable__clinit\;
+    this := jnew(jcid_MusicRunnable, jsize_MusicRunnable);
+    jdisc := \MusicRunnable__init_3\(this, p_baseMusicService, p_player, p_intent);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \BaseMusicService__m_run_0\(this : jl) return jl is
+impure function \MusicRunnable__m_run_0\(this : jl) return jl is
     variable l_logUtil : jl;
     variable l_commonStrings : jl;
     variable l_commonStateStrings : jl;
@@ -367,8 +367,8 @@ begin
         return 0;
     end if;
     loop
-        while jt(jm_isPlaying_0(\BaseMusicService__uget_player\(this))) loop
-            jdisc := \jm_putF_3__hSOS\(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(\BaseMusicService__uget_baseMusicService\(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings));
+        while jt(jm_isPlaying_0(\MusicRunnable__uget_player\(this))) loop
+            jdisc := \jm_putF_3__hSOS\(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(\MusicRunnable__uget_baseMusicService\(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -380,7 +380,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_onStartCommandIntent_1__hO\(\BaseMusicService__uget_baseMusicService\(this), \BaseMusicService__uget_intent\(this));
+        jdisc := \jm_onStartCommandIntent_1__hO\(\MusicRunnable__uget_baseMusicService\(this), \MusicRunnable__uget_intent\(this));
         if (jexc /= 0) then
             exit;
         end if;

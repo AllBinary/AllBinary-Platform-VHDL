@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SimpleWeaponProperties__m_set_1__pO\(this : jl; p_simpleWeaponProperties : jl) return jl is
+impure function \SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties\(this : jl; p_simpleWeaponProperties : jl) return jl is
     variable l_simpleWeaponProperties : jl;
     variable jdisc : jl;
 begin

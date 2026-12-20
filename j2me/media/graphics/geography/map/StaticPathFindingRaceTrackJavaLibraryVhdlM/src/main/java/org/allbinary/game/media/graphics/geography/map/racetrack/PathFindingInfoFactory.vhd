@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA\(this : jl; p_geographicMapInterface : jl; p_graphArray : jl) return jl is
+impure function \PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA\(this : jl; p_geographicMapInterface : jl; p_graphArray : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_graphArray : jl;
     variable l_commonStrings : jl;
@@ -99,7 +99,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_3__hOOA\(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray);
+    jdisc := \jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA\(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray);
     if (jexc /= 0) then
         return 0;
     end if;

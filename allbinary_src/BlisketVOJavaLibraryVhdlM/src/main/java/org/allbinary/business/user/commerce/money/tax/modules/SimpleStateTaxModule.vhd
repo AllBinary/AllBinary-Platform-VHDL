@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SimpleStateTaxModule__m_getTaxRate_2__pOO\(this : jl; p_streetAddress : jl; p_storeFrontInterface : jl) return jl is
+impure function \SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface\(this : jl; p_streetAddress : jl; p_storeFrontInterface : jl) return jl is
     variable l_streetAddress : jl;
     variable l_storeFrontInterface : jl;
     variable jdisc : jl;
@@ -84,7 +84,7 @@ impure function \SimpleStateTaxModule__m_getTaxRate_2__pOO\(this : jl; p_streetA
     variable l_country : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N72908 : boolean;
+    variable jfirst_N74036 : boolean;
     variable l_node : jl;
     variable l_taxNodeChildren : jl;
     variable l_streetAddressNode : jl;
@@ -102,7 +102,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_data := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_fileAbPath);
+    l_data := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_fileAbPath);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -133,12 +133,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N72908 := true;
+    jfirst_N74036 := true;
     loop
-        if (not jfirst_N72908) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74036) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72908 := false;
+        jfirst_N74036 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -150,7 +150,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_streetAddressNode := \DomSearchHelper__s_getNode_2__hSO\(\StreetAddressData__sget_NAME\, l_taxNodeChildren);
+        l_streetAddressNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(\StreetAddressData__sget_NAME\, l_taxNodeChildren);
         if (jexc /= 0) then
             exit;
         end if;
@@ -164,11 +164,11 @@ begin
         end if;
         if ((jt(jnot(\jm_isEmpty_1__hS\(l_stringValidationUtil, l_country))) and jt(jnot(\jm_isEmpty_1__hS\(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress))))) and (\jm_compareTo_1__hS\(l_country, jm_getCountry_0(l_taxableStreetAddress)) = 0)) then
             if (((l_state /= 0) and (jm_getState_0(l_taxableStreetAddress) /= 0)) and (\jm_compareTo_1__hS\(l_state, jm_getState_0(l_taxableStreetAddress)) = 0)) then
-                l_rateNode := \DomSearchHelper__s_getNode_2__hSO\(\TaxData__sget_RATE\, l_taxNodeChildren);
+                l_rateNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(\TaxData__sget_RATE\, l_taxNodeChildren);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_taxRate := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_rateNode);
+                l_taxRate := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_rateNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -186,7 +186,7 @@ begin
     return \Float__new_1\(0);
     return 0;
 end function;
-impure function \SimpleStateTaxModule__m_isValid_2__pOO\(this : jl; p_streetAddress : jl; p_storeFrontInterface : jl) return jl is
+impure function \SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface\(this : jl; p_streetAddress : jl; p_storeFrontInterface : jl) return jl is
     variable l_streetAddress : jl;
     variable l_storeFrontInterface : jl;
     variable jdisc : jl;
@@ -196,7 +196,7 @@ impure function \SimpleStateTaxModule__m_isValid_2__pOO\(this : jl; p_streetAddr
     variable l_rootNode : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N74525 : boolean;
+    variable jfirst_N75653 : boolean;
     variable l_node : jl;
     variable l_taxNodeChildren : jl;
     variable l_streetAddressNode : jl;
@@ -215,7 +215,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_data := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_fileAbPath);
+        l_data := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectConfigData__s_getInstance_0\)), l_fileAbPath);
         if (jexc /= 0) then
             exit;
         end if;
@@ -242,12 +242,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N74525 := true;
+        jfirst_N75653 := true;
         loop
-            if (not jfirst_N74525) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N75653) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N74525 := false;
+            jfirst_N75653 := false;
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 exit;
             end if;
@@ -259,7 +259,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_streetAddressNode := \DomSearchHelper__s_getNode_2__hSO\(\StreetAddressData__sget_NAME\, l_taxNodeChildren);
+            l_streetAddressNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(\StreetAddressData__sget_NAME\, l_taxNodeChildren);
             if (jexc /= 0) then
                 exit;
             end if;

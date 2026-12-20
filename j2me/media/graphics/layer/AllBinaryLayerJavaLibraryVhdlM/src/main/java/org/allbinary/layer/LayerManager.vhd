@@ -71,24 +71,24 @@ begin
     end if;
     return this;
 end function;
-impure function \LayerManager__m_contains_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManager__m_contains_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;
-    return \jm_contains_1__hO\(\LayerManager__uget_list\(this), l_layerInterface);
+    return \jm_contains_1__hO__xAllBinaryLayer\(\LayerManager__uget_list\(this), l_layerInterface);
     return 0;
 end function;
-impure function \LayerManager__m_update_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManager__m_update_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable l_had : jl;
     variable l_nextLayerInterface : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71513 : boolean;
+    variable jfirst_N71528 : boolean;
     variable jdisc : jl;
 begin
     l_layerInterface := p_layerInterface;
-    l_had := \jm_remove_1__hO\(\LayerManager__uget_list\(this), l_layerInterface);
+    l_had := \jm_remove_1__hO__xAllBinaryLayer\(\LayerManager__uget_list\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -99,12 +99,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N71513 := true;
+        jfirst_N71528 := true;
         loop
-            if (not jfirst_N71513) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71528) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71513 := false;
+            jfirst_N71528 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -113,7 +113,7 @@ begin
                 exit;
             end if;
             if (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) then
-                jdisc := \jm_addAt_2__hIO\(\LayerManager__uget_list\(this), l_index, l_layerInterface);
+                jdisc := \jm_addAt_2__hIO__xint_AllBinaryLayer\(\LayerManager__uget_list\(this), l_index, l_layerInterface);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -123,19 +123,19 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\LayerManager__uget_list\(this), l_layerInterface);
+        jdisc := \jm_add_1__hO__xAllBinaryLayer\(\LayerManager__uget_list\(this), l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \LayerManager__m_insert_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManager__m_insert_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable l_nextLayerInterface : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71915 : boolean;
+    variable jfirst_N71930 : boolean;
     variable jdisc : jl;
 begin
     l_layerInterface := p_layerInterface;
@@ -145,12 +145,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71915 := true;
+    jfirst_N71930 := true;
     loop
-        if (not jfirst_N71915) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71930) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71915 := false;
+        jfirst_N71930 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -159,7 +159,7 @@ begin
             exit;
         end if;
         if (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) then
-            jdisc := \jm_appendAt_2__hOI\(this, l_layerInterface, l_index);
+            jdisc := \jm_appendAt_2__hOI__xAllBinaryLayer_int\(this, l_layerInterface, l_index);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -169,55 +169,55 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hO\(this, l_layerInterface);
+    jdisc := \jm_append_1__hO__xAllBinaryLayer\(this, l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \LayerManager__m_append_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManager__m_append_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
 begin
     l_layerInterface := p_layerInterface;
-    jdisc := \jm_append_1__hO\(\LayerManager__uget_layerManagerLogging\(this), l_layerInterface);
+    jdisc := \jm_append_1__hO__xAllBinaryLayer\(\LayerManager__uget_layerManagerLogging\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\LayerManager__uget_list\(this), l_layerInterface);
+    jdisc := \jm_add_1__hO__xAllBinaryLayer\(\LayerManager__uget_list\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \LayerManager__m_appendAt_2__pOI\(this : jl; p_layerInterface : jl; p_index : jl) return jl is
+impure function \LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int\(this : jl; p_layerInterface : jl; p_index : jl) return jl is
     variable l_layerInterface : jl;
     variable l_index : jl;
     variable jdisc : jl;
 begin
     l_layerInterface := p_layerInterface;
     l_index := p_index;
-    jdisc := \jm_appendAt_2__hOI\(\LayerManager__uget_layerManagerLogging\(this), l_layerInterface, l_index);
+    jdisc := \jm_appendAt_2__hOI__xAllBinaryLayer_int\(\LayerManager__uget_layerManagerLogging\(this), l_layerInterface, l_index);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addAt_2__hIO\(\LayerManager__uget_list\(this), l_index, l_layerInterface);
+    jdisc := \jm_addAt_2__hIO__xint_AllBinaryLayer\(\LayerManager__uget_list\(this), l_index, l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \LayerManager__m_remove_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManager__m_remove_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
     variable l_result : jl;
 begin
     l_layerInterface := p_layerInterface;
-    jdisc := \jm_remove_1__hO\(\LayerManager__uget_layerManagerLogging\(this), l_layerInterface);
+    jdisc := \jm_remove_1__hO__xAllBinaryLayer\(\LayerManager__uget_layerManagerLogging\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_result := \jm_remove_1__hO\(\LayerManager__uget_list\(this), l_layerInterface);
+    l_result := \jm_remove_1__hO__xAllBinaryLayer\(\LayerManager__uget_list\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -260,13 +260,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerManager__m_paint_3__pOII\(this : jl; p_g : jl; p_x : jl; p_y : jl) return jl is
+impure function \LayerManager__m_paint_3__pOII__xGraphics_int_int\(this : jl; p_g : jl; p_x : jl; p_y : jl) return jl is
     variable l_g : jl;
     variable l_x : jl;
     variable l_y : jl;
     variable l_comp : jl;
     variable l_index : jl;
-    variable jfirst_N73086 : boolean;
+    variable jfirst_N73101 : boolean;
     variable jdisc : jl;
 begin
     l_g := p_g;
@@ -274,9 +274,9 @@ begin
     l_y := p_y;
     l_comp := 0;
     l_index := jm_size_0(\LayerManager__uget_list\(this));
-    jfirst_N73086 := true;
+    jfirst_N73101 := true;
     loop
-        jfirst_N73086 := false;
+        jfirst_N73101 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -286,7 +286,7 @@ begin
             exit;
         end if;
         if ((l_comp /= 0) and jt(jm_isVisible_0(l_comp))) then
-            jdisc := \jm_paint_1__hO\(l_comp, l_g);
+            jdisc := \jm_paint_1__hO__xGraphics\(l_comp, l_g);
             if (jexc /= 0) then
                 exit;
             end if;

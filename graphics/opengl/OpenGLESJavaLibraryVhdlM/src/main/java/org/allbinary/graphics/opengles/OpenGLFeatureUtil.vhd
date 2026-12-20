@@ -76,7 +76,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \OpenGLFeatureUtil__uset_anyThreed\(this, jb((jt(jm_isOpenGL_0(l_openGLConfiguration)) and (jt(\jm_isFeature_1__hU\(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory))) or jt(\jm_isFeature_1__hU\(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)))))));
+    jdisc := \OpenGLFeatureUtil__uset_anyThreed\(this, jb((jt(jm_isOpenGL_0(l_openGLConfiguration)) and ((jt(\jm_isFeature_1__hU\(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory))) or jt(\jm_isFeature_1__hU\(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory))))))));
     if (jexc /= 0) then
         return 0;
     end if;

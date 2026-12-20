@@ -63,7 +63,7 @@ begin
         return 0;
     end if;
     loop
-        jdisc := \jm_setMotionGestureInput_1__hO\(this, l_motionGestureInput);
+        jdisc := \jm_setMotionGestureInput_1__hO__xMotionGestureInput\(this, l_motionGestureInput);
         if (jexc /= 0) then
             exit;
         end if;
@@ -111,7 +111,7 @@ begin
     return \CompleteMotionGestureInputEvent__uget_name\(this);
     return 0;
 end function;
-impure function \CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO\(this : jl; p_motionGestureInput : jl) return jl is
+impure function \CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput\(this : jl; p_motionGestureInput : jl) return jl is
     variable l_motionGestureInput : jl;
     variable jdisc : jl;
 begin

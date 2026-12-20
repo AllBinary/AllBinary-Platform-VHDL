@@ -118,7 +118,7 @@ begin
     jfirst_N67178 := true;
     loop
         if (not jfirst_N67178) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N67178 := false;
         if (not (l_i < l_attributeSize)) then

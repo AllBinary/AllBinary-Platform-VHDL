@@ -112,9 +112,9 @@ impure function \TouchButtonsMappingPaintable__m_createPaintableTable_0\(this : 
     variable l_cellPositionFactory : jl;
     variable l_commonButtons : jl;
     variable l_index : jl;
-    variable jfirst_N70377 : boolean;
+    variable jfirst_N70404 : boolean;
     variable l_rowIndex : jl;
-    variable jfirst_N70385 : boolean;
+    variable jfirst_N70412 : boolean;
     variable jdisc : jl;
 begin
     l_totalColumns := jm_getTotalColumns_0(\TouchButtonsMappingPaintable__uget_touchButtonLocationHelper\(this));
@@ -138,22 +138,22 @@ begin
         return 0;
     end if;
     l_index := ji((l_totalColumns - 1));
-    jfirst_N70377 := true;
+    jfirst_N70404 := true;
     loop
-        if (not jfirst_N70377) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N70404) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N70377 := false;
+        jfirst_N70404 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
         l_rowIndex := ji((l_totalRows - 1));
-        jfirst_N70385 := true;
+        jfirst_N70412 := true;
         loop
-            if (not jfirst_N70385) then
-                l_rowIndex := ji((l_rowIndex - 1));
+            if (not jfirst_N70412) then
+                l_rowIndex := ji(l_rowIndex - 1);
             end if;
-            jfirst_N70385 := false;
+            jfirst_N70412 := false;
             if (not (l_rowIndex >= 0)) then
                 exit;
             end if;
@@ -172,14 +172,14 @@ begin
     return l_paintableTable;
     return 0;
 end function;
-impure function \TouchButtonsMappingPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_totalColumns : jl;
     variable l_totalRows : jl;
     variable l_index : jl;
-    variable jfirst_N70882 : boolean;
+    variable jfirst_N70909 : boolean;
     variable l_rowIndex : jl;
-    variable jfirst_N70890 : boolean;
+    variable jfirst_N70917 : boolean;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
@@ -192,26 +192,26 @@ begin
         return 0;
     end if;
     l_index := ji((l_totalColumns - 1));
-    jfirst_N70882 := true;
+    jfirst_N70909 := true;
     loop
-        if (not jfirst_N70882) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N70909) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N70882 := false;
+        jfirst_N70909 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
         l_rowIndex := ji((l_totalRows - 1));
-        jfirst_N70890 := true;
+        jfirst_N70917 := true;
         loop
-            if (not jfirst_N70890) then
-                l_rowIndex := ji((l_rowIndex - 1));
+            if (not jfirst_N70917) then
+                l_rowIndex := ji(l_rowIndex - 1);
             end if;
-            jfirst_N70890 := false;
+            jfirst_N70917 := false;
             if (not (l_rowIndex >= 0)) then
                 exit;
             end if;
-            jdisc := \jm_paint_1__hO\(jr_aget(jr_aget(\TouchButtonsMappingPaintable__uget_paintableTable\(this), l_index), l_rowIndex), l_graphics);
+            jdisc := \jm_paint_1__hO__xGraphics\(jr_aget(jr_aget(\TouchButtonsMappingPaintable__uget_paintableTable\(this), l_index), l_rowIndex), l_graphics);
             if (jexc /= 0) then
                 exit;
             end if;

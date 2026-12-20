@@ -81,7 +81,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PathFinder__m_init_1__pO\(this : jl; p_geographicMapInterface : jl) return jl is
+impure function \PathFinder__m_init_1__pO__xBasicGeographicMap\(this : jl; p_geographicMapInterface : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable jdisc : jl;
     variable l_tiledLayer : jl;
@@ -120,7 +120,7 @@ begin
     jfirst_N71817 := true;
     loop
         if (not jfirst_N71817) then
-            l_column := ji((l_column + 1));
+            l_column := ji(l_column + 1);
         end if;
         jfirst_N71817 := false;
         if (not (l_column < l_sizeX)) then
@@ -130,7 +130,7 @@ begin
         jfirst_N71825 := true;
         loop
             if (not jfirst_N71825) then
-                l_row := ji((l_row + 1));
+                l_row := ji(l_row + 1);
             end if;
             jfirst_N71825 := false;
             if (not (l_row < l_sizeY)) then
@@ -141,7 +141,7 @@ begin
                 exit;
             end if;
             l_raceTrackGeographicMapCellType := l_geographicMapCellType;
-            l_node := \PathFindingNodeCost__new_3\(jgetf_NULL_OBJECT(\NullUtil__s_getInstance_0\), \jm_getAt_2__hII\(l_basicGeographicMapCellPositionFactory, l_column, l_row), \PathFindingNodeCostInfo__new_2\(jm_getTravelCost_0(l_raceTrackGeographicMapCellType), ((-1))));
+            l_node := \PathFindingNodeCost__new_3\(jgetf_NULL_OBJECT(\NullUtil__s_getInstance_0\), \jm_getAt_2__hII\(l_basicGeographicMapCellPositionFactory, l_column, l_row), \PathFindingNodeCostInfo__new_2\(jm_getTravelCost_0(l_raceTrackGeographicMapCellType), (-1)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -159,7 +159,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathFinder__m_searchTotalPath_3__pOOI\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_totalPaths : jl) return jl is
+impure function \PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_totalPaths : jl) return jl is
     variable l_startPathFindingNodeList : jl;
     variable l_endPathFindingNodeList : jl;
     variable l_totalPaths : jl;
@@ -171,7 +171,7 @@ begin
     l_endPathFindingNodeList := p_endPathFindingNodeList;
     l_totalPaths := p_totalPaths;
     loop
-        return \jm_search_2__hOO\(this, \jm_get_1__hI\(l_startPathFindingNodeList, 0), \jm_get_1__hI\(l_endPathFindingNodeList, 0));
+        return \jm_search_2__hOO__xPathFindingNode_PathFindingNode\(this, \jm_get_1__hI\(l_startPathFindingNodeList, 0), \jm_get_1__hI\(l_endPathFindingNodeList, 0));
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -192,7 +192,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathFinder__m_searchTotalPathN_4__pOOIO\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_totalPaths : jl; p_multipassState : jl) return jl is
+impure function \PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_totalPaths : jl; p_multipassState : jl) return jl is
     variable l_startPathFindingNodeList : jl;
     variable l_endPathFindingNodeList : jl;
     variable l_totalPaths : jl;
@@ -204,19 +204,19 @@ begin
     l_totalPaths := p_totalPaths;
     l_multipassState := p_multipassState;
     if (jgetf_step(l_multipassState) = 0) then
-        jdisc := jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1)));
+        jdisc := jsetf_step(l_multipassState, ji(jgetf_step(l_multipassState) + 1));
     elsif (jgetf_step(l_multipassState) = 1) then
-        jdisc := \jm_searchStart_3__hOOO\(this, \jm_get_1__hI\(l_startPathFindingNodeList, 0), \jm_get_1__hI\(l_endPathFindingNodeList, 0), l_multipassState);
+        jdisc := \jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState\(this, \jm_get_1__hI\(l_startPathFindingNodeList, 0), \jm_get_1__hI\(l_endPathFindingNodeList, 0), l_multipassState);
         if (jexc /= 0) then
             return 0;
         end if;
     elsif (jgetf_step(l_multipassState) = 2) then
-        return \jm_searchN_3__hOOO\(this, \jm_get_1__hI\(l_startPathFindingNodeList, 0), \jm_get_1__hI\(l_endPathFindingNodeList, 0), l_multipassState);
+        return \jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState\(this, \jm_get_1__hI\(l_startPathFindingNodeList, 0), \jm_get_1__hI\(l_endPathFindingNodeList, 0), l_multipassState);
     end if;
     return jm_getImmutableInstance_0(\PathFinder__uget_basicArrayListUtil\(this));
     return 0;
 end function;
-impure function \PathFinder__m_search_2__pOO\(this : jl; p_startPathFindingNode : jl; p_endPathFindingNode : jl) return jl is
+impure function \PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode\(this : jl; p_startPathFindingNode : jl; p_endPathFindingNode : jl) return jl is
     variable l_startPathFindingNode : jl;
     variable l_endPathFindingNode : jl;
     variable l_list : jl;
@@ -233,14 +233,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(l_pathList, l_list);
+    jdisc := \jm_add_1__hO__xBasicArrayList\(l_pathList, l_list);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_pathList;
     return 0;
 end function;
-impure function \PathFinder__m_searchStart_3__pOOO\(this : jl; p_startPathFindingNode : jl; p_endPathFindingNode : jl; p_multipassState : jl) return jl is
+impure function \PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState\(this : jl; p_startPathFindingNode : jl; p_endPathFindingNode : jl; p_multipassState : jl) return jl is
     variable l_startPathFindingNode : jl;
     variable l_endPathFindingNode : jl;
     variable l_multipassState : jl;
@@ -255,7 +255,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathFinder__m_searchN_3__pOOO\(this : jl; p_startPathFindingNode : jl; p_endPathFindingNode : jl; p_multipassState : jl) return jl is
+impure function \PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState\(this : jl; p_startPathFindingNode : jl; p_endPathFindingNode : jl; p_multipassState : jl) return jl is
     variable l_startPathFindingNode : jl;
     variable l_endPathFindingNode : jl;
     variable l_multipassState : jl;
@@ -277,7 +277,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(l_pathList, l_list);
+    jdisc := \jm_add_1__hO__xBasicArrayList\(l_pathList, l_list);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -286,7 +286,7 @@ begin
     return l_pathList;
     return 0;
 end function;
-impure function \PathFinder__m_findPath_2__pOO\(this : jl; p_start : jl; p_target : jl) return jl is
+impure function \PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_start : jl; p_target : jl) return jl is
     variable l_start : jl;
     variable l_target : jl;
     variable jdisc : jl;
@@ -342,7 +342,7 @@ begin
     jfirst_N74381 := true;
     loop
         if (not jfirst_N74381) then
-            l_column := ji((l_column + 1));
+            l_column := ji(l_column + 1);
         end if;
         jfirst_N74381 := false;
         if (not (l_column < l_sizeX)) then
@@ -352,7 +352,7 @@ begin
         jfirst_N74389 := true;
         loop
             if (not jfirst_N74389) then
-                l_row := ji((l_row + 1));
+                l_row := ji(l_row + 1);
             end if;
             jfirst_N74389 := false;
             if (not (l_row < l_sizeY)) then
@@ -380,7 +380,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\PathFinder__uget_openPriorityQueue\(this), l_startNode);
+    jdisc := \jm_add_1__hO__xPathFindingNodeCost\(\PathFinder__uget_openPriorityQueue\(this), l_startNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -408,12 +408,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\PathFinder__uget_closedSet\(this), l_current);
+        jdisc := \jm_add_1__hO__xPathFindingNodeCost\(\PathFinder__uget_closedSet\(this), l_current);
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_equals_1__hO\(l_current, l_targetNode)) then
-            return \jm_extractPath_2__hOO\(this, l_start, l_current);
+        if jt(\jm_equals_1__hO__xPathFindingNodeCost\(l_current, l_targetNode)) then
+            return \jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost\(this, l_start, l_current);
         end if;
         l_neighbor := 0;
         l_neighborInfo := 0;
@@ -422,7 +422,7 @@ begin
         jfirst_N75390 := true;
         loop
             if (not jfirst_N75390) then
-                l_column := ji((l_column + 1));
+                l_column := ji(l_column + 1);
             end if;
             jfirst_N75390 := false;
             if (not (l_column < ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2)))) then
@@ -432,7 +432,7 @@ begin
             jfirst_N75398 := true;
             loop
                 if (not jfirst_N75398) then
-                    l_row := ji((l_row + 1));
+                    l_row := ji(l_row + 1);
                 end if;
                 jfirst_N75398 := false;
                 if (not (l_row < ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2)))) then
@@ -443,17 +443,17 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    if jt(\jm_contains_1__hO\(\PathFinder__uget_closedSet\(this), l_neighbor)) then
+                    if jt(\jm_contains_1__hO__xPathFindingNodeCost\(\PathFinder__uget_closedSet\(this), l_neighbor)) then
                         next;
                     end if;
                     l_neighborInfo := jgetf_pathFindingNodeCostInfoP(l_neighbor);
                     l_calculatedCost := jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)));
-                    if ((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)) or jt(jnot(\jm_contains_1__hO\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor)))) then
+                    if ((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)) or jt(jnot(\jm_contains_1__hO__xPathFindingNodeCost\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor)))) then
                         jdisc := jsetf_totalCostP(l_neighborInfo, l_calculatedCost);
                         jdisc := jsetf_parent(l_neighbor, l_current);
-                        if jt(jnot(\jm_contains_1__hO\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor))) then
+                        if jt(jnot(\jm_contains_1__hO__xPathFindingNodeCost\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor))) then
                             if jt(\jm_isOfFourDirections_2__hUU\(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) then
-                                jdisc := \jm_add_1__hO\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor);
+                                jdisc := \jm_add_1__hO__xPathFindingNodeCost\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor);
                                 if (jexc /= 0) then
                                     exit;
                                 end if;
@@ -479,7 +479,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathFinder__m_findPathStart_3__pOOO\(this : jl; p_start : jl; p_target : jl; p_multipassState : jl) return jl is
+impure function \PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState\(this : jl; p_start : jl; p_target : jl; p_multipassState : jl) return jl is
     variable l_start : jl;
     variable l_target : jl;
     variable l_multipassState : jl;
@@ -526,7 +526,7 @@ begin
     jfirst_N76756 := true;
     loop
         if (not jfirst_N76756) then
-            l_column := ji((l_column + 1));
+            l_column := ji(l_column + 1);
         end if;
         jfirst_N76756 := false;
         if (not (l_column < l_sizeX)) then
@@ -536,7 +536,7 @@ begin
         jfirst_N76764 := true;
         loop
             if (not jfirst_N76764) then
-                l_row := ji((l_row + 1));
+                l_row := ji(l_row + 1);
             end if;
             jfirst_N76764 := false;
             if (not (l_row < l_sizeY)) then
@@ -564,14 +564,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\PathFinder__uget_openPriorityQueue\(this), l_startNode);
+    jdisc := \jm_add_1__hO__xPathFindingNodeCost\(\PathFinder__uget_openPriorityQueue\(this), l_startNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1)));
+    jdisc := jsetf_step(l_multipassState, ji(jgetf_step(l_multipassState) + 1));
     return 0;
 end function;
-impure function \PathFinder__m_findPathEnd_3__pOOO\(this : jl; p_start : jl; p_target : jl; p_multipassState : jl) return jl is
+impure function \PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState\(this : jl; p_start : jl; p_target : jl; p_multipassState : jl) return jl is
     variable l_start : jl;
     variable l_target : jl;
     variable l_multipassState : jl;
@@ -619,12 +619,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\PathFinder__uget_closedSet\(this), l_current);
+        jdisc := \jm_add_1__hO__xPathFindingNodeCost\(\PathFinder__uget_closedSet\(this), l_current);
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_equals_1__hO\(l_current, l_targetNode)) then
-            return \jm_extractPath_2__hOO\(this, l_start, l_current);
+        if jt(\jm_equals_1__hO__xPathFindingNodeCost\(l_current, l_targetNode)) then
+            return \jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost\(this, l_start, l_current);
         end if;
         l_neighbor := 0;
         l_neighborInfo := 0;
@@ -633,7 +633,7 @@ begin
         jfirst_N77936 := true;
         loop
             if (not jfirst_N77936) then
-                l_column := ji((l_column + 1));
+                l_column := ji(l_column + 1);
             end if;
             jfirst_N77936 := false;
             if (not (l_column < ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2)))) then
@@ -643,7 +643,7 @@ begin
             jfirst_N77944 := true;
             loop
                 if (not jfirst_N77944) then
-                    l_row := ji((l_row + 1));
+                    l_row := ji(l_row + 1);
                 end if;
                 jfirst_N77944 := false;
                 if (not (l_row < ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2)))) then
@@ -654,17 +654,17 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    if jt(\jm_contains_1__hO\(\PathFinder__uget_closedSet\(this), l_neighbor)) then
+                    if jt(\jm_contains_1__hO__xPathFindingNodeCost\(\PathFinder__uget_closedSet\(this), l_neighbor)) then
                         next;
                     end if;
                     l_neighborInfo := jgetf_pathFindingNodeCostInfoP(l_neighbor);
                     l_calculatedCost := jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)));
-                    if ((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)) or jt(jnot(\jm_contains_1__hO\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor)))) then
+                    if ((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)) or jt(jnot(\jm_contains_1__hO__xPathFindingNodeCost\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor)))) then
                         jdisc := jsetf_totalCostP(l_neighborInfo, l_calculatedCost);
                         jdisc := jsetf_parent(l_neighbor, l_current);
-                        if jt(jnot(\jm_contains_1__hO\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor))) then
+                        if jt(jnot(\jm_contains_1__hO__xPathFindingNodeCost\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor))) then
                             if jt(\jm_isOfFourDirections_2__hUU\(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) then
-                                jdisc := \jm_add_1__hO\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor);
+                                jdisc := \jm_add_1__hO__xPathFindingNodeCost\(\PathFinder__uget_openPriorityQueue\(this), l_neighbor);
                                 if (jexc /= 0) then
                                     exit;
                                 end if;
@@ -680,7 +680,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_total := ji((l_total + 1));
+        l_total := ji(l_total + 1);
         if (l_total > 10) then
             return jm_getImmutableInstance_0(\PathFinder__uget_basicArrayListUtil\(this));
         end if;
@@ -694,7 +694,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathFinder__m_extractPath_2__pOO\(this : jl; p_start : jl; p_current : jl) return jl is
+impure function \PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost\(this : jl; p_start : jl; p_current : jl) return jl is
     variable l_start : jl;
     variable l_current : jl;
     variable l_path : jl;
@@ -716,11 +716,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(l_path, l_start);
+    jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_path, l_start);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_reverse_1__hO\(\PathFinder__uget_basicArrayListUtil\(this), l_path);
+    jdisc := \jm_reverse_1__hO__xBasicArrayList\(\PathFinder__uget_basicArrayListUtil\(this), l_path);
     if (jexc /= 0) then
         return 0;
     end if;

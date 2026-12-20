@@ -134,7 +134,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_initCommands_1__hO\(this, l_cmdListener);
+    jdisc := \jm_initCommands_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -176,7 +176,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameCommandCanvas__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -189,7 +189,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\GameCommandCanvas__uget_logUtil\(this), jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START(\GameCommandCanvas__uget_commonStrings\(this))), jgetf_FD_WIDTH(\GameCommandCanvas__uget_canvasStrings\(this))), \MyFontProcessor__s_defaultCharWidth_1__hO\(l_font)), jgetf_FD_HEIGHT(\GameCommandCanvas__uget_canvasStrings\(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(\GameCommandCanvas__uget_canvasStrings\(this)));
+        jdisc := \jm_putF_3__hSOS\(\GameCommandCanvas__uget_logUtil\(this), jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START(\GameCommandCanvas__uget_commonStrings\(this))), jgetf_FD_WIDTH(\GameCommandCanvas__uget_canvasStrings\(this))), \MyFontProcessor__s_defaultCharWidth_1__hO__xFont\(l_font)), jgetf_FD_HEIGHT(\GameCommandCanvas__uget_canvasStrings\(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(\GameCommandCanvas__uget_canvasStrings\(this)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -228,7 +228,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameCommandCanvas__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -239,7 +239,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameCommandCanvas__m_onDisplayChangeEvent_1__pO\(this : jl; p_displayChangeEvent : jl) return jl is
+impure function \GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent\(this : jl; p_displayChangeEvent : jl) return jl is
     variable l_displayChangeEvent : jl;
     variable jdisc : jl;
 begin
@@ -251,7 +251,7 @@ begin
     jdisc := \GameCommandCanvas__uset_myFontProcessor\(this, \GameCommandCanvas__uget_updateMyFontProcessor\(this));
     return 0;
 end function;
-impure function \GameCommandCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \GameCommandCanvas__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable jdisc : jl;
 begin
@@ -264,7 +264,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -280,7 +280,7 @@ begin
     end if;
     jdisc := \GameCommandCanvas__uset_menuForm\(this, l_form);
     if (l_form /= \ScrollSelectionFormNoneFactory__s_getInstance_0\) then
-        jdisc := \jm_setMenuInputProcessor_1__hO\(this, \ImmediateCommandFormInputProcessor__new_4\(\BasicArrayListD__new_0\, ((-1)), this, l_form));
+        jdisc := \jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor\(this, \ImmediateCommandFormInputProcessor__new_4\(\BasicArrayListD__new_0\, (-1), this, l_form));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -490,11 +490,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\GameCommandCanvas__uget_downGameKeyEventHandler\(this), l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\GameCommandCanvas__uget_downGameKeyEventHandler\(this), l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\jm_getInstanceForDevice_1__hI\(\GameCommandCanvas__uget_downGameKeyEventHandler\(this), l_deviceId), l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\jm_getInstanceForDevice_1__hI\(\GameCommandCanvas__uget_downGameKeyEventHandler\(this), l_deviceId), l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -541,11 +541,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\GameCommandCanvas__uget_upGameKeyEventHandler\(this), l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\GameCommandCanvas__uget_upGameKeyEventHandler\(this), l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\jm_getInstanceForDevice_1__hI\(\GameCommandCanvas__uget_upGameKeyEventHandler\(this), l_deviceId), l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\jm_getInstanceForDevice_1__hI\(\GameCommandCanvas__uget_upGameKeyEventHandler\(this), l_deviceId), l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -570,16 +570,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameCommandCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GameCommandCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\GameCommandCanvas__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\GameCommandCanvas__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\GameCommandCanvas__uget_menuPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\GameCommandCanvas__uget_menuPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -589,7 +589,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameCommandCanvas__m_setMenuInputProcessor_1__pO\(this : jl; p_menuInputProcessor : jl) return jl is
+impure function \GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor\(this : jl; p_menuInputProcessor : jl) return jl is
     variable l_menuInputProcessor : jl;
     variable jdisc : jl;
 begin

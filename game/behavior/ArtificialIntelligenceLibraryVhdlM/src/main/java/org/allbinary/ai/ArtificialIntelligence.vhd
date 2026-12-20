@@ -89,7 +89,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ArtificialIntelligence__m_processAI_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
 begin
     l_layerManager := p_layerManager;

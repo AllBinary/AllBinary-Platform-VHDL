@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MagicalImageServlet__m_processRequest_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \MagicalImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable l_inputStream : jl;
@@ -77,7 +77,7 @@ begin
     l_response := p_response;
     l_inputStream := 0;
     loop
-        jdisc := \jm_init_1__hO\(\BlisketServletUtil__s_getInstance_0\, l_request);
+        jdisc := \jm_init_1__hO__xHttpServletRequest\(\BlisketServletUtil__s_getInstance_0\, l_request);
         if (jexc /= 0) then
             exit;
         end if;
@@ -89,7 +89,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_inputStream := \jm_getFileAnyWhere_1__hO\(\CloudStreamUtil__s_getInstance_0\, l_file);
+        l_inputStream := \jm_getFileAnyWhere_1__hO__xAbFile\(\CloudStreamUtil__s_getInstance_0\, l_file);
         if (jexc /= 0) then
             exit;
         end if;
@@ -97,7 +97,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_byteArray := \jm_getByteArray_3__hOOA\(\StreamUtil__s_getInstance_0\, l_inputStream, l_outputStream, jr_newArray(16384));
+        l_byteArray := \jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA\(\StreamUtil__s_getInstance_0\, l_inputStream, l_outputStream, jr_newArray(16384));
         if (jexc /= 0) then
             exit;
         end if;
@@ -105,7 +105,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_write_1__hA\(jm_getOutputStream_0(l_response), l_byteArray);
+        jdisc := \jm_write_1__hA__xbyteA\(jm_getOutputStream_0(l_response), l_byteArray);
         if (jexc /= 0) then
             exit;
         end if;
@@ -127,7 +127,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(jnot(\jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_inputStream))) then
+    if jt(jnot(\jm_close_1__hO__xInputStream\(\StreamUtil__s_getInstance_0\, l_inputStream))) then
         jdisc := \jm_sendError_1__hU\(l_response, \HttpServletResponse__sget_SC_NOT_FOUND\);
         if (jexc /= 0) then
             return 0;
@@ -141,27 +141,27 @@ begin
     end if;
     return 0;
 end function;
-impure function \MagicalImageServlet__m_doGet_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \MagicalImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable jdisc : jl;
 begin
     l_request := p_request;
     l_response := p_response;
-    jdisc := \jm_processRequest_2__hOO\(this, l_request, l_response);
+    jdisc := \jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse\(this, l_request, l_response);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \MagicalImageServlet__m_doPost_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \MagicalImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable jdisc : jl;
 begin
     l_request := p_request;
     l_response := p_response;
-    jdisc := \jm_processRequest_2__hOO\(this, l_request, l_response);
+    jdisc := \jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse\(this, l_request, l_response);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -148,11 +148,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_path);
+            l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_path);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_fileBasicArrayList := \jm_search_2__hOZ\(\Directory__s_getInstance_0\, l_file, 1);
+            l_fileBasicArrayList := \jm_search_2__hOZ__xAbFile_boolean\(\Directory__s_getInstance_0\, l_file, 1);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -211,7 +211,7 @@ begin
             jfirst_N71550 := true;
             loop
                 if (not jfirst_N71550) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N71550 := false;
                 if (not (l_index < l_end)) then
@@ -223,7 +223,7 @@ begin
                 end if;
                 if jt(jm_isDirectory_0(l_nextFile)) then
                 else
-                    jdisc := \jm_copyToCloud_6__hOOOSZZ\(\FileUtil__s_getInstance_0\, l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
+                    jdisc := \jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean\(\FileUtil__s_getInstance_0\, l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
                     if (jexc /= 0) then
                         exit;
                     end if;

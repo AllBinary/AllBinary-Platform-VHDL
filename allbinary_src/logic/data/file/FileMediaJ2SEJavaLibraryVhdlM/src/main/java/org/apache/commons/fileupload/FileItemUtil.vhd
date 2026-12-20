@@ -69,21 +69,21 @@ begin
     return \FileItemUtil__sget_instance\;
     return 0;
 end function;
-impure function \FileItemUtil__m_getString_1__pA\(this : jl; p_byteArray : jl) return jl is
+impure function \FileItemUtil__m_getString_1__pA__xbyteA\(this : jl; p_byteArray : jl) return jl is
     variable l_byteArray : jl;
 begin
     l_byteArray := p_byteArray;
     return jr_newString1(l_byteArray);
     return 0;
 end function;
-impure function \FileItemUtil__m_getString_1__pO\(this : jl; p_fileItem : jl) return jl is
+impure function \FileItemUtil__m_getString_1__pO__xFileItemStream\(this : jl; p_fileItem : jl) return jl is
     variable l_fileItem : jl;
 begin
     l_fileItem := p_fileItem;
-    return jr_newString1(\jm_getBytes_1__hO\(this, l_fileItem));
+    return jr_newString1(\jm_getBytes_1__hO__xFileItemStream\(this, l_fileItem));
     return 0;
 end function;
-impure function \FileItemUtil__m_getBytes_1__pO\(this : jl; p_fileItem : jl) return jl is
+impure function \FileItemUtil__m_getBytes_1__pO__xFileItemStream\(this : jl; p_fileItem : jl) return jl is
     variable l_fileItem : jl;
     variable l_streamUtil : jl;
     variable l_inputStream : jl;
@@ -139,7 +139,7 @@ begin
                 exit;
             end if;
         end if;
-        l_outputStream := \jm_get_3__hOOA\(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384));
+        l_outputStream := \jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA\(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384));
         if (jexc /= 0) then
             exit;
         end if;
@@ -148,11 +148,11 @@ begin
     end loop;
     jsave_N70239 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(l_streamUtil, l_outputStream);
+    jdisc := \jm_close_1__hO__xByteArrayOutputStream\(l_streamUtil, l_outputStream);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_close_1__hO\(l_streamUtil, l_inputStream);
+    jdisc := \jm_close_1__hO__xInputStream\(l_streamUtil, l_inputStream);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -164,14 +164,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \FileItemUtil__m_write_2__pOO\(this : jl; p_fileItem : jl; p_file : jl) return jl is
+impure function \FileItemUtil__m_write_2__pOO__xFileItem_AbFile\(this : jl; p_fileItem : jl; p_file : jl) return jl is
     variable l_fileItem : jl;
     variable l_file : jl;
     variable jdisc : jl;
 begin
     l_fileItem := p_fileItem;
     l_file := p_file;
-    jdisc := \jm_write_1__hU\(l_fileItem, \AbFileNativeUtil__s_get_1__hO\(l_file));
+    jdisc := \jm_write_1__hU\(l_fileItem, \AbFileNativeUtil__s_get_1__hO__xAbFile\(l_file));
     if (jexc /= 0) then
         return 0;
     end if;

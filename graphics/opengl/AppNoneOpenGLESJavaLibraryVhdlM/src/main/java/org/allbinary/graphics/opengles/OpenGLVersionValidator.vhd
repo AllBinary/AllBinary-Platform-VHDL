@@ -45,7 +45,7 @@ end function;
 impure function \OpenGLVersionValidator__initFields\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \OpenGLVersionValidator__uset_EGL_CONTEXT_CLIENT_VERSION_VALUE\(this, ((-1)));
+    jdisc := \OpenGLVersionValidator__uset_EGL_CONTEXT_CLIENT_VERSION_VALUE\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -91,7 +91,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \OpenGLVersionValidator__m_setShaderComposite_2__pOO\(this : jl; p_shaderComposite : jl; p_anyType : jl) return jl is
+impure function \OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any\(this : jl; p_shaderComposite : jl; p_anyType : jl) return jl is
     variable l_shaderComposite : jl;
     variable l_anyType : jl;
 begin

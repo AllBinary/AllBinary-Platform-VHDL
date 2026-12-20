@@ -46,7 +46,7 @@ begin
     jdisc := \SwtOpenGLESImageBridge__clinit\;
     l_util := p_util;
     l_image := p_image;
-    return \jm_addImage_1__hO\(l_util, l_image);
+    return \jm_addImage_1__hO__xImage\(l_util, l_image);
     return 0;
 end function;
 impure function \SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO\(p_util : jl; p_image : jl) return jl is
@@ -57,7 +57,7 @@ begin
     jdisc := \SwtOpenGLESImageBridge__clinit\;
     l_util := p_util;
     l_image := p_image;
-    return \jm_isCustomScaling_1__hO\(l_util, l_image);
+    return \jm_isCustomScaling_1__hO__xImage\(l_util, l_image);
     return 0;
 end function;
 impure function \SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO\(p_image : jl) return jl is

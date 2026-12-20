@@ -51,19 +51,19 @@ begin
     end if;
     return this;
 end function;
-impure function \Paintable__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \Paintable__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
 begin
     l_basicColor := p_basicColor;
     return 0;
 end function;
-impure function \Paintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \Paintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \Paintable__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \Paintable__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

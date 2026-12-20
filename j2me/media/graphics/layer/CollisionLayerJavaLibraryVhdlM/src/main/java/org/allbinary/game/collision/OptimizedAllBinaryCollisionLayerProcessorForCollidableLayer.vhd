@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI\(this : jl; p_allBinaryLayerManager : jl; p_layerInterface : jl; p_startIndex : jl) return jl is
+impure function \OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int\(this : jl; p_allBinaryLayerManager : jl; p_layerInterface : jl; p_startIndex : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_layerInterface : jl;
     variable l_startIndex : jl;
@@ -63,7 +63,7 @@ impure function \OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_
     variable l_collidableInterfaceCompositeInterface2 : jl;
     variable l_collidableBase2 : jl;
     variable l_index : jl;
-    variable jfirst_N70569 : boolean;
+    variable jfirst_N70584 : boolean;
     variable jdisc : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -74,7 +74,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_isCollidable_1__hO\(l_collidableBase, l_collidableInterfaceCompositeInterface)) then
+    if jt(\jm_isCollidable_1__hO__xCollidableCompositeLayer\(l_collidableBase, l_collidableInterfaceCompositeInterface)) then
         l_layerManager := jm_getLayerManager_0(this);
         if (jexc /= 0) then
             return 0;
@@ -86,12 +86,12 @@ begin
         l_collidableInterfaceCompositeInterface2 := 0;
         l_collidableBase2 := 0;
         l_index := ji((l_startIndex + 1));
-        jfirst_N70569 := true;
+        jfirst_N70584 := true;
         loop
-            if (not jfirst_N70569) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N70584) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70569 := false;
+            jfirst_N70584 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -103,12 +103,12 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if (jt(\jm_isCollidable_1__hO\(l_collidableBase2, l_collidableInterfaceCompositeInterface)) and jt(\jm_isCollision_2__hOO\(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))) then
-                jdisc := \jm_collide_2__hOO\(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
+            if (jt(\jm_isCollidable_1__hO__xCollidableCompositeLayer\(l_collidableBase2, l_collidableInterfaceCompositeInterface)) and jt(\jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))) then
+                jdisc := \jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_collide_2__hOO\(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface);
+                jdisc := \jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -120,7 +120,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;

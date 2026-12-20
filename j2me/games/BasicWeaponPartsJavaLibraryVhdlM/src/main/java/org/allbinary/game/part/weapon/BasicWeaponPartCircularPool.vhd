@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicWeaponPartCircularPool__m_init_1__pO\(this : jl; p_basicWeaponPartFactoryInterface : jl) return jl is
+impure function \BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface\(this : jl; p_basicWeaponPartFactoryInterface : jl) return jl is
     variable l_basicWeaponPartFactoryInterface : jl;
     variable jdisc : jl;
 begin
@@ -83,7 +83,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicWeaponPartCircularPool__m_getInstance_4__pOOOO\(this : jl; p_sourceLayerInterface : jl; p_weaponProperties : jl; p_scoreableInterface : jl; p_relativeRelationship : jl) return jl is
+impure function \BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship\(this : jl; p_sourceLayerInterface : jl; p_weaponProperties : jl; p_scoreableInterface : jl; p_relativeRelationship : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable l_weaponProperties : jl;
     variable l_scoreableInterface : jl;
@@ -94,7 +94,7 @@ begin
     l_weaponProperties := p_weaponProperties;
     l_scoreableInterface := p_scoreableInterface;
     l_relativeRelationship := p_relativeRelationship;
-    jdisc := \jm_init_4__hOOOO\(\BasicWeaponPartCircularPool__uget_basicWeaponPart\(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
+    jdisc := \jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship\(\BasicWeaponPartCircularPool__uget_basicWeaponPart\(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
     if (jexc /= 0) then
         return 0;
     end if;

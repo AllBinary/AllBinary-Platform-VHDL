@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CategoryLoader__m_getDoc_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \CategoryLoader__m_getDoc_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable l_rootAbFile : jl;
     variable jdisc : jl;
@@ -95,7 +95,7 @@ begin
                             exit;
                         end if;
                     end if;
-                    jdisc := \jm_save_1__hO\(this, l_categoryInterface);
+                    jdisc := \jm_save_1__hO__xCategoryInterface\(this, l_categoryInterface);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -109,7 +109,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_document := \DomDocumentHelper__s_create_1__hU\(\jm_get_1__hO\(l_cryptFileReader, l_fileAbPath));
+            l_document := \DomDocumentHelper__s_create_1__hU\(\jm_get_1__hO__xAbPath\(l_cryptFileReader, l_fileAbPath));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -156,7 +156,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryLoader__m_get_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \CategoryLoader__m_get_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable l_document : jl;
     variable l_categoryNode : jl;
@@ -165,7 +165,7 @@ impure function \CategoryLoader__m_get_1__pO\(this : jl; p_categoryInterface : j
 begin
     l_categoryInterface := p_categoryInterface;
     loop
-        l_document := \jm_getDoc_1__hO\(this, l_categoryInterface);
+        l_document := \jm_getDoc_1__hO__xCategoryInterface\(this, l_categoryInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -192,7 +192,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryLoader__m_get_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CategoryLoader__m_get_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_categoryNode : jl;
     variable l_loadedCategoryInterface : jl;
@@ -205,7 +205,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_loadedCategoryInterface := \jm_getRootInstanceFromNode_1__hO\(\CategoryLoader__uget_categoryFactoryInterface\(this), l_categoryNode);
+        l_loadedCategoryInterface := \jm_getRootInstanceFromNode_1__hO__xNode\(\CategoryLoader__uget_categoryFactoryInterface\(this), l_categoryNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -228,7 +228,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryLoader__m_getAll_1__pO\(this : jl; p_categoryInterface : jl) return jl is
+impure function \CategoryLoader__m_getAll_1__pO__xCategoryInterface\(this : jl; p_categoryInterface : jl) return jl is
     variable l_categoryInterface : jl;
     variable l_document : jl;
     variable l_e : jl;
@@ -236,11 +236,11 @@ impure function \CategoryLoader__m_getAll_1__pO\(this : jl; p_categoryInterface 
 begin
     l_categoryInterface := p_categoryInterface;
     loop
-        l_document := \jm_getDoc_1__hO\(this, l_categoryInterface);
+        l_document := \jm_getDoc_1__hO__xCategoryInterface\(this, l_categoryInterface);
         if (jexc /= 0) then
             exit;
         end if;
-        return \jm_getAll_1__hO\(this, l_document);
+        return \jm_getAll_1__hO__xDocument\(this, l_document);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -259,7 +259,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryLoader__m_getAll_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CategoryLoader__m_getAll_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_categoryNode : jl;
     variable l_loadedCategoryInterface : jl;
@@ -272,7 +272,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_loadedCategoryInterface := \jm_getRootInstanceFromNode_1__hO\(\CategoryLoader__uget_categoryFactoryInterface\(this), l_categoryNode);
+        l_loadedCategoryInterface := \jm_getRootInstanceFromNode_1__hO__xNode\(\CategoryLoader__uget_categoryFactoryInterface\(this), l_categoryNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -295,11 +295,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryLoader__m_getAll_2__pOO\(this : jl; p_parentCategoryInterface : jl; p_categoryNodeList : jl) return jl is
+impure function \CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList\(this : jl; p_parentCategoryInterface : jl; p_categoryNodeList : jl) return jl is
     variable l_parentCategoryInterface : jl;
     variable l_categoryNodeList : jl;
     variable l_index : jl;
-    variable jfirst_N74337 : boolean;
+    variable jfirst_N75635 : boolean;
     variable l_categoryNode : jl;
     variable l_categoryInterface : jl;
     variable jdisc : jl;
@@ -310,12 +310,12 @@ begin
     loop
         if (l_categoryNodeList /= 0) then
             l_index := 0;
-            jfirst_N74337 := true;
+            jfirst_N75635 := true;
             loop
-                if (not jfirst_N74337) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N75635) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N74337 := false;
+                jfirst_N75635 := false;
                 if (not (l_index < jm_getLength_0(l_categoryNodeList))) then
                     exit;
                 end if;
@@ -328,7 +328,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_addChild_1__hO\(l_parentCategoryInterface, l_categoryInterface);
+                    jdisc := \jm_addChild_1__hO__xCategoryInterface\(l_parentCategoryInterface, l_categoryInterface);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -357,11 +357,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryLoader__m_addProperties_2__pOO\(this : jl; p_loadedCategoryInterface : jl; p_categoryNodeList : jl) return jl is
+impure function \CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList\(this : jl; p_loadedCategoryInterface : jl; p_categoryNodeList : jl) return jl is
     variable l_loadedCategoryInterface : jl;
     variable l_categoryNodeList : jl;
     variable l_index : jl;
-    variable jfirst_N74993 : boolean;
+    variable jfirst_N76291 : boolean;
     variable l_categoryNode : jl;
     variable l_categoryPropertiesInterface : jl;
     variable jdisc : jl;
@@ -372,12 +372,12 @@ begin
     loop
         if (l_categoryNodeList /= 0) then
             l_index := 0;
-            jfirst_N74993 := true;
+            jfirst_N76291 := true;
             loop
-                if (not jfirst_N74993) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N76291) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N74993 := false;
+                jfirst_N76291 := false;
                 if (not (l_index < jm_getLength_0(l_categoryNodeList))) then
                     exit;
                 end if;
@@ -390,7 +390,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_addChildProperty_1__hO\(l_loadedCategoryInterface, l_categoryPropertiesInterface);
+                    jdisc := \jm_addChildProperty_1__hO__xCategoryPropertiesInterface\(l_loadedCategoryInterface, l_categoryPropertiesInterface);
                     if (jexc /= 0) then
                         exit;
                     end if;

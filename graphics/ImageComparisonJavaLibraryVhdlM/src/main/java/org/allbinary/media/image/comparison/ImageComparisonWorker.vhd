@@ -86,12 +86,12 @@ begin
     jdisc := \ImageComparisonWorker__uset_running\(this, l_running);
     return 0;
 end function;
-impure function \ImageComparisonWorker__m_onCaptureEvent_1__pO\(this : jl; p_capturedImageWorkerResultsEvent : jl) return jl is
+impure function \ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent\(this : jl; p_capturedImageWorkerResultsEvent : jl) return jl is
     variable l_capturedImageWorkerResultsEvent : jl;
     variable jdisc : jl;
 begin
     l_capturedImageWorkerResultsEvent := p_capturedImageWorkerResultsEvent;
-    jdisc := \jm_add_1__hO\(\ImageComparisonWorker__uget_bufferedImageVector\(this), l_capturedImageWorkerResultsEvent);
+    jdisc := \jm_add_1__hO__xCapturedImageWorkerResultsEvent\(\ImageComparisonWorker__uget_bufferedImageVector\(this), l_capturedImageWorkerResultsEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -103,12 +103,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageComparisonWorker__m_onEvent_1__pO\(this : jl; p_allBinaryEventObject : jl) return jl is
+impure function \ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_allBinaryEventObject : jl) return jl is
     variable l_allBinaryEventObject : jl;
     variable jdisc : jl;
 begin
     l_allBinaryEventObject := p_allBinaryEventObject;
-    jdisc := \jm_onCaptureEvent_1__hO\(this, l_allBinaryEventObject);
+    jdisc := \jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent\(this, l_allBinaryEventObject);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -167,15 +167,15 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_add_1__hO\(\ImageComparisonResultCacheSingleton__s_getInstance_0\, l_imageComparisonResultFrameCacheable);
+                jdisc := \jm_add_1__hO__xImageComparisonResultFrameCacheable\(\ImageComparisonResultCacheSingleton__s_getInstance_0\, l_imageComparisonResultFrameCacheable);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_fireEvent_1__hO\(this, \ImageComparisonResultsEvent__new_2\(this, l_imageComparisonResult));
+                jdisc := \jm_fireEvent_1__hO__xImageComparisonResultsEvent\(this, \ImageComparisonResultsEvent__new_2\(this, l_imageComparisonResult));
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_putF_3__hSOS\(\ImageComparisonWorker__uget_logUtil\(this), jm_toString_0(\jm_appendlong_1__hO\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Image Comparison Result: ")), jm_toString_0(l_imageComparisonResult)), jr_str(" for frame: ")), l_frame)), this, jgetf_RUN(\ImageComparisonWorker__uget_commonStrings\(this)));
+                jdisc := \jm_putF_3__hSOS\(\ImageComparisonWorker__uget_logUtil\(this), jm_toString_0(\jm_appendlong_1__hO__xLong\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Image Comparison Result: ")), jm_toString_0(l_imageComparisonResult)), jr_str(" for frame: ")), l_frame)), this, jgetf_RUN(\ImageComparisonWorker__uget_commonStrings\(this)));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -190,7 +190,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \ImageComparisonWorker__uset_index2\(this, ji((\ImageComparisonWorker__uget_index2\(this) + 1)));
+        jdisc := \ImageComparisonWorker__uset_index2\(this, ji(\ImageComparisonWorker__uget_index2\(this) + 1));
         l_message := jm_toString_0(\jm_appendlong_1__hL\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Frame: ")), \ImageComparisonWorker__uget_index2\(this)), jgetf_ELAPSED(\CommonLabels__s_getInstance_0\)), jm_getElapsedTNT_0(l_timeHelper)));
         if (jexc /= 0) then
             exit;

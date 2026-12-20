@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI\(this : jl; p_layerInterface : jl; p_location : jl) return jl is
+impure function \HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int\(this : jl; p_layerInterface : jl; p_location : jl) return jl is
     variable l_layerInterface : jl;
     variable l_location : jl;
 begin
@@ -68,14 +68,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
 begin
     l_animationInterface := p_animationInterface;
     return 0;
     return 0;
 end function;
-impure function \HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

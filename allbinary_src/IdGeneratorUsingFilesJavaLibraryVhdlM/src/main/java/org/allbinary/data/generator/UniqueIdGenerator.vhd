@@ -194,11 +194,11 @@ begin
     end if;
     jsave_N73346 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_idData);
+    jdisc := \jm_close_1__hO__xAbDataInputStream\(\StreamUtil__s_getInstance_0\, l_idData);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_idOutData);
+    jdisc := \jm_close_1__hO__xAbDataOutputStream\(\StreamUtil__s_getInstance_0\, l_idOutData);
     if (jexc /= 0) then
         return 0;
     end if;

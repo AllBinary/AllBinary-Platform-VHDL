@@ -83,20 +83,20 @@ begin
     return \CommandUriAction__sget_instance\;
     return 0;
 end function;
-impure function \CommandUriAction__m_add_2__pOS\(this : jl; p_command : jl; p_url : jl) return jl is
+impure function \CommandUriAction__m_add_2__pOS__xCommand_String\(this : jl; p_command : jl; p_url : jl) return jl is
     variable l_command : jl;
     variable l_url : jl;
     variable jdisc : jl;
 begin
     l_command := p_command;
     l_url := p_url;
-    jdisc := \jm_put_2__hOS\(\CommandUriAction__uget_hashtable\(this), l_command, l_url);
+    jdisc := \jm_put_2__hOS__xCommand_String\(\CommandUriAction__uget_hashtable\(this), l_command, l_url);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CommandUriAction__m_process_1__pO\(this : jl; p_command : jl) return jl is
+impure function \CommandUriAction__m_process_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
     variable l_intent : jl;
     variable jdisc : jl;
@@ -105,11 +105,11 @@ impure function \CommandUriAction__m_process_1__pO\(this : jl; p_command : jl) r
 begin
     l_command := p_command;
     loop
-        l_intent := \jm_getIntent_1__hO\(this, l_command);
+        l_intent := \jm_getIntent_1__hO__xCommand\(this, l_command);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_startActivity_1__hO\(jm_getContext_0(\ResourceUtil__s_getInstance_0\), l_intent);
+        jdisc := \jm_startActivity_1__hO__xIntent\(jm_getContext_0(\ResourceUtil__s_getInstance_0\), l_intent);
         if (jexc /= 0) then
             exit;
         end if;
@@ -132,14 +132,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \CommandUriAction__m_getIntent_1__pO\(this : jl; p_command : jl) return jl is
+impure function \CommandUriAction__m_getIntent_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
     variable l_url : jl;
     variable l_uri : jl;
     variable l_intent : jl;
 begin
     l_command := p_command;
-    l_url := \jm_get_1__hO\(\CommandUriAction__uget_hashtable\(this), l_command);
+    l_url := \jm_get_1__hO__xCommand\(\CommandUriAction__uget_hashtable\(this), l_command);
     if (jexc /= 0) then
         return 0;
     end if;

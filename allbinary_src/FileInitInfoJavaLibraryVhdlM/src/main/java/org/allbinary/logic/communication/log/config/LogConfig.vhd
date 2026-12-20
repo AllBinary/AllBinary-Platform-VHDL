@@ -86,7 +86,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_isEnabledString := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_enabledValueNode);
+    l_isEnabledString := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_enabledValueNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,7 +102,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LogConfig__uset_name\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_nameValueNode));
+    jdisc := \LogConfig__uset_name\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_nameValueNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -110,7 +110,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LogConfig__uset_description\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_descriptionValueNode));
+    jdisc := \LogConfig__uset_description\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_descriptionValueNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LogConfig__uset_fileName\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_fileValueNode));
+    jdisc := \LogConfig__uset_fileName\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_fileValueNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -226,7 +226,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_document := \DomDocumentHelper__s_create_1__hO\(\AbFileLocalInputStream__new_1\(l_file));
+    l_document := \DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream\(\AbFileLocalInputStream__new_1\(l_file));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -241,7 +241,7 @@ impure function \LogConfig__m_getTypeVector_0\(this : jl) return jl is
     variable l_logConfigTypeNodeVector : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N73083 : boolean;
+    variable jfirst_N74381 : boolean;
     variable l_node : jl;
     variable l_logType : jl;
     variable jdisc : jl;
@@ -271,12 +271,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N73083 := true;
+    jfirst_N74381 := true;
     loop
-        if (not jfirst_N73083) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N74381) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N73083 := false;
+        jfirst_N74381 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -284,11 +284,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_logType := \LogConfigTypes__s_getInstance_1__hO\(l_node);
+        l_logType := \LogConfigTypes__s_getInstance_1__hO__xNode\(l_node);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_logKeyVector, l_logType);
+        jdisc := \jm_add_1__hO__xLogConfigType\(l_logKeyVector, l_logType);
         if (jexc /= 0) then
             exit;
         end if;

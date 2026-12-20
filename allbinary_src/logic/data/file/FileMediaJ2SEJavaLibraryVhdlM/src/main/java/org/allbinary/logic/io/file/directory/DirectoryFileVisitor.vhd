@@ -52,14 +52,14 @@ begin
     end if;
     return this;
 end function;
-impure function \DirectoryFileVisitor__m_accept_1__pO\(this : jl; p_arg0 : jl) return jl is
+impure function \DirectoryFileVisitor__m_accept_1__pO__xFile\(this : jl; p_arg0 : jl) return jl is
     variable l_arg0 : jl;
 begin
     l_arg0 := p_arg0;
-    return jm_booleanValue_0((\jm_visit_1__hO\(this, l_arg0)));
+    return jm_booleanValue_0((\jm_visit_1__hO__xAny\(this, l_arg0)));
     return 0;
 end function;
-impure function \DirectoryFileVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \DirectoryFileVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_file : jl;
     variable l_index : jl;
@@ -75,7 +75,7 @@ begin
     loop
         l_aFile := jm_getParentFile_0(l_aFile);
         exit when not ((l_aFile) /= 0);
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;

@@ -59,23 +59,23 @@ begin
     end if;
     if jt(jgetf_isAlpha(l_basicColorUtil)) then
         if jt(jgetf_ffOpaque(l_basicColorUtil)) then
-            l_tempValue := (jr_bor(l_alphaValue, l_value));
+            l_tempValue := jr_bor(l_alphaValue, l_value);
         else
-            l_tempValue := (jr_bor(0, l_value));
+            l_tempValue := jr_bor(0, l_value);
         end if;
     else
         l_tempValue := l_value;
     end if;
-    l_alphaInt := ((jr_band((jishr(l_tempValue, 24)), 255)));
+    l_alphaInt := (jr_band((jishr(l_tempValue, 24)), 255));
     jdisc := \BasicColor__uset_alpha\(this, jr_i16(l_alphaInt));
     jdisc := \BasicColor__uset_alphaComponent\(this, jd2f(jd((jf((jd2f(jl2d(l_alphaInt)))) / jf(jd(255.0))))));
-    l_redInt := ((jr_band((jishr(l_tempValue, 16)), 255)));
+    l_redInt := (jr_band((jishr(l_tempValue, 16)), 255));
     jdisc := \BasicColor__uset_red\(this, jr_i16(l_redInt));
     jdisc := \BasicColor__uset_redComponent\(this, jd2f(jd((jf((jd2f(jl2d(l_redInt)))) / jf(jd(255.0))))));
-    l_greenInt := ((jr_band((jishr(l_tempValue, 8)), 255)));
+    l_greenInt := (jr_band((jishr(l_tempValue, 8)), 255));
     jdisc := \BasicColor__uset_green\(this, jr_i16(l_greenInt));
     jdisc := \BasicColor__uset_greenComponent\(this, jd2f(jd((jf((jd2f(jl2d(l_greenInt)))) / jf(jd(255.0))))));
-    l_blueInt := ((jr_band((l_tempValue), 255)));
+    l_blueInt := (jr_band((l_tempValue), 255));
     jdisc := \BasicColor__uset_blue\(this, jr_i16(l_blueInt));
     jdisc := \BasicColor__uset_blueComponent\(this, jd2f(jd((jf((jd2f(jl2d(l_blueInt)))) / jf(jd(255.0))))));
     jdisc := \BasicColor__uset_value\(this, l_tempValue);

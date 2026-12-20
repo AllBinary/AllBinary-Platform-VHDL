@@ -483,7 +483,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameMidlet__m_commandAction_2__pOO\(this : jl; p_command : jl; p_displayable : jl) return jl is
+impure function \GameMidlet__m_commandAction_2__pOO__xCommand_Displayable\(this : jl; p_command : jl; p_displayable : jl) return jl is
     variable l_command : jl;
     variable l_displayable : jl;
     variable l_displayableAsString : jl;
@@ -543,7 +543,7 @@ begin
         l_gameCanvasRunnableInterface := l_allbinaryGameCanvasRunnableInterface;
         if (l_command = jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory)) then
             if ((jm_getCurrent_0(jm_getDisplay_0(this)) /= l_gameCanvasRunnableInterface) and (jm_getType_0(l_allbinaryGameCanvasRunnableInterface) /= jm_getType_0(\NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE\))) then
-                jdisc := \jm_setDisplay_1__hO\(this, l_gameCanvasRunnableInterface);
+                jdisc := \jm_setDisplay_1__hO__xDisplayable\(this, l_gameCanvasRunnableInterface);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -558,7 +558,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setDisplay_1__hO\(this, l_gameCanvasRunnableInterface);
+            jdisc := \jm_setDisplay_1__hO__xDisplayable\(this, l_gameCanvasRunnableInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -573,7 +573,7 @@ begin
                     exit;
                 end if;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\GameMidletEventHandler__s_getInstance_0\, \DemoGameMidletEvent__new_2\(this, jgetf_NONE(\DemoGameMidletStateFactory__s_getInstance_0\)));
+            jdisc := \jm_fireEvent_1__hO__xDemoGameMidletEvent\(\GameMidletEventHandler__s_getInstance_0\, \DemoGameMidletEvent__new_2\(this, jgetf_NONE(\DemoGameMidletStateFactory__s_getInstance_0\)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -626,8 +626,8 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if ((jm_size_0(l_list) > 0) and jt(jnot(\jm_isPurchased_1__hO\(l_inApplicationPurchaseFactory, l_lockableFeature)))) then
-                jdisc := \jm_purchase_1__hO\(l_inApplicationPurchaseFactory, l_lockableFeature);
+            if ((jm_size_0(l_list) > 0) and jt(jnot(\jm_isPurchased_1__hO__xLockableFeature\(l_inApplicationPurchaseFactory, l_lockableFeature)))) then
+                jdisc := \jm_purchase_1__hO__xLockableFeature\(l_inApplicationPurchaseFactory, l_lockableFeature);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -674,7 +674,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setDisplay_1__hO\(this, l_displayable);
+            jdisc := \jm_setDisplay_1__hO__xDisplayable\(this, l_displayable);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -688,7 +688,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setDisplay_1__hO\(this, l_displayable);
+            jdisc := \jm_setDisplay_1__hO__xDisplayable\(this, l_displayable);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -731,7 +731,7 @@ begin
         elsif (l_command = jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)) then
             l_tempDisplayable := l_displayable;
             if jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm) then
-                jdisc := \jm_setDefault_1__hO\(\GameFeatureFormUtil__s_getInstance_0\, l_tempDisplayable);
+                jdisc := \jm_setDefault_1__hO__xCommandForm\(\GameFeatureFormUtil__s_getInstance_0\, l_tempDisplayable);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -749,11 +749,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-        elsif jt(\jm_isHighScoreCommand_1__hO\(\HighScoreCommandsFactory__s_getInstance_0\, l_command)) then
+        elsif jt(\jm_isHighScoreCommand_1__hO__xCommand\(\HighScoreCommandsFactory__s_getInstance_0\, l_command)) then
             l_tempDisplayable := l_displayable;
             if jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas) then
                 l_highScoresCanvas := l_tempDisplayable;
-                jdisc := \jm_updateCommand_1__hO\(l_highScoresCanvas, l_command);
+                jdisc := \jm_updateCommand_1__hO__xCommand\(l_highScoresCanvas, l_command);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -822,7 +822,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setItemStateListener_1__hO\(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface);
+            jdisc := \jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface\(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -835,7 +835,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setDefault_1__hO\(\GameFeatureFormUtil__s_getInstance_0\, l_inGameOptionsForm);
+            jdisc := \jm_setDefault_1__hO__xInGameOptionsForm\(\GameFeatureFormUtil__s_getInstance_0\, l_inGameOptionsForm);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -937,7 +937,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_setLoadGameForm_1__hO\(this, \LoadGameForm__new_4\(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)));
+                jdisc := \jm_setLoadGameForm_1__hO__xLoadGameForm\(this, \LoadGameForm__new_4\(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -960,7 +960,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if (l_index /= ((-1))) then
+            if (l_index /= (-1)) then
                 l_keyValuePersistance := \GamePersistanceSingleton__s_getInstance_0\;
                 if (jexc /= 0) then
                     exit;
@@ -999,7 +999,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if (l_index /= ((-1))) then
+            if (l_index /= (-1)) then
                 l_keyValuePersistance := \GamePersistanceSingleton__s_getInstance_0\;
                 if (jexc /= 0) then
                     exit;
@@ -1148,7 +1148,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameMidlet__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -1285,7 +1285,7 @@ begin
     return \GameMidlet__uget_allbinaryGameCanvasRunnableInterface\(this);
     return 0;
 end function;
-impure function \GameMidlet__m_setGameCanvasRunnableInterface_1__pO\(this : jl; p_gameCanvasRunnableInterface : jl) return jl is
+impure function \GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface\(this : jl; p_gameCanvasRunnableInterface : jl) return jl is
     variable l_gameCanvasRunnableInterface : jl;
     variable jdisc : jl;
 begin
@@ -1356,12 +1356,12 @@ begin
             return 0;
         end if;
         l_key := 0;
-        while jt(\jm_hasMoreElements_1__hO\(\GameMidlet__uget_enumerationUtil\(this), l_enumeration)) loop
-            l_key := \jm_nextElement_1__hO\(\GameMidlet__uget_enumerationUtil\(this), l_enumeration);
+        while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\GameMidlet__uget_enumerationUtil\(this), l_enumeration)) loop
+            l_key := \jm_nextElement_1__hO__xEnumeration\(\GameMidlet__uget_enumerationUtil\(this), l_enumeration);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_put_2__hOU\(l_hashtable, l_key, \jm_get_1__hO\(l_currentHashtable, l_key));
+            jdisc := \jm_put_2__hOU\(l_hashtable, l_key, \jm_get_1__hO__xAny\(l_currentHashtable, l_key));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -1373,7 +1373,7 @@ begin
     return l_hashtable;
     return 0;
 end function;
-impure function \GameMidlet__m_setLoadGameForm_1__pO\(this : jl; p_loadGameForm : jl) return jl is
+impure function \GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm\(this : jl; p_loadGameForm : jl) return jl is
     variable l_loadGameForm : jl;
     variable jdisc : jl;
 begin

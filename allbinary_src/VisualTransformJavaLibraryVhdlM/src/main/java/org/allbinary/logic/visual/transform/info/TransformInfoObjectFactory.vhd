@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoObjectFactory__m_getInstance_2__pOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl) return jl is
+impure function \TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable l_commonStrings : jl;
@@ -121,7 +121,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_anyType := \jm_getInstance_4__hOSAA\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params);
+        l_anyType := \jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params);
         if (jexc /= 0) then
             exit;
         end if;

@@ -73,7 +73,7 @@ begin
     return \AndroidImageUtil__sget_instance\;
     return 0;
 end function;
-impure function \AndroidImageUtil__m_paintBitmap_3__pOOO\(this : jl; p_bitmap : jl; p_originalBitmap : jl; p_paint : jl) return jl is
+impure function \AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint\(this : jl; p_bitmap : jl; p_originalBitmap : jl; p_paint : jl) return jl is
     variable l_bitmap : jl;
     variable l_originalBitmap : jl;
     variable l_paint : jl;
@@ -91,17 +91,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBitmap_1__hO\(l_canvas, l_bitmap);
+    jdisc := \jm_setBitmap_1__hO__xBitmap\(l_canvas, l_bitmap);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawBitmap_4__hODDO\(l_canvas, l_originalBitmap, jd(0.0), jd(0.0), l_paint);
+    jdisc := \jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint\(l_canvas, l_originalBitmap, jd(0.0), jd(0.0), l_paint);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AndroidImageUtil__m_paint_3__pOOO\(this : jl; p_image : jl; p_originalImage : jl; p_paint : jl) return jl is
+impure function \AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint\(this : jl; p_image : jl; p_originalImage : jl; p_paint : jl) return jl is
     variable l_image : jl;
     variable l_originalImage : jl;
     variable l_paint : jl;
@@ -129,7 +129,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AndroidImageUtil__m_rotate_4__pOOOO\(this : jl; p_image : jl; p_originalImage : jl; p_matrix : jl; p_paint : jl) return jl is
+impure function \AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint\(this : jl; p_image : jl; p_originalImage : jl; p_matrix : jl; p_paint : jl) return jl is
     variable l_image : jl;
     variable l_originalImage : jl;
     variable l_matrix : jl;
@@ -152,7 +152,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_concat_1__hO\(l_canvas, l_matrix);
+    jdisc := \jm_concat_1__hO__xMatrix\(l_canvas, l_matrix);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -72,7 +72,7 @@ begin
     l_b := p_b;
     return 0;
 end function;
-impure function \NullOutputStream__m_write_3__pAII\(this : jl; p_b : jl; p_off : jl; p_len : jl) return jl is
+impure function \NullOutputStream__m_write_3__pAII__xbyteA_int_int\(this : jl; p_b : jl; p_off : jl; p_len : jl) return jl is
     variable l_b : jl;
     variable l_off : jl;
     variable l_len : jl;

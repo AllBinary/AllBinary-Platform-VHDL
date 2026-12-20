@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO\(this : jl; p_highScoresCanvas : jl) return jl is
+impure function \HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas\(this : jl; p_highScoresCanvas : jl) return jl is
     variable l_highScoresCanvas : jl;
 begin
     l_highScoresCanvas := p_highScoresCanvas;

@@ -131,7 +131,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PlayerGameNotificationHud__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_font : jl;
@@ -141,7 +141,7 @@ impure function \PlayerGameNotificationHud__m_updateMeasurement_1__pO\(this : jl
 begin
     l_graphics := p_graphics;
     loop
-        jdisc := \GameNotificationHud__m_updateMeasurement_1__hO\(this, l_graphics);
+        jdisc := \GameNotificationHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
         if (jexc /= 0) then
             exit;
         end if;
@@ -206,7 +206,7 @@ begin
     return \PlayerGameNotificationHud__uget_point\(this);
     return 0;
 end function;
-impure function \PlayerGameNotificationHud__m_add_4__pSOOO\(this : jl; p_string : jl; p_seconds : jl; p_basicColor : jl; p_permanent : jl) return jl is
+impure function \PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean\(this : jl; p_string : jl; p_seconds : jl; p_basicColor : jl; p_permanent : jl) return jl is
     variable l_string : jl;
     variable l_seconds : jl;
     variable l_basicColor : jl;
@@ -225,7 +225,7 @@ begin
                 return 0;
             end if;
         end if;
-        jdisc := \jm_add_3__hSOO\(\PlayerGameNotificationHud__uget_permanentGameNotification\(this), l_string, l_seconds, l_basicColor);
+        jdisc := \jm_add_3__hSOO__xString_Integer_BasicColor\(\PlayerGameNotificationHud__uget_permanentGameNotification\(this), l_string, l_seconds, l_basicColor);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -234,7 +234,7 @@ begin
             return 0;
         end if;
     else
-        jdisc := \jm_add_3__hSOO\(\PlayerGameNotificationHud__uget_gameNotification\(this), l_string, l_seconds, l_basicColor);
+        jdisc := \jm_add_3__hSOO__xString_Integer_BasicColor\(\PlayerGameNotificationHud__uget_gameNotification\(this), l_string, l_seconds, l_basicColor);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -251,7 +251,7 @@ begin
             return 0;
         end if;
         if jt(\jm_isShowingAtLocation_1__hI\(l_gameAdState, jm_getLocation_0(this))) then
-            jdisc := \PlayerGameNotificationHud__uset_offsetY\(this, ((-54)));
+            jdisc := \PlayerGameNotificationHud__uset_offsetY\(this, (-54));
         else
             jdisc := \PlayerGameNotificationHud__uset_offsetY\(this, 0);
         end if;
@@ -310,7 +310,7 @@ begin
         l_iTime := 500;
     end if;
     jdisc := jsetf_delay(\PlayerGameNotificationHud__uget_timeDelayHelper\(this), l_iTime);
-    jdisc := \jm_setBasicColorP_1__hO\(this, \jm_removeAt_1__hI\(jgetf_colorList(\PlayerGameNotificationHud__uget_gameNotification\(this)), 0));
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, \jm_removeAt_1__hI\(jgetf_colorList(\PlayerGameNotificationHud__uget_gameNotification\(this)), 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -360,7 +360,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(this, jr_aget(jgetf_objectArray(jgetf_colorList(\PlayerGameNotificationHud__uget_permanentGameNotification\(this))), l_index));
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, jr_aget(jgetf_objectArray(jgetf_colorList(\PlayerGameNotificationHud__uget_permanentGameNotification\(this))), l_index));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -383,16 +383,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \PlayerGameNotificationHud__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PlayerGameNotificationHud__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\PlayerGameNotificationHud__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\PlayerGameNotificationHud__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GameNotificationHud__m_paintString_2__hOS\(this, l_graphics, \PlayerGameNotificationHud__uget_string\(this));
+    jdisc := \GameNotificationHud__m_paintString_2__hOS__xGraphics_String\(this, l_graphics, \PlayerGameNotificationHud__uget_string\(this));
     if (jexc /= 0) then
         return 0;
     end if;

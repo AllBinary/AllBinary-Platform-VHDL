@@ -52,7 +52,7 @@ begin
     jdisc := \CircleAnimation__initFields\(this);
     jdisc := \CircleAnimation__uset_width\(this, l_width);
     jdisc := \CircleAnimation__uset_height\(this, l_height);
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -74,7 +74,7 @@ impure function \CircleAnimation__m_nextFrame_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \CircleAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \CircleAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -98,12 +98,12 @@ begin
     return \Animation__m_getBasicColorP_0\(this);
     return 0;
 end function;
-impure function \CircleAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \CircleAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_basicColor := p_basicColor;
-    jdisc := \Animation__m_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \Animation__m_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;

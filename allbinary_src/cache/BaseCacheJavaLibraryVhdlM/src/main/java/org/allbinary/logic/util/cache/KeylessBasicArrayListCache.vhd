@@ -74,7 +74,7 @@ begin
                 exit;
             end if;
         end if;
-        l_list := \jm_getAt_1__hU\(this, ji((\KeylessBasicArrayListCache__uset_index\(this, ji((\KeylessBasicArrayListCache__uget_index\(this) + 1))) - 1)));
+        l_list := \jm_getAt_1__hU\(this, ji(\KeylessBasicArrayListCache__uset_index\(this, ji(\KeylessBasicArrayListCache__uget_index\(this) + 1)) - 1));
         if (jexc /= 0) then
             exit;
         end if;
@@ -110,7 +110,7 @@ begin
     jfirst_N68422 := true;
     loop
         if (not jfirst_N68422) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N68422 := false;
         if (not (l_index >= 0)) then
@@ -156,7 +156,7 @@ begin
     jfirst_N68816 := true;
     loop
         if (not jfirst_N68816) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N68816 := false;
         if (not (l_index >= 0)) then

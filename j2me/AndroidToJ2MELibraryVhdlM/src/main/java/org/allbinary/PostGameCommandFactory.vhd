@@ -73,7 +73,7 @@ begin
     return \PostGameCommandFactory__sget_instance\;
     return 0;
 end function;
-impure function \PostGameCommandFactory__m_addCommands_1__pO\(this : jl; p_canvas : jl) return jl is
+impure function \PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas\(this : jl; p_canvas : jl) return jl is
     variable l_canvas : jl;
     variable l_operatingSystemInterface : jl;
     variable l_gameCommandsFactory : jl;
@@ -94,7 +94,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_addCommands_1__hO\(\MultiPlayerGameFeatureFactory__s_getInstance_0\, l_canvas);
+    jdisc := \jm_addCommands_1__hO__xMyCanvas\(\MultiPlayerGameFeatureFactory__s_getInstance_0\, l_canvas);
     if (jexc /= 0) then
         return 0;
     end if;

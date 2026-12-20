@@ -79,18 +79,18 @@ begin
     return \InitInfo2__sget_instance\;
     return 0;
 end function;
-impure function \InitInfo2__m_isTestHtmlPathValid_1__pO\(this : jl; p_value : jl) return jl is
+impure function \InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
 begin
     l_value := p_value;
-    return \jm_create_1__hO\(\InitInfo2__uget_directory\(this), l_value);
+    return \jm_create_1__hO__xAbPath\(\InitInfo2__uget_directory\(this), l_value);
     return 0;
 end function;
-impure function \InitInfo2__m_isMainPathValid_1__pO\(this : jl; p_value : jl) return jl is
+impure function \InitInfo2__m_isMainPathValid_1__pO__xAbPath\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
 begin
     l_value := p_value;
-    return \jm_create_1__hO\(\InitInfo2__uget_directory\(this), l_value);
+    return \jm_create_1__hO__xAbPath\(\InitInfo2__uget_directory\(this), l_value);
     return 0;
 end function;
 

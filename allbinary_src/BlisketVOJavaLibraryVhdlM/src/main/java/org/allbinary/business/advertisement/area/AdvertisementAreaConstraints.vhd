@@ -68,7 +68,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO\(this : jl; p_displayInBrowserContraintsInterface : jl) return jl is
+impure function \AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface\(this : jl; p_displayInBrowserContraintsInterface : jl) return jl is
     variable l_displayInBrowserContraintsInterface : jl;
     variable jdisc : jl;
 begin
@@ -76,7 +76,7 @@ begin
     jdisc := \AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface\(this, l_displayInBrowserContraintsInterface);
     return 0;
 end function;
-impure function \AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO\(this : jl; p_twoDimensionConstraintsInterface : jl) return jl is
+impure function \AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface\(this : jl; p_twoDimensionConstraintsInterface : jl) return jl is
     variable l_twoDimensionConstraintsInterface : jl;
     variable jdisc : jl;
 begin

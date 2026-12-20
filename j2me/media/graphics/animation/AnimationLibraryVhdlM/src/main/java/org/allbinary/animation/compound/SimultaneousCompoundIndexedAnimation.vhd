@@ -138,7 +138,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -172,7 +172,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -189,13 +189,13 @@ begin
     jfirst_N69127 := true;
     loop
         if (not jfirst_N69127) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69127 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(jr_aget(\SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray\(this), l_index), l_graphics, l_x, l_y);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jr_aget(\SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray\(this), l_index), l_graphics, l_x, l_y);
         if (jexc /= 0) then
             exit;
         end if;
@@ -205,7 +205,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -224,13 +224,13 @@ begin
     jfirst_N69408 := true;
     loop
         if (not jfirst_N69408) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69408 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := \jm_paintThreedXYZ_4__hOIII\(jr_aget(\SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray\(this), l_index), l_graphics, l_x, l_y, l_z);
+        jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(jr_aget(\SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray\(this), l_index), l_graphics, l_x, l_y, l_z);
         if (jexc /= 0) then
             exit;
         end if;
@@ -245,7 +245,7 @@ begin
     return \SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray\(this);
     return 0;
 end function;
-impure function \SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA\(this : jl; p_animationInterfaceArray : jl) return jl is
+impure function \SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA\(this : jl; p_animationInterfaceArray : jl) return jl is
     variable l_animationInterfaceArray : jl;
     variable jdisc : jl;
 begin

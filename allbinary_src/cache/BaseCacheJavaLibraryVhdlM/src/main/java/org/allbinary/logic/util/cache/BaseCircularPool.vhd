@@ -76,7 +76,7 @@ begin
     return l_anyType;
     return 0;
 end function;
-impure function \BaseCircularPool__m_init_1__pO\(this : jl; p_allBinaryObjectFactoryInterface : jl) return jl is
+impure function \BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface\(this : jl; p_allBinaryObjectFactoryInterface : jl) return jl is
     variable l_allBinaryObjectFactoryInterface : jl;
     variable jdisc : jl;
     variable l_size : jl;
@@ -96,7 +96,7 @@ begin
     jfirst_N66710 := true;
     loop
         if (not jfirst_N66710) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66710 := false;
         if (not (l_index < l_size)) then

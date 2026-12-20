@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable l_type : jl;
     variable l_commonStrings : jl;
@@ -103,7 +103,7 @@ begin
     end if;
     if (((l_type = 0) or (\jm_compareTo_1__hS\(l_type, jgetf_RESPONSE(\InputOutputTypeData__s_getInstance_0\)) = 0)) or jt(jm_isChild_0(l_transformInfoInterface))) then
         return \BasicGenerator__new_0\;
-    elsif (\jm_compareTo_1__hU\(l_type, jgetf_FILE(\InputOutputTypeData__s_getInstance_0\)) = 0) then
+    elsif (\jm_compareTo_1__hS\(l_type, jgetf_FILE(\InputOutputTypeData__s_getInstance_0\)) = 0) then
         return \StoreFileGenerator__new_1\(l_transformInfoInterface);
     else
         jdisc := jthrow(\Exception__new_1\(jr_str("No Such TransformInfoObjectConfigGenerator Type")));

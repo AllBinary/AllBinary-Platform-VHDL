@@ -86,16 +86,16 @@ begin
     end if;
     return this;
 end function;
-impure function \HtmlRow__m_addCell_1__pO\(this : jl; p_htmlCell : jl) return jl is
+impure function \HtmlRow__m_addCell_1__pO__xHtmlCell\(this : jl; p_htmlCell : jl) return jl is
     variable l_htmlCell : jl;
     variable jdisc : jl;
 begin
     l_htmlCell := p_htmlCell;
-    jdisc := \jm_add_1__hO\(\HtmlRow__uget_htmlCellsVector\(this), l_htmlCell);
+    jdisc := \jm_add_1__hO__xHtmlCell\(\HtmlRow__uget_htmlCellsVector\(this), l_htmlCell);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \HtmlRow__uset_numberOfColumns\(this, ji((\HtmlRow__uget_numberOfColumns\(this) + 1)));
+    jdisc := \HtmlRow__uset_numberOfColumns\(this, ji(\HtmlRow__uget_numberOfColumns\(this) + 1));
     return 0;
 end function;
 impure function \HtmlRow__m_getNumberOfColumns_0\(this : jl) return jl is
@@ -136,7 +136,7 @@ begin
     jfirst_N68501 := true;
     loop
         if (not jfirst_N68501) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N68501 := false;
         if (not (l_i < l_attributeSize)) then
@@ -165,7 +165,7 @@ begin
     jfirst_N68896 := true;
     loop
         if (not jfirst_N68896) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N68896 := false;
         if (not (l_i < l_cellSize)) then

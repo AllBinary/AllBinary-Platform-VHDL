@@ -80,7 +80,7 @@ begin
     jdisc := \AdjustedImageBaseRotationAnimation__uset_dy\(this, l_dy);
     return 0;
 end function;
-impure function \AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -89,7 +89,7 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \ImageBaseRotationAnimation__m_paintXY_3__hOII\(this, l_graphics, ji((l_x + \AdjustedImageBaseRotationAnimation__uget_dx\(this))), ji((l_y + \AdjustedImageBaseRotationAnimation__uget_dy\(this))));
+    jdisc := \ImageBaseRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int\(this, l_graphics, ji((l_x + \AdjustedImageBaseRotationAnimation__uget_dx\(this))), ji((l_y + \AdjustedImageBaseRotationAnimation__uget_dy\(this))));
     if (jexc /= 0) then
         return 0;
     end if;

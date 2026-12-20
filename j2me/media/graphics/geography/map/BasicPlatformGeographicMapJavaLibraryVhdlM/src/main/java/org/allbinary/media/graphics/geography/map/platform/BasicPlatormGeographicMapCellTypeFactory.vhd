@@ -88,8 +88,8 @@ begin
     l_idsWithTypeList := 0;
     l_key := 0;
     l_basicPlatormGeographicMapCellType := 0;
-    while jt(\jm_hasMoreElements_1__hO\(\BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil\(this), l_enumeration)) loop
-        l_key := \jm_nextElement_1__hO\(\BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil\(this), l_enumeration);
+    while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil\(this), l_enumeration)) loop
+        l_key := \jm_nextElement_1__hO__xEnumeration\(\BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil\(this), l_enumeration);
         if (jexc /= 0) then
             exit;
         end if;
@@ -158,7 +158,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO\(this : jl; p_cellType : jl) return jl is
+impure function \BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType\(this : jl; p_cellType : jl) return jl is
     variable l_cellType : jl;
 begin
     l_cellType := p_cellType;

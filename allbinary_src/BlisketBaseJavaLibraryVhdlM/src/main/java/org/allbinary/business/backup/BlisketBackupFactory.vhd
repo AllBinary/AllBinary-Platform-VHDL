@@ -101,11 +101,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_path);
+    l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_path);
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_search_2__hOZ\(\BlisketBackupFactory__uget_directory\(this), l_file, 1);
+    return \jm_search_2__hOZ__xAbFile_boolean\(\BlisketBackupFactory__uget_directory\(this), l_file, 1);
     return 0;
 end function;
 impure function \BlisketBackupFactory__m_backup_0\(this : jl) return jl is
@@ -145,7 +145,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_backup_2__hOS\(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backup.zip")));
+        jdisc := \jm_backup_2__hOS__xBasicArrayList_String\(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backup.zip")));
         if (jexc /= 0) then
             exit;
         end if;
@@ -226,7 +226,7 @@ begin
         jfirst_N75444 := true;
         loop
             if (not jfirst_N75444) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N75444 := false;
             if (not (l_index < l_size)) then
@@ -288,7 +288,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_backup_2__hOS\(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupViews.zip")));
+        jdisc := \jm_backup_2__hOS__xBasicArrayList_String\(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupViews.zip")));
         if (jexc /= 0) then
             exit;
         end if;
@@ -371,7 +371,7 @@ begin
         jfirst_N76794 := true;
         loop
             if (not jfirst_N76794) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N76794 := false;
             if (not (l_index < l_size)) then
@@ -437,7 +437,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_backup_2__hOS\(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupResources.zip")));
+        jdisc := \jm_backup_2__hOS__xBasicArrayList_String\(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupResources.zip")));
         if (jexc /= 0) then
             exit;
         end if;
@@ -516,7 +516,7 @@ begin
         jfirst_N78134 := true;
         loop
             if (not jfirst_N78134) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N78134 := false;
             if (not (l_index < l_size)) then
@@ -550,7 +550,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_backup_2__hOS\(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupJsps.zip")));
+        jdisc := \jm_backup_2__hOS__xBasicArrayList_String\(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupJsps.zip")));
         if (jexc /= 0) then
             exit;
         end if;
@@ -569,7 +569,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BlisketBackupFactory__m_backup_2__pOS\(this : jl; p_fileBasicArrayList : jl; p_zipFile : jl) return jl is
+impure function \BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String\(this : jl; p_fileBasicArrayList : jl; p_zipFile : jl) return jl is
     variable l_fileBasicArrayList : jl;
     variable l_zipFile : jl;
     variable l_stringBuffer : jl;
@@ -607,7 +607,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_create_2__hSO\(\ZipFileUtil__s_getInstance_0\, l_zipFile, l_fileBasicArrayList);
+        jdisc := \jm_create_2__hSO__xString_BasicArrayList\(\ZipFileUtil__s_getInstance_0\, l_zipFile, l_fileBasicArrayList);
         if (jexc /= 0) then
             exit;
         end if;

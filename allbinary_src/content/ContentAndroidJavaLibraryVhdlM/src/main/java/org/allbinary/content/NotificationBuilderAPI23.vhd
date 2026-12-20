@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NotificationBuilderAPI23__m_build_5__pOOSOO\(this : jl; p_context : jl; p_command : jl; p_message : jl; p_integer : jl; p_pendingIntent : jl) return jl is
+impure function \NotificationBuilderAPI23__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent\(this : jl; p_context : jl; p_command : jl; p_message : jl; p_integer : jl; p_pendingIntent : jl) return jl is
     variable l_context : jl;
     variable l_command : jl;
     variable l_message : jl;
@@ -64,7 +64,7 @@ begin
     l_message := p_message;
     l_integer := p_integer;
     l_pendingIntent := p_pendingIntent;
-    l_notification := jm_build_0(\jm_setContentIntent_1__hO\(\jm_setContentText_1__hS\(\jm_setContentTitle_1__hS\(\jm_setWhen_1__hL\(\jm_setTicker_1__hS\(\jm_setSmallIcon_1__hI\(\Builder__new_1\(l_context), jm_intValue_0(l_integer)), l_message), \System__s_currentTimeMillis_0\), jm_getLabel_0(l_command)), l_message), l_pendingIntent));
+    l_notification := jm_build_0(\jm_setContentIntent_1__hO__xPendingIntent\(\jm_setContentText_1__hS\(\jm_setContentTitle_1__hS\(\jm_setWhen_1__hL\(\jm_setTicker_1__hS\(\jm_setSmallIcon_1__hI\(\Builder__new_1\(l_context), jm_intValue_0(l_integer)), l_message), \System__s_currentTimeMillis_0\), jm_getLabel_0(l_command)), l_message), l_pendingIntent));
     if (jexc /= 0) then
         return 0;
     end if;

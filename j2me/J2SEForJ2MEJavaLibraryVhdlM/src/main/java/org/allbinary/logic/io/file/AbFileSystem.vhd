@@ -127,10 +127,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_readAsString_2__hSA\(this, l_fileName, l_bytes);
+    return \jm_readAsString_2__hSA__xString_byteA\(this, l_fileName, l_bytes);
     return 0;
 end function;
-impure function \AbFileSystem__m_readAsString_2__pSA\(this : jl; p_fileName : jl; p_bytes : jl) return jl is
+impure function \AbFileSystem__m_readAsString_2__pSA__xString_byteA\(this : jl; p_fileName : jl; p_bytes : jl) return jl is
     variable l_fileName : jl;
     variable l_bytes : jl;
     variable l_closeable : jl;
@@ -138,7 +138,7 @@ impure function \AbFileSystem__m_readAsString_2__pSA\(this : jl; p_fileName : jl
     variable l_size : jl;
     variable l_e : jl;
     variable jdisc : jl;
-    variable jsave_N70595 : jl;
+    variable jsave_N70581 : jl;
 begin
     l_fileName := p_fileName;
     l_bytes := p_bytes;
@@ -152,7 +152,7 @@ begin
             exit;
         end if;
         l_closeable := l_idFile;
-        l_size := \jm_read_1__hA\(l_idFile, l_bytes);
+        l_size := \jm_read_1__hA__xbyteA\(l_idFile, l_bytes);
         if (jexc /= 0) then
             exit;
         end if;
@@ -169,14 +169,14 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N70595 := jexc;
+    jsave_N70581 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(this, l_closeable);
+    jdisc := \jm_close_1__hO__xAny\(this, l_closeable);
     if (jexc /= 0) then
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N70595;
+        jexc := jsave_N70581;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -184,7 +184,7 @@ begin
     return jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \AbFileSystem__m_close_1__pO\(this : jl; p_closeable : jl) return jl is
+impure function \AbFileSystem__m_close_1__pO__xAny\(this : jl; p_closeable : jl) return jl is
     variable l_closeable : jl;
     variable l_inputStream : jl;
     variable jdisc : jl;

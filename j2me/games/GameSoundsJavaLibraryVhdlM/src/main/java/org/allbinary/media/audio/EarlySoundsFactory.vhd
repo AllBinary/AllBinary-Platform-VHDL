@@ -69,28 +69,28 @@ end function;
 impure function \EarlySoundsFactory__m_getSoundInterfaceArray_0\(this : jl) return jl is
     variable l_soundInterfaceArray : jl;
     variable l_index : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N66527 : jl;
+    variable jtmp_N66540 : jl;
     variable jdisc : jl;
-    variable jtmp3 : jl;
-    variable jtmp4 : jl;
+    variable jtmp_N66577 : jl;
+    variable jtmp_N66590 : jl;
 begin
     l_soundInterfaceArray := jr_newArray(2);
     if (jexc /= 0) then
         return 0;
     end if;
     l_index := 0;
-    jtmp2 := l_soundInterfaceArray;
-    jtmp1 := l_index;
+    jtmp_N66527 := l_index;
     l_index := ji(l_index + 1);
-    jdisc := jr_aset(jtmp2, jtmp1, \SelectSound__s_getInstance_0\);
+    jtmp_N66540 := l_soundInterfaceArray;
+    jdisc := jr_aset(jtmp_N66540, jtmp_N66527, \SelectSound__s_getInstance_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jtmp4 := l_soundInterfaceArray;
-    jtmp3 := l_index;
+    jtmp_N66577 := l_index;
     l_index := ji(l_index + 1);
-    jdisc := jr_aset(jtmp4, jtmp3, \ErrorSound__s_getInstance_0\);
+    jtmp_N66590 := l_soundInterfaceArray;
+    jdisc := jr_aset(jtmp_N66590, jtmp_N66577, \ErrorSound__s_getInstance_0\);
     if (jexc /= 0) then
         return 0;
     end if;

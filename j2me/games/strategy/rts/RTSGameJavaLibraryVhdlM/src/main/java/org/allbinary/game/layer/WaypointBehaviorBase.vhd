@@ -80,7 +80,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \WaypointBehaviorBase__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -96,7 +96,7 @@ begin
     return \WaypointBehaviorBase__uget_waypoint\(this);
     return 0;
 end function;
-impure function \WaypointBehaviorBase__m_setWaypoint_1__pO\(this : jl; p_waypoint : jl) return jl is
+impure function \WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase\(this : jl; p_waypoint : jl) return jl is
     variable l_waypoint : jl;
     variable jdisc : jl;
 begin
@@ -127,7 +127,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBehaviorBase__m_isInSensorRange_2__pOI\(this : jl; p_layerInterface : jl; p_targetDistance : jl) return jl is
+impure function \WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int\(this : jl; p_layerInterface : jl; p_targetDistance : jl) return jl is
     variable l_layerInterface : jl;
     variable l_targetDistance : jl;
     variable jdisc : jl;
@@ -208,7 +208,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBehaviorBase__m_setWaypointPathsList_1__pO\(this : jl; p_waypointPathsList : jl) return jl is
+impure function \WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList\(this : jl; p_waypointPathsList : jl) return jl is
     variable l_waypointPathsList : jl;
     variable jdisc : jl;
 begin
@@ -228,7 +228,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBehaviorBase__m_setTarget_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
 begin
@@ -239,7 +239,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBehaviorBase__m_setTargetWithDistance_2__pOI\(this : jl; p_layerInterface : jl; p_anotherTargetDistance : jl) return jl is
+impure function \WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int\(this : jl; p_layerInterface : jl; p_anotherTargetDistance : jl) return jl is
     variable l_layerInterface : jl;
     variable l_anotherTargetDistance : jl;
     variable jdisc : jl;

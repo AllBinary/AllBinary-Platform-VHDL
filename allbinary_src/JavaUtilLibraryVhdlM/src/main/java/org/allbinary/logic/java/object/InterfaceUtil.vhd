@@ -88,7 +88,7 @@ begin
     jfirst_N66867 := true;
     loop
         if (not jfirst_N66867) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66867 := false;
         if (not (l_index < jr_alen(l_interfaces))) then
@@ -128,7 +128,7 @@ begin
         jfirst_N67238 := true;
         loop
             if (not jfirst_N67238) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N67238 := false;
             if (not (l_index < jr_alen(l_interfaces))) then
@@ -164,7 +164,7 @@ begin
     jfirst_N67567 := true;
     loop
         if (not jfirst_N67567) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67567 := false;
         if (not (l_index < jr_alen(l_classes))) then
@@ -199,7 +199,7 @@ begin
     jfirst_N67856 := true;
     loop
         if (not jfirst_N67856) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67856 := false;
         if (not (l_index < jr_alen(l_classes))) then
@@ -243,7 +243,7 @@ begin
     jfirst_N68210 := true;
     loop
         if (not jfirst_N68210) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68210 := false;
         if (not (l_index < jr_alen(l_classes))) then

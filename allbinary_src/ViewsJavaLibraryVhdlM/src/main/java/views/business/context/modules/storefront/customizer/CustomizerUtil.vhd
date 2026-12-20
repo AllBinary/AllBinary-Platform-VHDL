@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO\(this : jl; p_customizerTransformInfoInterface : jl; p_transformInfoInterface : jl) return jl is
+impure function \CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface\(this : jl; p_customizerTransformInfoInterface : jl; p_transformInfoInterface : jl) return jl is
     variable l_customizerTransformInfoInterface : jl;
     variable l_transformInfoInterface : jl;
     variable jdisc : jl;
@@ -113,7 +113,7 @@ begin
     return l_customizedTransformInfoInterface;
     return 0;
 end function;
-impure function \CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO\(this : jl; p_customizerTransformInfoInterface : jl; p_transformInfoInterface : jl) return jl is
+impure function \CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface\(this : jl; p_customizerTransformInfoInterface : jl; p_transformInfoInterface : jl) return jl is
     variable l_customizerTransformInfoInterface : jl;
     variable l_transformInfoInterface : jl;
     variable jdisc : jl;
@@ -143,10 +143,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getTransformInfoObjectConfigComponentNodes_1__hO\(this, l_customizedTransformInfoInterface);
+    return \jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface\(this, l_customizedTransformInfoInterface);
     return 0;
 end function;
-impure function \CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable jdisc : jl;
     variable l_transformInfoObjectConfigInterface : jl;
@@ -165,7 +165,7 @@ begin
     return jm_getTransforms_0(l_transformInfoObjectConfigInterface);
     return 0;
 end function;
-impure function \CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable jdisc : jl;
     variable l_transformInfoObjectConfigInterface : jl;
@@ -184,7 +184,7 @@ begin
     return jm_getGroupTransforms_0(l_transformInfoObjectConfigInterface);
     return 0;
 end function;
-impure function \CustomizerUtil__m_insert_2__pOO\(this : jl; p_transformInfoInterface : jl; p_domNodeInterface : jl) return jl is
+impure function \CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface\(this : jl; p_transformInfoInterface : jl; p_domNodeInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable l_domNodeInterface : jl;
     variable jdisc : jl;
@@ -195,7 +195,7 @@ impure function \CustomizerUtil__m_insert_2__pOO\(this : jl; p_transformInfoInte
     variable l_stringBuffer : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75553 : boolean;
+    variable jfirst_N76681 : boolean;
     variable l_transformInfo : jl;
     variable l_viewNameOfViewToBeModified : jl;
     variable l_httpTransformInfoInterface : jl;
@@ -213,7 +213,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_allViewsToBeModified := \jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO\(this, l_transformInfoInterface);
+    l_allViewsToBeModified := \jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface\(this, l_transformInfoInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -221,11 +221,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_document, \jm_toXmlNode_1__hO\(l_domNodeInterface, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_document, \jm_toXmlNode_1__hO__xDocument\(l_domNodeInterface, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_documentString := \XmlDocumentHelper__s_toString_1__hO\(l_document);
+    l_documentString := \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -264,12 +264,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N75553 := true;
+    jfirst_N76681 := true;
     loop
-        if (not jfirst_N75553) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N76681) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75553 := false;
+        jfirst_N76681 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -372,7 +372,7 @@ begin
                     exit;
                 end if;
             end if;
-            jdisc := \jm_write_2__hOS\(this, l_specifiedTransformInfoInterface, l_documentString);
+            jdisc := \jm_write_2__hOS__xTransformInfoInterface_String\(this, l_specifiedTransformInfoInterface, l_documentString);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -383,7 +383,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CustomizerUtil__m_write_2__pOS\(this : jl; p_specifiedTransformInfoInterface : jl; p_documentString : jl) return jl is
+impure function \CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String\(this : jl; p_specifiedTransformInfoInterface : jl; p_documentString : jl) return jl is
     variable l_specifiedTransformInfoInterface : jl;
     variable l_documentString : jl;
     variable jdisc : jl;
@@ -411,7 +411,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable jdisc : jl;
     variable l_transformInfoObjectConfigInterface : jl;
@@ -419,7 +419,7 @@ impure function \CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO\
     variable l_transformInfoEntityInterface : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77610 : boolean;
+    variable jfirst_N78738 : boolean;
     variable l_nextTransformInfoInterface : jl;
     variable l_viewNameOfViewToBeModified : jl;
     variable l_httpTransformInfoInterface : jl;
@@ -449,12 +449,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N77610 := true;
+    jfirst_N78738 := true;
     loop
-        if (not jfirst_N77610) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78738) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77610 := false;
+        jfirst_N78738 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

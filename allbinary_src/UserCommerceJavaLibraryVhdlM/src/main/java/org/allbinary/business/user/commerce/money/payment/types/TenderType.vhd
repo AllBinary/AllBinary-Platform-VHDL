@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TenderType__m_isEqual_1__pO\(this : jl; p_tenderType : jl) return jl is
+impure function \TenderType__m_isEqual_1__pO__xTenderType\(this : jl; p_tenderType : jl) return jl is
     variable l_tenderType : jl;
 begin
     l_tenderType := p_tenderType;

@@ -94,7 +94,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -121,7 +121,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StartIntermissionPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -141,17 +141,17 @@ begin
     end if;
     return 0;
 end function;
-impure function \StartIntermissionPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \StartIntermissionPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_existingFont : jl;
     variable l_displayInfo : jl;
     variable l_beginWidth : jl;
     variable l_index : jl;
-    variable jfirst_N83722 : boolean;
+    variable jfirst_N83800 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\StartIntermissionPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\StartIntermissionPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -173,12 +173,12 @@ begin
     end if;
     l_beginWidth := 0;
     l_index := ji((jr_alen(\StartIntermissionPaintable__uget_lineYOffsetArray\(this)) - 1));
-    jfirst_N83722 := true;
+    jfirst_N83800 := true;
     loop
-        if (not jfirst_N83722) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N83800) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N83722 := false;
+        jfirst_N83800 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -201,7 +201,7 @@ begin
         return 0;
     end if;
     jdisc := \StartIntermissionPaintable__uset_hasChanged\(this, 0);
-    jdisc := \jm_setFont_2__hOO\(\StartIntermissionPaintable__uget_fontDebugFactory\(this), l_existingFont, l_graphics);
+    jdisc := \jm_setFont_2__hOO__xFont_Graphics\(\StartIntermissionPaintable__uget_fontDebugFactory\(this), l_existingFont, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -211,7 +211,7 @@ impure function \StartIntermissionPaintable__m_update_0\(this : jl) return jl is
     variable l_level : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N84468 : boolean;
+    variable jfirst_N84546 : boolean;
 begin
     l_level := jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(\StartIntermissionPaintable__uget_gameCanvas\(this))));
     if (jexc /= 0) then
@@ -222,12 +222,12 @@ begin
         return 0;
     end if;
     l_index := ji((jr_alen(\StartIntermissionPaintable__uget_stringArray\(this)) - 1));
-    jfirst_N84468 := true;
+    jfirst_N84546 := true;
     loop
-        if (not jfirst_N84468) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N84546) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N84468 := false;
+        jfirst_N84546 := false;
         if (not (l_index >= 1)) then
             exit;
         end if;
@@ -241,7 +241,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StartIntermissionPaintable__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin

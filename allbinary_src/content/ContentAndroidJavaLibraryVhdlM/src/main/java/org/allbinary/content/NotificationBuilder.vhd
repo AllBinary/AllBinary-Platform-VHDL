@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NotificationBuilder__m_build_5__pOOSOO\(this : jl; p_context : jl; p_command : jl; p_message : jl; p_integer : jl; p_pendingIntent : jl) return jl is
+impure function \NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent\(this : jl; p_context : jl; p_command : jl; p_message : jl; p_integer : jl; p_pendingIntent : jl) return jl is
     variable l_context : jl;
     variable l_command : jl;
     variable l_message : jl;

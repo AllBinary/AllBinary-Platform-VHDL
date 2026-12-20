@@ -137,7 +137,7 @@ begin
     return \AllBinaryGameLayerManager__uget_backgroundBasicColor\(this);
     return 0;
 end function;
-impure function \AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO\(this : jl; p_backgroundBasicColor : jl) return jl is
+impure function \AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor\(this : jl; p_backgroundBasicColor : jl) return jl is
     variable l_backgroundBasicColor : jl;
     variable jdisc : jl;
 begin
@@ -154,7 +154,7 @@ begin
     return \AllBinaryGameLayerManager__uget_foregroundBasicColor\(this);
     return 0;
 end function;
-impure function \AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO\(this : jl; p_foregroundBasicColor : jl) return jl is
+impure function \AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor\(this : jl; p_foregroundBasicColor : jl) return jl is
     variable l_foregroundBasicColor : jl;
     variable jdisc : jl;
 begin
@@ -171,7 +171,7 @@ begin
     return \AllBinaryGameLayerManager__uget_gameInfo\(this);
     return 0;
 end function;
-impure function \AllBinaryGameLayerManager__m_setGameInfo_1__pO\(this : jl; p_gameInfo : jl) return jl is
+impure function \AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo\(this : jl; p_gameInfo : jl) return jl is
     variable l_gameInfo : jl;
     variable jdisc : jl;
 begin
@@ -179,7 +179,7 @@ begin
     jdisc := \AllBinaryGameLayerManager__uset_gameInfo\(this, l_gameInfo);
     return 0;
 end function;
-impure function \AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO\(this : jl; p_list : jl) return jl is
+impure function \AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_layerProcessorInterfaceArray : jl;
     variable l_size : jl;
@@ -197,7 +197,7 @@ begin
     jfirst_N71323 := true;
     loop
         if (not jfirst_N71323) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71323 := false;
         if (not (l_index < l_size)) then
@@ -211,13 +211,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayerProcessorArray_1__hA\(this, l_layerProcessorInterfaceArray);
+    jdisc := \jm_setLayerProcessorArray_1__hA__xLayerProcessorA\(this, l_layerProcessorInterfaceArray);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO\(this : jl; p_playerGameInputCompositeInterface : jl) return jl is
+impure function \AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface\(this : jl; p_playerGameInputCompositeInterface : jl) return jl is
     variable l_playerGameInputCompositeInterface : jl;
     variable jdisc : jl;
 begin

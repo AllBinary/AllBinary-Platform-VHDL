@@ -62,7 +62,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_tokens := \jm_getTokensFromString_2__hSO\(l_tokenizer, l_result, \BasicArrayListD__new_0\);
+        l_tokens := \jm_getTokensFromString_2__hSO__xString_BasicArrayListD\(l_tokenizer, l_result, \BasicArrayListD__new_0\);
         if (jexc /= 0) then
             exit;
         end if;
@@ -70,11 +70,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_hashtable := \jm_getTokens_1__hO\(l_tokenizer2, l_tokens);
+        l_hashtable := \jm_getTokens_1__hO__xBasicArrayList\(l_tokenizer2, l_tokens);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_putAll_1__hO\(\TransactionResult__uget_keyValuePairs\(this), l_hashtable);
+        jdisc := \jm_putAll_1__hO__xABHashtable\(\TransactionResult__uget_keyValuePairs\(this), l_hashtable);
         if (jexc /= 0) then
             exit;
         end if;
@@ -251,7 +251,7 @@ impure function \TransactionResult__m_getValues_0\(this : jl) return jl is
     variable l_valueVector : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N71551 : boolean;
+    variable jfirst_N72777 : boolean;
     variable l_key : jl;
     variable jdisc : jl;
     variable l_stringUtil : jl;
@@ -269,12 +269,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N71551 := true;
+    jfirst_N72777 := true;
     loop
-        if (not jfirst_N71551) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N72777) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N71551 := false;
+        jfirst_N72777 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;

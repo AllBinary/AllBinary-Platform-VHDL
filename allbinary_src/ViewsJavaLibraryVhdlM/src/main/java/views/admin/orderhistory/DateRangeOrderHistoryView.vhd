@@ -164,7 +164,7 @@ end function;
 impure function \DateRangeOrderHistoryView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -201,7 +201,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DateRangeOrderHistoryView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
@@ -209,12 +209,12 @@ impure function \DateRangeOrderHistoryView__m_toXmlNode_1__pO\(this : jl; p_docu
     variable l_orderHistoryVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77399 : boolean;
+    variable jfirst_N78527 : boolean;
     variable l_orderHistory : jl;
-    variable jfirst_N77901 : boolean;
-    variable jfirst_N78399 : boolean;
-    variable jfirst_N78897 : boolean;
-    variable jfirst_N79395 : boolean;
+    variable jfirst_N79029 : boolean;
+    variable jfirst_N79527 : boolean;
+    variable jfirst_N80025 : boolean;
+    variable jfirst_N80523 : boolean;
     variable l_e : jl;
 begin
     l_document := p_document;
@@ -269,12 +269,12 @@ begin
                 exit;
             end if;
             l_index := 0;
-            jfirst_N77399 := true;
+            jfirst_N78527 := true;
             loop
-                if (not jfirst_N77399) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N78527) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N77399 := false;
+                jfirst_N78527 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -282,7 +282,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_orderHistory, l_document));
+                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_orderHistory, l_document));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -307,12 +307,12 @@ begin
                 exit;
             end if;
             l_index := 0;
-            jfirst_N77901 := true;
+            jfirst_N79029 := true;
             loop
-                if (not jfirst_N77901) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N79029) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N77901 := false;
+                jfirst_N79029 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -320,7 +320,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_orderHistory, l_document));
+                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_orderHistory, l_document));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -345,12 +345,12 @@ begin
                 exit;
             end if;
             l_index := 0;
-            jfirst_N78399 := true;
+            jfirst_N79527 := true;
             loop
-                if (not jfirst_N78399) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N79527) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N78399 := false;
+                jfirst_N79527 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -358,7 +358,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_orderHistory, l_document));
+                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_orderHistory, l_document));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -383,12 +383,12 @@ begin
                 exit;
             end if;
             l_index := 0;
-            jfirst_N78897 := true;
+            jfirst_N80025 := true;
             loop
-                if (not jfirst_N78897) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N80025) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N78897 := false;
+                jfirst_N80025 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -396,7 +396,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_orderHistory, l_document));
+                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_orderHistory, l_document));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -421,12 +421,12 @@ begin
                 exit;
             end if;
             l_index := 0;
-            jfirst_N79395 := true;
+            jfirst_N80523 := true;
             loop
-                if (not jfirst_N79395) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N80523) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N79395 := false;
+                jfirst_N80523 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -434,7 +434,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_orderHistory, l_document));
+                jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_orderHistory, l_document));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -443,23 +443,23 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_PREPROCESSINGNAME\, \OrderHistoryData__sget_PREPROCESSING\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_PREPROCESSINGNAME\, \OrderHistoryData__sget_PREPROCESSING\));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_PROCESSINGNAME\, \OrderHistoryData__sget_PROCESSING\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_PROCESSINGNAME\, \OrderHistoryData__sget_PROCESSING\));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_CANCELLEDNAME\, \OrderHistoryData__sget_CANCELLED\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_CANCELLEDNAME\, \OrderHistoryData__sget_CANCELLED\));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_PARTIALLYSHIPPEDNAME\, \OrderHistoryData__sget_PARTIALLYSHIPPED\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_PARTIALLYSHIPPEDNAME\, \OrderHistoryData__sget_PARTIALLYSHIPPED\));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \OrderHistoryData__sget_SHIPPEDNAME\, \OrderHistoryData__sget_SHIPPED\));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \OrderHistoryData__sget_SHIPPEDNAME\, \OrderHistoryData__sget_SHIPPED\));
         if (jexc /= 0) then
             exit;
         end if;
@@ -503,7 +503,7 @@ impure function \DateRangeOrderHistoryView__m_isValid_0\(this : jl) return jl is
 begin
     loop
         l_isValid := 1;
-        if ((\DateRangeOrderHistoryView__uget_dateType\(this) = 0) or ((\jm_compareTo_1__hS\(\DateRangeOrderHistoryView__uget_dateType\(this), \OrderHistoryData__sget_TYPELONG\) /= 0) and (\jm_compareTo_1__hS\(\DateRangeOrderHistoryView__uget_dateType\(this), \OrderHistoryData__sget_TYPECAESAR\) /= 0))) then
+        if ((\DateRangeOrderHistoryView__uget_dateType\(this) = 0) or (((\jm_compareTo_1__hS\(\DateRangeOrderHistoryView__uget_dateType\(this), \OrderHistoryData__sget_TYPELONG\) /= 0) and (\jm_compareTo_1__hS\(\DateRangeOrderHistoryView__uget_dateType\(this), \OrderHistoryData__sget_TYPECAESAR\) /= 0)))) then
             l_isValid := 0;
         end if;
         if (\DateRangeOrderHistoryView__uget_dateType\(this) /= 0) then
@@ -568,7 +568,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_setCalendar_5__hOSSSS\(\TimeUtil__s_getInstance_0\, l_calendar, \DateRangeOrderHistoryView__uget_fromYear\(this), \DateRangeOrderHistoryView__uget_fromMonth\(this), \DateRangeOrderHistoryView__uget_fromDay\(this), \DateRangeOrderHistoryView__uget_fromHour\(this));
+                jdisc := \jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String\(\TimeUtil__s_getInstance_0\, l_calendar, \DateRangeOrderHistoryView__uget_fromYear\(this), \DateRangeOrderHistoryView__uget_fromMonth\(this), \DateRangeOrderHistoryView__uget_fromDay\(this), \DateRangeOrderHistoryView__uget_fromHour\(this));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -576,7 +576,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_setCalendar_5__hOSSSS\(\TimeUtil__s_getInstance_0\, l_calendar, \DateRangeOrderHistoryView__uget_toYear\(this), \DateRangeOrderHistoryView__uget_toMonth\(this), \DateRangeOrderHistoryView__uget_toDay\(this), \DateRangeOrderHistoryView__uget_toHour\(this));
+                jdisc := \jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String\(\TimeUtil__s_getInstance_0\, l_calendar, \DateRangeOrderHistoryView__uget_toYear\(this), \DateRangeOrderHistoryView__uget_toMonth\(this), \DateRangeOrderHistoryView__uget_toDay\(this), \DateRangeOrderHistoryView__uget_toHour\(this));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -646,7 +646,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
@@ -663,7 +663,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if ((\DateRangeOrderHistoryView__uget_dateType\(this) = 0) or ((\jm_compareTo_1__hS\(\DateRangeOrderHistoryView__uget_dateType\(this), \OrderHistoryData__sget_TYPELONG\) /= 0) and (\jm_compareTo_1__hS\(\DateRangeOrderHistoryView__uget_dateType\(this), \OrderHistoryData__sget_TYPECAESAR\) /= 0))) then
+        if ((\DateRangeOrderHistoryView__uget_dateType\(this) = 0) or (((\jm_compareTo_1__hS\(\DateRangeOrderHistoryView__uget_dateType\(this), \OrderHistoryData__sget_TYPELONG\) /= 0) and (\jm_compareTo_1__hS\(\DateRangeOrderHistoryView__uget_dateType\(this), \OrderHistoryData__sget_TYPECAESAR\) /= 0)))) then
             jdisc := \jm_append_1__hS\(l_result, jr_str("DATETYPE not recognized"));
             if (jexc /= 0) then
                 exit;

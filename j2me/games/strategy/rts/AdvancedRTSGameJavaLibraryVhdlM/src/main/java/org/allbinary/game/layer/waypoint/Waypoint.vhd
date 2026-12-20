@@ -75,7 +75,7 @@ begin
     end if;
     return this;
 end function;
-impure function \Waypoint__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
     variable l_geographicMapCompositeInterface : jl;
@@ -83,7 +83,7 @@ impure function \Waypoint__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_al
     variable l_tiledLayer : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \WaypointBase__m_setAllBinaryGameLayerManager_1__hO\(this, l_allBinaryGameLayerManager);
+    jdisc := \WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(this, l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,24 +118,24 @@ begin
 end function;
 impure function \Waypoint__m_releaseCachedPaths_0\(this : jl) return jl is
     variable l_columnIndex : jl;
-    variable jfirst_N80662 : boolean;
+    variable jfirst_N80677 : boolean;
     variable l_rowIndex : jl;
-    variable jfirst_N80670 : boolean;
+    variable jfirst_N80685 : boolean;
     variable l_pathsList : jl;
     variable jdisc : jl;
 begin
     l_columnIndex := jr_alen(\Waypoint__uget_paths\(this));
-    jfirst_N80662 := true;
+    jfirst_N80677 := true;
     loop
-        jfirst_N80662 := false;
+        jfirst_N80677 := false;
         l_columnIndex := ji(l_columnIndex - 1);
         if (not (l_columnIndex >= 0)) then
             exit;
         end if;
         l_rowIndex := jr_alen(\Waypoint__uget_paths\(this));
-        jfirst_N80670 := true;
+        jfirst_N80685 := true;
         loop
-            jfirst_N80670 := false;
+            jfirst_N80685 := false;
             l_rowIndex := ji(l_rowIndex - 1);
             if (not (l_rowIndex >= 0)) then
                 exit;
@@ -145,7 +145,7 @@ begin
                 exit;
             end if;
             if (l_pathsList /= jm_getImmutableInstance_0(\Waypoint__uget_basicArrayListUtil\(this))) then
-                jdisc := \jm_release_1__hO\(\BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0\, l_pathsList);
+                jdisc := \jm_release_1__hO__xBasicArrayList\(\BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0\, l_pathsList);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -160,14 +160,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint__m_getPathsListFromCacheOnly_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     return jr_aget(jr_aget(\Waypoint__uget_paths\(this), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition));
     return 0;
 end function;
-impure function \Waypoint__m_getPathsListRunnable_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_pathsList : jl;
     variable jdisc : jl;
@@ -178,7 +178,7 @@ begin
         return 0;
     end if;
     if (l_pathsList = jm_getImmutableInstance_0(\Waypoint__uget_basicArrayListUtil\(this))) then
-        l_pathsList := \jm_createPaths_1__hO\(this, l_geographicMapCellPosition);
+        l_pathsList := \jm_createPaths_1__hO__xGeographicMapCellPosition\(this, l_geographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -190,11 +190,11 @@ begin
     return l_pathsList;
     return 0;
 end function;
-impure function \Waypoint__m_getEndGeographicMapCellPosition_1__pO\(this : jl; p_startGeographicMapCellPosition : jl) return jl is
+impure function \Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_startGeographicMapCellPosition : jl) return jl is
     variable l_startGeographicMapCellPosition : jl;
     variable l_endGeographicMapCellPosition : jl;
     variable l_index : jl;
-    variable jfirst_N81540 : boolean;
+    variable jfirst_N81555 : boolean;
 begin
     l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
     l_endGeographicMapCellPosition := \jm_getRandom_1__hO\(\Waypoint__uget_basicArrayListUtil\(this), \Waypoint__uget_endList\(this));
@@ -203,12 +203,12 @@ begin
     end if;
     if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
         l_index := ji((jm_size_0(\Waypoint__uget_endList\(this)) - 1));
-        jfirst_N81540 := true;
+        jfirst_N81555 := true;
         loop
-            if (not jfirst_N81540) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N81555) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N81540 := false;
+            jfirst_N81555 := false;
             if (not (l_index >= 0)) then
                 exit;
             end if;
@@ -227,7 +227,7 @@ begin
     return l_endGeographicMapCellPosition;
     return 0;
 end function;
-impure function \Waypoint__m_createPaths_1__pO\(this : jl; p_startGeographicMapCellPosition : jl) return jl is
+impure function \Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition\(this : jl; p_startGeographicMapCellPosition : jl) return jl is
     variable l_startGeographicMapCellPosition : jl;
     variable l_endGeographicMapCellPosition : jl;
     variable jdisc : jl;
@@ -244,7 +244,7 @@ begin
     if (jm_size_0(\Waypoint__uget_endList\(this)) = 0) then
         return jm_getImmutableInstance_0(\Waypoint__uget_basicArrayListUtil\(this));
     end if;
-    l_endGeographicMapCellPosition := \jm_getEndGeographicMapCellPosition_1__hO\(this, l_startGeographicMapCellPosition);
+    l_endGeographicMapCellPosition := \jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition\(this, l_startGeographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -291,11 +291,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_pathFindingInfo := \jm_getInstancePathFindingInfo_2__hOA\(\PathFindingInfoFactory__s_getInstance_0\, l_raceTrackGeographicMap, l_customMapArray);
+    l_pathFindingInfo := \jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA\(\PathFindingInfoFactory__s_getInstance_0\, l_raceTrackGeographicMap, l_customMapArray);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_list := \jm_getInstanceNoCache_3__hOOI\(\PathGenerator__s_getInstance_0\, l_geographicMapInterface, l_pathFindingInfo, 2);
+    l_list := \jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int\(\PathGenerator__s_getInstance_0\, l_geographicMapInterface, l_pathFindingInfo, 2);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -308,7 +308,7 @@ begin
     return l_list;
     return 0;
 end function;
-impure function \Waypoint__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \Waypoint__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -319,7 +319,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint__m_onBuildingEvent_1__pO\(this : jl; p_event : jl) return jl is
+impure function \Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
     variable jdisc : jl;
 begin
@@ -332,23 +332,23 @@ begin
 end function;
 impure function \Waypoint__m_clearPaths_0\(this : jl) return jl is
     variable l_columnIndex : jl;
-    variable jfirst_N83161 : boolean;
+    variable jfirst_N83176 : boolean;
     variable l_rowIndex : jl;
-    variable jfirst_N83169 : boolean;
+    variable jfirst_N83184 : boolean;
     variable jdisc : jl;
 begin
     l_columnIndex := jr_alen(\Waypoint__uget_paths\(this));
-    jfirst_N83161 := true;
+    jfirst_N83176 := true;
     loop
-        jfirst_N83161 := false;
+        jfirst_N83176 := false;
         l_columnIndex := ji(l_columnIndex - 1);
         if (not (l_columnIndex >= 0)) then
             exit;
         end if;
         l_rowIndex := jr_alen(\Waypoint__uget_paths\(this));
-        jfirst_N83169 := true;
+        jfirst_N83184 := true;
         loop
-            jfirst_N83169 := false;
+            jfirst_N83184 := false;
             l_rowIndex := ji(l_rowIndex - 1);
             if (not (l_rowIndex >= 0)) then
                 exit;
@@ -380,7 +380,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Waypoint__m_visit_1__pO\(this : jl; p_unitLayer : jl) return jl is
+impure function \Waypoint__m_visit_1__pO__xPathFindingLayerInterface\(this : jl; p_unitLayer : jl) return jl is
     variable l_unitLayer : jl;
     variable l_size : jl;
     variable l_unitWaypointBehavior : jl;
@@ -406,7 +406,7 @@ begin
                 exit;
             end if;
             if jt(jm_isDestroyed_0(l_rtsLayer)) then
-                jdisc := \jm_remove_1__hO\(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+                jdisc := \jm_remove_1__hO__xCollidableDestroyableDamageableLayer\(jm_getConnectedWaypointList_0(this), l_rtsLayer);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -415,7 +415,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_insertWaypoint_2__hIO\(l_unitWaypointBehavior, 0, l_rtsLayer);
+                jdisc := \jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer\(l_unitWaypointBehavior, 0, l_rtsLayer);
                 if (jexc /= 0) then
                     exit;
                 end if;

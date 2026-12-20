@@ -43,11 +43,11 @@ begin
         return 0;
     end if;
     jdisc := \ImageUnifierCell__initFields\(this);
-    jdisc := \jm_setWidth_1__hO\(this, l_width);
+    jdisc := \jm_setWidth_1__hO__xInteger\(this, l_width);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHeight_1__hO\(this, l_height);
+    jdisc := \jm_setHeight_1__hO__xInteger\(this, l_height);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -70,7 +70,7 @@ begin
     return \ImageUnifierCell__uget_width\(this);
     return 0;
 end function;
-impure function \ImageUnifierCell__m_setWidth_1__pO\(this : jl; p_width : jl) return jl is
+impure function \ImageUnifierCell__m_setWidth_1__pO__xInteger\(this : jl; p_width : jl) return jl is
     variable l_width : jl;
     variable jdisc : jl;
 begin
@@ -83,7 +83,7 @@ begin
     return \ImageUnifierCell__uget_height\(this);
     return 0;
 end function;
-impure function \ImageUnifierCell__m_setHeight_1__pO\(this : jl; p_height : jl) return jl is
+impure function \ImageUnifierCell__m_setHeight_1__pO__xInteger\(this : jl; p_height : jl) return jl is
     variable l_height : jl;
     variable jdisc : jl;
 begin

@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapCellPositionBaseFactory__m_getInstance_1__pO\(this : jl; p_geographicMapInterface : jl) return jl is
+impure function \GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap\(this : jl; p_geographicMapInterface : jl) return jl is
     variable l_geographicMapInterface : jl;
 begin
     l_geographicMapInterface := p_geographicMapInterface;

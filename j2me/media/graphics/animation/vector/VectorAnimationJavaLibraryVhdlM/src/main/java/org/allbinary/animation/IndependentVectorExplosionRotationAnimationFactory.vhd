@@ -84,7 +84,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
     variable l_frame : jl;
     variable l_rotationAnimationInterface : jl;

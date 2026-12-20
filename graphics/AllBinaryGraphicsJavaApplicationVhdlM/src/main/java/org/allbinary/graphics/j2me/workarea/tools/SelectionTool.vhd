@@ -96,7 +96,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SelectionTool__m_setColor_1__pO\(this : jl; p_color : jl) return jl is
+impure function \SelectionTool__m_setColor_1__pO__xColor\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
 begin
     l_color := p_color;
@@ -112,7 +112,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \SelectionTool__m_setPointsInterface_1__pO\(this : jl; p_points : jl) return jl is
+impure function \SelectionTool__m_setPointsInterface_1__pO__xPoints\(this : jl; p_points : jl) return jl is
     variable l_points : jl;
 begin
     l_points := p_points;
@@ -136,7 +136,7 @@ impure function \SelectionTool__m_activate_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \SelectionTool__m_setFulcrumPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \SelectionTool__m_setFulcrumPoint_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
 begin
     l_point := p_point;
@@ -188,7 +188,7 @@ impure function \SelectionTool__m_makeSelection_0\(this : jl) return jl is
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77172 : boolean;
+    variable jfirst_N78300 : boolean;
     variable l_item : jl;
     variable jdisc : jl;
 begin
@@ -218,12 +218,12 @@ begin
     end if;
     l_size := jr_alen(l_graphicItemArray);
     l_index := 0;
-    jfirst_N77172 := true;
+    jfirst_N78300 := true;
     loop
-        if (not jfirst_N77172) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78300) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77172 := false;
+        jfirst_N78300 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -300,7 +300,7 @@ begin
     return l_yRect;
     return 0;
 end function;
-impure function \SelectionTool__m_paint_5__pOOOII\(this : jl; p_g : jl; p_canvasAngle : jl; p_dimension : jl; p_x : jl; p_y : jl) return jl is
+impure function \SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int\(this : jl; p_g : jl; p_canvasAngle : jl; p_dimension : jl; p_x : jl; p_y : jl) return jl is
     variable l_g : jl;
     variable l_canvasAngle : jl;
     variable l_dimension : jl;
@@ -343,7 +343,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SelectionTool__m_toDom_1__pO\(this : jl; p_canvasDom : jl) return jl is
+impure function \SelectionTool__m_toDom_1__pO__xCanvasDom\(this : jl; p_canvasDom : jl) return jl is
     variable l_canvasDom : jl;
 begin
     l_canvasDom := p_canvasDom;
@@ -355,7 +355,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \SelectionTool__m_addPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \SelectionTool__m_addPoint_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
 begin
     l_point := p_point;
@@ -373,7 +373,7 @@ begin
     return \SelectionTool__sget_NAME\;
     return 0;
 end function;
-impure function \SelectionTool__m_mouseClicked_3__pOII\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
+impure function \SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_xPixelsPerCell : jl;
     variable l_yPixelsPerCell : jl;
@@ -383,7 +383,7 @@ begin
     l_yPixelsPerCell := p_yPixelsPerCell;
     return 0;
 end function;
-impure function \SelectionTool__m_mouseMoved_3__pOII\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
+impure function \SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_xPixelsPerCell : jl;
     variable l_yPixelsPerCell : jl;
@@ -393,19 +393,19 @@ begin
     l_yPixelsPerCell := p_yPixelsPerCell;
     return 0;
 end function;
-impure function \SelectionTool__m_mouseEntered_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \SelectionTool__m_mouseEntered_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
 begin
     l_mouseEvent := p_mouseEvent;
     return 0;
 end function;
-impure function \SelectionTool__m_mouseExited_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \SelectionTool__m_mouseExited_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
 begin
     l_mouseEvent := p_mouseEvent;
     return 0;
 end function;
-impure function \SelectionTool__m_mousePressed_3__pOII\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
+impure function \SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_xPixelsPerCell : jl;
     variable l_yPixelsPerCell : jl;
@@ -425,7 +425,7 @@ begin
     jdisc := \SelectionTool__uset_endPoint\(this, \SelectionTool__uget_startPoint\(this));
     return 0;
 end function;
-impure function \SelectionTool__m_mouseReleased_3__pOII\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
+impure function \SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_xPixelsPerCell : jl;
     variable l_yPixelsPerCell : jl;
@@ -449,7 +449,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SelectionTool__m_mouseDragged_3__pOII\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
+impure function \SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_xPixelsPerCell : jl;
     variable l_yPixelsPerCell : jl;
@@ -464,7 +464,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SelectionTool__m_keyPressed_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
     variable jdisc : jl;
 begin
@@ -474,7 +474,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SelectionTool__m_keyReleased_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
     variable jdisc : jl;
 begin
@@ -484,7 +484,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SelectionTool__m_keyTyped_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;

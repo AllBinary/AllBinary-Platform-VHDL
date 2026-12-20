@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_velocityProperties : jl; p_layer : jl; p_x : jl; p_y : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_velocityProperties : jl; p_layer : jl; p_x : jl; p_y : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_velocityProperties : jl;
@@ -71,7 +71,7 @@ begin
     return \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl; p_velocityProperties : jl; p_layer : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl; p_velocityProperties : jl; p_layer : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_geographicMapCellPosition : jl;
@@ -86,7 +86,7 @@ begin
     return \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPositionList : jl; p_velocityProperties : jl; p_layer : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPositionList : jl; p_velocityProperties : jl; p_layer : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_geographicMapCellPositionList : jl;
@@ -101,7 +101,7 @@ begin
     return \SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION\;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO\(this : jl; p_velocityProperties : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition\(this : jl; p_velocityProperties : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_velocityProperties : jl;
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
@@ -113,7 +113,7 @@ begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_left_4__pAAOO\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_velocityProperties : jl; p_layer : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_velocityProperties : jl; p_layer : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_velocityProperties : jl;
@@ -125,7 +125,7 @@ begin
     l_layer := p_layer;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_velocityProperties : jl; p_layer : jl; p_x : jl; p_y : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_velocityProperties : jl; p_layer : jl; p_x : jl; p_y : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_velocityProperties : jl;
@@ -142,7 +142,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl; p_velocityProperties : jl; p_layer : jl; p_x : jl; p_y : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl; p_velocityProperties : jl; p_layer : jl; p_x : jl; p_y : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_geographicMapCellPosition : jl;
@@ -160,7 +160,7 @@ begin
     l_y := p_y;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_right_4__pAAOO\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_velocityProperties : jl; p_layer : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_velocityProperties : jl; p_layer : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_velocityProperties : jl;
@@ -172,25 +172,25 @@ begin
     l_layer := p_layer;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_size : jl;
     variable l_basicTopViewGeographicMapCellTypeFactory : jl;
     variable l_index : jl;
-    variable jfirst_N72557 : boolean;
+    variable jfirst_N72572 : boolean;
 begin
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
     l_geographicMapCellTypeArray := p_geographicMapCellTypeArray;
     l_size := jr_alen(l_geographicMapInterfaceArray);
     l_basicTopViewGeographicMapCellTypeFactory := 0;
     l_index := 0;
-    jfirst_N72557 := true;
+    jfirst_N72572 := true;
     loop
-        if (not jfirst_N72557) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72572) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72557 := false;
+        jfirst_N72572 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -208,25 +208,25 @@ begin
     return 0;
     return 0;
 end function;
-impure function \GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl) return jl is
+impure function \GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_size : jl;
     variable l_basicTopViewGeographicMapCellTypeFactory : jl;
     variable l_index : jl;
-    variable jfirst_N72922 : boolean;
+    variable jfirst_N72937 : boolean;
 begin
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
     l_geographicMapCellTypeArray := p_geographicMapCellTypeArray;
     l_size := jr_alen(l_geographicMapInterfaceArray);
     l_basicTopViewGeographicMapCellTypeFactory := 0;
     l_index := 0;
-    jfirst_N72922 := true;
+    jfirst_N72937 := true;
     loop
-        if (not jfirst_N72922) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72937) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72922 := false;
+        jfirst_N72937 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

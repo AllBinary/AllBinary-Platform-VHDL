@@ -66,13 +66,13 @@ begin
     end if;
     return this;
 end function;
-impure function \NullInputMappingEventListener__m_onInputMappingEvent_1__pO\(this : jl; p_inputMappingEvent : jl) return jl is
+impure function \NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent\(this : jl; p_inputMappingEvent : jl) return jl is
     variable l_inputMappingEvent : jl;
 begin
     l_inputMappingEvent := p_inputMappingEvent;
     return 0;
 end function;
-impure function \NullInputMappingEventListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
 begin
     l_eventObject := p_eventObject;

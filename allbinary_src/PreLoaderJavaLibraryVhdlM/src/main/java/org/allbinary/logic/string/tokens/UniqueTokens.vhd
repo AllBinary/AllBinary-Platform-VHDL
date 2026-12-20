@@ -154,7 +154,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO\(this : jl; p_stringVector : jl) return jl is
+impure function \UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList\(this : jl; p_stringVector : jl) return jl is
     variable l_stringVector : jl;
     variable l_hashSet : jl;
     variable l_index : jl;
@@ -163,13 +163,13 @@ impure function \UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO\
     variable l_tokenizer : jl;
     variable l_keywordVector : jl;
     variable l_forIndex : jl;
-    variable jfirst_N68815 : boolean;
+    variable jfirst_N69998 : boolean;
     variable l_cleanString : jl;
     variable jdisc : jl;
     variable l_spaceTokenizer : jl;
     variable l_subKeywordVector : jl;
     variable l_spaceIndex : jl;
-    variable jfirst_N69234 : boolean;
+    variable jfirst_N70417 : boolean;
     variable l_subCleanString : jl;
     variable l_e : jl;
 begin
@@ -193,17 +193,17 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_keywordVector := \jm_getTokensFromString_2__hSO\(l_tokenizer, l_keywords, \BasicArrayListD__new_0\);
+            l_keywordVector := \jm_getTokensFromString_2__hSO__xString_BasicArrayListD\(l_tokenizer, l_keywords, \BasicArrayListD__new_0\);
             if (jexc /= 0) then
                 exit;
             end if;
             l_forIndex := 0;
-            jfirst_N68815 := true;
+            jfirst_N69998 := true;
             loop
-                if (not jfirst_N68815) then
-                    l_forIndex := ji((l_forIndex + 1));
+                if (not jfirst_N69998) then
+                    l_forIndex := ji(l_forIndex + 1);
                 end if;
-                jfirst_N68815 := false;
+                jfirst_N69998 := false;
                 if (not (l_forIndex < jm_size_0(l_keywordVector))) then
                     exit;
                 end if;
@@ -215,7 +215,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                if (\String__m_indexOfChar_1\(l_cleanString, 45) /= ((-1))) then
+                if (\String__m_indexOfChar_1\(l_cleanString, 45) /= (-1)) then
                     l_cleanString := \jm_all_1__hS\(\Replace__new_2\(jr_str("-"), jgetf_SPACE(l_commonSeps)), l_cleanString);
                     if (jexc /= 0) then
                         exit;
@@ -225,22 +225,22 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                if (\String__m_indexOfChar_1\(l_cleanString, 32) /= ((-1))) then
+                if (\String__m_indexOfChar_1\(l_cleanString, 32) /= (-1)) then
                     l_spaceTokenizer := \Tokenizer__new_1\(jgetf_SPACE(l_commonSeps));
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    l_subKeywordVector := \jm_getTokensFromString_2__hSO\(l_spaceTokenizer, l_cleanString, \BasicArrayListD__new_0\);
+                    l_subKeywordVector := \jm_getTokensFromString_2__hSO__xString_BasicArrayListD\(l_spaceTokenizer, l_cleanString, \BasicArrayListD__new_0\);
                     if (jexc /= 0) then
                         exit;
                     end if;
                     l_spaceIndex := 0;
-                    jfirst_N69234 := true;
+                    jfirst_N70417 := true;
                     loop
-                        if (not jfirst_N69234) then
-                            l_spaceIndex := ji((l_spaceIndex + 1));
+                        if (not jfirst_N70417) then
+                            l_spaceIndex := ji(l_spaceIndex + 1);
                         end if;
-                        jfirst_N69234 := false;
+                        jfirst_N70417 := false;
                         if (not (l_spaceIndex < jm_size_0(l_subKeywordVector))) then
                             exit;
                         end if;
@@ -263,7 +263,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end loop;
         if (jexc /= 0) then
             exit;
@@ -311,20 +311,20 @@ end function;
 impure function \UniqueTokens__m_isSpecialCharacter_1__pS\(this : jl; p_subCleaningString : jl) return jl is
     variable l_subCleaningString : jl;
     variable l_index : jl;
-    variable jfirst_N69864 : boolean;
+    variable jfirst_N71047 : boolean;
 begin
     l_subCleaningString := p_subCleaningString;
     l_index := 0;
-    jfirst_N69864 := true;
+    jfirst_N71047 := true;
     loop
-        if (not jfirst_N69864) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71047) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69864 := false;
+        jfirst_N71047 := false;
         if (not (l_index < jm_size_0(\UniqueTokens__uget_specialCharacters\(this)))) then
             exit;
         end if;
-        if (\jm_compareTo_1__hO\(l_subCleaningString, \jm_get_1__hI\(\UniqueTokens__uget_specialCharacters\(this), l_index)) = 0) then
+        if (\jm_compareTo_1__hO__xString\(l_subCleaningString, \jm_get_1__hI\(\UniqueTokens__uget_specialCharacters\(this), l_index)) = 0) then
             return 1;
         end if;
     end loop;

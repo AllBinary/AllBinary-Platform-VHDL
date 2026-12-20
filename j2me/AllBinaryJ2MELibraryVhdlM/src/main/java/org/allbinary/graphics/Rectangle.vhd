@@ -67,7 +67,7 @@ begin
     return \Rectangle__uget_point\(this);
     return 0;
 end function;
-impure function \Rectangle__m_setPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \Rectangle__m_setPoint_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin

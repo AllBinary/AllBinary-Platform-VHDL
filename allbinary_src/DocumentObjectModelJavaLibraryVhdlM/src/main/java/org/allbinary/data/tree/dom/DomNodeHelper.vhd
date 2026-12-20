@@ -58,7 +58,7 @@ impure function \DomNodeHelper__s_getFirstChildElement_1__pO\(p_parentNode : jl)
     variable l_node : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N67243 : boolean;
+    variable jfirst_N68371 : boolean;
 begin
     jdisc := \DomNodeHelper__clinit\;
     l_parentNode := p_parentNode;
@@ -72,12 +72,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N67243 := true;
+        jfirst_N68371 := true;
         loop
-            if (not jfirst_N67243) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N68371) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N67243 := false;
+            jfirst_N68371 := false;
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 exit;
             end if;
@@ -123,11 +123,11 @@ begin
     jdisc := \DomNodeHelper__clinit\;
     l_nodeName := p_nodeName;
     l_nodeList := p_nodeList;
-    l_node := \DomSearchHelper__s_getNode_2__hSO\(l_nodeName, l_nodeList);
+    l_node := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(l_nodeName, l_nodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    return \DomNodeHelper__s_getTextNodeValue_1__hO\(l_node);
+    return \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_node);
     return 0;
 end function;
 impure function \DomNodeHelper__s_getTextNodesValue_1__pO\(p_node : jl) return jl is
@@ -136,7 +136,7 @@ impure function \DomNodeHelper__s_getTextNodesValue_1__pO\(p_node : jl) return j
     variable l_stringBuffer : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N67917 : boolean;
+    variable jfirst_N69045 : boolean;
     variable l_nodeTextNode : jl;
 begin
     jdisc := \DomNodeHelper__clinit\;
@@ -150,12 +150,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N67917 := true;
+    jfirst_N69045 := true;
     loop
-        if (not jfirst_N67917) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69045) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N67917 := false;
+        jfirst_N69045 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;

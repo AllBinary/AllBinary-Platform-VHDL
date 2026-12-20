@@ -96,7 +96,7 @@ begin
     return \VectorInfo__uget_points\(this);
     return 0;
 end function;
-impure function \VectorInfo__m_setPoints_1__pA\(this : jl; p_points : jl) return jl is
+impure function \VectorInfo__m_setPoints_1__pA__xintAA\(this : jl; p_points : jl) return jl is
     variable l_points : jl;
     variable jdisc : jl;
 begin

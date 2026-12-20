@@ -112,7 +112,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DomHelper__m_createDocument_1__pO\(this : jl; p_xmlFile : jl) return jl is
+impure function \DomHelper__m_createDocument_1__pO__xFile\(this : jl; p_xmlFile : jl) return jl is
     variable l_xmlFile : jl;
     variable l_factory : jl;
     variable l_builder : jl;
@@ -130,7 +130,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_document := \jm_parse_1__hO\(l_builder, l_xmlFile);
+        l_document := \jm_parse_1__hO__xFile\(l_builder, l_xmlFile);
         if (jexc /= 0) then
             exit;
         end if;
@@ -150,7 +150,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DomHelper__m_toString_1__pO\(this : jl; p_document : jl) return jl is
+impure function \DomHelper__m_toString_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_domSource : jl;
     variable l_byteArrayOutputStream : jl;
@@ -182,7 +182,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_transform_2__hOO\(l_copyTransformer, l_domSource, l_streamResult);
+        jdisc := \jm_transform_2__hOO__xDOMSource_StreamResult\(l_copyTransformer, l_domSource, l_streamResult);
         if (jexc /= 0) then
             exit;
         end if;
@@ -202,7 +202,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DomHelper__m_save_2__pOO\(this : jl; p_file : jl; p_document : jl) return jl is
+impure function \DomHelper__m_save_2__pOO__xFile_Document\(this : jl; p_file : jl; p_document : jl) return jl is
     variable l_file : jl;
     variable l_document : jl;
     variable l_copyTransformerFactory : jl;
@@ -235,7 +235,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_transform_2__hOO\(l_copyTransformer, l_domSource, l_streamResult);
+        jdisc := \jm_transform_2__hOO__xDOMSource_StreamResult\(l_copyTransformer, l_domSource, l_streamResult);
         if (jexc /= 0) then
             exit;
         end if;
@@ -254,12 +254,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \DomHelper__m_getChildNodeList_2__pSO\(this : jl; p_nodeName : jl; p_nodeList : jl) return jl is
+impure function \DomHelper__m_getChildNodeList_2__pSO__xString_NodeList\(this : jl; p_nodeName : jl; p_nodeList : jl) return jl is
     variable l_nodeName : jl;
     variable l_nodeList : jl;
     variable l_numberOfNodes : jl;
     variable l_index : jl;
-    variable jfirst_N70216 : boolean;
+    variable jfirst_N71514 : boolean;
     variable l_node : jl;
     variable jdisc : jl;
 begin
@@ -270,12 +270,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70216 := true;
+    jfirst_N71514 := true;
     loop
-        if (not jfirst_N70216) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71514) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70216 := false;
+        jfirst_N71514 := false;
         if (not (l_index < l_numberOfNodes)) then
             exit;
         end if;
@@ -296,14 +296,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \DomHelper__m_getChildrenWithoutTextNodes_2__pSO\(this : jl; p_nodeName : jl; p_nodeList : jl) return jl is
+impure function \DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList\(this : jl; p_nodeName : jl; p_nodeList : jl) return jl is
     variable l_nodeName : jl;
     variable l_nodeList : jl;
     variable l_list : jl;
     variable l_childNodeList : jl;
     variable l_numberOfChildren : jl;
     variable l_index : jl;
-    variable jfirst_N70668 : boolean;
+    variable jfirst_N71966 : boolean;
     variable l_node : jl;
     variable jdisc : jl;
 begin
@@ -313,7 +313,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_childNodeList := \jm_getChildNodeList_2__hSO\(this, l_nodeName, l_nodeList);
+    l_childNodeList := \jm_getChildNodeList_2__hSO__xString_NodeList\(this, l_nodeName, l_nodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -322,12 +322,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70668 := true;
+    jfirst_N71966 := true;
     loop
-        if (not jfirst_N70668) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71966) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70668 := false;
+        jfirst_N71966 := false;
         if (not (l_index < l_numberOfChildren)) then
             exit;
         end if;
@@ -336,7 +336,7 @@ begin
             exit;
         end if;
         if (jm_getNodeType_0(l_node) /= \Node__sget_TEXT_NODE\) then
-            jdisc := \jm_add_1__hO\(l_list, l_node);
+            jdisc := \jm_add_1__hO__xNode\(l_list, l_node);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -348,12 +348,12 @@ begin
     return l_list;
     return 0;
 end function;
-impure function \DomHelper__m_getWithoutTextNodes_1__pO\(this : jl; p_nodeList : jl) return jl is
+impure function \DomHelper__m_getWithoutTextNodes_1__pO__xNodeList\(this : jl; p_nodeList : jl) return jl is
     variable l_nodeList : jl;
     variable l_list : jl;
     variable l_numberOfChildren : jl;
     variable l_index : jl;
-    variable jfirst_N71043 : boolean;
+    variable jfirst_N72341 : boolean;
     variable l_node : jl;
     variable jdisc : jl;
 begin
@@ -367,12 +367,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71043 := true;
+    jfirst_N72341 := true;
     loop
-        if (not jfirst_N71043) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72341) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71043 := false;
+        jfirst_N72341 := false;
         if (not (l_index < l_numberOfChildren)) then
             exit;
         end if;
@@ -381,7 +381,7 @@ begin
             exit;
         end if;
         if (jm_getNodeType_0(l_node) /= \Node__sget_TEXT_NODE\) then
-            jdisc := \jm_add_1__hO\(l_list, l_node);
+            jdisc := \jm_add_1__hO__xNode\(l_list, l_node);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -393,12 +393,12 @@ begin
     return l_list;
     return 0;
 end function;
-impure function \DomHelper__m_searchNodeList_2__pSO\(this : jl; p_nodeName : jl; p_nodeList : jl) return jl is
+impure function \DomHelper__m_searchNodeList_2__pSO__xString_NodeList\(this : jl; p_nodeName : jl; p_nodeList : jl) return jl is
     variable l_nodeName : jl;
     variable l_nodeList : jl;
     variable l_numberOfNodes : jl;
     variable l_index : jl;
-    variable jfirst_N71362 : boolean;
+    variable jfirst_N72660 : boolean;
     variable l_node : jl;
     variable jdisc : jl;
 begin
@@ -409,12 +409,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71362 := true;
+    jfirst_N72660 := true;
     loop
-        if (not jfirst_N71362) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72660) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71362 := false;
+        jfirst_N72660 := false;
         if (not (l_index < l_numberOfNodes)) then
             exit;
         end if;
@@ -439,12 +439,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \DomHelper__m_searchNodeList_2__pSO\(this : jl; p_nodeName : jl; p_nodeList : jl) return jl is
+impure function \DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList\(this : jl; p_nodeName : jl; p_nodeList : jl) return jl is
     variable l_nodeName : jl;
     variable l_nodeList : jl;
     variable l_numberOfNodes : jl;
     variable l_index : jl;
-    variable jfirst_N71768 : boolean;
+    variable jfirst_N73066 : boolean;
     variable l_node : jl;
     variable jdisc : jl;
 begin
@@ -455,12 +455,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71768 := true;
+    jfirst_N73066 := true;
     loop
-        if (not jfirst_N71768) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73066) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71768 := false;
+        jfirst_N73066 := false;
         if (not (l_index < l_numberOfNodes)) then
             exit;
         end if;

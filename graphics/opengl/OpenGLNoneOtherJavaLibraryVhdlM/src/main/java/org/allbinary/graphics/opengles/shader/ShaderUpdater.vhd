@@ -83,7 +83,7 @@ begin
     return \ShaderUpdater__sget_instance\;
     return 0;
 end function;
-impure function \ShaderUpdater__m_onSurfaceCreated_2__pOO\(this : jl; p_gl : jl; p_eglConfig : jl) return jl is
+impure function \ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig\(this : jl; p_gl : jl; p_eglConfig : jl) return jl is
     variable l_gl : jl;
     variable l_eglConfig : jl;
 begin

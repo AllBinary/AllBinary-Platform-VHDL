@@ -73,7 +73,7 @@ begin
     return \ResizableListenerHandler__sget_instance\;
     return 0;
 end function;
-impure function \ResizableListenerHandler__m_setListener_1__pO\(this : jl; p_resizableListenerInterface : jl) return jl is
+impure function \ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface\(this : jl; p_resizableListenerInterface : jl) return jl is
     variable l_resizableListenerInterface : jl;
 begin
     l_resizableListenerInterface := p_resizableListenerInterface;

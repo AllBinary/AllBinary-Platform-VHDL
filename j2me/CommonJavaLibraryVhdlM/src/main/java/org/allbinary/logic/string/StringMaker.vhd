@@ -74,14 +74,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), l_c);
+    jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), l_c);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
     return 0;
 end function;
-impure function \StringMaker__m_appendCharArray_3__pAII\(this : jl; p_charArray : jl; p_start : jl; p_end : jl) return jl is
+impure function \StringMaker__m_appendCharArray_3__pAII__xcharA_int_int\(this : jl; p_charArray : jl; p_start : jl; p_end : jl) return jl is
     variable l_charArray : jl;
     variable l_start : jl;
     variable l_end : jl;
@@ -100,13 +100,13 @@ begin
     jfirst_N67312 := true;
     loop
         if (not jfirst_N67312) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67312 := false;
         if (not (l_index < l_end)) then
             exit;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), jr_aget(l_charArray, l_index));
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), jr_aget(l_charArray, l_index));
         if (jexc /= 0) then
             exit;
         end if;
@@ -187,19 +187,19 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 116);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 116);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 114);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 114);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 117);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 117);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 101);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 101);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -208,23 +208,23 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 102);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 102);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 97);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 97);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 108);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 108);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 115);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 115);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji((\StringMaker__uset_currentLength\(this, ji((\StringMaker__uget_currentLength\(this) + 1))) - 1)), 101);
+        jdisc := jr_aset(\StringMaker__uget_charArray\(this), ji(\StringMaker__uset_currentLength\(this, ji(\StringMaker__uget_currentLength\(this) + 1)) - 1), 101);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -266,16 +266,16 @@ end function;
 impure function \StringMaker__m_min_2__pII\(this : jl; p_value : jl; p_value2 : jl) return jl is
     variable l_value : jl;
     variable l_value2 : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N69180 : jl;
 begin
     l_value := p_value;
     l_value2 := p_value2;
-    if (l_value <= l_value2) then
-        jtmp1 := l_value;
+    if ((l_value <= l_value2)) then
+        jtmp_N69180 := l_value;
     else
-        jtmp1 := l_value2;
+        jtmp_N69180 := l_value2;
     end if;
-    return jtmp1;
+    return jtmp_N69180;
     return 0;
 end function;
 impure function \StringMaker__m_delete_2__pII\(this : jl; p_start : jl; p_end : jl) return jl is

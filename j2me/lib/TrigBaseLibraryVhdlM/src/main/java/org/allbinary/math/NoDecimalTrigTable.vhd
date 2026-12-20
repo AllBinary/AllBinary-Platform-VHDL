@@ -813,719 +813,719 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 181, ((-174)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 181, (-174));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 182, ((-348)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 182, (-348));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 183, ((-523)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 183, (-523));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 184, ((-697)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 184, (-697));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 185, ((-871)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 185, (-871));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 186, ((-1045)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 186, (-1045));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 187, ((-1218)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 187, (-1218));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 188, ((-1391)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 188, (-1391));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 189, ((-1564)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 189, (-1564));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 190, ((-1736)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 190, (-1736));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 191, ((-1908)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 191, (-1908));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 192, ((-2079)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 192, (-2079));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 193, ((-2249)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 193, (-2249));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 194, ((-2419)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 194, (-2419));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 195, ((-2588)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 195, (-2588));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 196, ((-2756)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 196, (-2756));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 197, ((-2923)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 197, (-2923));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 198, ((-3090)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 198, (-3090));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 199, ((-3255)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 199, (-3255));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 200, ((-3420)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 200, (-3420));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 201, ((-3583)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 201, (-3583));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 202, ((-3746)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 202, (-3746));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 203, ((-3907)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 203, (-3907));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 204, ((-4067)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 204, (-4067));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 205, ((-4226)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 205, (-4226));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 206, ((-4383)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 206, (-4383));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 207, ((-4539)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 207, (-4539));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 208, ((-4694)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 208, (-4694));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 209, ((-4848)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 209, (-4848));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 210, ((-5000)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 210, (-5000));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 211, ((-5150)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 211, (-5150));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 212, ((-5299)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 212, (-5299));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 213, ((-5446)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 213, (-5446));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 214, ((-5591)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 214, (-5591));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 215, ((-5735)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 215, (-5735));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 216, ((-5877)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 216, (-5877));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 217, ((-6018)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 217, (-6018));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 218, ((-6156)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 218, (-6156));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 219, ((-6293)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 219, (-6293));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 220, ((-6427)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 220, (-6427));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 221, ((-6560)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 221, (-6560));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 222, ((-6691)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 222, (-6691));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 223, ((-6819)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 223, (-6819));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 224, ((-6946)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 224, (-6946));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 225, ((-7071)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 225, (-7071));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 226, ((-7193)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 226, (-7193));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 227, ((-7313)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 227, (-7313));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 228, ((-7431)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 228, (-7431));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 229, ((-7547)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 229, (-7547));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 230, ((-7660)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 230, (-7660));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 231, ((-7771)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 231, (-7771));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 232, ((-7880)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 232, (-7880));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 233, ((-7986)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 233, (-7986));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 234, ((-8090)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 234, (-8090));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 235, ((-8191)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 235, (-8191));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 236, ((-8290)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 236, (-8290));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 237, ((-8386)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 237, (-8386));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 238, ((-8480)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 238, (-8480));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 239, ((-8571)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 239, (-8571));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 240, ((-8660)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 240, (-8660));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 241, ((-8746)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 241, (-8746));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 242, ((-8829)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 242, (-8829));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 243, ((-8910)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 243, (-8910));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 244, ((-8987)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 244, (-8987));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 245, ((-9063)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 245, (-9063));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 246, ((-9135)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 246, (-9135));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 247, ((-9205)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 247, (-9205));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 248, ((-9271)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 248, (-9271));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 249, ((-9335)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 249, (-9335));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 250, ((-9396)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 250, (-9396));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 251, ((-9455)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 251, (-9455));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 252, ((-9510)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 252, (-9510));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 253, ((-9563)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 253, (-9563));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 254, ((-9612)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 254, (-9612));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 255, ((-9659)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 255, (-9659));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 256, ((-9702)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 256, (-9702));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 257, ((-9743)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 257, (-9743));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 258, ((-9781)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 258, (-9781));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 259, ((-9816)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 259, (-9816));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 260, ((-9848)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 260, (-9848));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 261, ((-9876)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 261, (-9876));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 262, ((-9902)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 262, (-9902));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 263, ((-9925)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 263, (-9925));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 264, ((-9945)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 264, (-9945));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 265, ((-9961)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 265, (-9961));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 266, ((-9975)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 266, (-9975));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 267, ((-9986)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 267, (-9986));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 268, ((-9993)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 268, (-9993));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 269, ((-9998)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 269, (-9998));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 270, ((-10000)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 270, (-10000));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 271, ((-9998)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 271, (-9998));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 272, ((-9993)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 272, (-9993));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 273, ((-9986)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 273, (-9986));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 274, ((-9975)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 274, (-9975));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 275, ((-9961)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 275, (-9961));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 276, ((-9945)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 276, (-9945));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 277, ((-9925)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 277, (-9925));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 278, ((-9902)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 278, (-9902));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 279, ((-9876)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 279, (-9876));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 280, ((-9848)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 280, (-9848));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 281, ((-9816)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 281, (-9816));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 282, ((-9781)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 282, (-9781));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 283, ((-9743)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 283, (-9743));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 284, ((-9702)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 284, (-9702));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 285, ((-9659)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 285, (-9659));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 286, ((-9612)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 286, (-9612));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 287, ((-9563)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 287, (-9563));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 288, ((-9510)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 288, (-9510));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 289, ((-9455)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 289, (-9455));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 290, ((-9396)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 290, (-9396));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 291, ((-9335)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 291, (-9335));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 292, ((-9271)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 292, (-9271));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 293, ((-9205)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 293, (-9205));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 294, ((-9135)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 294, (-9135));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 295, ((-9063)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 295, (-9063));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 296, ((-8987)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 296, (-8987));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 297, ((-8910)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 297, (-8910));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 298, ((-8829)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 298, (-8829));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 299, ((-8746)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 299, (-8746));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 300, ((-8660)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 300, (-8660));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 301, ((-8571)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 301, (-8571));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 302, ((-8480)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 302, (-8480));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 303, ((-8386)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 303, (-8386));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 304, ((-8290)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 304, (-8290));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 305, ((-8191)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 305, (-8191));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 306, ((-8090)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 306, (-8090));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 307, ((-7986)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 307, (-7986));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 308, ((-7880)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 308, (-7880));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 309, ((-7771)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 309, (-7771));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 310, ((-7660)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 310, (-7660));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 311, ((-7547)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 311, (-7547));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 312, ((-7431)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 312, (-7431));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 313, ((-7313)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 313, (-7313));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 314, ((-7193)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 314, (-7193));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 315, ((-7071)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 315, (-7071));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 316, ((-6946)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 316, (-6946));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 317, ((-6819)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 317, (-6819));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 318, ((-6691)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 318, (-6691));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 319, ((-6560)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 319, (-6560));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 320, ((-6427)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 320, (-6427));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 321, ((-6293)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 321, (-6293));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 322, ((-6156)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 322, (-6156));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 323, ((-6018)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 323, (-6018));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 324, ((-5877)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 324, (-5877));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 325, ((-5735)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 325, (-5735));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 326, ((-5591)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 326, (-5591));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 327, ((-5446)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 327, (-5446));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 328, ((-5299)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 328, (-5299));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 329, ((-5150)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 329, (-5150));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 330, ((-5000)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 330, (-5000));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 331, ((-4848)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 331, (-4848));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 332, ((-4694)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 332, (-4694));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 333, ((-4539)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 333, (-4539));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 334, ((-4383)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 334, (-4383));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 335, ((-4226)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 335, (-4226));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 336, ((-4067)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 336, (-4067));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 337, ((-3907)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 337, (-3907));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 338, ((-3746)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 338, (-3746));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 339, ((-3583)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 339, (-3583));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 340, ((-3420)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 340, (-3420));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 341, ((-3255)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 341, (-3255));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 342, ((-3090)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 342, (-3090));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 343, ((-2923)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 343, (-2923));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 344, ((-2756)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 344, (-2756));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 345, ((-2588)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 345, (-2588));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 346, ((-2419)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 346, (-2419));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 347, ((-2249)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 347, (-2249));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 348, ((-2079)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 348, (-2079));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 349, ((-1908)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 349, (-1908));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 350, ((-1736)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 350, (-1736));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 351, ((-1564)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 351, (-1564));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 352, ((-1391)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 352, (-1391));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 353, ((-1218)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 353, (-1218));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 354, ((-1045)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 354, (-1045));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 355, ((-871)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 355, (-871));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 356, ((-697)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 356, (-697));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 357, ((-523)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 357, (-523));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 358, ((-348)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 358, (-348));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 359, ((-174)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalSin\(this), 359, (-174));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1893,719 +1893,719 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 91, ((-174)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 91, (-174));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 92, ((-348)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 92, (-348));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 93, ((-523)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 93, (-523));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 94, ((-697)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 94, (-697));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 95, ((-871)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 95, (-871));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 96, ((-1045)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 96, (-1045));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 97, ((-1218)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 97, (-1218));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 98, ((-1391)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 98, (-1391));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 99, ((-1564)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 99, (-1564));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 100, ((-1736)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 100, (-1736));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 101, ((-1908)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 101, (-1908));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 102, ((-2079)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 102, (-2079));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 103, ((-2249)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 103, (-2249));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 104, ((-2419)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 104, (-2419));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 105, ((-2588)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 105, (-2588));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 106, ((-2756)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 106, (-2756));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 107, ((-2923)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 107, (-2923));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 108, ((-3090)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 108, (-3090));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 109, ((-3255)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 109, (-3255));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 110, ((-3420)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 110, (-3420));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 111, ((-3583)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 111, (-3583));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 112, ((-3746)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 112, (-3746));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 113, ((-3907)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 113, (-3907));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 114, ((-4067)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 114, (-4067));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 115, ((-4226)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 115, (-4226));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 116, ((-4383)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 116, (-4383));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 117, ((-4539)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 117, (-4539));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 118, ((-4694)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 118, (-4694));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 119, ((-4848)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 119, (-4848));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 120, ((-4999)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 120, (-4999));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 121, ((-5150)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 121, (-5150));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 122, ((-5299)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 122, (-5299));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 123, ((-5446)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 123, (-5446));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 124, ((-5591)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 124, (-5591));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 125, ((-5735)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 125, (-5735));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 126, ((-5877)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 126, (-5877));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 127, ((-6018)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 127, (-6018));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 128, ((-6156)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 128, (-6156));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 129, ((-6293)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 129, (-6293));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 130, ((-6427)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 130, (-6427));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 131, ((-6560)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 131, (-6560));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 132, ((-6691)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 132, (-6691));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 133, ((-6819)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 133, (-6819));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 134, ((-6946)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 134, (-6946));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 135, ((-7071)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 135, (-7071));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 136, ((-7193)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 136, (-7193));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 137, ((-7313)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 137, (-7313));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 138, ((-7431)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 138, (-7431));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 139, ((-7547)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 139, (-7547));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 140, ((-7660)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 140, (-7660));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 141, ((-7771)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 141, (-7771));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 142, ((-7880)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 142, (-7880));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 143, ((-7986)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 143, (-7986));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 144, ((-8090)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 144, (-8090));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 145, ((-8191)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 145, (-8191));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 146, ((-8290)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 146, (-8290));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 147, ((-8386)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 147, (-8386));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 148, ((-8480)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 148, (-8480));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 149, ((-8571)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 149, (-8571));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 150, ((-8660)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 150, (-8660));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 151, ((-8746)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 151, (-8746));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 152, ((-8829)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 152, (-8829));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 153, ((-8910)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 153, (-8910));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 154, ((-8987)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 154, (-8987));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 155, ((-9063)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 155, (-9063));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 156, ((-9135)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 156, (-9135));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 157, ((-9205)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 157, (-9205));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 158, ((-9271)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 158, (-9271));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 159, ((-9335)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 159, (-9335));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 160, ((-9396)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 160, (-9396));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 161, ((-9455)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 161, (-9455));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 162, ((-9510)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 162, (-9510));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 163, ((-9563)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 163, (-9563));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 164, ((-9612)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 164, (-9612));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 165, ((-9659)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 165, (-9659));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 166, ((-9702)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 166, (-9702));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 167, ((-9743)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 167, (-9743));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 168, ((-9781)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 168, (-9781));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 169, ((-9816)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 169, (-9816));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 170, ((-9848)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 170, (-9848));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 171, ((-9876)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 171, (-9876));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 172, ((-9902)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 172, (-9902));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 173, ((-9925)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 173, (-9925));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 174, ((-9945)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 174, (-9945));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 175, ((-9961)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 175, (-9961));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 176, ((-9975)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 176, (-9975));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 177, ((-9986)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 177, (-9986));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 178, ((-9993)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 178, (-9993));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 179, ((-9998)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 179, (-9998));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 180, ((-10000)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 180, (-10000));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 181, ((-9998)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 181, (-9998));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 182, ((-9993)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 182, (-9993));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 183, ((-9986)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 183, (-9986));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 184, ((-9975)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 184, (-9975));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 185, ((-9961)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 185, (-9961));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 186, ((-9945)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 186, (-9945));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 187, ((-9925)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 187, (-9925));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 188, ((-9902)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 188, (-9902));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 189, ((-9876)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 189, (-9876));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 190, ((-9848)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 190, (-9848));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 191, ((-9816)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 191, (-9816));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 192, ((-9781)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 192, (-9781));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 193, ((-9743)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 193, (-9743));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 194, ((-9702)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 194, (-9702));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 195, ((-9659)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 195, (-9659));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 196, ((-9612)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 196, (-9612));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 197, ((-9563)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 197, (-9563));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 198, ((-9510)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 198, (-9510));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 199, ((-9455)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 199, (-9455));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 200, ((-9396)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 200, (-9396));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 201, ((-9335)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 201, (-9335));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 202, ((-9271)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 202, (-9271));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 203, ((-9205)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 203, (-9205));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 204, ((-9135)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 204, (-9135));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 205, ((-9063)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 205, (-9063));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 206, ((-8987)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 206, (-8987));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 207, ((-8910)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 207, (-8910));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 208, ((-8829)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 208, (-8829));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 209, ((-8746)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 209, (-8746));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 210, ((-8660)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 210, (-8660));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 211, ((-8571)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 211, (-8571));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 212, ((-8480)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 212, (-8480));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 213, ((-8386)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 213, (-8386));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 214, ((-8290)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 214, (-8290));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 215, ((-8191)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 215, (-8191));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 216, ((-8090)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 216, (-8090));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 217, ((-7986)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 217, (-7986));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 218, ((-7880)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 218, (-7880));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 219, ((-7771)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 219, (-7771));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 220, ((-7660)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 220, (-7660));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 221, ((-7547)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 221, (-7547));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 222, ((-7431)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 222, (-7431));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 223, ((-7313)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 223, (-7313));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 224, ((-7193)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 224, (-7193));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 225, ((-7071)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 225, (-7071));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 226, ((-6946)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 226, (-6946));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 227, ((-6819)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 227, (-6819));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 228, ((-6691)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 228, (-6691));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 229, ((-6560)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 229, (-6560));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 230, ((-6427)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 230, (-6427));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 231, ((-6293)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 231, (-6293));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 232, ((-6156)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 232, (-6156));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 233, ((-6018)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 233, (-6018));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 234, ((-5877)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 234, (-5877));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 235, ((-5735)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 235, (-5735));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 236, ((-5591)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 236, (-5591));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 237, ((-5446)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 237, (-5446));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 238, ((-5299)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 238, (-5299));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 239, ((-5150)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 239, (-5150));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 240, ((-5000)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 240, (-5000));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 241, ((-4848)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 241, (-4848));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 242, ((-4694)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 242, (-4694));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 243, ((-4539)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 243, (-4539));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 244, ((-4383)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 244, (-4383));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 245, ((-4226)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 245, (-4226));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 246, ((-4067)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 246, (-4067));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 247, ((-3907)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 247, (-3907));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 248, ((-3746)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 248, (-3746));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 249, ((-3583)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 249, (-3583));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 250, ((-3420)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 250, (-3420));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 251, ((-3255)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 251, (-3255));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 252, ((-3090)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 252, (-3090));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 253, ((-2923)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 253, (-2923));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 254, ((-2756)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 254, (-2756));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 255, ((-2588)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 255, (-2588));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 256, ((-2419)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 256, (-2419));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 257, ((-2249)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 257, (-2249));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 258, ((-2079)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 258, (-2079));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 259, ((-1908)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 259, (-1908));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 260, ((-1736)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 260, (-1736));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 261, ((-1564)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 261, (-1564));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 262, ((-1391)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 262, (-1391));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 263, ((-1218)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 263, (-1218));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 264, ((-1045)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 264, (-1045));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 265, ((-871)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 265, (-871));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 266, ((-697)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 266, (-697));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 267, ((-523)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 267, (-523));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 268, ((-348)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 268, (-348));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 269, ((-174)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalCos\(this), 269, (-174));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -3333,359 +3333,359 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 91, ((-572899)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 91, (-572899));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 92, ((-286362)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 92, (-286362));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 93, ((-190811)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 93, (-190811));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 94, ((-143006)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 94, (-143006));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 95, ((-114300)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 95, (-114300));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 96, ((-95143)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 96, (-95143));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 97, ((-81443)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 97, (-81443));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 98, ((-71153)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 98, (-71153));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 99, ((-63137)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 99, (-63137));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 100, ((-56712)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 100, (-56712));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 101, ((-51445)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 101, (-51445));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 102, ((-47046)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 102, (-47046));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 103, ((-43314)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 103, (-43314));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 104, ((-40107)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 104, (-40107));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 105, ((-37320)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 105, (-37320));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 106, ((-34874)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 106, (-34874));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 107, ((-32708)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 107, (-32708));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 108, ((-30776)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 108, (-30776));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 109, ((-29042)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 109, (-29042));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 110, ((-27474)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 110, (-27474));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 111, ((-26050)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 111, (-26050));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 112, ((-24750)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 112, (-24750));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 113, ((-23558)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 113, (-23558));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 114, ((-22460)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 114, (-22460));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 115, ((-21445)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 115, (-21445));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 116, ((-20503)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 116, (-20503));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 117, ((-19626)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 117, (-19626));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 118, ((-18807)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 118, (-18807));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 119, ((-18040)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 119, (-18040));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 120, ((-17320)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 120, (-17320));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 121, ((-16642)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 121, (-16642));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 122, ((-16003)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 122, (-16003));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 123, ((-15398)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 123, (-15398));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 124, ((-14825)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 124, (-14825));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 125, ((-14281)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 125, (-14281));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 126, ((-13763)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 126, (-13763));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 127, ((-13270)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 127, (-13270));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 128, ((-12799)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 128, (-12799));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 129, ((-12348)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 129, (-12348));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 130, ((-11917)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 130, (-11917));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 131, ((-11503)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 131, (-11503));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 132, ((-11106)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 132, (-11106));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 133, ((-10723)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 133, (-10723));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 134, ((-10355)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 134, (-10355));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 135, ((-10000)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 135, (-10000));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 136, ((-9656)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 136, (-9656));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 137, ((-9325)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 137, (-9325));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 138, ((-9004)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 138, (-9004));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 139, ((-8692)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 139, (-8692));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 140, ((-8390)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 140, (-8390));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 141, ((-8097)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 141, (-8097));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 142, ((-7812)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 142, (-7812));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 143, ((-7535)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 143, (-7535));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 144, ((-7265)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 144, (-7265));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 145, ((-7002)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 145, (-7002));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 146, ((-6745)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 146, (-6745));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 147, ((-6494)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 147, (-6494));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 148, ((-6248)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 148, (-6248));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 149, ((-6008)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 149, (-6008));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 150, ((-5773)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 150, (-5773));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 151, ((-5543)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 151, (-5543));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 152, ((-5317)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 152, (-5317));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 153, ((-5095)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 153, (-5095));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 154, ((-4877)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 154, (-4877));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 155, ((-4663)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 155, (-4663));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 156, ((-4452)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 156, (-4452));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 157, ((-4244)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 157, (-4244));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 158, ((-4040)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 158, (-4040));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 159, ((-3838)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 159, (-3838));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 160, ((-3639)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 160, (-3639));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 161, ((-3443)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 161, (-3443));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 162, ((-3249)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 162, (-3249));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 163, ((-3057)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 163, (-3057));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 164, ((-2867)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 164, (-2867));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 165, ((-2679)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 165, (-2679));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 166, ((-2493)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 166, (-2493));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 167, ((-2308)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 167, (-2308));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 168, ((-2125)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 168, (-2125));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 169, ((-1943)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 169, (-1943));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 170, ((-1763)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 170, (-1763));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 171, ((-1583)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 171, (-1583));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 172, ((-1405)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 172, (-1405));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 173, ((-1227)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 173, (-1227));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 174, ((-1051)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 174, (-1051));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 175, ((-874)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 175, (-874));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 176, ((-699)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 176, (-699));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 177, ((-524)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 177, (-524));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 178, ((-349)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 178, (-349));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 179, ((-174)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 179, (-174));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -4053,363 +4053,363 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 271, ((-572899)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 271, (-572899));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 272, ((-286362)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 272, (-286362));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 273, ((-190811)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 273, (-190811));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 274, ((-143006)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 274, (-143006));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 275, ((-114300)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 275, (-114300));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 276, ((-95143)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 276, (-95143));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 277, ((-81443)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 277, (-81443));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 278, ((-71153)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 278, (-71153));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 279, ((-63137)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 279, (-63137));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 280, ((-56712)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 280, (-56712));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 281, ((-51445)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 281, (-51445));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 282, ((-47046)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 282, (-47046));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 283, ((-43314)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 283, (-43314));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 284, ((-40107)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 284, (-40107));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 285, ((-37320)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 285, (-37320));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 286, ((-34874)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 286, (-34874));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 287, ((-32708)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 287, (-32708));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 288, ((-30776)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 288, (-30776));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 289, ((-29042)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 289, (-29042));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 290, ((-27474)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 290, (-27474));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 291, ((-26050)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 291, (-26050));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 292, ((-24750)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 292, (-24750));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 293, ((-23558)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 293, (-23558));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 294, ((-22460)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 294, (-22460));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 295, ((-21445)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 295, (-21445));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 296, ((-20503)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 296, (-20503));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 297, ((-19626)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 297, (-19626));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 298, ((-18807)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 298, (-18807));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 299, ((-18040)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 299, (-18040));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 300, ((-17320)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 300, (-17320));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 301, ((-16642)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 301, (-16642));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 302, ((-16003)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 302, (-16003));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 303, ((-15398)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 303, (-15398));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 304, ((-14825)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 304, (-14825));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 305, ((-14281)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 305, (-14281));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 306, ((-13763)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 306, (-13763));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 307, ((-13270)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 307, (-13270));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 308, ((-12799)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 308, (-12799));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 309, ((-12348)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 309, (-12348));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 310, ((-11917)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 310, (-11917));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 311, ((-11503)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 311, (-11503));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 312, ((-11106)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 312, (-11106));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 313, ((-10723)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 313, (-10723));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 314, ((-10355)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 314, (-10355));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 315, ((-10000)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 315, (-10000));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 316, ((-9656)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 316, (-9656));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 317, ((-9325)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 317, (-9325));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 318, ((-9004)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 318, (-9004));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 319, ((-8692)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 319, (-8692));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 320, ((-8390)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 320, (-8390));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 321, ((-8097)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 321, (-8097));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 322, ((-7812)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 322, (-7812));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 323, ((-7535)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 323, (-7535));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 324, ((-7265)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 324, (-7265));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 325, ((-7002)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 325, (-7002));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 326, ((-6745)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 326, (-6745));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 327, ((-6494)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 327, (-6494));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 328, ((-6248)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 328, (-6248));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 329, ((-6008)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 329, (-6008));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 330, ((-5773)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 330, (-5773));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 331, ((-5543)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 331, (-5543));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 332, ((-5317)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 332, (-5317));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 333, ((-5095)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 333, (-5095));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 334, ((-4877)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 334, (-4877));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 335, ((-4663)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 335, (-4663));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 336, ((-4452)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 336, (-4452));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 337, ((-4244)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 337, (-4244));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 338, ((-4040)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 338, (-4040));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 339, ((-3838)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 339, (-3838));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 340, ((-3639)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 340, (-3639));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 341, ((-3443)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 341, (-3443));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 342, ((-3249)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 342, (-3249));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 343, ((-3057)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 343, (-3057));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 344, ((-2867)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 344, (-2867));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 345, ((-2679)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 345, (-2679));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 346, ((-2493)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 346, (-2493));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 347, ((-2308)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 347, (-2308));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 348, ((-2125)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 348, (-2125));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 349, ((-1943)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 349, (-1943));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 350, ((-1763)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 350, (-1763));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 351, ((-1583)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 351, (-1583));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 352, ((-1405)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 352, (-1405));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 353, ((-1227)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 353, (-1227));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 354, ((-1051)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 354, (-1051));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 355, ((-874)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 355, (-874));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 356, ((-699)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 356, (-699));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 357, ((-524)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 357, (-524));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 358, ((-349)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 358, (-349));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 359, ((-174)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 359, (-174));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 0, ((-174)));
+    jdisc := jr_aset(\NoDecimalTrigTable__uget_noDecimalTan\(this), 0, (-174));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -4478,12 +4478,12 @@ begin
             end if;
         end if;
     end if;
-    if ((l_dx >= 0) and (l_dy < 0)) then
+    if (((l_dx >= 0) and (l_dy < 0))) then
         l_index := 180;
         jfirst_N106635 := true;
         loop
             if (not jfirst_N106635) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N106635 := false;
             if (not (l_index > 90)) then
@@ -4500,12 +4500,12 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-    elsif ((l_dx < 0) and (l_dy <= 0)) then
+    elsif (((l_dx < 0) and (l_dy <= 0))) then
         l_index := 270;
         jfirst_N106432 := true;
         loop
             if (not jfirst_N106432) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N106432 := false;
             if (not (l_index > 180)) then
@@ -4518,12 +4518,12 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-    elsif ((l_dx < 0) and (l_dy > 0)) then
+    elsif (((l_dx < 0) and (l_dy > 0))) then
         l_index := (ji((jr_alen(\NoDecimalTrigTable__uget_noDecimalTan\(this)) - 1)));
         jfirst_N106089 := true;
         loop
             if (not jfirst_N106089) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N106089 := false;
             if (not (l_index > 270)) then
@@ -4540,12 +4540,12 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-    elsif ((l_dx >= 0) and (l_dy >= 0)) then
+    elsif (((l_dx >= 0) and (l_dy >= 0))) then
         l_index := 90;
         jfirst_N105886 := true;
         loop
             if (not jfirst_N105886) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N105886 := false;
             if (not (l_index > 0)) then
@@ -4638,10 +4638,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_targetX2 := ji((0 - l_targetX));
-    l_targetY2 := ji((0 - l_targetY));
-    l_screenX2 := ji((0 - l_screenX));
-    l_screenY2 := ji((0 - l_screenY));
+    l_targetX2 := ji(0 - l_targetX);
+    l_targetY2 := ji(0 - l_targetY);
+    l_screenX2 := ji(0 - l_screenX);
+    l_screenY2 := ji(0 - l_screenY);
     l_dx := jr_newArray(4);
     if (jexc /= 0) then
         return 0;
@@ -4692,7 +4692,7 @@ begin
     jfirst_N108493 := true;
     loop
         if (not jfirst_N108493) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N108493 := false;
         if (not (l_index < jr_alen(l_dx))) then
@@ -4702,7 +4702,7 @@ begin
         jfirst_N108501 := true;
         loop
             if (not jfirst_N108501) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N108501 := false;
             if (not (l_index2 < jr_alen(l_dy))) then

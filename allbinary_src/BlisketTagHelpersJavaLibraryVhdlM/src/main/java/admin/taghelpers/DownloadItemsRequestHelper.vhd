@@ -59,7 +59,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_downloadableInventoryItemView := \jm_getDownloadableInventoryItemView_1__hO\(l_inventoryItemViewParentTagHelper, l_inventoryTag);
+    l_downloadableInventoryItemView := \jm_getDownloadableInventoryItemView_1__hO__xHelperTag\(l_inventoryItemViewParentTagHelper, l_inventoryTag);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -93,7 +93,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_insert_1__hO\(jm_getDownloadItemsEntityInstance_0(\DownloadItemsEntityFactory__s_getInstance_0\), l_vector);
+        jdisc := \jm_insert_1__hO__xBasicArrayList\(jm_getDownloadItemsEntityInstance_0(\DownloadItemsEntityFactory__s_getInstance_0\), l_vector);
         if (jexc /= 0) then
             exit;
         end if;
@@ -181,7 +181,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_1__hO\(jm_getDownloadItemsEntityInstance_0(\DownloadItemsEntityFactory__s_getInstance_0\), l_values);
+        jdisc := \jm_update_1__hO__xHashMap\(jm_getDownloadItemsEntityInstance_0(\DownloadItemsEntityFactory__s_getInstance_0\), l_values);
         if (jexc /= 0) then
             exit;
         end if;

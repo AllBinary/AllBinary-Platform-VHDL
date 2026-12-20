@@ -54,7 +54,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \OpenGLESGL11ExtImage__uset_rectangle\(this, jr_arrayOf(jl_vec'(0, jm_getHeight_0(this), jm_getWidth_0(this), ji((0 - jm_getHeight_0(this))))));
+    jdisc := \OpenGLESGL11ExtImage__uset_rectangle\(this, jr_arrayOf(jl_vec'(0, jm_getHeight_0(this), jm_getWidth_0(this), ji(0 - jm_getHeight_0(this)))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO\(this : jl; p_displayChangeEvent : jl) return jl is
+impure function \OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent\(this : jl; p_displayChangeEvent : jl) return jl is
     variable l_displayChangeEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -102,7 +102,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLESGL11ExtImage__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLESGL11ExtImage__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable jdisc : jl;
     variable l_gl11 : jl;
@@ -113,7 +113,7 @@ begin
         return 0;
     end if;
     l_gl11 := l_gl;
-    if jt(\OpenGLESImage__m_initTexture_1__hO\(this, l_gl11)) then
+    if jt(\OpenGLESImage__m_initTexture_1__hO__xGL11\(this, l_gl11)) then
         jdisc := \jm_load_6__hOIIOIZ\(\OpenGLESGL11ExtImage__uget_textureFactory\(this), l_gl11, \GL10__sget_GL_TEXTURE_2D\, 0, this, 0, 1);
         if (jexc /= 0) then
             return 0;
@@ -133,7 +133,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLESGL11ExtImage__m_draw_4__pOIII\(this : jl; p_gl : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int\(this : jl; p_gl : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_gl : jl;
     variable l_x : jl;
     variable l_y : jl;

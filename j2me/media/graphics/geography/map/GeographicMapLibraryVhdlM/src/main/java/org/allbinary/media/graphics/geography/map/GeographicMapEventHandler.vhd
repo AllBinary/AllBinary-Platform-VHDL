@@ -80,13 +80,13 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapEventHandler__m_addListener_1__pO\(this : jl; p_gameLayer : jl) return jl is
+impure function \GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer\(this : jl; p_gameLayer : jl) return jl is
     variable l_gameLayer : jl;
     variable jdisc : jl;
 begin
     l_gameLayer := p_gameLayer;
-    if jt(jnot(\jm_contains_1__hO\(\GeographicMapEventHandler__uget_list\(this), l_gameLayer))) then
-        jdisc := \jm_add_1__hO\(\GeographicMapEventHandler__uget_list\(this), l_gameLayer);
+    if jt(jnot(\jm_contains_1__hO__xAllBinaryGameLayer\(\GeographicMapEventHandler__uget_list\(this), l_gameLayer))) then
+        jdisc := \jm_add_1__hO__xAllBinaryGameLayer\(\GeographicMapEventHandler__uget_list\(this), l_gameLayer);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -106,16 +106,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapEventHandler__m_removeListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\GeographicMapEventHandler__uget_list\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xEventListenerInterface\(\GeographicMapEventHandler__uget_list\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_removeListener_1__hO\(this, l_eventListenerInterface);
+    jdisc := \BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface\(this, l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,15 +123,15 @@ begin
 end function;
 impure function \GeographicMapEventHandler__m_fireEvent_0\(this : jl) return jl is
     variable l_index : jl;
-    variable jfirst_N69961 : boolean;
+    variable jfirst_N69976 : boolean;
     variable l_gameLayer : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_index := jm_size_0(\GeographicMapEventHandler__uget_list\(this));
-    jfirst_N69961 := true;
+    jfirst_N69976 := true;
     loop
-        jfirst_N69961 := false;
+        jfirst_N69976 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;

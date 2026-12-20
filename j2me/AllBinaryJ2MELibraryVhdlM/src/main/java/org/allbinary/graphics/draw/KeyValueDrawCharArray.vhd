@@ -68,7 +68,7 @@ begin
     end if;
     return this;
 end function;
-impure function \KeyValueDrawCharArray__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_labelWidth : jl;
     variable jdisc : jl;
@@ -85,14 +85,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \KeyValueDrawCharArray__m_paint_2__pOI\(this : jl; p_graphics : jl; p_y : jl) return jl is
+impure function \KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int\(this : jl; p_graphics : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_y : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
     l_y := p_y;
-    jdisc := \jm_process_1__hO\(\KeyValueDrawCharArray__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\KeyValueDrawCharArray__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -106,7 +106,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \KeyValueDrawCharArray__m_update_2__pAI\(this : jl; p_value : jl; p_len : jl) return jl is
+impure function \KeyValueDrawCharArray__m_update_2__pAI__xcharA_int\(this : jl; p_value : jl; p_len : jl) return jl is
     variable l_value : jl;
     variable l_len : jl;
     variable jdisc : jl;

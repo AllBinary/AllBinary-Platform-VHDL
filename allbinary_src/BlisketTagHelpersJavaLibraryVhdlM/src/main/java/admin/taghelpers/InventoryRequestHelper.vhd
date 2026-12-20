@@ -58,7 +58,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_itemView := \jm_getInventoryItemView_1__hO\(\InventoryItemViewParentTagHelper__s_getInstance_0\, l_inventoryTag);
+    l_itemView := \jm_getInventoryItemView_1__hO__xHelperTag\(\InventoryItemViewParentTagHelper__s_getInstance_0\, l_inventoryTag);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -97,7 +97,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_insert_1__hO\(jm_getInventoryEntityInstance_0(\InventoryEntityFactory__s_getInstance_0\), l_values);
+        jdisc := \jm_insert_1__hO__xBasicArrayList\(jm_getInventoryEntityInstance_0(\InventoryEntityFactory__s_getInstance_0\), l_values);
         if (jexc /= 0) then
             exit;
         end if;

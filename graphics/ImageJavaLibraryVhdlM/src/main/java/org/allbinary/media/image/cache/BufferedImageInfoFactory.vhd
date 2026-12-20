@@ -109,7 +109,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hSO\(\BufferedImageInfoFactory__sget_hashMap\, l_key, l_bufferedImageInfo);
+        jdisc := \jm_put_2__hSO__xString_BufferedImageInfo\(\BufferedImageInfoFactory__sget_hashMap\, l_key, l_bufferedImageInfo);
         if (jexc /= 0) then
             return 0;
         end if;

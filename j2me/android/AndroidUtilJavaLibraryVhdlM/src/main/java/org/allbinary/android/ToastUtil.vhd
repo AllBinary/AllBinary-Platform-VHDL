@@ -65,7 +65,7 @@ begin
     return \ToastUtil__sget_instance\;
     return 0;
 end function;
-impure function \ToastUtil__m_makeToast_4__pOOSI\(this : jl; p_view : jl; p_context : jl; p_message : jl; p_time : jl) return jl is
+impure function \ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int\(this : jl; p_view : jl; p_context : jl; p_message : jl; p_time : jl) return jl is
     variable l_view : jl;
     variable l_context : jl;
     variable l_message : jl;
@@ -76,7 +76,7 @@ begin
     l_context := p_context;
     l_message := p_message;
     l_time := p_time;
-    jdisc := \jm_post_1__hO\(l_view, \MakeToast__new_3\(l_context, l_message, l_time));
+    jdisc := \jm_post_1__hO__xMakeToast\(l_view, \MakeToast__new_3\(l_context, l_message, l_time));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -100,7 +100,7 @@ impure function \MakeToast__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \ToastUtil__init_3\(this : jl; p_context : jl; p_string : jl; p_time : jl) return jl is
+impure function \MakeToast__init_3\(this : jl; p_context : jl; p_string : jl; p_time : jl) return jl is
     variable l_context : jl;
     variable l_string : jl;
     variable l_time : jl;
@@ -113,25 +113,25 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ToastUtil__initFields\(this);
-    jdisc := \ToastUtil__uset_context\(this, l_context);
-    jdisc := \ToastUtil__uset_string\(this, l_string);
-    jdisc := \ToastUtil__uset_time\(this, l_time);
+    jdisc := \MakeToast__initFields\(this);
+    jdisc := \MakeToast__uset_context\(this, l_context);
+    jdisc := \MakeToast__uset_string\(this, l_string);
+    jdisc := \MakeToast__uset_time\(this, l_time);
     return 0;
 end function;
-impure function \ToastUtil__new_3\(p_context : jl; p_string : jl; p_time : jl) return jl is
+impure function \MakeToast__new_3\(p_context : jl; p_string : jl; p_time : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \ToastUtil__clinit\;
-    this := jnew(jcid_ToastUtil, jsize_ToastUtil);
-    jdisc := \ToastUtil__init_3\(this, p_context, p_string, p_time);
+    jdisc := \MakeToast__clinit\;
+    this := jnew(jcid_MakeToast, jsize_MakeToast);
+    jdisc := \MakeToast__init_3\(this, p_context, p_string, p_time);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \ToastUtil__m_run_0\(this : jl) return jl is
+impure function \MakeToast__m_run_0\(this : jl) return jl is
     variable l_logUtil : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -142,7 +142,7 @@ begin
         return 0;
     end if;
     loop
-        jdisc := jm_show_0(\Toast__s_makeText_3__hOSI\(\ToastUtil__uget_context\(this), \ToastUtil__uget_string\(this), \ToastUtil__uget_time\(this)));
+        jdisc := jm_show_0(\Toast__s_makeText_3__hOSI\(\MakeToast__uget_context\(this), \MakeToast__uget_string\(this), \MakeToast__uget_time\(this)));
         if (jexc /= 0) then
             exit;
         end if;

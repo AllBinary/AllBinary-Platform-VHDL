@@ -61,7 +61,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AngleFactory__uset_NEGATIVE_ONE\(this, jr_i16(((-1))));
+    jdisc := \AngleFactory__uset_NEGATIVE_ONE\(this, jr_i16((-1)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -87,10 +87,10 @@ impure function \AngleFactory__init_0\(this : jl) return jl is
     variable l_commonPhoneStrings : jl;
     variable l_total : jl;
     variable l_index : jl;
-    variable jfirst_N68543 : boolean;
-    variable jfirst_N68778 : boolean;
-    variable jfirst_N69013 : boolean;
-    variable jfirst_N69248 : boolean;
+    variable jfirst_N68529 : boolean;
+    variable jfirst_N68764 : boolean;
+    variable jfirst_N68999 : boolean;
+    variable jfirst_N69234 : boolean;
 begin
     jdisc := \Object__init_0\(this);
     if (jexc /= 0) then
@@ -111,12 +111,12 @@ begin
         return 0;
     end if;
     l_index := 1;
-    jfirst_N68543 := true;
+    jfirst_N68529 := true;
     loop
-        if (not jfirst_N68543) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68529) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68543 := false;
+        jfirst_N68529 := false;
         if (not (l_index < 90)) then
             exit;
         end if;
@@ -137,12 +137,12 @@ begin
         return 0;
     end if;
     l_index := 91;
-    jfirst_N68778 := true;
+    jfirst_N68764 := true;
     loop
-        if (not jfirst_N68778) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68764) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68778 := false;
+        jfirst_N68764 := false;
         if (not (l_index < 180)) then
             exit;
         end if;
@@ -163,12 +163,12 @@ begin
         return 0;
     end if;
     l_index := 181;
-    jfirst_N69013 := true;
+    jfirst_N68999 := true;
     loop
-        if (not jfirst_N69013) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68999) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69013 := false;
+        jfirst_N68999 := false;
         if (not (l_index < 270)) then
             exit;
         end if;
@@ -189,12 +189,12 @@ begin
         return 0;
     end if;
     l_index := 271;
-    jfirst_N69248 := true;
+    jfirst_N69234 := true;
     loop
-        if (not jfirst_N69248) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69234) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69248 := false;
+        jfirst_N69234 := false;
         if (not (l_index < l_total)) then
             exit;
         end if;
@@ -237,7 +237,7 @@ impure function \AngleFactory__m_getClosestDirection_1__pI\(this : jl; p_angle :
     variable jdisc : jl;
 begin
     l_angle := p_angle;
-    if (((l_angle >= 315) and (l_angle < 360)) or ((l_angle >= 0) and (l_angle < 45))) then
+    if ((((l_angle >= 315) and (l_angle < 360))) or (((l_angle >= 0) and (l_angle < 45)))) then
         return \AngleFactory__uget_UP\(this);
     elsif ((l_angle >= 45) and (l_angle < 135)) then
         return \AngleFactory__uget_RIGHT\(this);
@@ -263,7 +263,7 @@ impure function \AngleFactory__s_main_1__pA\(p_args : jl) return jl is
     variable l_stringMaker : jl;
     variable l_angleFactory : jl;
     variable l_index : jl;
-    variable jfirst_N70164 : boolean;
+    variable jfirst_N70150 : boolean;
 begin
     jdisc := \AngleFactory__clinit\;
     l_args := p_args;
@@ -276,12 +276,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70164 := true;
+    jfirst_N70150 := true;
     loop
-        if (not jfirst_N70164) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70150) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70164 := false;
+        jfirst_N70150 := false;
         if (not (l_index < 360)) then
             exit;
         end if;

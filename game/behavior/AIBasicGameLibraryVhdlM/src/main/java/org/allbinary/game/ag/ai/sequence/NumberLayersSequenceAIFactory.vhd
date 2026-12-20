@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO\(this : jl; p_numberOfEnemiesLeft : jl; p_artificialIntelligenceInterface : jl; p_ownerLayerInterface : jl; p_gameInput : jl) return jl is
+impure function \NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput\(this : jl; p_numberOfEnemiesLeft : jl; p_artificialIntelligenceInterface : jl; p_ownerLayerInterface : jl; p_gameInput : jl) return jl is
     variable l_numberOfEnemiesLeft : jl;
     variable l_artificialIntelligenceInterface : jl;
     variable l_ownerLayerInterface : jl;

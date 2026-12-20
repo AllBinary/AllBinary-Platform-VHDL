@@ -161,15 +161,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSize_1__hO\(this, \Dimension__new_2\(550, 400));
+    jdisc := \jm_setSize_1__hO__xDimension\(this, \Dimension__new_2\(550, 400));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSize_1__hO\(\MyFrame__uget_mainJPanel\(this), \Dimension__new_2\(550, 400));
+    jdisc := \jm_setSize_1__hO__xDimension\(\MyFrame__uget_mainJPanel\(this), \Dimension__new_2\(550, 400));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSize_1__hO\(\MyFrame__uget_jTabbedPane\(this), \Dimension__new_2\(550, 400));
+    jdisc := \jm_setSize_1__hO__xDimension\(\MyFrame__uget_jTabbedPane\(this), \Dimension__new_2\(550, 400));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -390,7 +390,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MyFrame__u_addWindowListener_1__hO\(this, \MyFrame_1__new_1\(this));
+    jdisc := \MyFrame__u_addWindowListener_1__hO__xWindowAdapter\(this, \MyFrame_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -398,7 +398,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_jButton2\(this), \MyFrame_2__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_jButton2\(this), \MyFrame_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -410,7 +410,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_saveJButton\(this), \MyFrame_3__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_saveJButton\(this), \MyFrame_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -422,7 +422,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_jButton1\(this), \MyFrame_4__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_jButton1\(this), \MyFrame_4__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -434,7 +434,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_openJButton\(this), \MyFrame_5__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_openJButton\(this), \MyFrame_5__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -486,7 +486,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\MyFrame__uget_playJButton\(this), \MyFrame_6__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\MyFrame__uget_playJButton\(this), \MyFrame_6__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -498,7 +498,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\MyFrame__uget_stopJjButton\(this), \MyFrame_7__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\MyFrame__uget_stopJjButton\(this), \MyFrame_7__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -510,19 +510,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MyFrame__uget_jPanel1\(this), \GridLayout__new_2\(1, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\MyFrame__uget_jPanel1\(this), \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MyFrame__uget_mainJPanel\(this), \GridLayout__new_2\(1, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\MyFrame__uget_mainJPanel\(this), \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\MyFrame__uget_jTabbedPane\(this), \Dimension__new_2\(550, 400));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\MyFrame__uget_jTabbedPane\(this), \Dimension__new_2\(550, 400));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addChangeListener_1__hO\(\MyFrame__uget_jTabbedPane\(this), \MyFrame_8__new_1\(this));
+    jdisc := \jm_addChangeListener_1__hO__xChangeListener\(\MyFrame__uget_jTabbedPane\(this), \MyFrame_8__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -538,7 +538,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MyFrame__uget_statusJPanel\(this), \GridLayout__new_2\(1, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\MyFrame__uget_statusJPanel\(this), \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -558,7 +558,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_fileJMenu\(this), \MyFrame_9__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_fileJMenu\(this), \MyFrame_9__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -566,7 +566,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_newJMenuItem\(this), \MyFrame_10__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_newJMenuItem\(this), \MyFrame_10__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -578,7 +578,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_openJMenuItem\(this), \MyFrame_11__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_openJMenuItem\(this), \MyFrame_11__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -590,7 +590,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\MyFrame__uget_saveJMenuItem\(this), \MyFrame_12__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\MyFrame__uget_saveJMenuItem\(this), \MyFrame_12__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -610,7 +610,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_exportJMenuItem1\(this), \MyFrame_13__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_exportJMenuItem1\(this), \MyFrame_13__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -622,7 +622,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_exitJMenuItem\(this), \MyFrame_14__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_exitJMenuItem\(this), \MyFrame_14__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -642,7 +642,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\MyFrame__uget_zoomInJMenuItem\(this), \MyFrame_15__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\MyFrame__uget_zoomInJMenuItem\(this), \MyFrame_15__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -654,7 +654,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\MyFrame__uget_zoomOutJMenuItem\(this), \MyFrame_16__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\MyFrame__uget_zoomOutJMenuItem\(this), \MyFrame_16__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -674,7 +674,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\MyFrame__uget_explodeAllJMenuItem\(this), \MyFrame_17__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\MyFrame__uget_explodeAllJMenuItem\(this), \MyFrame_17__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -690,7 +690,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_frameJMenu\(this), \MyFrame_18__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_frameJMenu\(this), \MyFrame_18__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -754,7 +754,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_centerJMenuItem\(this), \MyFrame_19__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_centerJMenuItem\(this), \MyFrame_19__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -774,7 +774,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\MyFrame__uget_autoExplodeJMenuItem\(this), \MyFrame_20__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\MyFrame__uget_autoExplodeJMenuItem\(this), \MyFrame_20__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -794,7 +794,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MyFrame__uget_jMenuItem1\(this), \MyFrame_21__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MyFrame__uget_jMenuItem1\(this), \MyFrame_21__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -806,7 +806,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\MyFrame__uget_autoRotateGenerationJMenuItem\(this), \MyFrame_22__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\MyFrame__uget_autoRotateGenerationJMenuItem\(this), \MyFrame_22__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -852,14 +852,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_explodeAllJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_evt := p_evt;
     loop
-        jdisc := \MyCanvasEventService__s_fire_1__hO\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_EXPLODE\, 0)));
+        jdisc := \MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_EXPLODE\, 0)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -878,14 +878,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_evt := p_evt;
     loop
-        jdisc := \MyCanvasEventService__s_fire_1__hO\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_AUTOEXPLODE\, 0)));
+        jdisc := \MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_AUTOEXPLODE\, 0)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -904,7 +904,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_stopJjButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_stopJjButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -915,7 +915,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_playJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_playJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -926,7 +926,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -937,18 +937,18 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_zoomOutJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \jm_changeZoom_1__hI\(jm_getSelectedWorkArea_0(this), ((-1)));
+    jdisc := \jm_changeZoom_1__hI\(jm_getSelectedWorkArea_0(this), (-1));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_zoomInJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -959,7 +959,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_openJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_openJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -970,7 +970,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_exportJMenuItem1ActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_exportJMenuItem1ActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -981,7 +981,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_saveJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_saveJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -992,7 +992,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_jTabbedPaneStateChanged_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_jTabbedPaneStateChanged_1__pO__xChangeEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1003,13 +1003,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_frameJMenuActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_frameJMenuActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \MyFrame__m_exitJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_exitJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1020,7 +1020,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_newJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_newJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1031,13 +1031,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_fileJMenuActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \MyFrame__m_exitForm_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_exitForm_1__pO__xAwtWindowEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1048,7 +1048,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_openJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_openJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1059,7 +1059,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_jButton2ActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_jButton2ActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1070,14 +1070,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_centerJMenuItemActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_evt := p_evt;
     loop
-        jdisc := \MyCanvasEventService__s_fire_1__hO\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_CENTER\, 0)));
+        jdisc := \MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_CENTER\, 0)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -1096,7 +1096,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_saveJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_saveJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1107,7 +1107,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_jButton1ActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_jButton1ActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1118,7 +1118,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_jMenuItem1ActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -1144,11 +1144,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_onFiles_1__pA\(this : jl; p_files : jl) return jl is
+impure function \MyFrame__m_onFiles_1__pA__xFileA\(this : jl; p_files : jl) return jl is
     variable l_files : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N92153 : boolean;
+    variable jfirst_N89371 : boolean;
     variable l_document : jl;
     variable l_workAreaJPanel : jl;
     variable l_e : jl;
@@ -1160,12 +1160,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N92153 := true;
+        jfirst_N89371 := true;
         loop
-            if (not jfirst_N92153) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N89371) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N92153 := false;
+            jfirst_N89371 := false;
             if (not (l_index < jr_alen(l_files))) then
                 exit;
             end if;
@@ -1177,11 +1177,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setLayout_1__hO\(l_workAreaJPanel, \GridLayout__new_2\(1, 1));
+            jdisc := \jm_setLayout_1__hO__xGridLayout\(l_workAreaJPanel, \GridLayout__new_2\(1, 1));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(this, l_workAreaJPanel);
+            jdisc := \jm_add_1__hO__xWorkAreaJPanelInterface\(this, l_workAreaJPanel);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -1292,11 +1292,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\MyFrame__uget_logUtil\(this), jr_concat(jr_str("Export: "), \jm_toString_1__hO\(\DomHelper__s_getInstance_0\, l_document)), this, jr_str("exportJMenuItem1ActionPerformed"));
+        jdisc := \jm_putF_3__hSOS\(\MyFrame__uget_logUtil\(this), jr_concat(jr_str("Export: "), \jm_toString_1__hO__xDocument\(\DomHelper__s_getInstance_0\, l_document)), this, jr_str("exportJMenuItem1ActionPerformed"));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_export_3__hOSO\(\MyFrame__uget_xslHelper\(this), l_file, jr_concat(jr_concat(\MyFrame__sget_TEMPLATE_EXPORT_PATH\, jr_str("/")), \MyFrame__uget_JAVA_TEMPLATE\(this)), l_document);
+        jdisc := \jm_export_3__hOSO__xFile_String_Document\(\MyFrame__uget_xslHelper\(this), l_file, jr_concat(jr_concat(\MyFrame__sget_TEMPLATE_EXPORT_PATH\, jr_str("/")), \MyFrame__uget_JAVA_TEMPLATE\(this)), l_document);
         if (jexc /= 0) then
             exit;
         end if;
@@ -1348,7 +1348,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_onHashMap_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \MyFrame__m_onHashMap_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable l_angleIncrementInteger : jl;
     variable l_totalRotationInteger : jl;
@@ -1377,7 +1377,7 @@ end function;
 impure function \MyFrame__m_updateSelectedWorkArea_0\(this : jl) return jl is
     variable l_numberOfTabs : jl;
     variable l_index : jl;
-    variable jfirst_N94496 : boolean;
+    variable jfirst_N91714 : boolean;
     variable l_workAreaJPanel : jl;
     variable jdisc : jl;
 begin
@@ -1386,12 +1386,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N94496 := true;
+    jfirst_N91714 := true;
     loop
-        if (not jfirst_N94496) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N91714) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N94496 := false;
+        jfirst_N91714 := false;
         if (not (l_index < l_numberOfTabs)) then
             exit;
         end if;
@@ -1419,7 +1419,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_add_1__pO\(this : jl; p_newCanvasInterface : jl) return jl is
+impure function \MyFrame__m_add_1__pO__xWorkAreaJPanelInterface\(this : jl; p_newCanvasInterface : jl) return jl is
     variable l_newCanvasInterface : jl;
     variable jdisc : jl;
     variable l_animationThread : jl;
@@ -1427,18 +1427,18 @@ impure function \MyFrame__m_add_1__pO\(this : jl; p_newCanvasInterface : jl) ret
 begin
     l_newCanvasInterface := p_newCanvasInterface;
     loop
-        jdisc := \MyFrame__uset_numberOfWorkAreas\(this, ji((\MyFrame__uget_numberOfWorkAreas\(this) + 1)));
+        jdisc := \MyFrame__uset_numberOfWorkAreas\(this, ji(\MyFrame__uget_numberOfWorkAreas\(this) + 1));
         if (\MyFrame__uget_numberOfWorkAreas\(this) = \MyFrame__sget_MAXWORKAREAS\) then
             jdisc := jthrow(\Exception__new_0\);
             if (jexc /= 0) then
                 exit;
             end if;
         end if;
-        jdisc := \jm_addTab_2__hSO\(\MyFrame__uget_jTabbedPane\(this), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface);
+        jdisc := \jm_addTab_2__hSO__xString_JPanel\(\MyFrame__uget_jTabbedPane\(this), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setSelectedComponent_1__hO\(\MyFrame__uget_jTabbedPane\(this), l_newCanvasInterface);
+        jdisc := \jm_setSelectedComponent_1__hO__xJPanel\(\MyFrame__uget_jTabbedPane\(this), l_newCanvasInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -1471,24 +1471,24 @@ begin
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_keyPressed_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \MyFrame__m_keyPressed_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
     variable jdisc : jl;
 begin
     l_keyEvent := p_keyEvent;
-    jdisc := \jm_keyPressed_1__hO\(jm_getSelectedWorkArea_0(this), l_keyEvent);
+    jdisc := \jm_keyPressed_1__hO__xAwtKeyEvent\(jm_getSelectedWorkArea_0(this), l_keyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \MyFrame__m_keyReleased_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \MyFrame__m_keyReleased_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;
     return 0;
 end function;
-impure function \MyFrame__m_keyTyped_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \MyFrame__m_keyTyped_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;
@@ -1561,12 +1561,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_1__m_windowClosing_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_1__u_exitForm_1__hU\(this, l_evt);
+    jdisc := \MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1599,12 +1599,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_2__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_2__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_2__u_jButton2ActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1637,12 +1637,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_3__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_3__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_3__u_saveJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1675,12 +1675,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_4__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_4__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_4__u_jButton1ActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1713,12 +1713,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_5__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_5__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_5__u_openJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1751,12 +1751,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_6__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_6__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_6__u_playJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1789,12 +1789,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_7__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_7__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_7__u_stopJjButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1827,12 +1827,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_8__m_stateChanged_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_8__m_stateChanged_1__pO__xChangeEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_8__u_jTabbedPaneStateChanged_1__hU\(this, l_evt);
+    jdisc := \MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1865,12 +1865,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_9__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_9__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_9__u_fileJMenuActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1903,12 +1903,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_10__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_10__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_10__u_newJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1941,12 +1941,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_11__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_11__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_11__u_openJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1979,12 +1979,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_12__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_12__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_12__u_saveJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2017,12 +2017,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_13__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_13__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2055,12 +2055,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_14__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_14__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_14__u_exitJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2093,12 +2093,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_15__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_15__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2131,12 +2131,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_16__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_16__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2169,12 +2169,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_17__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_17__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2207,12 +2207,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_18__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_18__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_18__u_frameJMenuActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2245,12 +2245,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_19__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_19__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_19__u_centerJMenuItemActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2283,12 +2283,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_20__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_20__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2321,12 +2321,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_21__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_21__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_21__u_jMenuItem1ActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -2359,12 +2359,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MyFrame_22__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MyFrame_22__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

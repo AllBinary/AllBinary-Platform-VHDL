@@ -60,14 +60,14 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \PaymentView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_paymentNode : jl;
     variable jdisc : jl;
     variable l_paymentVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71807 : boolean;
+    variable jfirst_N72935 : boolean;
     variable l_payment : jl;
     variable l_e : jl;
 begin
@@ -77,7 +77,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_document, l_paymentNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_document, l_paymentNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -90,12 +90,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N71807 := true;
+        jfirst_N72935 := true;
         loop
-            if (not jfirst_N71807) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72935) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71807 := false;
+            jfirst_N72935 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -103,7 +103,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_paymentNode, \jm_toXmlNode_1__hO\(l_payment, l_document));
+            jdisc := \jm_appendChild_1__hU\(l_paymentNode, \jm_toXmlNode_1__hO__xDocument\(l_payment, l_document));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -136,7 +136,7 @@ end function;
 impure function \PaymentView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -55,7 +55,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO\(this : jl; p_completeMotionGestureInputEventListenerInterface : jl) return jl is
+impure function \AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO__xCompleteMotionGestureInputEventListenerInterface\(this : jl; p_completeMotionGestureInputEventListenerInterface : jl) return jl is
     variable l_completeMotionGestureInputEventListenerInterface : jl;
     variable jdisc : jl;
 begin

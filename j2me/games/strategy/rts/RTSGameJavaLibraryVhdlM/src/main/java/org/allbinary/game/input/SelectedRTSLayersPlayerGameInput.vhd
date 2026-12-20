@@ -116,7 +116,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable l_geographicMapCompositeInterface : jl;
     variable l_geographicMapInterface : jl;
@@ -142,11 +142,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    if jt(\jm_contains_1__hO\(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this), l_rtsLayer)) then
+    if jt(\jm_contains_1__hO__xRTSLayer\(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this), l_rtsLayer)) then
         return 1;
     else
         return 0;
@@ -156,7 +156,7 @@ end function;
 impure function \SelectedRTSLayersPlayerGameInput__m_upgrade_0\(this : jl) return jl is
     variable l_anyChanged : jl;
     variable l_index : jl;
-    variable jfirst_N90781 : boolean;
+    variable jfirst_N90874 : boolean;
     variable l_rtsLayer : jl;
     variable l_capital : jl;
     variable l_upgradeCost : jl;
@@ -165,12 +165,12 @@ impure function \SelectedRTSLayersPlayerGameInput__m_upgrade_0\(this : jl) retur
 begin
     l_anyChanged := 0;
     l_index := ji((jm_size_0(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this)) - 1));
-    jfirst_N90781 := true;
+    jfirst_N90874 := true;
     loop
-        if (not jfirst_N90781) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N90874) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N90781 := false;
+        jfirst_N90874 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -239,7 +239,7 @@ end function;
 impure function \SelectedRTSLayersPlayerGameInput__m_downgrade_0\(this : jl) return jl is
     variable l_anyChanged : jl;
     variable l_index : jl;
-    variable jfirst_N91596 : boolean;
+    variable jfirst_N91689 : boolean;
     variable l_rtsLayer : jl;
     variable jdisc : jl;
     variable l_downgradeCost : jl;
@@ -248,9 +248,9 @@ impure function \SelectedRTSLayersPlayerGameInput__m_downgrade_0\(this : jl) ret
 begin
     l_anyChanged := 0;
     l_index := jm_size_0(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this));
-    jfirst_N91596 := true;
+    jfirst_N91689 := true;
     loop
-        jfirst_N91596 := false;
+        jfirst_N91689 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -334,12 +334,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \SelectedRTSLayersPlayerGameInput__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
     variable l_size : jl;
     variable l_key : jl;
     variable l_index : jl;
-    variable jfirst_N92598 : boolean;
+    variable jfirst_N92691 : boolean;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -352,12 +352,12 @@ begin
         end if;
         l_key := 0;
         l_index := 0;
-        jfirst_N92598 := true;
+        jfirst_N92691 := true;
         loop
-            if (not jfirst_N92598) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N92691) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N92598 := false;
+            jfirst_N92691 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -408,7 +408,7 @@ begin
     return \SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this);
     return 0;
 end function;
-impure function \SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO\(this : jl; p_selectedLayer : jl) return jl is
+impure function \SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer\(this : jl; p_selectedLayer : jl) return jl is
     variable l_selectedLayer : jl;
     variable jdisc : jl;
 begin
@@ -427,8 +427,8 @@ begin
             return 0;
         end if;
     else
-        if jt(jnot(\jm_contains_1__hO\(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this), l_selectedLayer))) then
-            jdisc := \jm_add_1__hO\(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this), l_selectedLayer);
+        if jt(jnot(\jm_contains_1__hO__xRTSLayer\(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this), l_selectedLayer))) then
+            jdisc := \jm_add_1__hO__xRTSLayer\(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this), l_selectedLayer);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -437,7 +437,7 @@ begin
     jdisc := \SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList\(this, \SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this));
     return 0;
 end function;
-impure function \SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO\(this : jl; p_selectedLayer : jl) return jl is
+impure function \SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer\(this : jl; p_selectedLayer : jl) return jl is
     variable l_selectedLayer : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
@@ -466,7 +466,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_visit_1__hO\(\SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface\(this), l_selectedLayer);
+    jdisc := \jm_visit_1__hO__xCollidableDestroyableDamageableLayer\(\SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface\(this), l_selectedLayer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -491,7 +491,7 @@ begin
         end if;
     end if;
     if (l_selectedLayer /= \CollidableDestroyableDamageableLayer__s_getNullInstance_0\) then
-        jdisc := \jm_add_1__hO\(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this), l_selectedLayer);
+        jdisc := \jm_add_1__hO__xCollidableDestroyableDamageableLayer\(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this), l_selectedLayer);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -512,7 +512,7 @@ impure function \SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0\(thi
     variable l_stringBuffer : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N94374 : boolean;
+    variable jfirst_N94467 : boolean;
     variable l_rtsLayer : jl;
 begin
     l_stringBuffer := \StringMaker__new_0\;
@@ -532,12 +532,12 @@ begin
         return 0;
     end if;
     l_index := ji((jm_size_0(\SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList\(this)) - 1));
-    jfirst_N94374 := true;
+    jfirst_N94467 := true;
     loop
-        if (not jfirst_N94374) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N94467) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N94374 := false;
+        jfirst_N94467 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -559,7 +559,7 @@ impure function \SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0\(t
     variable l_stringBuffer : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N94746 : boolean;
+    variable jfirst_N94839 : boolean;
     variable l_rtsLayer : jl;
 begin
     l_stringBuffer := \StringMaker__new_0\;
@@ -579,12 +579,12 @@ begin
         return 0;
     end if;
     l_index := ji((jm_size_0(\SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList\(this)) - 1));
-    jfirst_N94746 := true;
+    jfirst_N94839 := true;
     loop
-        if (not jfirst_N94746) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N94839) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N94746 := false;
+        jfirst_N94839 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -608,17 +608,17 @@ begin
 end function;
 impure function \SelectedRTSLayersPlayerGameInput__m_deselectAll_0\(this : jl) return jl is
     variable l_index : jl;
-    variable jfirst_N94977 : boolean;
+    variable jfirst_N95070 : boolean;
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_index := ji((jm_size_0(\SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList\(this)) - 1));
-    jfirst_N94977 := true;
+    jfirst_N95070 := true;
     loop
-        if (not jfirst_N94977) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N95070) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N94977 := false;
+        jfirst_N95070 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;

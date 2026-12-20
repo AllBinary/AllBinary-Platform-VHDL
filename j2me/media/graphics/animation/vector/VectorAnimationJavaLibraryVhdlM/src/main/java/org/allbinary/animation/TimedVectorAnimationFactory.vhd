@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TimedVectorAnimationFactory__m_getInstance_2__pAO\(this : jl; p_points : jl; p_basicColor : jl) return jl is
+impure function \TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor\(this : jl; p_points : jl; p_basicColor : jl) return jl is
     variable l_points : jl;
     variable l_basicColor : jl;
 begin

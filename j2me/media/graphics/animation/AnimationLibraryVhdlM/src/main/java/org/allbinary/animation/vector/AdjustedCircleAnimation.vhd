@@ -128,15 +128,15 @@ begin
     l_innerWidth := p_innerWidth;
     if jt(\AndroidUtil__s_isAndroid_0\) then
         l_widthPortion := (jidiv((ji(((jidiv(l_innerWidth, 3)) * 10))), 7));
-        jdisc := \AdjustedCircleAnimation__uset_xAdjustment\(this, ji((0 - (ji(((jishr(\AdjustedCircleAnimation__uget_width\(this), 1)) - l_widthPortion))))));
+        jdisc := \AdjustedCircleAnimation__uset_xAdjustment\(this, ji(0 - (ji(((jishr(\AdjustedCircleAnimation__uget_width\(this), 1)) - l_widthPortion)))));
         jdisc := \AdjustedCircleAnimation__uset_yAdjustment\(this, \AdjustedCircleAnimation__uget_xAdjustment\(this));
     else
-        jdisc := \AdjustedCircleAnimation__uset_xAdjustment\(this, ji((0 - (ji(((jishr(\AdjustedCircleAnimation__uget_width\(this), 1)) - l_innerWidth))))));
+        jdisc := \AdjustedCircleAnimation__uset_xAdjustment\(this, ji(0 - (ji(((jishr(\AdjustedCircleAnimation__uget_width\(this), 1)) - l_innerWidth)))));
         jdisc := \AdjustedCircleAnimation__uset_yAdjustment\(this, \AdjustedCircleAnimation__uget_xAdjustment\(this));
     end if;
     return 0;
 end function;
-impure function \AdjustedCircleAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

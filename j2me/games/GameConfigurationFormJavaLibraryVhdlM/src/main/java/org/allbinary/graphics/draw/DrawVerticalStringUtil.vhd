@@ -87,7 +87,7 @@ begin
     return \DrawVerticalStringUtil__sget_instance\;
     return 0;
 end function;
-impure function \DrawVerticalStringUtil__m_updateMeasurement_2__pOS\(this : jl; p_graphics : jl; p_string : jl) return jl is
+impure function \DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String\(this : jl; p_graphics : jl; p_string : jl) return jl is
     variable l_graphics : jl;
     variable l_string : jl;
     variable l_openGLFeatureUtil : jl;
@@ -136,7 +136,7 @@ begin
     jfirst_N69181 := true;
     loop
         if (not jfirst_N69181) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N69181 := false;
         if (not (l_index >= 0)) then
@@ -159,7 +159,7 @@ begin
     jdisc := \DrawVerticalStringUtil__uset_offsetXArray\(this, l_offsetXArray);
     return 0;
 end function;
-impure function \DrawVerticalStringUtil__m_paintVerticle_5__pOSIII\(this : jl; p_graphics : jl; p_string : jl; p_x : jl; p_y : jl; p_anchor : jl) return jl is
+impure function \DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int\(this : jl; p_graphics : jl; p_string : jl; p_x : jl; p_y : jl; p_anchor : jl) return jl is
     variable l_graphics : jl;
     variable l_string : jl;
     variable l_x : jl;
@@ -185,7 +185,7 @@ begin
     jfirst_N69573 := true;
     loop
         if (not jfirst_N69573) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N69573 := false;
         if (not (l_index >= 0)) then
@@ -205,7 +205,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII\(this : jl; p_graphics : jl; p_string : jl; p_offset : jl; p_length : jl; p_x : jl; p_y : jl) return jl is
+impure function \DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int\(this : jl; p_graphics : jl; p_string : jl; p_offset : jl; p_length : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_string : jl;
     variable l_offset : jl;
@@ -246,7 +246,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII\(this : jl; p_graphics : jl; p_stringArray : jl; p_maxWidth : jl; p_x : jl; p_y : jl) return jl is
+impure function \DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int\(this : jl; p_graphics : jl; p_stringArray : jl; p_maxWidth : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_stringArray : jl;
     variable l_maxWidth : jl;
@@ -262,15 +262,14 @@ impure function \DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII\(this : j
     variable l_offset : jl;
     variable l_currentLength : jl;
     variable l_size : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
-    variable jtmp3 : jl;
-    variable jtmp4 : jl;
-    variable jtmp5 : jl;
-    variable jtmp6 : jl;
-    variable jtmp7 : jl;
-    variable jtmp8 : jl;
-    variable jtmp9 : jl;
+    variable jtmp_N71248 : jl;
+    variable jtmp_N71256 : jl;
+    variable jtmp_N71264 : jl;
+    variable jtmp_N71272 : jl;
+    variable jtmp_N71280 : jl;
+    variable jtmp_N71292 : jl;
+    variable jtmp_N71314 : jl;
+    variable jtmp_N71322 : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
@@ -283,7 +282,7 @@ begin
     jfirst_N70517 := true;
     loop
         if (not jfirst_N70517) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70517 := false;
         if (not (l_index < jr_alen(l_stringArray))) then
@@ -318,7 +317,7 @@ begin
                 end if;
                 if (ji((l_offset + l_currentLength)) /= l_size) then
                     while ((l_currentLength > 0) and (\jm_charAt_1__hI\(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) /= 32)) loop
-                        l_currentLength := ji((l_currentLength - 1));
+                        l_currentLength := ji(l_currentLength - 1);
                     end loop;
                     if (jexc /= 0) then
                         exit;
@@ -327,17 +326,16 @@ begin
                         l_currentLength := l_linePortion;
                     end if;
                 end if;
-                jtmp4 := this;
-                jtmp5 := l_graphics;
-                jtmp6 := l_string;
-                jtmp7 := l_offset;
-                jtmp8 := l_currentLength;
-                jtmp9 := l_x;
-                jtmp3 := l_y;
-                jtmp2 := l_index;
-                jtmp1 := l_extraLines;
+                jtmp_N71248 := l_graphics;
+                jtmp_N71256 := l_string;
+                jtmp_N71264 := l_offset;
+                jtmp_N71272 := l_currentLength;
+                jtmp_N71280 := l_x;
+                jtmp_N71292 := l_y;
+                jtmp_N71314 := l_index;
+                jtmp_N71322 := l_extraLines;
                 l_extraLines := ji(l_extraLines + 1);
-                jdisc := \jm_drawCenterString_6__hOSIIII\(jtmp4, jtmp5, jtmp6, jtmp7, jtmp8, jtmp9, ji((jtmp3 + (ji(((ji((jtmp2 + jtmp1))) * \DrawVerticalStringUtil__uget_charHeight\(this)))))));
+                jdisc := \jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int\(this, jtmp_N71248, jtmp_N71256, jtmp_N71264, jtmp_N71272, jtmp_N71280, ji((jtmp_N71292 + (ji(((ji((jtmp_N71314 + jtmp_N71322))) * \DrawVerticalStringUtil__uget_charHeight\(this)))))));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -347,7 +345,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_extraLines := ji((l_extraLines - 1));
+            l_extraLines := ji(l_extraLines - 1);
         end if;
     end loop;
     if (jexc /= 0) then

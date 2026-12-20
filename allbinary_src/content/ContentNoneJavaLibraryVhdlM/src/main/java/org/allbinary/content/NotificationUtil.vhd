@@ -73,7 +73,7 @@ begin
     return \NotificationUtil__sget_SINGLETON\;
     return 0;
 end function;
-impure function \NotificationUtil__m_notify_3__pOSS\(this : jl; p_command : jl; p_resource : jl; p_message : jl) return jl is
+impure function \NotificationUtil__m_notify_3__pOSS__xCommand_String_String\(this : jl; p_command : jl; p_resource : jl; p_message : jl) return jl is
     variable l_command : jl;
     variable l_resource : jl;
     variable l_message : jl;

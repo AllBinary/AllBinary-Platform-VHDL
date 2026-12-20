@@ -88,14 +88,14 @@ begin
     end if;
     return this;
 end function;
-impure function \VectorRotationGenerator__m_getInstance_1__pO\(this : jl; p_vectorRotationInfo : jl) return jl is
+impure function \VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo\(this : jl; p_vectorRotationInfo : jl) return jl is
     variable l_vectorRotationInfo : jl;
 begin
     l_vectorRotationInfo := p_vectorRotationInfo;
     return \jm_getInstanceFrames_4__hIIUI\(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
     return 0;
 end function;
-impure function \VectorRotationGenerator__m_getInstanceFrames_4__pIIAI\(this : jl; p_width : jl; p_height : jl; p_points : jl; p_frames : jl) return jl is
+impure function \VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int\(this : jl; p_width : jl; p_height : jl; p_points : jl; p_frames : jl) return jl is
     variable l_width : jl;
     variable l_height : jl;
     variable l_points : jl;
@@ -137,7 +137,7 @@ begin
         jfirst_N69311 := true;
         loop
             if (not jfirst_N69311) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N69311 := false;
             if (not (l_index < l_size)) then
@@ -162,7 +162,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_newPoints := \jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI\(\VectorRotationGenerator__uget_vectorAnimationUtil\(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
+        l_newPoints := \jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int\(\VectorRotationGenerator__uget_vectorAnimationUtil\(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
         if (jexc /= 0) then
             exit;
         end if;
@@ -187,7 +187,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VectorRotationGenerator__m_getListAtAngle_4__pIIOO\(this : jl; p_width : jl; p_height : jl; p_pointBasicArrayList : jl; p_angle : jl) return jl is
+impure function \VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle\(this : jl; p_width : jl; p_height : jl; p_pointBasicArrayList : jl; p_angle : jl) return jl is
     variable l_width : jl;
     variable l_height : jl;
     variable l_pointBasicArrayList : jl;
@@ -207,11 +207,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_translate_2__hII\(l_graphicsPipe, ji((0 - (jishr(l_width, 1)))), ji((0 - (jishr(l_height, 1)))));
+    jdisc := \jm_translate_2__hII\(l_graphicsPipe, ji(0 - (jishr(l_width, 1))), ji(0 - (jishr(l_height, 1))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_rotateToAngle_1__hO\(l_graphicsPipe, l_angle);
+    jdisc := \jm_rotateToAngle_1__hO__xAngle\(l_graphicsPipe, l_angle);
     if (jexc /= 0) then
         return 0;
     end if;

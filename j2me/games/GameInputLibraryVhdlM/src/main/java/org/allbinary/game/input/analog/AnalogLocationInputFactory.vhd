@@ -84,7 +84,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\AnalogLocationInputFactory__uget_list\(this), l_analogLocationInput);
+        jdisc := \jm_add_1__hO__xAnalogLocationInput\(\AnalogLocationInputFactory__uget_list\(this), l_analogLocationInput);
         if (jexc /= 0) then
             return 0;
         end if;

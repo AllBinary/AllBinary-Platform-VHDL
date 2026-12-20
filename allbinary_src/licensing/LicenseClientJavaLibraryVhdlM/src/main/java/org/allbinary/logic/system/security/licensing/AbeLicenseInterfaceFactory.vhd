@@ -100,18 +100,18 @@ begin
     end if;
     return this;
 end function;
-impure function \AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
     if jt(\AbeLicenseInterfaceFactory__u_isTimeToGetKey_0\(this)) then
-        return \jm_get_1__hO\(this, l_abeClientInformation);
+        return \jm_get_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation);
     else
         return \AbeLicenseInterfaceFactory__uget_abeLicenseInterface\(this);
     end if;
     return 0;
 end function;
-impure function \AbeLicenseInterfaceFactory__m_get_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
     variable l_licenseClient : jl;
@@ -131,7 +131,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \AbeLicenseInterfaceFactory__uset_abeLicenseInterface\(this, \jm_get_1__hO\(l_licenseClient, l_abeClientInformation));
+        jdisc := \AbeLicenseInterfaceFactory__uset_abeLicenseInterface\(this, \jm_get_1__hO__xAbeClientInformationInterface\(l_licenseClient, l_abeClientInformation));
         if (jexc /= 0) then
             exit;
         end if;

@@ -130,7 +130,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        return \DatabaseEncoder__s_encode_1__hA\(l_crypted);
+        return \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_crypted);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

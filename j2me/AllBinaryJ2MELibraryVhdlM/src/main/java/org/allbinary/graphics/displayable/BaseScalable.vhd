@@ -62,14 +62,14 @@ impure function \BaseScalable__m_getLeft_1__pI\(this : jl; p_xOffset : jl) retur
     variable l_xOffset : jl;
 begin
     l_xOffset := p_xOffset;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \BaseScalable__m_getTop_1__pI\(this : jl; p_yOffset : jl) return jl is
     variable l_yOffset : jl;
 begin
     l_yOffset := p_yOffset;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \BaseScalable__m_scale_1__pD\(this : jl; p_ratio : jl) return jl is

@@ -87,7 +87,7 @@ begin
     return l_listCanBeNull;
     return 0;
 end function;
-impure function \ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO\(this : jl; p_resource : jl; p_hardPoint : jl) return jl is
+impure function \ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship\(this : jl; p_resource : jl; p_hardPoint : jl) return jl is
     variable l_resource : jl;
     variable l_hardPoint : jl;
     variable l_list : jl;
@@ -105,11 +105,11 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_add_1__hO\(l_list, l_hardPoint);
+    jdisc := \jm_add_1__hO__xRelativeRelationship\(l_list, l_hardPoint);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_2__hSO\(\ResourceRelativeRelationshipFactory__uget_hashtable\(this), l_resource, l_list);
+    jdisc := \jm_put_2__hSO__xString_BasicArrayList\(\ResourceRelativeRelationshipFactory__uget_hashtable\(this), l_resource, l_list);
     if (jexc /= 0) then
         return 0;
     end if;

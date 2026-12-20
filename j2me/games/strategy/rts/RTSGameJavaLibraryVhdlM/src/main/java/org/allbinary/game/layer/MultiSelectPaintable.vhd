@@ -74,13 +74,13 @@ begin
     end if;
     return this;
 end function;
-impure function \MultiSelectPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_font : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \SelectionHudPaintable__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -98,16 +98,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \MultiSelectPaintable__m_update_1__pO\(this : jl; p_list : jl) return jl is
+impure function \MultiSelectPaintable__m_update_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77804 : boolean;
+    variable jfirst_N77819 : boolean;
     variable l_rtsLayer : jl;
     variable l_COMMA_SEP : jl;
     variable l_stringBuffer : jl;
-    variable jfirst_N78161 : boolean;
+    variable jfirst_N78176 : boolean;
     variable l_rootName : jl;
 begin
     l_list := p_list;
@@ -124,12 +124,12 @@ begin
         return 0;
     end if;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N77804 := true;
+    jfirst_N77819 := true;
     loop
-        if (not jfirst_N77804) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N77819) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N77804 := false;
+        jfirst_N77819 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -156,12 +156,12 @@ begin
         return 0;
     end if;
     l_index := ji((jm_size_0(\MultiSelectPaintable__uget_rootNameList\(this)) - 1));
-    jfirst_N78161 := true;
+    jfirst_N78176 := true;
     loop
-        if (not jfirst_N78161) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N78176) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N78161 := false;
+        jfirst_N78176 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -198,7 +198,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MultiSelectPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MultiSelectPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin

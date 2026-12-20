@@ -118,7 +118,7 @@ begin
     end if;
     return this;
 end function;
-impure function \EmailInfo__m_init_3__pOSS\(this : jl; p_basicEmailInfo : jl; p_htmlAttachment : jl; p_contentBase : jl) return jl is
+impure function \EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String\(this : jl; p_basicEmailInfo : jl; p_htmlAttachment : jl; p_contentBase : jl) return jl is
     variable l_basicEmailInfo : jl;
     variable l_htmlAttachment : jl;
     variable l_contentBase : jl;

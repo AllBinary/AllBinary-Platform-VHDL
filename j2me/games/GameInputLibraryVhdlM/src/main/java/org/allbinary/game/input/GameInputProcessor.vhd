@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameInputProcessor__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
 begin
@@ -82,7 +82,7 @@ begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \GameInputProcessor__m_processReleasedEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
 begin
@@ -90,7 +90,7 @@ begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \GameInputProcessor__m_processAnalog_3__pOOI\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl; p_analogValue : jl) return jl is
+impure function \GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl; p_analogValue : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable l_analogValue : jl;
@@ -100,7 +100,7 @@ begin
     l_analogValue := p_analogValue;
     return 0;
 end function;
-impure function \GameInputProcessor__m_process_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_keyAsInteger : jl) return jl is
+impure function \GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer\(this : jl; p_allbinaryLayerManager : jl; p_keyAsInteger : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_keyAsInteger : jl;
 begin
@@ -108,7 +108,7 @@ begin
     l_keyAsInteger := p_keyAsInteger;
     return 0;
 end function;
-impure function \GameInputProcessor__m_processReleased_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_keyAsInteger : jl) return jl is
+impure function \GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer\(this : jl; p_allbinaryLayerManager : jl; p_keyAsInteger : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_keyAsInteger : jl;
 begin

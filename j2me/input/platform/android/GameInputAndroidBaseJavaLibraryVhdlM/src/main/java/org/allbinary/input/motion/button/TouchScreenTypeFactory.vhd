@@ -73,7 +73,7 @@ begin
     return \TouchScreenTypeFactory__sget_instance\;
     return 0;
 end function;
-impure function \TouchScreenTypeFactory__m_update_1__pO\(this : jl; p_activity : jl) return jl is
+impure function \TouchScreenTypeFactory__m_update_1__pO__xActivity\(this : jl; p_activity : jl) return jl is
     variable l_activity : jl;
     variable l_commonStrings : jl;
     variable l_touchScreenFactory : jl;

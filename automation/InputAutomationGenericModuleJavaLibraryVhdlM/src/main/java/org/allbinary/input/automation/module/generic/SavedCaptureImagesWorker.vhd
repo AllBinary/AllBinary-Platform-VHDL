@@ -87,7 +87,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SavedCaptureImagesWorker__m_setThread_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \SavedCaptureImagesWorker__m_setThread_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
 begin
     l_thread := p_thread;
@@ -168,12 +168,12 @@ begin
                 exit;
             end if;
             if jt(jm_isFile_0(l_file)) then
-                l_bufferedImage := \ImageIO__s_read_1__hO\(l_file);
+                l_bufferedImage := \ImageIO__s_read_1__hO__xFile\(l_file);
                 if (jexc /= 0) then
                     exit;
                 end if;
                 jdisc := \SavedCaptureImagesWorker__sset_index\(jladd(\SavedCaptureImagesWorker__sget_index\, 1));
-                jdisc := \jm_add_1__hO\(\CapturedBufferedImagesCacheSingleton__s_getInstance_0\, \BufferedImageFrameCacheable__new_2\(l_bufferedImage, l_frame));
+                jdisc := \jm_add_1__hO__xBufferedImageFrameCacheable\(\CapturedBufferedImagesCacheSingleton__s_getInstance_0\, \BufferedImageFrameCacheable__new_2\(l_bufferedImage, l_frame));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -181,7 +181,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_fireEvent_1__hO\(this, l_capturedImageEvent);
+                jdisc := \jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent\(this, l_capturedImageEvent);
                 if (jexc /= 0) then
                     exit;
                 end if;

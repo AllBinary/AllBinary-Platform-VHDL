@@ -129,7 +129,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputAutomationNewBundleRunnable__m_setThread_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
 begin
     l_thread := p_thread;
@@ -173,13 +173,13 @@ begin
     jfirst_N73647 := true;
     loop
         if (not jfirst_N73647) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N73647 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        l_bundle := \jm_install_1__hO\(this, \jm_get_1__hI\(l_list, l_index));
+        l_bundle := \jm_install_1__hO__xURL\(this, \jm_get_1__hI\(l_list, l_index));
         if (jexc /= 0) then
             exit;
         end if;
@@ -233,7 +233,7 @@ begin
     jfirst_N74175 := true;
     loop
         if (not jfirst_N74175) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N74175 := false;
         if (not (l_index < l_size)) then
@@ -263,7 +263,7 @@ begin
                     exit;
                 end if;
                 if (l_symbolicName /= 0) then
-                    jdisc := \jm_put_2__hSO\(l_hashMap, l_symbolicName, \URL__new_1\(jr_concat(\InputAutomationNewBundleRunnable__sget_FILE\, jm_getAbsolutePath_0(l_file))));
+                    jdisc := \jm_put_2__hSO__xString_URL\(l_hashMap, l_symbolicName, \URL__new_1\(jr_concat(\InputAutomationNewBundleRunnable__sget_FILE\, jm_getAbsolutePath_0(l_file))));
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -315,7 +315,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_search_2__hOU\(\SubDirectory__s_getInstance_0\, l_jarFileFilter, \FileWrapperUtil__s_wrapFile_1__hO\(l_file));
+    return \jm_search_2__hOU\(\SubDirectory__s_getInstance_0\, l_jarFileFilter, \FileWrapperUtil__s_wrapFile_1__hO__xFile\(l_file));
     return 0;
 end function;
 impure function \InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0\(this : jl) return jl is
@@ -352,7 +352,7 @@ begin
         jfirst_N75623 := true;
         loop
             if (not jfirst_N75623) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N75623 := false;
             if (not (l_index < jr_alen(l_bundleArray))) then
@@ -401,7 +401,7 @@ begin
     jfirst_N76035 := true;
     loop
         if (not jfirst_N76035) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N76035 := false;
         if (not (l_index < l_size)) then
@@ -461,7 +461,7 @@ begin
     jfirst_N76608 := true;
     loop
         if (not jfirst_N76608) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N76608 := false;
         if (not (l_index < l_size)) then
@@ -484,7 +484,7 @@ begin
     return l_vector;
     return 0;
 end function;
-impure function \InputAutomationNewBundleRunnable__m_install_1__pO\(this : jl; p_url : jl) return jl is
+impure function \InputAutomationNewBundleRunnable__m_install_1__pO__xURL\(this : jl; p_url : jl) return jl is
     variable l_url : jl;
     variable jdisc : jl;
     variable l_bundleContext : jl;

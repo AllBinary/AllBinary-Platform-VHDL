@@ -42,7 +42,7 @@ begin
         return 0;
     end if;
     jdisc := \HealLayerCircularStaticPool__initFields\(this);
-    jdisc := \AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI\(this, l_allbinaryLayerFactoryInterface, l_total);
+    jdisc := \AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int\(this, l_allbinaryLayerFactoryInterface, l_total);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HealLayerCircularStaticPool__m_visit_1__pO\(this : jl; p_sourceLayerInterface : jl) return jl is
+impure function \HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer\(this : jl; p_sourceLayerInterface : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable l_healLayer : jl;
     variable l_healthInterfaceCompositeInterface : jl;
@@ -77,7 +77,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_visit_1__hO\(l_healLayer, l_healthInterface);
+    jdisc := \jm_visit_1__hO__xHealthInterface\(l_healLayer, l_healthInterface);
     if (jexc /= 0) then
         return 0;
     end if;

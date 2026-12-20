@@ -51,13 +51,13 @@ begin
     end if;
     return this;
 end function;
-impure function \LayerManagerLoggingBase__m_append_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;
     return 0;
 end function;
-impure function \LayerManagerLoggingBase__m_appendAt_2__pOI\(this : jl; p_layerInterface : jl; p_index : jl) return jl is
+impure function \LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int\(this : jl; p_layerInterface : jl; p_index : jl) return jl is
     variable l_layerInterface : jl;
     variable l_index : jl;
 begin
@@ -65,13 +65,13 @@ begin
     l_index := p_index;
     return 0;
 end function;
-impure function \LayerManagerLoggingBase__m_remove_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;
     return 0;
 end function;
-impure function \LayerManagerLoggingBase__m_removeResult_3__pOOZ\(this : jl; p_layerManager : jl; p_layerInterface : jl; p_result : jl) return jl is
+impure function \LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean\(this : jl; p_layerManager : jl; p_layerInterface : jl; p_result : jl) return jl is
     variable l_layerManager : jl;
     variable l_layerInterface : jl;
     variable l_result : jl;

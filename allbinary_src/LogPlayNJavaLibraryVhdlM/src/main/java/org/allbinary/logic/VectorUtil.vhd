@@ -73,7 +73,7 @@ begin
     return \VectorUtil__sget_instance\;
     return 0;
 end function;
-impure function \VectorUtil__m_getSize_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \VectorUtil__m_getSize_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_vector : jl;
 begin
@@ -82,7 +82,7 @@ begin
     return jm_size_0(l_vector);
     return 0;
 end function;
-impure function \VectorUtil__m_elementAt_2__pOI\(this : jl; p_anyType : jl; p_index : jl) return jl is
+impure function \VectorUtil__m_elementAt_2__pOI__xAny_int\(this : jl; p_anyType : jl; p_index : jl) return jl is
     variable l_anyType : jl;
     variable l_index : jl;
     variable l_vector : jl;

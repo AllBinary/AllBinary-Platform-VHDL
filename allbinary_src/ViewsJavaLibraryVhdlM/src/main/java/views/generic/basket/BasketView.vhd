@@ -64,7 +64,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasketView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \BasketView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_inventoryEntity : jl;
     variable l_basketInterface : jl;
@@ -75,7 +75,7 @@ impure function \BasketView__m_toXmlNode_1__pO\(this : jl; p_document : jl) retu
     variable l_productArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75319 : boolean;
+    variable jfirst_N76447 : boolean;
     variable l_product : jl;
     variable l_itemInterface : jl;
     variable l_basicItemView : jl;
@@ -121,12 +121,12 @@ begin
         end if;
         l_size := jr_alen(l_productArray);
         l_index := 0;
-        jfirst_N75319 := true;
+        jfirst_N76447 := true;
         loop
-            if (not jfirst_N75319) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N76447) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N75319 := false;
+            jfirst_N76447 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -143,7 +143,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_node := \jm_toXmlNode_1__hO\(l_basicItemView, l_document);
+                l_node := \jm_toXmlNode_1__hO__xDocument\(l_basicItemView, l_document);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -151,7 +151,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \BasketData__sget_ITEMTOTALINBASKET\, l_numberInBasket));
+                jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \BasketData__sget_ITEMTOTALINBASKET\, l_numberInBasket));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -167,11 +167,11 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \BasketData__sget_ITEMTOTAL\, jm_toString_0(l_itemTotal)));
+                jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \BasketData__sget_ITEMTOTAL\, jm_toString_0(l_itemTotal)));
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hO\(l_basketNode, l_node);
+                jdisc := \jm_appendChild_1__hO__xNode\(l_basketNode, l_node);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -181,7 +181,7 @@ begin
                     exit;
                 end if;
             end if;
-            l_numberOfResults := ji((l_numberOfResults + 1));
+            l_numberOfResults := ji(l_numberOfResults + 1);
         end loop;
         if (jexc /= 0) then
             exit;
@@ -194,7 +194,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_totalNumberNode, l_totalNumberTextNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_totalNumberNode, l_totalNumberTextNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -206,7 +206,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_totalWeightNode, l_totalWeightTextNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_totalWeightNode, l_totalWeightTextNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -218,19 +218,19 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_subTotalNode, l_subTotalTextNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_subTotalNode, l_subTotalTextNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_basketNode, l_totalNumberNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_basketNode, l_totalNumberNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_basketNode, l_totalWeightNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_basketNode, l_totalWeightNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_basketNode, l_subTotalNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_basketNode, l_subTotalNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -259,7 +259,7 @@ end function;
 impure function \BasketView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

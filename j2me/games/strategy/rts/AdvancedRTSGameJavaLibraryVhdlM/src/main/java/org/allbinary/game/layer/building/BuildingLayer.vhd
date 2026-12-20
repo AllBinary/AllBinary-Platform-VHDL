@@ -95,11 +95,11 @@ begin
         return 0;
     end if;
     jdisc := \BuildingLayer__initFields\(this);
-    jdisc := \jm_setCollidableInferface_1__hO\(this, \CollidableRTSBehavior__new_1\(1));
+    jdisc := \jm_setCollidableInferface_1__hO__xCollidableRTSBehavior\(this, \CollidableRTSBehavior__new_1\(1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setWaypoint_1__hO\(jm_getWaypointBehavior_0(this), \Waypoint__new_2\(this, \SelectSound__s_getInstance_0\));
+    jdisc := \jm_setWaypoint_1__hO__xWaypoint\(jm_getWaypointBehavior_0(this), \Waypoint__new_2\(this, \SelectSound__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -155,7 +155,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BuildingLayer__m_initVisibility_1__pO\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
+impure function \BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable l_advancedRTSPlayerLayerInterface : jl;
     variable jdisc : jl;
@@ -171,18 +171,18 @@ begin
     else
         jdisc := \BuildingLayer__uset_local\(this, 0);
     end if;
-    jdisc := \AdvancedRTSGameLayer__m_initVisibility_1__hO\(this, l_rtsPlayerLayerInterface);
+    jdisc := \AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface\(this, l_rtsPlayerLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BuildingLayer__m_construct_1__pO\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
+impure function \BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable jdisc : jl;
 begin
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-    jdisc := \AdvancedRTSGameLayer__m_construct_1__hO\(this, l_rtsPlayerLayerInterface);
+    jdisc := \AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface\(this, l_rtsPlayerLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -192,7 +192,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingLayer__m_onMovement_1__pO\(this : jl; p_trackingEvent : jl) return jl is
+impure function \BuildingLayer__m_onMovement_1__pO__xTrackingEvent\(this : jl; p_trackingEvent : jl) return jl is
     variable l_trackingEvent : jl;
     variable l_layerInterface : jl;
     variable jdisc : jl;
@@ -225,7 +225,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingLayer__m_processBuiltTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
     variable l_currentFrame : jl;
@@ -288,7 +288,7 @@ begin
             end if;
         end if;
     else
-        jdisc := \AdvancedRTSGameLayer__m_processBuiltTick_1__hO\(this, l_allBinaryLayerManager);
+        jdisc := \AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -430,9 +430,9 @@ impure function \BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0\(this : jl) 
     variable l_surroundGeographicMapCellPosition : jl;
     variable l_list : jl;
     variable l_index2 : jl;
-    variable jfirst_N90315 : boolean;
+    variable jfirst_N91561 : boolean;
     variable l_index : jl;
-    variable jfirst_N90408 : boolean;
+    variable jfirst_N91654 : boolean;
     variable jdisc : jl;
 begin
     l_occupyList := jm_getOccupyingGeographicMapCellPositionList_0(\BuildingLayer__uget_geographicMapCellPositionAreaBase\(this));
@@ -456,12 +456,12 @@ begin
     l_surroundGeographicMapCellPosition := 0;
     l_list := 0;
     l_index2 := ji((jm_size_0(l_occupyList) - 1));
-    jfirst_N90315 := true;
+    jfirst_N91561 := true;
     loop
-        if (not jfirst_N90315) then
-            l_index2 := ji((l_index2 - 1));
+        if (not jfirst_N91561) then
+            l_index2 := ji(l_index2 - 1);
         end if;
-        jfirst_N90315 := false;
+        jfirst_N91561 := false;
         if (not (l_index2 >= 0)) then
             exit;
         end if;
@@ -474,12 +474,12 @@ begin
             exit;
         end if;
         l_index := ji((jm_size_0(l_surroundList) - 1));
-        jfirst_N90408 := true;
+        jfirst_N91654 := true;
         loop
-            if (not jfirst_N90408) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N91654) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N90408 := false;
+            jfirst_N91654 := false;
             if (not (l_index >= 0)) then
                 exit;
             end if;
@@ -487,16 +487,16 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if (\jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO\(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) /= l_NO_DIRECTION) then
+            if (\jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition\(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) /= l_NO_DIRECTION) then
                 l_list := \BasicArrayListS__new_1\(1);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_add_1__hO\(l_list, l_surroundGeographicMapCellPosition);
+                jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_list, l_surroundGeographicMapCellPosition);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_add_1__hO\(l_pathsList, l_list);
+                jdisc := \jm_add_1__hO__xBasicArrayList\(l_pathsList, l_list);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -505,7 +505,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hOO\(\BuildingLayer__uget_pathsHashtable\(this), l_occupyGeographicMapCellPosition, l_pathsList);
+        jdisc := \jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList\(\BuildingLayer__uget_pathsHashtable\(this), l_occupyGeographicMapCellPosition, l_pathsList);
         if (jexc /= 0) then
             exit;
         end if;
@@ -515,12 +515,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_pathsList : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_pathsList := \jm_get_1__hO\(\BuildingLayer__uget_pathsHashtable\(this), l_geographicMapCellPosition);
+    l_pathsList := \jm_get_1__hO__xGeographicMapCellPosition\(\BuildingLayer__uget_pathsHashtable\(this), l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -537,21 +537,21 @@ begin
     return 0;
     return 0;
 end function;
-impure function \BuildingLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BuildingLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
     if jt(jm_isVisible_0(this)) then
-        jdisc := \AdvancedRTSGameLayer__m_paint_1__hO\(this, l_graphics);
+        jdisc := \AdvancedRTSGameLayer__m_paint_1__hO__xGraphics\(this, l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paint_1__hO\(\BuildingLayer__uget_damageFloatersPaintableInterface\(this), l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(\BuildingLayer__uget_damageFloatersPaintableInterface\(this), l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_paint_1__hO\(\BuildingLayer__uget_healthBar\(this), l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(\BuildingLayer__uget_healthBar\(this), l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -599,7 +599,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addStationaryCellPositions_1__hO\(\VisibleCellPositionsSingleton__s_getInstance_0\, l_occupyList);
+    jdisc := \jm_addStationaryCellPositions_1__hO__xBasicArrayList\(\VisibleCellPositionsSingleton__s_getInstance_0\, l_occupyList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -607,7 +607,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addStationaryCellPositions_1__hO\(\VisibleCellPositionsSingleton__s_getInstance_0\, l_surroundList);
+    jdisc := \jm_addStationaryCellPositions_1__hO__xBasicArrayList\(\VisibleCellPositionsSingleton__s_getInstance_0\, l_surroundList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -622,7 +622,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removeStationaryCellPositions_1__hO\(\VisibleCellPositionsSingleton__s_getInstance_0\, l_occupyList);
+    jdisc := \jm_removeStationaryCellPositions_1__hO__xBasicArrayList\(\VisibleCellPositionsSingleton__s_getInstance_0\, l_occupyList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -630,7 +630,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removeStationaryCellPositions_1__hO\(\VisibleCellPositionsSingleton__s_getInstance_0\, l_surroundList);
+    jdisc := \jm_removeStationaryCellPositions_1__hO__xBasicArrayList\(\VisibleCellPositionsSingleton__s_getInstance_0\, l_surroundList);
     if (jexc /= 0) then
         return 0;
     end if;

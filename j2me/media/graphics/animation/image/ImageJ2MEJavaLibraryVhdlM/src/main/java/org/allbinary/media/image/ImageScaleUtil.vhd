@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageScaleUtil__m_createImage2_7__pOODDDDZ\(this : jl; p_imageCache : jl; p_originalImage : jl; p_scaleNominatorX : jl; p_scaleDenominatorX : jl; p_scaleNominatorY : jl; p_scaleDenominatorY : jl; p_cached : jl) return jl is
+impure function \ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean\(this : jl; p_imageCache : jl; p_originalImage : jl; p_scaleNominatorX : jl; p_scaleDenominatorX : jl; p_scaleNominatorY : jl; p_scaleDenominatorY : jl; p_cached : jl) return jl is
     variable l_imageCache : jl;
     variable l_originalImage : jl;
     variable l_scaleNominatorX : jl;
@@ -90,10 +90,10 @@ begin
     l_scaleNominatorY := p_scaleNominatorY;
     l_scaleDenominatorY := p_scaleDenominatorY;
     l_cached := p_cached;
-    return \jm_createImage3_8__hOODDDDZZ\(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+    return \jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean\(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
     return 0;
 end function;
-impure function \ImageScaleUtil__m_createImage3_8__pOODDDDZZ\(this : jl; p_imageCache : jl; p_originalImage : jl; p_scaleNominatorX : jl; p_scaleDenominatorX : jl; p_scaleNominatorY : jl; p_scaleDenominatorY : jl; p_cached : jl; p_mutable : jl) return jl is
+impure function \ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean\(this : jl; p_imageCache : jl; p_originalImage : jl; p_scaleNominatorX : jl; p_scaleDenominatorX : jl; p_scaleNominatorY : jl; p_scaleDenominatorY : jl; p_cached : jl; p_mutable : jl) return jl is
     variable l_imageCache : jl;
     variable l_originalImage : jl;
     variable l_scaleNominatorX : jl;

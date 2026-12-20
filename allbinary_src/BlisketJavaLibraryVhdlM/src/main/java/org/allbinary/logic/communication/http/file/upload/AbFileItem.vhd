@@ -136,7 +136,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbFileItem__m_write_1__pO\(this : jl; p_file : jl) return jl is
+impure function \AbFileItem__m_write_1__pO__xFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable jdisc : jl;
 begin
@@ -147,7 +147,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbFileItem__m_write_1__pO\(this : jl; p_file : jl) return jl is
+impure function \AbFileItem__m_write_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable jdisc : jl;
 begin
@@ -213,7 +213,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbFileItem__m_setHeaders_1__pO\(this : jl; p_fih : jl) return jl is
+impure function \AbFileItem__m_setHeaders_1__pO__xFileItemHeaders\(this : jl; p_fih : jl) return jl is
     variable l_fih : jl;
     variable jdisc : jl;
 begin

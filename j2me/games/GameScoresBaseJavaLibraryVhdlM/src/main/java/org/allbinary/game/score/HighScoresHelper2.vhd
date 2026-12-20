@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoresHelper2__m_setSelectedHighScores_1__pO\(this : jl; p_selectedHighScores : jl) return jl is
+impure function \HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores\(this : jl; p_selectedHighScores : jl) return jl is
     variable l_selectedHighScores : jl;
     variable jdisc : jl;
 begin
@@ -74,12 +74,12 @@ begin
     return \HighScoresHelper2__uget_selectedHighScores\(this);
     return 0;
 end function;
-impure function \HighScoresHelper2__m_setHighScoresArray_1__pA\(this : jl; p_highScoresArrayP : jl) return jl is
+impure function \HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA\(this : jl; p_highScoresArrayP : jl) return jl is
     variable l_highScoresArrayP : jl;
     variable jdisc : jl;
 begin
     l_highScoresArrayP := p_highScoresArrayP;
-    jdisc := \HighScoresHelperBase__m_setHighScoresArray_1__hA\(this, l_highScoresArrayP);
+    jdisc := \HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA\(this, l_highScoresArrayP);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -119,12 +119,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSelectedHighScores_1__hO\(this, l_highScores);
+    jdisc := \jm_setSelectedHighScores_1__hO__xHighScores\(this, l_highScores);
     if (jexc /= 0) then
         return 0;
     end if;

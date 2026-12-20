@@ -113,7 +113,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        return \jm_getHelpSet_1__hO\(this, l_helpSetURL);
+        return \jm_getHelpSet_1__hO__xURL\(this, l_helpSetURL);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -130,7 +130,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \JavaHelpUtil__m_getHelpSet_1__pO\(this : jl; p_url : jl) return jl is
+impure function \JavaHelpUtil__m_getHelpSet_1__pO__xURL\(this : jl; p_url : jl) return jl is
     variable l_url : jl;
     variable l_e : jl;
     variable jdisc : jl;
@@ -154,7 +154,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \JavaHelpUtil__m_show_1__pO\(this : jl; p_helpSet : jl) return jl is
+impure function \JavaHelpUtil__m_show_1__pO__xHelpSet\(this : jl; p_helpSet : jl) return jl is
     variable l_helpSet : jl;
     variable l_helpBroker : jl;
     variable jdisc : jl;

@@ -106,7 +106,7 @@ begin
     return \UserConfiguration__uget_userEmailConfigurationInterface\(this);
     return 0;
 end function;
-impure function \UserConfiguration__m_setUserEmailConfigurationInterface_1__pO\(this : jl; p_userEmailConfigurationInterface : jl) return jl is
+impure function \UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface\(this : jl; p_userEmailConfigurationInterface : jl) return jl is
     variable l_userEmailConfigurationInterface : jl;
     variable jdisc : jl;
 begin
@@ -124,7 +124,7 @@ begin
     return \UserConfiguration__uget_timeLastModified\(this);
     return 0;
 end function;
-impure function \UserConfiguration__m_setTimeCreated_1__pO\(this : jl; p_timeCreated : jl) return jl is
+impure function \UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated\(this : jl; p_timeCreated : jl) return jl is
     variable l_timeCreated : jl;
     variable jdisc : jl;
 begin
@@ -132,7 +132,7 @@ begin
     jdisc := \UserConfiguration__uset_timeCreated\(this, l_timeCreated);
     return 0;
 end function;
-impure function \UserConfiguration__m_setTimeLastModified_1__pO\(this : jl; p_timeLastModified : jl) return jl is
+impure function \UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified\(this : jl; p_timeLastModified : jl) return jl is
     variable l_timeLastModified : jl;
     variable jdisc : jl;
 begin

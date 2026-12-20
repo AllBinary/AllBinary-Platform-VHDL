@@ -65,14 +65,14 @@ begin
     end if;
     return this;
 end function;
-impure function \NumberTextFieldItemValidator__m_isNumberValid_1__pO\(this : jl; p_value : jl) return jl is
+impure function \NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
 begin
     l_value := p_value;
     return jgetf_TRUE(\BooleanFactory__s_getInstance_0\);
     return 0;
 end function;
-impure function \NumberTextFieldItemValidator__m_toNumberVector_1__pO\(this : jl; p_value : jl) return jl is
+impure function \NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
 begin
     l_value := p_value;

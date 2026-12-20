@@ -63,7 +63,7 @@
         <module>../../../../workvhdl/j2me/media/graphics/FormJSEJavaLibraryVhdlM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryVhdlM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryVhdlM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryVhdlM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryVhdlM</module>-->
 

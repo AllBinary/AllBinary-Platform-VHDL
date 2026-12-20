@@ -55,7 +55,7 @@ begin
     l_moveForSmallScreen := p_moveForSmallScreen;
     l_backgroundBasicColor := p_backgroundBasicColor;
     l_foregroundBasicColor := p_foregroundBasicColor;
-    jdisc := \ScrollCurrentSelectionForm__init_8\(this, l_title, l_items, \ItemPaintableFactory__s_getInstance_0\, l_border, ((-3)), l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor);
+    jdisc := \ScrollCurrentSelectionForm__init_8\(this, l_title, l_items, \ItemPaintableFactory__s_getInstance_0\, l_border, (-3), l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -64,7 +64,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addAll_1__hA\(this, l_items);
+    jdisc := \jm_addAll_1__hA__xABCustomItemA\(this, l_items);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -82,7 +82,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CommandCurrentSelectionForm__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -91,7 +91,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ScrollCurrentSelectionForm__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -100,18 +100,18 @@ end function;
 impure function \CommandCurrentSelectionForm__m_initAnimations_0\(this : jl) return jl is
     variable l_nullAnimation : jl;
     variable l_index : jl;
-    variable jfirst_N75324 : boolean;
+    variable jfirst_N75437 : boolean;
     variable jdisc : jl;
-    variable jfirst_N75438 : boolean;
+    variable jfirst_N75551 : boolean;
 begin
     l_nullAnimation := \jm_getInstance_1__hI\(\NullAnimationFactory__s_getFactoryInstance_0\, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     l_index := jr_alen(\CommandCurrentSelectionForm__uget_selectedAnimationArray\(this));
-    jfirst_N75324 := true;
+    jfirst_N75437 := true;
     loop
-        jfirst_N75324 := false;
+        jfirst_N75437 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -125,9 +125,9 @@ begin
         return 0;
     end if;
     l_index := jr_alen(\CommandCurrentSelectionForm__uget_unSelectedAnimationArray\(this));
-    jfirst_N75438 := true;
+    jfirst_N75551 := true;
     loop
-        jfirst_N75438 := false;
+        jfirst_N75551 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -142,17 +142,17 @@ begin
     end if;
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_addAll_1__pA\(this : jl; p_items : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA\(this : jl; p_items : jl) return jl is
     variable l_items : jl;
     variable l_index : jl;
-    variable jfirst_N75577 : boolean;
+    variable jfirst_N75690 : boolean;
     variable jdisc : jl;
 begin
     l_items := p_items;
     l_index := jr_alen(l_items);
-    jfirst_N75577 := true;
+    jfirst_N75690 := true;
     loop
-        jfirst_N75577 := false;
+        jfirst_N75690 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -167,7 +167,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_addAt_2__pIO\(this : jl; p_index : jl; p_item : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem\(this : jl; p_index : jl; p_item : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_basicColorFactory : jl;
@@ -198,7 +198,7 @@ begin
         return 0;
     end if;
     l_adjustedBorder := 3;
-    l_offset := ji((0 - (ji((\CommandCurrentSelectionForm__uget_halfBorder\(this) + l_adjustedBorder)))));
+    l_offset := ji(0 - (ji((\CommandCurrentSelectionForm__uget_halfBorder\(this) + l_adjustedBorder))));
     l_rectWidth := ji((ji((l_width + \CommandCurrentSelectionForm__uget_border\(this))) - l_adjustedBorder));
     l_rectHeight := ji((ji((l_height + \CommandCurrentSelectionForm__uget_border\(this))) - l_adjustedBorder));
     if (jt(\J2MEUtil__s_isJ2ME_0\) or jt(\J2MEUtil__s_isHTML_0\)) then
@@ -226,24 +226,24 @@ begin
     end if;
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_updateAll_2__pOA\(this : jl; p_graphics : jl; p_items : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA\(this : jl; p_graphics : jl; p_items : jl) return jl is
     variable l_graphics : jl;
     variable l_items : jl;
     variable l_index : jl;
-    variable jfirst_N76762 : boolean;
+    variable jfirst_N76875 : boolean;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
     l_items := p_items;
     l_index := jr_alen(l_items);
-    jfirst_N76762 := true;
+    jfirst_N76875 := true;
     loop
-        jfirst_N76762 := false;
+        jfirst_N76875 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_preMeasurement_1__hO\(jr_aget(l_items, l_index), l_graphics);
+        jdisc := \jm_preMeasurement_1__hO__xGraphics\(jr_aget(l_items, l_index), l_graphics);
         if (jexc /= 0) then
             exit;
         end if;
@@ -257,7 +257,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_updateAt_2__pIO\(this : jl; p_index : jl; p_item : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem\(this : jl; p_index : jl; p_item : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_basicColorFactory : jl;
@@ -289,7 +289,7 @@ begin
         return 0;
     end if;
     l_adjustedBorder := 3;
-    l_offset := ji((0 - (ji((\CommandCurrentSelectionForm__uget_halfBorder\(this) + l_adjustedBorder)))));
+    l_offset := ji(0 - (ji((\CommandCurrentSelectionForm__uget_halfBorder\(this) + l_adjustedBorder))));
     l_rectWidth := ji((ji((l_width + \CommandCurrentSelectionForm__uget_border\(this))) - l_adjustedBorder));
     l_rectHeight := ji((ji((l_height + \CommandCurrentSelectionForm__uget_border\(this))) - l_adjustedBorder));
     if (jt(\J2MEUtil__s_isJ2ME_0\) or jt(\J2MEUtil__s_isHTML_0\)) then
@@ -313,7 +313,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setBasicColorP_1__hO\(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+        jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(l_rectangleAdjustedAnimation, l_selectedButtonColor);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -338,7 +338,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setBasicColorP_1__hO\(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+        jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(l_rectangleAdjustedAnimation, l_selectedButtonColor);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -365,7 +365,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setBasicColorP_1__hO\(l_rectangleAdjustedAnimation, l_buttonColor);
+        jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(l_rectangleAdjustedAnimation, l_buttonColor);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -390,7 +390,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setBasicColorP_1__hO\(l_rectangleAdjustedAnimation, l_buttonColor);
+        jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(l_rectangleAdjustedAnimation, l_buttonColor);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -412,17 +412,17 @@ begin
     return jm_getCommand_0(l_commandTextItem);
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_append_1__pO\(this : jl; p_item : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
     variable l_result : jl;
     variable jdisc : jl;
 begin
     l_item := p_item;
-    l_result := \ScrollCurrentSelectionForm__m_append_1__hO\(this, l_item);
+    l_result := \ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem\(this, l_item);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addAt_2__hIO\(this, l_result, l_item);
+    jdisc := \jm_addAt_2__hIO__xint_ABCustomItem\(this, l_result, l_item);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -453,48 +453,48 @@ begin
     end if;
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_insert_2__pIO\(this : jl; p_itemNum : jl; p_item : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem\(this : jl; p_itemNum : jl; p_item : jl) return jl is
     variable l_itemNum : jl;
     variable l_item : jl;
     variable jdisc : jl;
 begin
     l_itemNum := p_itemNum;
     l_item := p_item;
-    jdisc := \ScrollCurrentSelectionForm__m_insert_2__hIO\(this, l_itemNum, l_item);
+    jdisc := \ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem\(this, l_itemNum, l_item);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_set_2__pIO\(this : jl; p_itemNum : jl; p_item : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem\(this : jl; p_itemNum : jl; p_item : jl) return jl is
     variable l_itemNum : jl;
     variable l_item : jl;
     variable jdisc : jl;
 begin
     l_itemNum := p_itemNum;
     l_item := p_item;
-    jdisc := \ScrollCurrentSelectionForm__m_set_2__hIO\(this, l_itemNum, l_item);
+    jdisc := \ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem\(this, l_itemNum, l_item);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\CommandCurrentSelectionForm__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\CommandCurrentSelectionForm__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ScrollCurrentSelectionForm__m_paint_1__hO\(this, l_graphics);
+    jdisc := \ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_paintItem_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -507,14 +507,14 @@ begin
     l_item := p_item;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_paintXY_3__hOII\(jr_aget(\CommandCurrentSelectionForm__uget_selectedAnimationArray\(this), l_index), l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jr_aget(\CommandCurrentSelectionForm__uget_selectedAnimationArray\(this), l_index), l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
-    return \ScrollCurrentSelectionForm__m_paintItem_5__hOIOII\(this, l_graphics, l_index, l_item, l_x, l_y);
+    return \ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(this, l_graphics, l_index, l_item, l_x, l_y);
     return 0;
 end function;
-impure function \CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
+impure function \CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -527,11 +527,11 @@ begin
     l_item := p_item;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_paintXY_3__hOII\(jr_aget(\CommandCurrentSelectionForm__uget_unSelectedAnimationArray\(this), l_index), l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jr_aget(\CommandCurrentSelectionForm__uget_unSelectedAnimationArray\(this), l_index), l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
-    return \ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII\(this, l_graphics, l_index, l_item, l_x, l_y);
+    return \ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(this, l_graphics, l_index, l_item, l_x, l_y);
     return 0;
 end function;
 

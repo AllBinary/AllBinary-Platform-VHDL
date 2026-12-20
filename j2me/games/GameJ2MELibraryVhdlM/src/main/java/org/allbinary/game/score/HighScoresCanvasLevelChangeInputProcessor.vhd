@@ -76,7 +76,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -118,7 +118,7 @@ impure function \HighScoresCanvasLevelChangeInputProcessor__m_update_0\(this : j
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79925 : boolean;
+    variable jfirst_N80030 : boolean;
     variable l_anyType : jl;
     variable l_key : jl;
     variable jdisc : jl;
@@ -132,12 +132,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N79925 := true;
+    jfirst_N80030 := true;
     loop
-        if (not jfirst_N79925) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N80030) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79925 := false;
+        jfirst_N80030 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -145,7 +145,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_key := \GameKeyEventUtil__s_getKey_1__hO\(l_anyType);
+        l_key := \GameKeyEventUtil__s_getKey_1__hO__xAny\(l_anyType);
         if (jexc /= 0) then
             exit;
         end if;
@@ -174,14 +174,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_width : jl;
     variable l_topScoresWidth : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

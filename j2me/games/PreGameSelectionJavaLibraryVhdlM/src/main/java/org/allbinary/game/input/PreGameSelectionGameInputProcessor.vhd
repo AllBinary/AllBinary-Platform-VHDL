@@ -91,7 +91,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PreGameSelectionGameInputProcessor__m_onInput_1__pO\(this : jl; p_list : jl) return jl is
+impure function \PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
@@ -110,7 +110,7 @@ begin
     jfirst_N85179 := true;
     loop
         if (not jfirst_N85179) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N85179 := false;
         if (not (l_index < l_size)) then
@@ -120,7 +120,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_key := \GameKeyEventUtil__s_getKey_1__hO\(l_anyType);
+        l_key := \GameKeyEventUtil__s_getKey_1__hO__xAny\(l_anyType);
         if (jexc /= 0) then
             exit;
         end if;
@@ -147,7 +147,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_processThread_1__hO\(\ThreadObjectUtil__s_getInstance_0\, \PreGameSelectionGameInputProcessor__uget_abRunnable\(this));
+                    jdisc := \jm_processThread_1__hO__xABRunnable\(\ThreadObjectUtil__s_getInstance_0\, \PreGameSelectionGameInputProcessor__uget_abRunnable\(this));
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -175,7 +175,7 @@ begin
     return \PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable\(this);
     return 0;
 end function;
-impure function \PreGameSelectionGameInputProcessor__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
 begin
     l_layerManager := p_layerManager;
@@ -195,7 +195,7 @@ begin
     return \PreGameSelectionGameInputProcessor__uget_playerGameInput\(this);
     return 0;
 end function;
--- jclass PreGameSelectionRunnable extends Processor
+-- jclass PreGameSelectionRunnable extends ABRunnable
 -- jfield PreGameSelectionRunnable jouter inputProcessor
 -- jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 variable \PreGameSelectionRunnable__sinit\ : jl := 0;
@@ -206,39 +206,40 @@ begin
         return 0;
     end if;
     \PreGameSelectionRunnable__sinit\ := 1;
-    jdisc := \Processor__clinit\;
+    jdisc := \ABRunnable__clinit\;
     return 0;
 end function;
 impure function \PreGameSelectionRunnable__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \PreGameSelectionGameInputProcessor__init_1\(this : jl; p_inputProcessor : jl) return jl is
-    variable l_inputProcessor : jl;
+impure function \PreGameSelectionRunnable__init_2\(this : jl; p_jouter : jl; p_inputProcessor : jl) return jl is
     variable jdisc : jl;
+    variable l_inputProcessor : jl;
 begin
+    jdisc := \PreGameSelectionRunnable__uset_jouter\(this, p_jouter);
     l_inputProcessor := p_inputProcessor;
-    jdisc := \Processor__init_0\(this);
+    jdisc := \ABRunnable__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PreGameSelectionGameInputProcessor__initFields\(this);
-    jdisc := \PreGameSelectionGameInputProcessor__uset_inputProcessor\(this, l_inputProcessor);
+    jdisc := \PreGameSelectionRunnable__initFields\(this);
+    jdisc := \PreGameSelectionRunnable__uset_inputProcessor\(this, l_inputProcessor);
     return 0;
 end function;
-impure function \PreGameSelectionGameInputProcessor__new_1\(p_inputProcessor : jl) return jl is
+impure function \PreGameSelectionRunnable__new_2\(p_jouter : jl; p_inputProcessor : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \PreGameSelectionGameInputProcessor__clinit\;
-    this := jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor);
-    jdisc := \PreGameSelectionGameInputProcessor__init_1\(this, p_inputProcessor);
+    jdisc := \PreGameSelectionRunnable__clinit\;
+    this := jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable);
+    jdisc := \PreGameSelectionRunnable__init_2\(this, p_jouter, p_inputProcessor);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \PreGameSelectionGameInputProcessor__m_run_0\(this : jl) return jl is
+impure function \PreGameSelectionRunnable__m_run_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_e : jl;
     variable l_logUtil : jl;
@@ -253,11 +254,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setGameState_1__hU\(jgetf_gameCanvas(\PreGameSelectionGameInputProcessor__uget_inputProcessor\(this)), jgetf_nextGameState(\PreGameSelectionGameInputProcessor__uget_inputProcessor\(this)));
+        jdisc := \jm_setGameState_1__hU\(jgetf_gameCanvas(\PreGameSelectionRunnable__uget_inputProcessor\(this)), jgetf_nextGameState(\PreGameSelectionRunnable__uget_inputProcessor\(this)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_removeListener_1__hU\(\GameKeyEventHandler__s_getInstance_0\, jm_getPlayerGameInput_0(\PreGameSelectionGameInputProcessor__uget_inputProcessor\(this)));
+        jdisc := \jm_removeListener_1__hU\(\GameKeyEventHandler__s_getInstance_0\, jm_getPlayerGameInput_0(\PreGameSelectionRunnable__uget_inputProcessor\(this)));
         if (jexc /= 0) then
             exit;
         end if;

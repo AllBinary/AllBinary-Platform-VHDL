@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CustomCustomItem__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CustomCustomItem__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

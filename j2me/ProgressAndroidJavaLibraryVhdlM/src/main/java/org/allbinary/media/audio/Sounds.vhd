@@ -79,7 +79,7 @@ impure function \Sounds__m_init_0\(this : jl) return jl is
     variable l_indexString : jl;
     variable l_stringBuffer : jl;
     variable l_i : jl;
-    variable jfirst_N82500 : boolean;
+    variable jfirst_N82586 : boolean;
     variable l_soundInterfaceCanBeNull : jl;
 begin
     jdisc := \jm_putF_3__hSOS\(\Sounds__uget_logUtil\(this), jgetf_START(\Sounds__uget_commonStrings\(this)), this, jgetf_INIT(\Sounds__uget_commonStrings\(this)));
@@ -113,12 +113,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N82500 := true;
+    jfirst_N82586 := true;
     loop
-        if (not jfirst_N82500) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N82586) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N82500 := false;
+        jfirst_N82586 := false;
         if (not (l_i < jr_alen(l_soundInterfaceArray))) then
             exit;
         end if;
@@ -188,7 +188,7 @@ impure function \Sounds__m_stopAll_0\(this : jl) return jl is
     variable l_progressCanvas : jl;
     variable l_player : jl;
     variable l_index : jl;
-    variable jfirst_N83450 : boolean;
+    variable jfirst_N83536 : boolean;
 begin
     jdisc := \jm_putF_3__hSOS\(\Sounds__uget_logUtil\(this), jgetf_START(\Sounds__uget_commonStrings\(this)), this, jgetf_STOP_ALL(\Sounds__uget_soundStrings\(this)));
     if (jexc /= 0) then
@@ -204,12 +204,12 @@ begin
     end if;
     l_player := 0;
     l_index := 0;
-    jfirst_N83450 := true;
+    jfirst_N83536 := true;
     loop
-        if (not jfirst_N83450) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N83536) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N83450 := false;
+        jfirst_N83536 := false;
         if (not (l_index < jr_alen(l_soundInterfaceArray))) then
             exit;
         end if;
@@ -241,7 +241,7 @@ impure function \Sounds__m_closeAll_0\(this : jl) return jl is
     variable l_progressCanvas : jl;
     variable l_player : jl;
     variable l_index : jl;
-    variable jfirst_N83955 : boolean;
+    variable jfirst_N84041 : boolean;
 begin
     jdisc := \jm_putF_3__hSOS\(\Sounds__uget_logUtil\(this), jgetf_START(\Sounds__uget_commonStrings\(this)), this, jgetf_CLOSE_ALL(\Sounds__uget_soundStrings\(this)));
     if (jexc /= 0) then
@@ -257,12 +257,12 @@ begin
     end if;
     l_player := 0;
     l_index := 0;
-    jfirst_N83955 := true;
+    jfirst_N84041 := true;
     loop
-        if (not jfirst_N83955) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N84041) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N83955 := false;
+        jfirst_N84041 := false;
         if (not (l_index < jr_alen(l_soundInterfaceArray))) then
             exit;
         end if;

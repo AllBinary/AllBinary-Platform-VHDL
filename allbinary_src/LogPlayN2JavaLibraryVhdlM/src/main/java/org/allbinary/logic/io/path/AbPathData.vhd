@@ -103,10 +103,10 @@ begin
         return 0;
     end if;
     if (l_indexOfFileExtensionDelmiter < 0) then
-        return ((-1));
+        return (-1);
     end if;
     if (l_indexOfFileExtensionDelmiter < l_indexOfLatDelimiter) then
-        return ((-1));
+        return (-1);
     end if;
     return l_indexOfFileExtensionDelmiter;
     return 0;

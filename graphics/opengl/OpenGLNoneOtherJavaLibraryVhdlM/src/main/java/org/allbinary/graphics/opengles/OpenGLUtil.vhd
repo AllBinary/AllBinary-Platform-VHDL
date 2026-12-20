@@ -59,7 +59,7 @@ begin
     return \OpenGLUtil__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLUtil__m_addImage_1__pO\(this : jl; p_image : jl) return jl is
+impure function \OpenGLUtil__m_addImage_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
 begin
     l_image := p_image;
@@ -70,7 +70,7 @@ impure function \OpenGLUtil__m_clear_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \OpenGLUtil__m_addRunnable_1__pO\(this : jl; p_runnable : jl) return jl is
+impure function \OpenGLUtil__m_addRunnable_1__pO__xRunnable\(this : jl; p_runnable : jl) return jl is
     variable l_runnable : jl;
 begin
     l_runnable := p_runnable;

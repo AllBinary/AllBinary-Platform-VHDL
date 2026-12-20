@@ -44,7 +44,7 @@ impure function \LicenseClientAndServerTest__init_1\(this : jl; p_options : jl) 
     variable l_options : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N69582 : boolean;
+    variable jfirst_N69568 : boolean;
     variable l_file : jl;
     variable l_reader : jl;
     variable l_lineNumberReader : jl;
@@ -60,12 +60,12 @@ begin
         return 0;
     end if;
     l_index := 1;
-    jfirst_N69582 := true;
+    jfirst_N69568 := true;
     loop
-        if (not jfirst_N69582) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69568) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69582 := false;
+        jfirst_N69568 := false;
         if (not (l_index < jr_alen(l_options))) then
             exit;
         end if;
@@ -123,7 +123,7 @@ impure function \LicenseClientAndServerTest__m_test_0\(this : jl) return jl is
     variable l_RESULT : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70331 : boolean;
+    variable jfirst_N70317 : boolean;
     variable jdisc : jl;
     variable l_serverName : jl;
     variable l_licenseInitInfo : jl;
@@ -150,12 +150,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N70331 := true;
+        jfirst_N70317 := true;
         loop
-            if (not jfirst_N70331) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N70317) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70331 := false;
+            jfirst_N70317 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -176,7 +176,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_write_1__hO\(\LicenseInitInfoUtil__s_getInstance_0\, l_licenseInitInfo);
+                jdisc := \jm_write_1__hO__xLicenseInitInfo\(\LicenseInitInfoUtil__s_getInstance_0\, l_licenseInitInfo);
                 if (jexc /= 0) then
                     exit;
                 end if;

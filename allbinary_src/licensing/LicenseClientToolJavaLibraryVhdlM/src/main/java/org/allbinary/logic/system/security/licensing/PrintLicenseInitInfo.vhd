@@ -98,7 +98,7 @@ impure function \PrintLicenseInitInfo__m_printInitInfo_0\(this : jl) return jl i
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N68511 : boolean;
+    variable jfirst_N68617 : boolean;
     variable l_e : jl;
 begin
     loop
@@ -119,12 +119,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N68511 := true;
+        jfirst_N68617 := true;
         loop
-            if (not jfirst_N68511) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N68617) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N68511 := false;
+            jfirst_N68617 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

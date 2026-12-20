@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicRandomAIFactory__m_getInstance_3__pOOO\(this : jl; p_hashtable : jl; p_ownerLayerInterface : jl; p_gameInput : jl) return jl is
+impure function \BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput\(this : jl; p_hashtable : jl; p_ownerLayerInterface : jl; p_gameInput : jl) return jl is
     variable l_hashtable : jl;
     variable l_ownerLayerInterface : jl;
     variable l_gameInput : jl;
@@ -62,7 +62,7 @@ begin
     l_hashtable := p_hashtable;
     l_ownerLayerInterface := p_ownerLayerInterface;
     l_gameInput := p_gameInput;
-    l_visitor := \jm_get_1__hO\(l_hashtable, \BasicAI__sget_AI_VISITOR\);
+    l_visitor := \jm_get_1__hO__xAny\(l_hashtable, \BasicAI__sget_AI_VISITOR\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -72,7 +72,7 @@ begin
             return 0;
         end if;
     end if;
-    l_inputProbability := \jm_get_1__hO\(l_hashtable, \InputProbability__sget_INPUT_PROBABILITY\);
+    l_inputProbability := \jm_get_1__hO__xAny\(l_hashtable, \InputProbability__sget_INPUT_PROBABILITY\);
     if (jexc /= 0) then
         return 0;
     end if;

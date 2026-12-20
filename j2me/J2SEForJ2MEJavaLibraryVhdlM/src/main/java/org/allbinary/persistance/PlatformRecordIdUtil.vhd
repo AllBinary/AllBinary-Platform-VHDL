@@ -79,7 +79,7 @@ begin
     return \PlatformRecordIdUtil__sget_instance\;
     return 0;
 end function;
-impure function \PlatformRecordIdUtil__m_getRecordId_2__pOS\(this : jl; p_abeClientInformation : jl; p_baseRecordId : jl) return jl is
+impure function \PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String\(this : jl; p_abeClientInformation : jl; p_baseRecordId : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_baseRecordId : jl;
 begin

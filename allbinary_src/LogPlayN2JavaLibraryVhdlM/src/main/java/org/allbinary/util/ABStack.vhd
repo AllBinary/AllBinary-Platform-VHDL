@@ -51,11 +51,11 @@ begin
     end if;
     return this;
 end function;
-impure function \ABStack__m_push_1__pO\(this : jl; p_item : jl) return jl is
+impure function \ABStack__m_push_1__pO__xE\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
 begin
     l_item := p_item;
-    return \Stack__m_push_1__hO\(this, l_item);
+    return \Stack__m_push_1__hO__xE\(this, l_item);
     return 0;
 end function;
 impure function \ABStack__m_pop_0\(this : jl) return jl is
@@ -73,18 +73,18 @@ begin
     return \Stack__m_empty_0\(this);
     return 0;
 end function;
-impure function \ABStack__m_search_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABStack__m_search_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Stack__m_search_1__hO\(this, l_obj);
+    return \Stack__m_search_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
-impure function \ABStack__m_removeElement_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABStack__m_removeElement_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Stack__m_removeElement_1__hO\(this, l_obj);
+    return \Stack__m_removeElement_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
 

@@ -189,14 +189,14 @@ begin
     return jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \WindowsHardware__m_compareTo_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \WindowsHardware__m_compareTo_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;
     return 1;
     return 0;
 end function;
-impure function \WindowsHardware__m_difference_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \WindowsHardware__m_difference_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;

@@ -123,7 +123,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
@@ -136,7 +136,7 @@ begin
     return \GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent\(this);
     return 0;
 end function;
-impure function \GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO\(this : jl; p_gameKey : jl) return jl is
+impure function \GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey\(this : jl; p_gameKey : jl) return jl is
     variable l_gameKey : jl;
     variable jdisc : jl;
 begin

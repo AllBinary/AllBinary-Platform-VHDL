@@ -181,7 +181,7 @@ impure function \OpenGLCapabilities__m_requireInitialization_0\(this : jl) retur
 begin
     return 0;
 end function;
-impure function \OpenGLCapabilities__m_initCapabilities_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLCapabilities__m_initCapabilities_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_METHOD_NAME : jl;
     variable l_features : jl;
@@ -320,7 +320,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if ((\OpenGLCapabilities__uget_glInstanceVersion\(this) = \OpenGLCapabilities__uget_VERSION_1_1\(this)) or jt(\jm_isExtension_1__hU\(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))) then
+            if (((\OpenGLCapabilities__uget_glInstanceVersion\(this) = \OpenGLCapabilities__uget_VERSION_1_1\(this)) or jt(\jm_isExtension_1__hU\(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory))))) then
                 if jt(\AndroidUtil__s_isAndroid_0\) then
                     jdisc := \PreLogUtil__s_put_3__hSOS\(jr_str("VBO implementation was detected, but disabled by default for Android"), this, l_METHOD_NAME);
                     if (jexc /= 0) then
@@ -340,7 +340,7 @@ begin
         end if;
         if jt(\jm_isDefault_1__hU\(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) then
             if jt(\OpenGLCapabilities__uget_vertexBufferObjectSupport\(this)) then
-                jdisc := \jm_setImageFactory_1__hO\(l_openGLImageSpecificFactory, \OpenGLESGL11VBOImageFactory__new_0\);
+                jdisc := \jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory\(l_openGLImageSpecificFactory, \OpenGLESGL11VBOImageFactory__new_0\);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -361,7 +361,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_setImageFactory_1__hO\(l_openGLImageSpecificFactory, \OpenGLESGL10ImageFactory__new_0\);
+                jdisc := \jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory\(l_openGLImageSpecificFactory, \OpenGLESGL10ImageFactory__new_0\);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -379,7 +379,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setImageFactory_1__hO\(l_openGLImageSpecificFactory, \OpenGLESGL10ImageFactory__new_0\);
+            jdisc := \jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory\(l_openGLImageSpecificFactory, \OpenGLESGL10ImageFactory__new_0\);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -388,7 +388,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_glGetIntegerv_3__hIAI\(l_gl, \GL10__sget_GL_MAX_TEXTURE_SIZE\, l_maxTextureSizeArray, 0);
+        jdisc := \jm_glGetIntegerv_3__hIAI__xint_intA_int\(l_gl, \GL10__sget_GL_MAX_TEXTURE_SIZE\, l_maxTextureSizeArray, 0);
         if (jexc /= 0) then
             exit;
         end if;
@@ -416,7 +416,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLCapabilities__m_isExtension_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable l_index : jl;
 begin
@@ -540,7 +540,7 @@ impure function \OpenGLCapabilities__m_toString_0\(this : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79144 : boolean;
+    variable jfirst_N80327 : boolean;
     variable l_e : jl;
     variable l_commonStrings : jl;
 begin
@@ -633,7 +633,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_list := \jm_getTokensFromString_2__hSO\(l_tokenizer, \OpenGLCapabilities__uget_glExtensions\(this), \BasicArrayListD__new_0\);
+        l_list := \jm_getTokensFromString_2__hSO__xString_BasicArrayListD\(l_tokenizer, \OpenGLCapabilities__uget_glExtensions\(this), \BasicArrayListD__new_0\);
         if (jexc /= 0) then
             exit;
         end if;
@@ -642,12 +642,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N79144 := true;
+        jfirst_N80327 := true;
         loop
-            if (not jfirst_N79144) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N80327) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N79144 := false;
+            jfirst_N80327 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

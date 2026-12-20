@@ -74,12 +74,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageJ2MEScaleUtil__m_scaleArray_3__pAII\(this : jl; p_images : jl; p_width : jl; p_height : jl) return jl is
+impure function \ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int\(this : jl; p_images : jl; p_width : jl; p_height : jl) return jl is
     variable l_images : jl;
     variable l_width : jl;
     variable l_height : jl;
     variable l_index : jl;
-    variable jfirst_N71834 : boolean;
+    variable jfirst_N71861 : boolean;
     variable l_image : jl;
     variable jdisc : jl;
 begin
@@ -87,12 +87,12 @@ begin
     l_width := p_width;
     l_height := p_height;
     l_index := 0;
-    jfirst_N71834 := true;
+    jfirst_N71861 := true;
     loop
-        if (not jfirst_N71834) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71861) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71834 := false;
+        jfirst_N71861 := false;
         if (not (l_index < jr_alen(l_images))) then
             exit;
         end if;
@@ -111,7 +111,7 @@ begin
     return l_images;
     return 0;
 end function;
-impure function \ImageJ2MEScaleUtil__m_scale_3__pOII\(this : jl; p_image : jl; p_width : jl; p_height : jl) return jl is
+impure function \ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int\(this : jl; p_image : jl; p_width : jl; p_height : jl) return jl is
     variable l_image : jl;
     variable l_width : jl;
     variable l_height : jl;

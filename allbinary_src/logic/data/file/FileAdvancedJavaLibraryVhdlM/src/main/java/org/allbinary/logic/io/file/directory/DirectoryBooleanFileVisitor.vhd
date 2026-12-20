@@ -52,14 +52,14 @@ begin
     end if;
     return this;
 end function;
-impure function \DirectoryBooleanFileVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \DirectoryBooleanFileVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
-    return \jm_visit_1__hO\(this, l_anyType);
+    return \jm_visit_1__hO__xAbFile\(this, l_anyType);
     return 0;
 end function;
-impure function \DirectoryBooleanFileVisitor__m_visit_1__pO\(this : jl; p_file : jl) return jl is
+impure function \DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
 begin
     l_file := p_file;

@@ -55,7 +55,7 @@ begin
     end if;
     jdisc := \VectorRotationAnimationInterfaceFactory__initFields\(this);
     jdisc := \VectorRotationAnimationInterfaceFactory__uset_currentPoints\(this, l_currentPoints);
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -81,7 +81,7 @@ begin
     return \VectorRotationAnimation__new_3\(\VectorRotationAnimationInterfaceFactory__uget_currentPoints\(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(\VectorRotationAnimationInterfaceFactory__uget_animationBehaviorFactory\(this)));
     return 0;
 end function;
-impure function \VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -94,7 +94,7 @@ begin
     return \VectorRotationAnimationInterfaceFactory__uget_basicColor\(this);
     return 0;
 end function;
-impure function \VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

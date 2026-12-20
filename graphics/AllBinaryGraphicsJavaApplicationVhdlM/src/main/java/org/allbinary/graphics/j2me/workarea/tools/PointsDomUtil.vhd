@@ -99,7 +99,7 @@ begin
     return \PointsDomUtil__sget_instance\;
     return 0;
 end function;
-impure function \PointsDomUtil__m_toDom_2__pOO\(this : jl; p_canvasDom : jl; p_pointVector : jl) return jl is
+impure function \PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList\(this : jl; p_canvasDom : jl; p_pointVector : jl) return jl is
     variable l_canvasDom : jl;
     variable l_pointVector : jl;
     variable l_tempPointVector : jl;
@@ -153,7 +153,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end if;
     while ((l_index < l_size) and (l_index < l_size2)) loop
         l_lineNode := \jm_createElement_1__hS\(l_document, \PointsDomUtil__uget_LINE\(this));
@@ -168,45 +168,45 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_pointOneNode := \jm_getPointNode_2__hOS\(this, l_firstPoint, \PointsDomUtil__uget_POINTONE\(this));
+        l_pointOneNode := \jm_getPointNode_2__hOS__xGPoint_String\(this, l_firstPoint, \PointsDomUtil__uget_POINTONE\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        l_pointTwoNode := \jm_getPointNode_2__hOS\(this, l_secondPoint, \PointsDomUtil__uget_POINTTWO\(this));
+        l_pointTwoNode := \jm_getPointNode_2__hOS__xGPoint_String\(this, l_secondPoint, \PointsDomUtil__uget_POINTTWO\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        l_rotatedPointOneNode := \jm_getPointNode_2__hOS\(this, l_rotatedFirstPoint, \PointsDomUtil__uget_ROTATEDPOINTONE\(this));
+        l_rotatedPointOneNode := \jm_getPointNode_2__hOS__xGPoint_String\(this, l_rotatedFirstPoint, \PointsDomUtil__uget_ROTATEDPOINTONE\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        l_rotatedPointTwoNode := \jm_getPointNode_2__hOS\(this, l_rotatedSecondPoint, \PointsDomUtil__uget_ROTATEDPOINTTWO\(this));
+        l_rotatedPointTwoNode := \jm_getPointNode_2__hOS__xGPoint_String\(this, l_rotatedSecondPoint, \PointsDomUtil__uget_ROTATEDPOINTTWO\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_lineNode, l_pointOneNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_lineNode, l_pointOneNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_lineNode, l_pointTwoNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_lineNode, l_pointTwoNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_lineNode, l_rotatedPointOneNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_lineNode, l_rotatedPointOneNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_lineNode, l_rotatedPointTwoNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_lineNode, l_rotatedPointTwoNode);
         if (jexc /= 0) then
             exit;
         end if;
         l_firstPoint := l_secondPoint;
         l_rotatedFirstPoint := l_rotatedSecondPoint;
-        jdisc := \jm_appendChild_1__hO\(l_linesNode, l_lineNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_linesNode, l_lineNode);
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -214,7 +214,7 @@ begin
     return l_linesNode;
     return 0;
 end function;
-impure function \PointsDomUtil__m_getPointNode_2__pOS\(this : jl; p_point : jl; p_pointName : jl) return jl is
+impure function \PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String\(this : jl; p_point : jl; p_pointName : jl) return jl is
     variable l_point : jl;
     variable l_pointName : jl;
     variable l_document : jl;
@@ -243,7 +243,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_xNode, l_xTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_xNode, l_xTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -255,15 +255,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_yNode, l_yTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_yNode, l_yTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_pointNode, l_xNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_pointNode, l_xNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_pointNode, l_yNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_pointNode, l_yNode);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AcceptableResponseGenerator__m_get_1__pO\(this : jl; p_httpServletRequest : jl) return jl is
+impure function \AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest\(this : jl; p_httpServletRequest : jl) return jl is
     variable l_httpServletRequest : jl;
     variable l_commonStrings : jl;
     variable l_acceptableResponseUtil : jl;
@@ -125,7 +125,7 @@ begin
             jfirst_N68742 := true;
             loop
                 if (not jfirst_N68742) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N68742 := false;
                 if (not (l_index < l_size)) then

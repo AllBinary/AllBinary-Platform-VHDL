@@ -170,7 +170,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSpeed_1__hO\(this, \BasicDecimal__new_1\(l_speed));
+    jdisc := \jm_setSpeed_1__hO__xBasicDecimal\(this, \BasicDecimal__new_1\(l_speed));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -234,7 +234,7 @@ begin
     return \WeaponProperties__uget_speed\(this);
     return 0;
 end function;
-impure function \WeaponProperties__m_setSpeed_1__pO\(this : jl; p_speed : jl) return jl is
+impure function \WeaponProperties__m_setSpeed_1__pO__xBasicDecimal\(this : jl; p_speed : jl) return jl is
     variable l_speed : jl;
     variable jdisc : jl;
 begin
@@ -253,13 +253,13 @@ impure function \WeaponProperties__m_toStringArray_0\(this : jl) return jl is
     variable l_index : jl;
     variable l_stringArray : jl;
     variable l_stringBuffer : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N68799 : jl;
+    variable jtmp_N68812 : jl;
     variable jdisc : jl;
-    variable jtmp3 : jl;
-    variable jtmp4 : jl;
-    variable jtmp5 : jl;
-    variable jtmp6 : jl;
+    variable jtmp_N68941 : jl;
+    variable jtmp_N68954 : jl;
+    variable jtmp_N69087 : jl;
+    variable jtmp_N69100 : jl;
 begin
     l_index := 0;
     l_stringArray := jr_newArray(3);
@@ -270,10 +270,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jtmp2 := l_stringArray;
-    jtmp1 := l_index;
+    jtmp_N68799 := l_index;
     l_index := ji(l_index + 1);
-    jdisc := jr_aset(jtmp2, jtmp1, jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(l_stringBuffer, \WeaponProperties__sget_DAMAGE\), jm_getDamage_0(this))));
+    jtmp_N68812 := l_stringArray;
+    jdisc := jr_aset(jtmp_N68812, jtmp_N68799, jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(l_stringBuffer, \WeaponProperties__sget_DAMAGE\), jm_getDamage_0(this))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -281,10 +281,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jtmp4 := l_stringArray;
-    jtmp3 := l_index;
+    jtmp_N68941 := l_index;
     l_index := ji(l_index + 1);
-    jdisc := jr_aset(jtmp4, jtmp3, jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(l_stringBuffer, \WeaponProperties__sget_RANGE\), jm_getRange_0(this))));
+    jtmp_N68954 := l_stringArray;
+    jdisc := jr_aset(jtmp_N68954, jtmp_N68941, jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(l_stringBuffer, \WeaponProperties__sget_RANGE\), jm_getRange_0(this))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -292,10 +292,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jtmp6 := l_stringArray;
-    jtmp5 := l_index;
+    jtmp_N69087 := l_index;
     l_index := ji(l_index + 1);
-    jdisc := jr_aset(jtmp6, jtmp5, jm_toString_0(\jm_appendlong_1__hL\(\jm_append_1__hS\(l_stringBuffer, \WeaponProperties__sget_RELOAD\), jm_getReloadTime_0(this))));
+    jtmp_N69100 := l_stringArray;
+    jdisc := jr_aset(jtmp_N69100, jtmp_N69087, jm_toString_0(\jm_appendlong_1__hL\(\jm_append_1__hS\(l_stringBuffer, \WeaponProperties__sget_RELOAD\), jm_getReloadTime_0(this))));
     if (jexc /= 0) then
         return 0;
     end if;

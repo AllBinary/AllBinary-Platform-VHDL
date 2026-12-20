@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TiledLayerFactory__m_getInstance_1__pO\(this : jl; p_raceTrackData : jl) return jl is
+impure function \TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData\(this : jl; p_raceTrackData : jl) return jl is
     variable l_raceTrackData : jl;
     variable l_mapArray : jl;
 begin
@@ -63,7 +63,7 @@ begin
     return \TiledLayer__new_5\(jr_alen(jr_aget(l_mapArray, 0)), jr_alen(l_mapArray), jm_getTileSetImage_0(l_raceTrackData), jm_getCellWidth_0(l_raceTrackData), jm_getCellHeight_0(l_raceTrackData));
     return 0;
 end function;
-impure function \TiledLayerFactory__m_getMiniInstance_1__pO\(this : jl; p_raceTrackData : jl) return jl is
+impure function \TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData\(this : jl; p_raceTrackData : jl) return jl is
     variable l_raceTrackData : jl;
     variable l_mapArray : jl;
 begin

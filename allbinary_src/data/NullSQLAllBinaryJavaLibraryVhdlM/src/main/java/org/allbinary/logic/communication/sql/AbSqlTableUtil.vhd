@@ -95,7 +95,7 @@ begin
     return \AbSqlTableUtil__sget_instance\;
     return 0;
 end function;
-impure function \AbSqlTableUtil__m_backupTable_1__pO\(this : jl; p_abSqlTable : jl) return jl is
+impure function \AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable\(this : jl; p_abSqlTable : jl) return jl is
     variable l_abSqlTable : jl;
     variable l_tableName : jl;
 begin
@@ -107,7 +107,7 @@ begin
     return jr_concat(jr_concat(\AbSqlTableUtil__uget_TABLE_LABEL\(this), l_tableName), jr_str(" Backup Failed"));
     return 0;
 end function;
-impure function \AbSqlTableUtil__m_restoreTable_2__pOO\(this : jl; p_abSqlTable : jl; p_portion : jl) return jl is
+impure function \AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion\(this : jl; p_abSqlTable : jl; p_portion : jl) return jl is
     variable l_abSqlTable : jl;
     variable l_portion : jl;
     variable l_tableName : jl;

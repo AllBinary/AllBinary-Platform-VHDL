@@ -98,11 +98,11 @@ begin
     return jm_toHashMap_0(\AbEmail__uget_email\(this));
     return 0;
 end function;
-impure function \AbEmail__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \AbEmail__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
-    return \jm_toXmlNode_1__hO\(\AbEmail__uget_email\(this), l_document);
+    return \jm_toXmlNode_1__hO__xDocument\(\AbEmail__uget_email\(this), l_document);
     return 0;
 end function;
 impure function \AbEmail__m_getEmail_0\(this : jl) return jl is

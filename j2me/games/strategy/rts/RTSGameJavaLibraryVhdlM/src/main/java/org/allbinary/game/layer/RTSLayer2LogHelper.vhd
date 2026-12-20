@@ -73,33 +73,25 @@ begin
     return \RTSLayer2LogHelper__sget_instance\;
     return 0;
 end function;
-impure function \RTSLayer2LogHelper__m_steeringUp_1__pO\(this : jl; p_pathFindingLayerInterface : jl) return jl is
+impure function \RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface\(this : jl; p_pathFindingLayerInterface : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
 begin
     l_pathFindingLayerInterface := p_pathFindingLayerInterface;
     return 0;
 end function;
-impure function \RTSLayer2LogHelper__m_steeringFireOrStop_1__pO\(this : jl; p_pathFindingLayerInterface : jl) return jl is
+impure function \RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface\(this : jl; p_pathFindingLayerInterface : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
 begin
     l_pathFindingLayerInterface := p_pathFindingLayerInterface;
     return 0;
 end function;
-impure function \RTSLayer2LogHelper__m_buildingAbove_1__pO\(this : jl; p_pathFindingLayerInterface : jl) return jl is
+impure function \RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface\(this : jl; p_pathFindingLayerInterface : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
 begin
     l_pathFindingLayerInterface := p_pathFindingLayerInterface;
     return 0;
 end function;
-impure function \RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI\(this : jl; p_pathFindingLayerInterface : jl; p_angle : jl) return jl is
-    variable l_pathFindingLayerInterface : jl;
-    variable l_angle : jl;
-begin
-    l_pathFindingLayerInterface := p_pathFindingLayerInterface;
-    l_angle := p_angle;
-    return 0;
-end function;
-impure function \RTSLayer2LogHelper__m_buildingChaseRight_2__pOI\(this : jl; p_pathFindingLayerInterface : jl; p_angle : jl) return jl is
+impure function \RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int\(this : jl; p_pathFindingLayerInterface : jl; p_angle : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
     variable l_angle : jl;
 begin
@@ -107,13 +99,7 @@ begin
     l_angle := p_angle;
     return 0;
 end function;
-impure function \RTSLayer2LogHelper__m_buildingDown_1__pO\(this : jl; p_pathFindingLayerInterface : jl) return jl is
-    variable l_pathFindingLayerInterface : jl;
-begin
-    l_pathFindingLayerInterface := p_pathFindingLayerInterface;
-    return 0;
-end function;
-impure function \RTSLayer2LogHelper__m_buildingChaseDown_2__pOI\(this : jl; p_pathFindingLayerInterface : jl; p_angle : jl) return jl is
+impure function \RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int\(this : jl; p_pathFindingLayerInterface : jl; p_angle : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
     variable l_angle : jl;
 begin
@@ -121,7 +107,21 @@ begin
     l_angle := p_angle;
     return 0;
 end function;
-impure function \RTSLayer2LogHelper__m_buildingChaseUp_2__pOI\(this : jl; p_pathFindingLayerInterface : jl; p_angle : jl) return jl is
+impure function \RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface\(this : jl; p_pathFindingLayerInterface : jl) return jl is
+    variable l_pathFindingLayerInterface : jl;
+begin
+    l_pathFindingLayerInterface := p_pathFindingLayerInterface;
+    return 0;
+end function;
+impure function \RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int\(this : jl; p_pathFindingLayerInterface : jl; p_angle : jl) return jl is
+    variable l_pathFindingLayerInterface : jl;
+    variable l_angle : jl;
+begin
+    l_pathFindingLayerInterface := p_pathFindingLayerInterface;
+    l_angle := p_angle;
+    return 0;
+end function;
+impure function \RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int\(this : jl; p_pathFindingLayerInterface : jl; p_angle : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
     variable l_angle : jl;
 begin

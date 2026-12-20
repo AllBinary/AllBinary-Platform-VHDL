@@ -52,7 +52,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_emailConfigurationNode := \DomSearchHelper__s_getNode_2__hSO\(\EmailServerConfigurationData__sget_NAME\, l_childNodeList);
+    l_emailConfigurationNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(\EmailServerConfigurationData__sget_NAME\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -60,7 +60,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setEmailServerConfigurationInterface_1__hO\(\ContextConfigurationView__uget_contextConfigurationInterface\(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView));
+    jdisc := \jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface\(\ContextConfigurationView__uget_contextConfigurationInterface\(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -108,7 +108,7 @@ begin
     return \ContextConfigurationView__uget_contextConfigurationInterface\(this);
     return 0;
 end function;
-impure function \ContextConfigurationView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ContextConfigurationView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_emailServerConfigurationView : jl;
@@ -123,7 +123,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_emailServerConfigurationView, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_emailServerConfigurationView, l_document));
     if (jexc /= 0) then
         return 0;
     end if;

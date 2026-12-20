@@ -155,7 +155,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameConfigurationCentral__m_load_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_commonStrings : jl;
     variable l_smallIntegerSingletonFactory : jl;
@@ -185,7 +185,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_loadAll_1__hO\(l_keyValuePersistance, l_abeClientInformation);
+        jdisc := \jm_loadAll_1__hO__xAbeClientInformationInterface\(l_keyValuePersistance, l_abeClientInformation);
         if (jexc /= 0) then
             exit;
         end if;
@@ -202,7 +202,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_value := \jm_get_1__hO\(l_hashtable, l_anyType);
+            l_value := \jm_get_1__hO__xAny\(l_hashtable, l_anyType);
             if (jexc /= 0) then
                 exit;
             end if;

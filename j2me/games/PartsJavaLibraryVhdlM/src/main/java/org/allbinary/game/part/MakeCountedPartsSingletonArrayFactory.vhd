@@ -83,7 +83,7 @@ begin
     return \MakeCountedPartsSingletonArrayFactory__sget_instance\;
     return 0;
 end function;
-impure function \MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA\(this : jl; p_partInterfaceArray : jl) return jl is
+impure function \MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA\(this : jl; p_partInterfaceArray : jl) return jl is
     variable l_partInterfaceArray : jl;
     variable jdisc : jl;
     variable l_index : jl;
@@ -107,7 +107,7 @@ begin
     jfirst_N69594 := true;
     loop
         if (not jfirst_N69594) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69594 := false;
         if (not (l_index < jr_alen(l_partInterfaceArray))) then
@@ -134,7 +134,7 @@ begin
     jfirst_N69846 := true;
     loop
         if (not jfirst_N69846) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69846 := false;
         if (not (l_index < l_size)) then
@@ -144,7 +144,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\MakeCountedPartsSingletonArrayFactory__uget_list\(this), \CountedLayerInterfaceFactoryPart__new_2\(0, l_layerInterfaceFactoryInterface));
+        jdisc := \jm_add_1__hO__xCountedLayerInterfaceFactoryPart\(\MakeCountedPartsSingletonArrayFactory__uget_list\(this), \CountedLayerInterfaceFactoryPart__new_2\(0, l_layerInterfaceFactoryInterface));
         if (jexc /= 0) then
             exit;
         end if;
@@ -189,7 +189,7 @@ begin
     jfirst_N70449 := true;
     loop
         if (not jfirst_N70449) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70449 := false;
         if (not (l_index < l_newSize)) then

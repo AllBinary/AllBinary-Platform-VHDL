@@ -90,7 +90,7 @@ begin
     end if;
     return this;
 end function;
-impure function \QuoteHelper__m_emailUser_1__pO\(this : jl; p_quoteRequest : jl) return jl is
+impure function \QuoteHelper__m_emailUser_1__pO__xQuoteRequest\(this : jl; p_quoteRequest : jl) return jl is
     variable l_quoteRequest : jl;
     variable l_user : jl;
     variable l_userEmailSubject : jl;
@@ -145,7 +145,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \QuoteHelper__m_emailAdmins_1__pO\(this : jl; p_quoteRequest : jl) return jl is
+impure function \QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest\(this : jl; p_quoteRequest : jl) return jl is
     variable l_quoteRequest : jl;
     variable l_adminEmailSubject : jl;
     variable l_stringBuffer : jl;
@@ -247,7 +247,7 @@ impure function \QuoteHelper__m_email_0\(this : jl) return jl is
     variable l_id : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79497 : boolean;
+    variable jfirst_N79599 : boolean;
     variable l_nextId : jl;
     variable l_quoteRequest : jl;
     variable jdisc : jl;
@@ -272,12 +272,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N79497 := true;
+        jfirst_N79599 := true;
         loop
-            if (not jfirst_N79497) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N79599) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N79497 := false;
+            jfirst_N79599 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -297,11 +297,11 @@ begin
             exit;
         end if;
         if (l_quoteRequest /= 0) then
-            jdisc := \jm_emailUser_1__hO\(this, l_quoteRequest);
+            jdisc := \jm_emailUser_1__hO__xQuoteRequest\(this, l_quoteRequest);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_emailAdmins_1__hO\(this, l_quoteRequest);
+            jdisc := \jm_emailAdmins_1__hO__xQuoteRequest\(this, l_quoteRequest);
             if (jexc /= 0) then
                 exit;
             end if;

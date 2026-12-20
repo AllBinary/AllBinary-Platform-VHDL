@@ -314,7 +314,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullVehicleLayer__m_setRotationAnimationInterface_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
     variable jdisc : jl;
 begin
@@ -379,7 +379,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA\(this : jl; p_geographicMapCellHistory : jl) return jl is
+impure function \NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA\(this : jl; p_geographicMapCellHistory : jl) return jl is
     variable l_geographicMapCellHistory : jl;
     variable jdisc : jl;
 begin
@@ -390,13 +390,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullVehicleLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \NullVehicleLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \NullVehicleLayer__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \NullVehicleLayer__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

@@ -64,7 +64,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AbstractInputAutomationWorker__m_setThread_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \AbstractInputAutomationWorker__m_setThread_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
 begin
     l_thread := p_thread;
@@ -85,7 +85,7 @@ begin
 end function;
 impure function \AbstractInputAutomationWorker__m_isAnyDataWorkerRunning_0\(this : jl) return jl is
 begin
-    if ((\AbstractInputAutomationWorker__uget_captureThread\(this) /= 0) and (((jt(jm_isAlive_0(\AbstractInputAutomationWorker__uget_captureThread\(this))) or jt(jm_isRunning_0(jm_getCaptureWorker_0(this)))) or jt(jm_isRunning_0(jm_getMotionRectanglesWorker_0(this)))) or jt(jm_isRunning_0(jm_getImageComparisonWorker_0(this))))) then
+    if ((\AbstractInputAutomationWorker__uget_captureThread\(this) /= 0) and ((((jt(jm_isAlive_0(\AbstractInputAutomationWorker__uget_captureThread\(this))) or jt(jm_isRunning_0(jm_getCaptureWorker_0(this)))) or jt(jm_isRunning_0(jm_getMotionRectanglesWorker_0(this)))) or jt(jm_isRunning_0(jm_getImageComparisonWorker_0(this)))))) then
         return 1;
     end if;
     return 0;
@@ -214,7 +214,7 @@ begin
     return \AbstractInputAutomationWorker__uget_inputAutomationActionInterface\(this);
     return 0;
 end function;
-impure function \AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO\(this : jl; p_inputAutomationActionInterface : jl) return jl is
+impure function \AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface\(this : jl; p_inputAutomationActionInterface : jl) return jl is
     variable l_inputAutomationActionInterface : jl;
     variable jdisc : jl;
 begin
@@ -227,7 +227,7 @@ begin
     return \AbstractInputAutomationWorker__uget_captureWorkerInterface\(this);
     return 0;
 end function;
-impure function \AbstractInputAutomationWorker__m_setCaptureWorker_1__pO\(this : jl; p_captureWorkerInterface : jl) return jl is
+impure function \AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface\(this : jl; p_captureWorkerInterface : jl) return jl is
     variable l_captureWorkerInterface : jl;
     variable jdisc : jl;
 begin
@@ -240,7 +240,7 @@ begin
     return \AbstractInputAutomationWorker__uget_imageComparisonWorker\(this);
     return 0;
 end function;
-impure function \AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO\(this : jl; p_imageComparisonWorker : jl) return jl is
+impure function \AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker\(this : jl; p_imageComparisonWorker : jl) return jl is
     variable l_imageComparisonWorker : jl;
     variable jdisc : jl;
 begin
@@ -253,7 +253,7 @@ begin
     return \AbstractInputAutomationWorker__uget_motionRectanglesWorker\(this);
     return 0;
 end function;
-impure function \AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO\(this : jl; p_motionRectanglesWorker : jl) return jl is
+impure function \AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker\(this : jl; p_motionRectanglesWorker : jl) return jl is
     variable l_motionRectanglesWorker : jl;
     variable jdisc : jl;
 begin

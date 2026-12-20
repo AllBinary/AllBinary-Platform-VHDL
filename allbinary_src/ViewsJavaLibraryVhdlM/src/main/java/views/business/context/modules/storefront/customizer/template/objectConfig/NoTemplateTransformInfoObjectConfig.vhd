@@ -122,7 +122,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoTemplateTransformInfoObjectConfig__m_generate_1__pO\(this : jl; p_objectConfigDocument : jl) return jl is
+impure function \NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument\(this : jl; p_objectConfigDocument : jl) return jl is
     variable l_objectConfigDocument : jl;
     variable l_docString : jl;
     variable jdisc : jl;
@@ -135,7 +135,7 @@ impure function \NoTemplateTransformInfoObjectConfig__m_generate_1__pO\(this : j
     variable l_newObjectConfigDocument : jl;
 begin
     l_objectConfigDocument := p_objectConfigDocument;
-    l_docString := \XmlDocumentHelper__s_toString_1__hO\(l_objectConfigDocument);
+    l_docString := \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_objectConfigDocument);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -186,7 +186,7 @@ begin
         return 0;
     end if;
     if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_VIEW(\LogConfigTypeFactory__s_getInstance_0\))) then
-        jdisc := \jm_putF_3__hSOS\(\NoTemplateTransformInfoObjectConfig__uget_logUtil\(this), jr_concat(jr_str("Final ObjectConfig: "), \XmlDocumentHelper__s_toString_1__hO\(l_newObjectConfigDocument)), this, jr_str("generate()"));
+        jdisc := \jm_putF_3__hSOS\(\NoTemplateTransformInfoObjectConfig__uget_logUtil\(this), jr_concat(jr_str("Final ObjectConfig: "), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_newObjectConfigDocument)), this, jr_str("generate()"));
         if (jexc /= 0) then
             return 0;
         end if;

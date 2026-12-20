@@ -80,35 +80,35 @@ begin
     end if;
     return this;
 end function;
-impure function \PathFindingThreadPool__m_runTaskWithPriority_1__pO\(this : jl; p_task : jl) return jl is
+impure function \PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable\(this : jl; p_task : jl) return jl is
     variable l_task : jl;
     variable jdisc : jl;
 begin
     l_task := p_task;
-    jdisc := \ThreadPool__m_runTaskWithPriority_1__hO\(this, l_task);
+    jdisc := \ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable\(this, l_task);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PathFindingThreadPool__m_runTask_1__pO\(this : jl; p_task : jl) return jl is
+impure function \PathFindingThreadPool__m_runTask_1__pO__xRunnable\(this : jl; p_task : jl) return jl is
     variable l_task : jl;
     variable jdisc : jl;
 begin
     l_task := p_task;
-    jdisc := \ThreadPool__m_runTask_1__hO\(this, l_task);
+    jdisc := \ThreadPool__m_runTask_1__hO__xRunnable\(this, l_task);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PathFindingThreadPool__m_startTask_1__pO\(this : jl; p_task : jl) return jl is
+impure function \PathFindingThreadPool__m_startTask_1__pO__xRunnable\(this : jl; p_task : jl) return jl is
     variable l_task : jl;
 begin
     l_task := p_task;
     return 0;
 end function;
-impure function \PathFindingThreadPool__m_completedTask_1__pO\(this : jl; p_task : jl) return jl is
+impure function \PathFindingThreadPool__m_completedTask_1__pO__xRunnable\(this : jl; p_task : jl) return jl is
     variable l_task : jl;
 begin
     l_task := p_task;

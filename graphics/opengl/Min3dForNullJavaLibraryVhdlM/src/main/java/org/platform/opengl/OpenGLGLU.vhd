@@ -59,7 +59,7 @@ begin
     return \OpenGLGLU__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD\(this : jl; p_gl : jl; p_eyeX : jl; p_eyeY : jl; p_eyeZ : jl; p_centerX : jl; p_centerY : jl; p_centerZ : jl; p_upX : jl; p_upY : jl; p_upZ : jl) return jl is
+impure function \OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float\(this : jl; p_gl : jl; p_eyeX : jl; p_eyeY : jl; p_eyeZ : jl; p_centerX : jl; p_centerY : jl; p_centerZ : jl; p_upX : jl; p_upY : jl; p_upZ : jl) return jl is
     variable l_gl : jl;
     variable l_eyeX : jl;
     variable l_eyeY : jl;
@@ -88,7 +88,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI\(this : jl; p_gl : jl; p_objX : jl; p_objY : jl; p_objZ : jl; p_model : jl; p_modelOffset : jl; p_project : jl; p_projectOffset : jl; p_view : jl; p_viewOffset : jl; p_win : jl; p_winOffset : jl) return jl is
+impure function \OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int\(this : jl; p_gl : jl; p_objX : jl; p_objY : jl; p_objZ : jl; p_model : jl; p_modelOffset : jl; p_project : jl; p_projectOffset : jl; p_view : jl; p_viewOffset : jl; p_win : jl; p_winOffset : jl) return jl is
     variable l_gl : jl;
     variable l_objX : jl;
     variable l_objY : jl;
@@ -121,7 +121,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI\(this : jl; p_gl : jl; p_winX : jl; p_winY : jl; p_winZ : jl; p_model : jl; p_modelOffset : jl; p_project : jl; p_projectOffset : jl; p_view : jl; p_viewOffset : jl; p_obj : jl; p_objOffset : jl) return jl is
+impure function \OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int\(this : jl; p_gl : jl; p_winX : jl; p_winY : jl; p_winZ : jl; p_model : jl; p_modelOffset : jl; p_project : jl; p_projectOffset : jl; p_view : jl; p_viewOffset : jl; p_obj : jl; p_objOffset : jl) return jl is
     variable l_gl : jl;
     variable l_winX : jl;
     variable l_winY : jl;
@@ -154,7 +154,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLGLU__m_glFrustumf_7__pODDDDDD\(this : jl; p_gl : jl; p_lt : jl; p_rt : jl; p_btm : jl; p_top : jl; p_zNear : jl; p_zFar : jl) return jl is
+impure function \OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float\(this : jl; p_gl : jl; p_lt : jl; p_rt : jl; p_btm : jl; p_top : jl; p_zNear : jl; p_zFar : jl) return jl is
     variable l_gl : jl;
     variable l_lt : jl;
     variable l_rt : jl;

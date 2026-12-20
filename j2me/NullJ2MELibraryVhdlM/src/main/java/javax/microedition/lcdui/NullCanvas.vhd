@@ -76,7 +76,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullCanvas__m_isCommand_1__pO\(this : jl; p_command : jl) return jl is
+impure function \NullCanvas__m_isCommand_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
     variable jdisc : jl;
 begin
@@ -87,13 +87,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullCanvas__m_addCommand_1__pO\(this : jl; p_command : jl) return jl is
+impure function \NullCanvas__m_addCommand_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
 begin
     l_command := p_command;
     return 0;
 end function;
-impure function \NullCanvas__m_removeCommand_1__pO\(this : jl; p_command : jl) return jl is
+impure function \NullCanvas__m_removeCommand_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
 begin
     l_command := p_command;
@@ -103,7 +103,7 @@ impure function \NullCanvas__m_removeAllCommands_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \NullCanvas__m_setCommandListener_1__pO\(this : jl; p_l : jl) return jl is
+impure function \NullCanvas__m_setCommandListener_1__pO__xCommandListener\(this : jl; p_l : jl) return jl is
     variable l_l : jl;
 begin
     l_l := p_l;
@@ -143,7 +143,7 @@ impure function \NullCanvas__m_process_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \NullCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \NullCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

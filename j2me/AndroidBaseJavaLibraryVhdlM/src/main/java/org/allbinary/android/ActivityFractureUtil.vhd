@@ -51,13 +51,13 @@ begin
     end if;
     return this;
 end function;
-impure function \ActivityFractureUtil__m_process_1__pO\(this : jl; p_activity : jl) return jl is
+impure function \ActivityFractureUtil__m_process_1__pO__xActivity\(this : jl; p_activity : jl) return jl is
     variable l_activity : jl;
 begin
     l_activity := p_activity;
     return 0;
 end function;
-impure function \ActivityFractureUtil__m_setFullScreen_1__pO\(this : jl; p_activity : jl) return jl is
+impure function \ActivityFractureUtil__m_setFullScreen_1__pO__xActivity\(this : jl; p_activity : jl) return jl is
     variable l_activity : jl;
 begin
     l_activity := p_activity;

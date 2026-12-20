@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RTSLayerFormFactory__m_getInstance_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin

@@ -65,14 +65,14 @@ begin
     return \FixedPoint__sget_instance\;
     return 0;
 end function;
-impure function \FixedPoint__m_toFixed_1__pD\(this : jl; p_val : jl) return jl is
+impure function \FixedPoint__m_toFixed_1__pD__xdouble\(this : jl; p_val : jl) return jl is
     variable l_val : jl;
 begin
     l_val := p_val;
     return jr_d2i((jd((jf(l_val) * jf(jd(65536.0))))));
     return 0;
 end function;
-impure function \FixedPoint__m_toFixed_1__pD\(this : jl; p_val : jl) return jl is
+impure function \FixedPoint__m_toFixed_1__pD__xfloat\(this : jl; p_val : jl) return jl is
     variable l_val : jl;
 begin
     l_val := p_val;

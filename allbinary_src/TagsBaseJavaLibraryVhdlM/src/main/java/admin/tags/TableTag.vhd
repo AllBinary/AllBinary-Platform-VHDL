@@ -82,7 +82,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \TableTag__m_setTagHelperFactory_1__pO\(this : jl; p_tagHelperFactoryInterface : jl) return jl is
+impure function \TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface\(this : jl; p_tagHelperFactoryInterface : jl) return jl is
     variable l_tagHelperFactoryInterface : jl;
     variable jdisc : jl;
 begin
@@ -95,7 +95,7 @@ begin
     return \TableTag__uget_tagHelperFactoryInterface\(this);
     return 0;
 end function;
-impure function \TableTag__m_setTagRequestHelperFactory_1__pO\(this : jl; p_tagHelperFactoryInterface : jl) return jl is
+impure function \TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface\(this : jl; p_tagHelperFactoryInterface : jl) return jl is
     variable l_tagHelperFactoryInterface : jl;
     variable jdisc : jl;
 begin
@@ -108,7 +108,7 @@ begin
     return \TableTag__uget_tagRequestHelperFactoryInterface\(this);
     return 0;
 end function;
-impure function \TableTag__m_setCurrent_1__pO\(this : jl; p_current : jl) return jl is
+impure function \TableTag__m_setCurrent_1__pO__xInteger\(this : jl; p_current : jl) return jl is
     variable l_current : jl;
     variable jdisc : jl;
 begin
@@ -121,7 +121,7 @@ begin
     return \TableTag__uget_current\(this);
     return 0;
 end function;
-impure function \TableTag__m_setTotal_1__pO\(this : jl; p_total : jl) return jl is
+impure function \TableTag__m_setTotal_1__pO__xInteger\(this : jl; p_total : jl) return jl is
     variable l_total : jl;
     variable jdisc : jl;
 begin

@@ -92,7 +92,7 @@ begin
     jfirst_N68323 := true;
     loop
         if (not jfirst_N68323) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68323 := false;
         if (not (l_index < l_size)) then
@@ -138,7 +138,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicTopViewGeographicMapCellType__m_isType_1__pO\(this : jl; p_type : jl) return jl is
+impure function \BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType\(this : jl; p_type : jl) return jl is
     variable l_type : jl;
 begin
     l_type := p_type;
@@ -157,7 +157,7 @@ begin
     jfirst_N68949 := true;
     loop
         if (not jfirst_N68949) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68949 := false;
         if (not (l_index < l_size)) then
@@ -194,7 +194,7 @@ begin
     jfirst_N69276 := true;
     loop
         if (not jfirst_N69276) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69276 := false;
         if (not (l_index < l_size)) then

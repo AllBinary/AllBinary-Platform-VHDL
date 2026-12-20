@@ -47,7 +47,7 @@ impure function \UserEmailEventsConfigurationView__init_1\(this : jl; p_node : j
     variable l_emailEventConfigurationNodeVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69887 : boolean;
+    variable jfirst_N71015 : boolean;
     variable l_userEmailConfigurationNode : jl;
     variable l_userEmailEventConfigurationView : jl;
 begin
@@ -65,7 +65,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_emailEventConfigurationNodeVector := \DomSearchHelper__s_getAllNodesNoThrow_2__hSO\(\UserEmailEventConfigurationData__sget_NAME\, l_childNodeList);
+    l_emailEventConfigurationNodeVector := \DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList\(\UserEmailEventConfigurationData__sget_NAME\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -74,12 +74,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69887 := true;
+    jfirst_N71015 := true;
     loop
-        if (not jfirst_N69887) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71015) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69887 := false;
+        jfirst_N71015 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -143,7 +143,7 @@ begin
     return \UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface\(this);
     return 0;
 end function;
-impure function \UserEmailEventsConfigurationView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_userEmailConfigurationMapping : jl;
     variable l_node : jl;
@@ -153,7 +153,7 @@ impure function \UserEmailEventsConfigurationView__m_toXmlNode_1__pO\(this : jl;
     variable l_eventNameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70731 : boolean;
+    variable jfirst_N71859 : boolean;
     variable l_eventName : jl;
     variable l_userEmailEventsConfigurationInterface : jl;
     variable l_userEmailEventConfigurationView : jl;
@@ -187,12 +187,12 @@ begin
     end if;
     l_size := jr_alen(l_eventNameArray);
     l_index := 0;
-    jfirst_N70731 := true;
+    jfirst_N71859 := true;
     loop
-        if (not jfirst_N70731) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71859) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70731 := false;
+        jfirst_N71859 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -208,7 +208,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_userEmailEventConfigurationView, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_userEmailEventConfigurationView, l_document));
         if (jexc /= 0) then
             exit;
         end if;

@@ -106,12 +106,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (l_index /= ((-1))) then
+        if (l_index /= (-1)) then
             l_end := \jm_indexOf_2__hSI\(l_string, \Tokenizer__uget_endSep\(this), ji((l_index + jm_length_0(\Tokenizer__uget_sep\(this)))));
             if (jexc /= 0) then
                 exit;
             end if;
-            if (l_end /= ((-1))) then
+            if (l_end /= (-1)) then
                 jdisc := \jm_add_1__hS\(l_tokenList, \jm_substring_2__hII\(l_string, ji((l_index + jm_length_0(\Tokenizer__uget_sep\(this)))), ji((l_end - (ji((jm_length_0(\Tokenizer__uget_endSep\(this)) - 1)))))));
                 if (jexc /= 0) then
                     exit;
@@ -132,7 +132,7 @@ begin
     return l_tokenList;
     return 0;
 end function;
-impure function \Tokenizer__m_getTokensFromString_2__pSO\(this : jl; p_string : jl; p_tokenVector : jl) return jl is
+impure function \Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList\(this : jl; p_string : jl; p_tokenVector : jl) return jl is
     variable l_string : jl;
     variable l_tokenVector : jl;
     variable l_index : jl;
@@ -148,7 +148,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (l_end /= ((-1))) then
+        if (l_end /= (-1)) then
             jdisc := \jm_add_1__hS\(l_tokenVector, \jm_substring_2__hII\(l_string, l_index, l_end));
             if (jexc /= 0) then
                 exit;
@@ -171,14 +171,14 @@ begin
     return l_tokenVector;
     return 0;
 end function;
-impure function \Tokenizer__m_getTokens_1__pO\(this : jl; p_stringVector : jl) return jl is
+impure function \Tokenizer__m_getTokens_1__pO__xBasicArrayList\(this : jl; p_stringVector : jl) return jl is
     variable l_stringVector : jl;
     variable l_tokenHashtable : jl;
     variable l_string : jl;
     variable l_end : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69647 : boolean;
+    variable jfirst_N70873 : boolean;
     variable jdisc : jl;
 begin
     l_stringVector := p_stringVector;
@@ -196,12 +196,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69647 := true;
+    jfirst_N70873 := true;
     loop
-        if (not jfirst_N69647) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70873) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69647 := false;
+        jfirst_N70873 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

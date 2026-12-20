@@ -95,7 +95,7 @@ begin
     return \MediaData__uget_extension\(this);
     return 0;
 end function;
-impure function \MediaData__m_isConvertableTo_1__pO\(this : jl; p_mediaData : jl) return jl is
+impure function \MediaData__m_isConvertableTo_1__pO__xMediaData\(this : jl; p_mediaData : jl) return jl is
     variable l_mediaData : jl;
 begin
     l_mediaData := p_mediaData;

@@ -73,14 +73,14 @@ begin
     return \FontDebugFactory__sget_instance\;
     return 0;
 end function;
-impure function \FontDebugFactory__m_setFont_2__pOO\(this : jl; p_font : jl; p_graphics : jl) return jl is
+impure function \FontDebugFactory__m_setFont_2__pOO__xFont_Graphics\(this : jl; p_font : jl; p_graphics : jl) return jl is
     variable l_font : jl;
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_font := p_font;
     l_graphics := p_graphics;
-    jdisc := \jm_setFont_1__hO\(l_graphics, l_font);
+    jdisc := \jm_setFont_1__hO__xFont\(l_graphics, l_font);
     if (jexc /= 0) then
         return 0;
     end if;

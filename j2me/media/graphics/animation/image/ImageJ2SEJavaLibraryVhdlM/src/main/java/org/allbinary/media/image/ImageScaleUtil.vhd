@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageScaleUtil__m_createImage2_7__pOODDDDZ\(this : jl; p_imageCache : jl; p_originalImage : jl; p_scaleNominatorX : jl; p_scaleDenominatorX : jl; p_scaleNominatorY : jl; p_scaleDenominatorY : jl; p_cached : jl) return jl is
+impure function \ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean\(this : jl; p_imageCache : jl; p_originalImage : jl; p_scaleNominatorX : jl; p_scaleDenominatorX : jl; p_scaleNominatorY : jl; p_scaleDenominatorY : jl; p_cached : jl) return jl is
     variable l_imageCache : jl;
     variable l_originalImage : jl;
     variable l_scaleNominatorX : jl;
@@ -104,10 +104,10 @@ begin
     l_scaleNominatorY := p_scaleNominatorY;
     l_scaleDenominatorY := p_scaleDenominatorY;
     l_cached := p_cached;
-    return \jm_createImage3_8__hOODDDDZZ\(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+    return \jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean\(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
     return 0;
 end function;
-impure function \ImageScaleUtil__m_createImage3_8__pOODDDDZZ\(this : jl; p_imageCache : jl; p_originalImage : jl; p_scaleNominatorX : jl; p_scaleDenominatorX : jl; p_scaleNominatorY : jl; p_scaleDenominatorY : jl; p_cached : jl; p_mutable : jl) return jl is
+impure function \ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean\(this : jl; p_imageCache : jl; p_originalImage : jl; p_scaleNominatorX : jl; p_scaleDenominatorX : jl; p_scaleNominatorY : jl; p_scaleDenominatorY : jl; p_cached : jl; p_mutable : jl) return jl is
     variable l_imageCache : jl;
     variable l_originalImage : jl;
     variable l_scaleNominatorX : jl;
@@ -153,14 +153,14 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_scale_5__hOODDZ\(this, l_originalImage, l_image, l_scaleX, l_scaleY, 1);
+    jdisc := \jm_scale_5__hOODDZ__xImage_Image_float_float_boolean\(this, l_originalImage, l_image, l_scaleX, l_scaleY, 1);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_image;
     return 0;
 end function;
-impure function \ImageScaleUtil__m_scale2_8__pOAAIDDDD\(this : jl; p_originalImage : jl; p_originalImageArray : jl; p_ximageToShowArray : jl; p_unused : jl; p_scaleX : jl; p_scaleY : jl; p_maxScaleX : jl; p_maxScaleY : jl) return jl is
+impure function \ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float\(this : jl; p_originalImage : jl; p_originalImageArray : jl; p_ximageToShowArray : jl; p_unused : jl; p_scaleX : jl; p_scaleY : jl; p_maxScaleX : jl; p_maxScaleY : jl) return jl is
     variable l_originalImage : jl;
     variable l_originalImageArray : jl;
     variable l_ximageToShowArray : jl;
@@ -191,7 +191,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageScaleUtil__m_scale_5__pOODDZ\(this : jl; p_originalImage : jl; p_newMaxSizeImage : jl; p_scaleX : jl; p_scaleY : jl; p_clear : jl) return jl is
+impure function \ImageScaleUtil__m_scale_5__pOODDZ__xImage_Image_float_float_boolean\(this : jl; p_originalImage : jl; p_newMaxSizeImage : jl; p_scaleX : jl; p_scaleY : jl; p_clear : jl) return jl is
     variable l_originalImage : jl;
     variable l_newMaxSizeImage : jl;
     variable l_scaleX : jl;
@@ -208,11 +208,11 @@ begin
     l_scaleX := p_scaleX;
     l_scaleY := p_scaleY;
     l_clear := p_clear;
-    l_bufferedImage := \jm_getBufferedImage_1__hO\(\ImageScaleUtil__uget_imageUtil\(this), l_originalImage);
+    l_bufferedImage := \jm_getBufferedImage_1__hO__xImage\(\ImageScaleUtil__uget_imageUtil\(this), l_originalImage);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_newBufferedImage := \jm_getBufferedImage_1__hO\(\ImageScaleUtil__uget_imageUtil\(this), l_newMaxSizeImage);
+    l_newBufferedImage := \jm_getBufferedImage_1__hO__xImage\(\ImageScaleUtil__uget_imageUtil\(this), l_newMaxSizeImage);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -234,7 +234,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_drawRenderedImage_2__hOO\(l_g, l_bufferedImage, l_at);
+    jdisc := \jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform\(l_g, l_bufferedImage, l_at);
     if (jexc /= 0) then
         return 0;
     end if;

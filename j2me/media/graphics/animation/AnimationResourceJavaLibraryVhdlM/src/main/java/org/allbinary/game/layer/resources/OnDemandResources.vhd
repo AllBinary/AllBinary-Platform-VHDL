@@ -81,7 +81,7 @@ impure function \OnDemandResources__m_init_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \OnDemandResources__m_initAt_5__pOOISI\(this : jl; p_imageCache : jl; p_resourceAnimationInterfaceFactoryInterfaceFactory : jl; p_portion : jl; p_loadingString : jl; p_index : jl) return jl is
+impure function \OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int\(this : jl; p_imageCache : jl; p_resourceAnimationInterfaceFactoryInterfaceFactory : jl; p_portion : jl; p_loadingString : jl; p_index : jl) return jl is
     variable l_imageCache : jl;
     variable l_resourceAnimationInterfaceFactoryInterfaceFactory : jl;
     variable l_portion : jl;

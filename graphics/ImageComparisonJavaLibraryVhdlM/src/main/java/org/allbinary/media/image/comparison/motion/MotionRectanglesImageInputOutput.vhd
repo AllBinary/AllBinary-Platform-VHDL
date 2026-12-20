@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MotionRectanglesImageInputOutput__m_save_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \MotionRectanglesImageInputOutput__m_save_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable l_commonStrings : jl;
     variable l_motionRectanglesResultsFrameCacheable : jl;
@@ -74,7 +74,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_motionRectanglesResultsFrameCacheable := \jm_get_1__hO\((\AllMotionRectanglesResultsCacheSingleton__s_getInstance_0\), l_frame);
+    l_motionRectanglesResultsFrameCacheable := \jm_get_1__hO__xLong\((\AllMotionRectanglesResultsCacheSingleton__s_getInstance_0\), l_frame);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -83,23 +83,11 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_save_2__hOO\(this, l_motionRectangles, l_frame);
+        jdisc := \jm_save_2__hOO__xMotionRectangles_Long\(this, l_motionRectangles, l_frame);
         if (jexc /= 0) then
             return 0;
         end if;
-        l_motionRectanglesResultsFrameCacheable := \jm_get_1__hO\((\ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0\), l_frame);
-        if (jexc /= 0) then
-            return 0;
-        end if;
-        l_motionRectangles := jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable);
-        if (jexc /= 0) then
-            return 0;
-        end if;
-        jdisc := \jm_save_2__hOO\(this, l_motionRectangles, l_frame);
-        if (jexc /= 0) then
-            return 0;
-        end if;
-        l_motionRectanglesResultsFrameCacheable := \jm_get_1__hO\((\ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0\), l_frame);
+        l_motionRectanglesResultsFrameCacheable := \jm_get_1__hO__xLong\((\ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0\), l_frame);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -107,7 +95,19 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_save_2__hOO\(this, l_motionRectangles, l_frame);
+        jdisc := \jm_save_2__hOO__xMotionRectangles_Long\(this, l_motionRectangles, l_frame);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        l_motionRectanglesResultsFrameCacheable := \jm_get_1__hO__xLong\((\ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0\), l_frame);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        l_motionRectangles := jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable);
+        if (jexc /= 0) then
+            return 0;
+        end if;
+        jdisc := \jm_save_2__hOO__xMotionRectangles_Long\(this, l_motionRectangles, l_frame);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -119,7 +119,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MotionRectanglesImageInputOutput__m_save_2__pOO\(this : jl; p_motionRectangles : jl; p_frame : jl) return jl is
+impure function \MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long\(this : jl; p_motionRectangles : jl; p_frame : jl) return jl is
     variable l_motionRectangles : jl;
     variable l_frame : jl;
     variable l_commonStrings : jl;
@@ -134,16 +134,16 @@ impure function \MotionRectanglesImageInputOutput__m_save_2__pOO\(this : jl; p_m
     variable l_bufferedImageInfo : jl;
     variable l_poolInterface : jl;
     variable l_index : jl;
-    variable jfirst_N72815 : boolean;
+    variable jfirst_N72842 : boolean;
     variable l_bufferedImageGraphicsArray : jl;
-    variable jfirst_N73216 : boolean;
+    variable jfirst_N73243 : boolean;
     variable l_rectangelList : jl;
     variable l_size : jl;
     variable l_index2 : jl;
-    variable jfirst_N73454 : boolean;
+    variable jfirst_N73481 : boolean;
     variable l_motionRectangle : jl;
     variable l_rectangle : jl;
-    variable jfirst_N73571 : boolean;
+    variable jfirst_N73598 : boolean;
     variable l_imagePersistanceUtil : jl;
 begin
     l_motionRectangles := p_motionRectangles;
@@ -249,16 +249,16 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N72815 := true;
+    jfirst_N72842 := true;
     loop
-        if (not jfirst_N72815) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72842) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72815 := false;
+        jfirst_N72842 := false;
         if (not (l_index < \MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES\(this))) then
             exit;
         end if;
-        jdisc := jr_aset(l_bufferedImageCacheables, l_index, \jm_remove_1__hO\(l_poolInterface, l_bufferedImageInfo));
+        jdisc := jr_aset(l_bufferedImageCacheables, l_index, \jm_remove_1__hO__xBufferedImageInfo\(l_poolInterface, l_bufferedImageInfo));
         if (jexc /= 0) then
             exit;
         end if;
@@ -282,12 +282,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73216 := true;
+    jfirst_N73243 := true;
     loop
-        if (not jfirst_N73216) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73243) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73216 := false;
+        jfirst_N73243 := false;
         if (not (l_index < \MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES\(this))) then
             exit;
         end if;
@@ -308,12 +308,12 @@ begin
         return 0;
     end if;
     l_index2 := 0;
-    jfirst_N73454 := true;
+    jfirst_N73481 := true;
     loop
-        if (not jfirst_N73454) then
-            l_index2 := ji((l_index2 + 1));
+        if (not jfirst_N73481) then
+            l_index2 := ji(l_index2 + 1);
         end if;
-        jfirst_N73454 := false;
+        jfirst_N73481 := false;
         if (not (l_index2 < l_size)) then
             exit;
         end if;
@@ -326,12 +326,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N73571 := true;
+        jfirst_N73598 := true;
         loop
-            if (not jfirst_N73571) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N73598) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N73571 := false;
+            jfirst_N73598 := false;
             if (not (l_index < \MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES\(this))) then
                 exit;
             end if;

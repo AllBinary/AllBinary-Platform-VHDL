@@ -104,7 +104,7 @@ begin
     jfirst_N67186 := true;
     loop
         if (not jfirst_N67186) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N67186 := false;
         if (not (l_i < l_size)) then
@@ -121,7 +121,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\JavaHelpSetNotifier__sget_vector\, l_url);
+    jdisc := \jm_add_1__hO__xURL\(\JavaHelpSetNotifier__sget_vector\, l_url);
     if (jexc /= 0) then
         return 0;
     end if;

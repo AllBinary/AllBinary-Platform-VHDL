@@ -130,7 +130,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DiveAndDirectionalTrackingAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -146,7 +146,7 @@ begin
         end if;
     end if;
     if jt(jnot(\DiveAndDirectionalTrackingAI__uget_diveP\(this))) then
-        jdisc := \jm_target_1__hO\(this, l_allBinaryLayerManager);
+        jdisc := \jm_target_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -180,7 +180,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DiveAndDirectionalTrackingAI__m_target_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_lastTrackingEvent : jl;
     variable jdisc : jl;
@@ -245,13 +245,13 @@ begin
     if (\jm_abs_1__hI\(\DiveAndDirectionalTrackingAI__uget_mathUtil\(this), l_yDistance) > \jm_abs_1__hI\(\DiveAndDirectionalTrackingAI__uget_mathUtil\(this), l_xDistance)) then
         if (l_yDistance > \DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE\(this)) then
             jdisc := \DiveAndDirectionalTrackingAI__uset_directionOfTarget\(this, jgetf_UP(l_directionFactory));
-        elsif (l_yDistance < ji((0 - \DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE\(this)))) then
+        elsif (l_yDistance < ji(0 - \DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE\(this))) then
             jdisc := \DiveAndDirectionalTrackingAI__uset_directionOfTarget\(this, jgetf_DOWN(l_directionFactory));
         end if;
     else
         if (l_xDistance > \DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE\(this)) then
             jdisc := \DiveAndDirectionalTrackingAI__uset_directionOfTarget\(this, jgetf_LEFT(l_directionFactory));
-        elsif (l_xDistance < ji((0 - \DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE\(this)))) then
+        elsif (l_xDistance < ji(0 - \DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE\(this))) then
             jdisc := \DiveAndDirectionalTrackingAI__uset_directionOfTarget\(this, jgetf_RIGHT(l_directionFactory));
         end if;
     end if;
@@ -273,7 +273,7 @@ begin
                 return 0;
             end if;
         else
-            jdisc := \jm_processAI_1__hO\(\DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface\(this), l_allBinaryLayerManager);
+            jdisc := \jm_processAI_1__hO__xAllBinaryLayerManager\(\DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface\(this), l_allBinaryLayerManager);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -488,7 +488,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DiveAndDirectionalTrackingAI__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -499,18 +499,18 @@ begin
     end if;
     return 0;
 end function;
-impure function \DiveAndDirectionalTrackingAI__m_onMovement_1__pO\(this : jl; p_trackingEvent : jl) return jl is
+impure function \DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent\(this : jl; p_trackingEvent : jl) return jl is
     variable l_trackingEvent : jl;
     variable jdisc : jl;
 begin
     l_trackingEvent := p_trackingEvent;
-    jdisc := \jm_add_1__hO\(\DiveAndDirectionalTrackingAI__uget_list\(this), l_trackingEvent);
+    jdisc := \jm_add_1__hO__xTrackingEvent\(\DiveAndDirectionalTrackingAI__uget_list\(this), l_trackingEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO\(this : jl; p_destroyedEvent : jl) return jl is
+impure function \DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent\(this : jl; p_destroyedEvent : jl) return jl is
     variable l_destroyedEvent : jl;
     variable jdisc : jl;
 begin
@@ -527,7 +527,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO\(this : jl; p_lastDirection : jl) return jl is
+impure function \DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection\(this : jl; p_lastDirection : jl) return jl is
     variable l_lastDirection : jl;
     variable jdisc : jl;
     variable l_value : jl;

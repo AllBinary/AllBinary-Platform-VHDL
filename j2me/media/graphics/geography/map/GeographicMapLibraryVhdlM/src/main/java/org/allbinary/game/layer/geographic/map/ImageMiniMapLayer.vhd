@@ -85,7 +85,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageMiniMapLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ImageMiniMapLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -94,7 +94,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintDots_1__hO\(this, l_graphics);
+    jdisc := \jm_paintDots_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

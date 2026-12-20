@@ -73,7 +73,7 @@ begin
     return \J2SEUtil__sget_instance\;
     return 0;
 end function;
-impure function \J2SEUtil__m_getHashMapAsArray_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable l_objectArray : jl;
 begin
@@ -85,7 +85,7 @@ begin
     return l_objectArray;
     return 0;
 end function;
-impure function \J2SEUtil__m_getMapAsArray_1__pO\(this : jl; p_map : jl) return jl is
+impure function \J2SEUtil__m_getMapAsArray_1__pO__xMap\(this : jl; p_map : jl) return jl is
     variable l_map : jl;
     variable l_objectArray : jl;
 begin
@@ -97,7 +97,7 @@ begin
     return l_objectArray;
     return 0;
 end function;
-impure function \J2SEUtil__m_getSetAsArray_1__pO\(this : jl; p_set : jl) return jl is
+impure function \J2SEUtil__m_getSetAsArray_1__pO__xSet\(this : jl; p_set : jl) return jl is
     variable l_set : jl;
     variable l_objectArray : jl;
 begin

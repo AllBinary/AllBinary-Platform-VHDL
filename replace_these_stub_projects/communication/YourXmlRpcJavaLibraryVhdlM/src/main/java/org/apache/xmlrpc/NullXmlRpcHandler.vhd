@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullXmlRpcHandler__m_execute_2__pSO\(this : jl; p_method : jl; p_params : jl) return jl is
+impure function \NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList\(this : jl; p_method : jl; p_params : jl) return jl is
     variable l_method : jl;
     variable l_params : jl;
 begin

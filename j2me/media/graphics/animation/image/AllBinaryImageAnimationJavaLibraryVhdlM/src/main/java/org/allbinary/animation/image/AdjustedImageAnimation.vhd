@@ -82,7 +82,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AdjustedImageAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \AdjustedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -91,7 +91,7 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \ImageAnimation__m_paintXY_3__hOII\(this, l_graphics, ji((l_x + \AdjustedImageAnimation__uget_dx\(this))), ji((l_y + \AdjustedImageAnimation__uget_dy\(this))));
+    jdisc := \ImageAnimation__m_paintXY_3__hOII__xGraphics_int_int\(this, l_graphics, ji((l_x + \AdjustedImageAnimation__uget_dx\(this))), ji((l_y + \AdjustedImageAnimation__uget_dy\(this))));
     if (jexc /= 0) then
         return 0;
     end if;

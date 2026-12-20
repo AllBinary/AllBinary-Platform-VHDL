@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OverScanColorFillPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \OverScanColorFillPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -63,7 +63,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fillRect_4__hIIII\(l_graphics, ji((0 - jm_getClipX_0(l_graphics))), ji((0 - jm_getClipY_0(l_graphics))), ji((jm_getLastWidth_0(\OverScanColorFillPaintable__uget_displayInfoSingleton\(this)) + (ji((jm_getClipX_0(l_graphics) * 2))))), ji((jm_getLastHeight_0(\OverScanColorFillPaintable__uget_displayInfoSingleton\(this)) + (ji((jm_getClipY_0(l_graphics) * 2))))));
+    jdisc := \jm_fillRect_4__hIIII\(l_graphics, ji(0 - jm_getClipX_0(l_graphics)), ji(0 - jm_getClipY_0(l_graphics)), ji((jm_getLastWidth_0(\OverScanColorFillPaintable__uget_displayInfoSingleton\(this)) + (ji((jm_getClipX_0(l_graphics) * 2))))), ji((jm_getLastHeight_0(\OverScanColorFillPaintable__uget_displayInfoSingleton\(this)) + (ji((jm_getClipY_0(l_graphics) * 2))))));
     if (jexc /= 0) then
         return 0;
     end if;

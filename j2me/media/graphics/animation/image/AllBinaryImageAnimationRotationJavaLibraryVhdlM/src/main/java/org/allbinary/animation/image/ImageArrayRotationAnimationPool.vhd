@@ -76,7 +76,7 @@ begin
     return \ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL\;
     return 0;
 end function;
-impure function \ImageArrayRotationAnimationPool__m_remove_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ImageArrayRotationAnimationPool__m_remove_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable l_cacheableInterface : jl;
     variable l_allBinaryImageRotationAnimationInfo : jl;
@@ -84,7 +84,7 @@ impure function \ImageArrayRotationAnimationPool__m_remove_1__pO\(this : jl; p_k
     variable jdisc : jl;
 begin
     l_key := p_key;
-    l_cacheableInterface := \BasicArrayListResetablePool__m_remove_1__hO\(this, l_key);
+    l_cacheableInterface := \BasicArrayListResetablePool__m_remove_1__hO__xAny\(this, l_key);
     if (jexc /= 0) then
         return 0;
     end if;

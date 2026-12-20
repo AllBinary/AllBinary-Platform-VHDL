@@ -83,7 +83,7 @@ begin
     return \WaypointRunnableSelectedLogHelper__sget_instanceC\;
     return 0;
 end function;
-impure function \WaypointRunnableSelectedLogHelper__m_start_1__pO\(this : jl; p_pathFindingLayerInterface : jl) return jl is
+impure function \WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface\(this : jl; p_pathFindingLayerInterface : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
     variable jdisc : jl;
 begin
@@ -94,7 +94,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointRunnableSelectedLogHelper__m_end_1__pO\(this : jl; p_pathFindingLayerInterface : jl) return jl is
+impure function \WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface\(this : jl; p_pathFindingLayerInterface : jl) return jl is
     variable l_pathFindingLayerInterface : jl;
     variable jdisc : jl;
 begin

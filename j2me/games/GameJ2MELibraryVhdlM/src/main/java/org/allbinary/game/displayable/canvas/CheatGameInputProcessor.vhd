@@ -60,7 +60,7 @@ impure function \CheatGameInputProcessor__init_1\(this : jl; p_gameCanvas : jl) 
     variable jdisc : jl;
 begin
     l_gameCanvas := p_gameCanvas;
-    jdisc := \PlayerGameInput__init_3\(this, \BasicArrayListD__new_0\, \BasicArrayListD__new_0\, ((-1)));
+    jdisc := \PlayerGameInput__init_3\(this, \BasicArrayListD__new_0\, \BasicArrayListD__new_0\, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -85,7 +85,7 @@ impure function \CheatGameInputProcessor__m_update_0\(this : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N83136 : boolean;
+    variable jfirst_N83214 : boolean;
     variable l_anyType : jl;
     variable l_key : jl;
     variable jdisc : jl;
@@ -105,12 +105,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N83136 := true;
+        jfirst_N83214 := true;
         loop
-            if (not jfirst_N83136) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N83214) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N83136 := false;
+            jfirst_N83214 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -118,7 +118,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_key := \GameKeyEventUtil__s_getKey_1__hO\(l_anyType);
+            l_key := \GameKeyEventUtil__s_getKey_1__hO__xAny\(l_anyType);
             if (jexc /= 0) then
                 exit;
             end if;

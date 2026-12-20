@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MiniBasketView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \MiniBasketView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_basketInterface : jl;
     variable l_basketNode : jl;
@@ -91,7 +91,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_totalNumberNode, l_totalNumberTextNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_totalNumberNode, l_totalNumberTextNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -103,7 +103,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_totalWeightNode, l_totalWeightTextNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_totalWeightNode, l_totalWeightTextNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -115,19 +115,19 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_subTotalNode, l_subTotalTextNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_subTotalNode, l_subTotalTextNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_basketNode, l_totalNumberNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_basketNode, l_totalNumberNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_basketNode, l_totalWeightNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_basketNode, l_totalWeightNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_basketNode, l_subTotalNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_basketNode, l_subTotalNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -156,7 +156,7 @@ end function;
 impure function \MiniBasketView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

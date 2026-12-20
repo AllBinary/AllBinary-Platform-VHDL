@@ -80,12 +80,12 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicPaymentTypeUtil__m_add_1__pO\(this : jl; p_paymentType : jl) return jl is
+impure function \BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType\(this : jl; p_paymentType : jl) return jl is
     variable l_paymentType : jl;
     variable jdisc : jl;
 begin
     l_paymentType := p_paymentType;
-    jdisc := \jm_add_1__hO\(\BasicPaymentTypeUtil__uget_paymentTypeVector\(this), l_paymentType);
+    jdisc := \jm_add_1__hO__xBasicPaymentType\(\BasicPaymentTypeUtil__uget_paymentTypeVector\(this), l_paymentType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -108,7 +108,7 @@ begin
     jfirst_N67760 := true;
     loop
         if (not jfirst_N67760) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N67760 := false;
         if (not (l_i < l_size)) then
@@ -131,14 +131,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicPaymentTypeUtil__m_isContain_1__pO\(this : jl; p_paymentType : jl) return jl is
+impure function \BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType\(this : jl; p_paymentType : jl) return jl is
     variable l_paymentType : jl;
 begin
     l_paymentType := p_paymentType;
-    return \jm_contains_1__hO\(\BasicPaymentTypeUtil__uget_paymentTypeVector\(this), l_paymentType);
+    return \jm_contains_1__hO__xBasicPaymentType\(\BasicPaymentTypeUtil__uget_paymentTypeVector\(this), l_paymentType);
     return 0;
 end function;
-impure function \BasicPaymentTypeUtil__m_difference_1__pO\(this : jl; p_a_PaymentTypeVector : jl) return jl is
+impure function \BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList\(this : jl; p_a_PaymentTypeVector : jl) return jl is
     variable l_a_PaymentTypeVector : jl;
     variable l_diff : jl;
     variable l_size : jl;
@@ -160,7 +160,7 @@ begin
     jfirst_N68228 := true;
     loop
         if (not jfirst_N68228) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N68228 := false;
         if (not (l_i < l_size)) then
@@ -170,8 +170,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(jnot(\jm_contains_1__hO\(l_a_PaymentTypeVector, l_paymentType))) then
-            jdisc := \jm_add_1__hO\(l_diff, l_paymentType);
+        if jt(jnot(\jm_contains_1__hO__xBasicPaymentType\(l_a_PaymentTypeVector, l_paymentType))) then
+            jdisc := \jm_add_1__hO__xBasicPaymentType\(l_diff, l_paymentType);
             if (jexc /= 0) then
                 exit;
             end if;

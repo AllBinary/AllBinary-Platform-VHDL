@@ -87,7 +87,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
         l_columnName := \jm_getParameter_1__hS\(l_request, jr_concat(jr_concat(jr_concat(\SearchData__sget_COLUMNNAME\, jr_str("[")), jr_strOfLong(l_index)), jr_str("]")));
         if (jexc /= 0) then
             exit;
@@ -224,49 +224,49 @@ begin
     end if;
     return 0;
 end function;
-impure function \SearchParams__m_getParamsNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \SearchParams__m_getParamsNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_paramsNode : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_paramsNode := \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \SearchData__sget_PARAMS\, \SearchData__sget_PARAMS\);
+    l_paramsNode := \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \SearchData__sget_PARAMS\, \SearchData__sget_PARAMS\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_paramsNode, \jm_getFieldsNode_1__hO\(this, l_document));
+    jdisc := \jm_appendChild_1__hO\(l_paramsNode, \jm_getFieldsNode_1__hO__xDocument\(this, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_paramsNode, \jm_getOrderNode_1__hO\(this, l_document));
+    jdisc := \jm_appendChild_1__hO\(l_paramsNode, \jm_getOrderNode_1__hO__xDocument\(this, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_paramsNode, \jm_getSortByNode_1__hO\(this, l_document));
+    jdisc := \jm_appendChild_1__hO\(l_paramsNode, \jm_getSortByNode_1__hO__xDocument\(this, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_paramsNode, \jm_getLengthNode_1__hO\(this, l_document));
+    jdisc := \jm_appendChild_1__hO\(l_paramsNode, \jm_getLengthNode_1__hO__xDocument\(this, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
     return l_paramsNode;
     return 0;
 end function;
-impure function \SearchParams__m_getFieldsNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \SearchParams__m_getFieldsNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_fieldsNode : jl;
     variable l_set : jl;
     variable l_searchValueArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70871 : boolean;
+    variable jfirst_N72169 : boolean;
     variable l_key : jl;
     variable l_searchValue : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_fieldsNode := \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \SearchData__sget_FIELDS\, jm_toString_0(\Integer__new_1\(jm_size_0(\SearchParams__uget_columnsAndSearchValues\(this)))));
+    l_fieldsNode := \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \SearchData__sget_FIELDS\, jm_toString_0(\Integer__new_1\(jm_size_0(\SearchParams__uget_columnsAndSearchValues\(this)))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -280,12 +280,12 @@ begin
     end if;
     l_size := jr_alen(l_searchValueArray);
     l_index := 0;
-    jfirst_N70871 := true;
+    jfirst_N72169 := true;
     loop
-        if (not jfirst_N70871) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72169) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70871 := false;
+        jfirst_N72169 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -297,7 +297,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_fieldsNode, \ModDomHelper__s_createNameValueNodes_4__hOSSS\(l_document, \SearchData__sget_FIELD\, l_key, \ToDomHelper__s_convertNull_1__hS\(l_searchValue)));
+        jdisc := \jm_appendChild_1__hU\(l_fieldsNode, \ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String\(l_document, \SearchData__sget_FIELD\, l_key, \ToDomHelper__s_convertNull_1__hS\(l_searchValue)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -308,25 +308,25 @@ begin
     return l_fieldsNode;
     return 0;
 end function;
-impure function \SearchParams__m_getOrderNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \SearchParams__m_getOrderNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
-    return \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \SearchData__sget_ORDER\, \ToDomHelper__s_convertNull_1__hO\(jm_getOrder_0(this)));
+    return \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \SearchData__sget_ORDER\, \ToDomHelper__s_convertNull_1__hO\(jm_getOrder_0(this)));
     return 0;
 end function;
-impure function \SearchParams__m_getSortByNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \SearchParams__m_getSortByNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
-    return \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \SearchData__sget_SORTBY\, \ToDomHelper__s_convertNull_1__hO\(jm_getSortBy_0(this)));
+    return \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \SearchData__sget_SORTBY\, \ToDomHelper__s_convertNull_1__hO\(jm_getSortBy_0(this)));
     return 0;
 end function;
-impure function \SearchParams__m_getLengthNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \SearchParams__m_getLengthNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
-    return \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \SearchData__sget_LENGTH\, \ToDomHelper__s_convertNull_1__hO\(jm_getLength_0(this)));
+    return \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \SearchData__sget_LENGTH\, \ToDomHelper__s_convertNull_1__hO\(jm_getLength_0(this)));
     return 0;
 end function;
 

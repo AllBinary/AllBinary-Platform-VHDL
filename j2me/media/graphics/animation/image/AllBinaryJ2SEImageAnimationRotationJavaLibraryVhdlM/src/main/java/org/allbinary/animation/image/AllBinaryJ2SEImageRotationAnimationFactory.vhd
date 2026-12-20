@@ -131,7 +131,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_scaledImage := \jm_createImage_5__hOIIII\(\AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil\(this), l_canvasImage, jgetf_width(\AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), jgetf_height(\AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), jgetf_scaleWidth(\AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties\(this)), jgetf_scaleHeight(\AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties\(this)));
+    l_scaledImage := \jm_createImage_5__hOIIII__xImage_int_int_int_int\(\AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil\(this), l_canvasImage, jgetf_width(\AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), jgetf_height(\AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), jgetf_scaleWidth(\AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties\(this)), jgetf_scaleHeight(\AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -139,11 +139,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_scaledImage := \jm_addImage_1__hO\(l_openGLUtil, l_scaledImage);
+    l_scaledImage := \jm_addImage_1__hO__xImage\(l_openGLUtil, l_scaledImage);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_copyOfScaledImage := \jm_createImageForRotation_1__hO\(l_imageCopyUtil, l_scaledImage);
+    l_copyOfScaledImage := \jm_createImageForRotation_1__hO__xImage\(l_imageCopyUtil, l_scaledImage);
     if (jexc /= 0) then
         return 0;
     end if;

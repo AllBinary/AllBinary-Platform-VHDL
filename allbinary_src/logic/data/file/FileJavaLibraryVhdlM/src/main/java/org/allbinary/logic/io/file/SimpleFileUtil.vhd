@@ -120,7 +120,7 @@ begin
     return \NullReader__sget_NULL_READER\;
     return 0;
 end function;
-impure function \SimpleFileUtil__m_loadFileAsList_3__pOIA\(this : jl; p_inputStream : jl; p_max : jl; p_byteArray1 : jl) return jl is
+impure function \SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA\(this : jl; p_inputStream : jl; p_max : jl; p_byteArray1 : jl) return jl is
     variable l_inputStream : jl;
     variable l_max : jl;
     variable l_byteArray1 : jl;
@@ -128,10 +128,10 @@ begin
     l_inputStream := p_inputStream;
     l_max := p_max;
     l_byteArray1 := p_byteArray1;
-    return \jm_loadFileAsListReturnLine_4__hOIAI\(this, l_inputStream, l_max, l_byteArray1, 0);
+    return \jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int\(this, l_inputStream, l_max, l_byteArray1, 0);
     return 0;
 end function;
-impure function \SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI\(this : jl; p_inputStream : jl; p_max : jl; p_byteArray1 : jl; p_includeReturnLine : jl) return jl is
+impure function \SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int\(this : jl; p_inputStream : jl; p_max : jl; p_byteArray1 : jl; p_includeReturnLine : jl) return jl is
     variable l_inputStream : jl;
     variable l_max : jl;
     variable l_byteArray1 : jl;
@@ -164,11 +164,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_byteArray := \jm_getByteArray_3__hOOA\(\SimpleFileUtil__uget_streamUtil\(this), l_inputStream, l_outputStream2, l_byteArray1);
+        l_byteArray := \jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA\(\SimpleFileUtil__uget_streamUtil\(this), l_inputStream, l_outputStream2, l_byteArray1);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_close_1__hO\(\SimpleFileUtil__uget_streamUtil\(this), l_inputStream);
+        jdisc := \jm_close_1__hO__xInputStream\(\SimpleFileUtil__uget_streamUtil\(this), l_inputStream);
         if (jexc /= 0) then
             exit;
         end if;
@@ -177,7 +177,7 @@ begin
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
         l_e := jexc;
         jexc := 0;
-        jdisc := \jm_close_1__hO\(\SimpleFileUtil__uget_streamUtil\(this), l_inputStream);
+        jdisc := \jm_close_1__hO__xInputStream\(\SimpleFileUtil__uget_streamUtil\(this), l_inputStream);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -199,7 +199,7 @@ begin
     while (l_index < l_size) loop
         l_startIndex := l_index;
         while ((l_index < ji((l_size - 1))) and (jr_aget(l_byteArray, l_index) /= jr_i8(10))) loop
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end loop;
         if (jexc /= 0) then
             exit;
@@ -219,7 +219,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -227,12 +227,12 @@ begin
     return l_stringList;
     return 0;
 end function;
-impure function \SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA\(this : jl; p_stringArray : jl) return jl is
+impure function \SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA\(this : jl; p_stringArray : jl) return jl is
     variable l_stringArray : jl;
     variable l_stringMaker : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71858 : boolean;
+    variable jfirst_N73413 : boolean;
     variable jdisc : jl;
 begin
     l_stringArray := p_stringArray;
@@ -242,12 +242,12 @@ begin
     end if;
     l_size := jr_alen(l_stringArray);
     l_index := 0;
-    jfirst_N71858 := true;
+    jfirst_N73413 := true;
     loop
-        if (not jfirst_N71858) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73413) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71858 := false;
+        jfirst_N73413 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

@@ -112,7 +112,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \FileListFetcher__m_getFiles_2__pSA\(this : jl; p_path : jl; p_includeExtensions : jl) return jl is
+impure function \FileListFetcher__m_getFiles_2__pSA__xString_StringA\(this : jl; p_path : jl; p_includeExtensions : jl) return jl is
     variable l_path : jl;
     variable l_includeExtensions : jl;
     variable l_includeExtensionBasicArrayList : jl;
@@ -136,7 +136,7 @@ begin
         jfirst_N69323 := true;
         loop
             if (not jfirst_N69323) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N69323 := false;
             if (not (l_index < l_size)) then
@@ -279,7 +279,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \FileListFetcher__m_getTrackedFiles_2__pSA\(this : jl; p_path : jl; p_includeExtensions : jl) return jl is
+impure function \FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA\(this : jl; p_path : jl; p_includeExtensions : jl) return jl is
     variable l_path : jl;
     variable l_includeExtensions : jl;
     variable l_includeExtensionBasicArrayList : jl;
@@ -303,7 +303,7 @@ begin
         jfirst_N70932 := true;
         loop
             if (not jfirst_N70932) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N70932 := false;
             if (not (l_index < l_size)) then

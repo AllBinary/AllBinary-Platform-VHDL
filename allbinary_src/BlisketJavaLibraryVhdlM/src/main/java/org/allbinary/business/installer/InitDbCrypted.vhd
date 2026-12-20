@@ -323,7 +323,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_idOutData := \jm_getInstanceForAbFile_1__hO\(\DataOutputStreamFactory__s_getInstance_0\, l_file);
+        l_idOutData := \jm_getInstanceForAbFile_1__hO__xAbFile\(\DataOutputStreamFactory__s_getInstance_0\, l_file);
         if (jexc /= 0) then
             exit;
         end if;

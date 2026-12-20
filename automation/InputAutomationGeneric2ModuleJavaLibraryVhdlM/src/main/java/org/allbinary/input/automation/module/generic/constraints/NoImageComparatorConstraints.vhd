@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoImageComparatorConstraints__m_isColorAllowed_3__pIOO\(this : jl; p_frame : jl; p_point : jl; p_color : jl) return jl is
+impure function \NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color\(this : jl; p_frame : jl; p_point : jl; p_color : jl) return jl is
     variable l_frame : jl;
     variable l_point : jl;
     variable l_color : jl;
@@ -67,7 +67,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \NoImageComparatorConstraints__m_isImageValid_1__pO\(this : jl; p_bufferedImage : jl) return jl is
+impure function \NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage\(this : jl; p_bufferedImage : jl) return jl is
     variable l_bufferedImage : jl;
 begin
     l_bufferedImage := p_bufferedImage;

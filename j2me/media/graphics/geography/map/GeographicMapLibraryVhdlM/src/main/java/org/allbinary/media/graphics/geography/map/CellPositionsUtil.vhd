@@ -49,7 +49,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \CellPositionsUtil__uset_surroundArray\(this, jr_arrayOf(jl_vec'(jr_arrayOf(jl_vec'(((-1)), ((-1)))), jr_arrayOf(jl_vec'(0, ((-1)))), jr_arrayOf(jl_vec'(1, ((-1)))), jr_arrayOf(jl_vec'(((-1)), 1)), jr_arrayOf(jl_vec'(0, 1)), jr_arrayOf(jl_vec'(1, 1)), jr_arrayOf(jl_vec'(1, 0)), jr_arrayOf(jl_vec'(((-1)), 0)))));
+    jdisc := \CellPositionsUtil__uset_surroundArray\(this, jr_arrayOf(jl_vec'(jr_arrayOf(jl_vec'((-1), (-1))), jr_arrayOf(jl_vec'(0, (-1))), jr_arrayOf(jl_vec'(1, (-1))), jr_arrayOf(jl_vec'((-1), 1)), jr_arrayOf(jl_vec'(0, 1)), jr_arrayOf(jl_vec'(1, 1)), jr_arrayOf(jl_vec'(1, 0)), jr_arrayOf(jl_vec'((-1), 0)))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -83,7 +83,7 @@ begin
     return \CellPositionsUtil__sget_instance\;
     return 0;
 end function;
-impure function \CellPositionsUtil__m_getAll_5__pOOIIO\(this : jl; p_geographicMapInterface : jl; p_topRightGeographicMapCellPosition : jl; p_columns : jl; p_rows : jl; p_reusableList : jl) return jl is
+impure function \CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList\(this : jl; p_geographicMapInterface : jl; p_topRightGeographicMapCellPosition : jl; p_columns : jl; p_rows : jl; p_reusableList : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_topRightGeographicMapCellPosition : jl;
     variable l_columns : jl;
@@ -120,14 +120,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (((l_columns > 1) and (l_lastColumn > jm_getColumns_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))) or ((l_rows > 1) and (l_lastRow > jm_getRows_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))) then
+    if ((((l_columns > 1) and (l_lastColumn > jm_getColumns_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))) or (((l_rows > 1) and (l_lastRow > jm_getRows_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))))) then
         return l_reusableList;
     end if;
     l_rowIndex := 0;
     jfirst_N69417 := true;
     loop
         if (not jfirst_N69417) then
-            l_rowIndex := ji((l_rowIndex + 1));
+            l_rowIndex := ji(l_rowIndex + 1);
         end if;
         jfirst_N69417 := false;
         if (not (l_rowIndex < l_rows)) then
@@ -137,7 +137,7 @@ begin
         jfirst_N69425 := true;
         loop
             if (not jfirst_N69425) then
-                l_columnIndex := ji((l_columnIndex + 1));
+                l_columnIndex := ji(l_columnIndex + 1);
             end if;
             jfirst_N69425 := false;
             if (not (l_columnIndex < l_columns)) then
@@ -147,7 +147,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_reusableList, l_geographicMapCellPosition);
+            jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_geographicMapCellPosition);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -162,7 +162,7 @@ begin
     return l_reusableList;
     return 0;
 end function;
-impure function \CellPositionsUtil__m_getAllSurrounding_3__pOOO\(this : jl; p_geographicMapInterface : jl; p_occupyList : jl; p_reusableList : jl) return jl is
+impure function \CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList\(this : jl; p_geographicMapInterface : jl; p_occupyList : jl; p_reusableList : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_occupyList : jl;
     variable l_reusableList : jl;
@@ -186,7 +186,7 @@ begin
     jfirst_N69957 := true;
     loop
         if (not jfirst_N69957) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N69957 := false;
         if (not (l_index >= 0)) then
@@ -204,7 +204,7 @@ begin
         jfirst_N70113 := true;
         loop
             if (not jfirst_N70113) then
-                l_index2 := ji((l_index2 - 1));
+                l_index2 := ji(l_index2 - 1);
             end if;
             jfirst_N70113 := false;
             if (not (l_index2 >= 0)) then
@@ -214,8 +214,8 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            if (jt(jnot(\jm_contains_1__hO\(l_reusableList, l_geographicMapCellPosition))) and jt(jnot(\jm_contains_1__hO\(l_occupyList, l_geographicMapCellPosition)))) then
-                jdisc := \jm_add_1__hO\(l_reusableList, l_geographicMapCellPosition);
+            if (jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(l_reusableList, l_geographicMapCellPosition))) and jt(jnot(\jm_contains_1__hO__xGeographicMapCellPosition\(l_occupyList, l_geographicMapCellPosition)))) then
+                jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableList, l_geographicMapCellPosition);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -231,7 +231,7 @@ begin
     return l_reusableList;
     return 0;
 end function;
-impure function \CellPositionsUtil__m_getAllSurroundingAt_3__pOOO\(this : jl; p_geographicMapInterface : jl; p_layerGeographicMapCellPosition : jl; p_reusableSurroundingList : jl) return jl is
+impure function \CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList\(this : jl; p_geographicMapInterface : jl; p_layerGeographicMapCellPosition : jl; p_reusableSurroundingList : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_layerGeographicMapCellPosition : jl;
     variable l_reusableSurroundingList : jl;
@@ -265,7 +265,7 @@ begin
     jfirst_N70967 := true;
     loop
         if (not jfirst_N70967) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70967 := false;
         if (not (l_index < 8)) then
@@ -284,7 +284,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_reusableSurroundingList, l_geographicMapCellPosition);
+            jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_reusableSurroundingList, l_geographicMapCellPosition);
             if (jexc /= 0) then
                 exit;
             end if;

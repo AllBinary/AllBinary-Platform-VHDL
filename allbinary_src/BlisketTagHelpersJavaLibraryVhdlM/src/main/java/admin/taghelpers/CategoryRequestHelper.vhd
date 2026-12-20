@@ -171,12 +171,12 @@ begin
                 exit;
             end if;
             if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_TAGHELPER(\LogConfigTypeFactory__s_getInstance_0\))) then
-                jdisc := \jm_putF_3__hSOS\(\CategoryRequestHelper__uget_logUtil\(this), \XmlDocumentHelper__s_toString_1__hO\(l_document), this, jr_str("getXmlData()"));
+                jdisc := \jm_putF_3__hSOS\(\CategoryRequestHelper__uget_logUtil\(this), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document), this, jr_str("getXmlData()"));
                 if (jexc /= 0) then
                     exit;
                 end if;
             end if;
-            jdisc := \jm_setCategoryLoader_1__hO\(this, l_requestNode);
+            jdisc := \jm_setCategoryLoader_1__hO__xNode\(this, l_requestNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -188,7 +188,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \CategoryRequestHelper__uset_categoryInterface\(this, \jm_getRootInstanceFromNode_1__hO\(\StoreCategoryFactory__new_1\(\CategoryRequestHelper__uget_transformInfoInterface\(this)), l_categoryNode));
+            jdisc := \CategoryRequestHelper__uset_categoryInterface\(this, \jm_getRootInstanceFromNode_1__hO__xNode\(\StoreCategoryFactory__new_1\(\CategoryRequestHelper__uget_transformInfoInterface\(this)), l_categoryNode));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -217,7 +217,7 @@ begin
                         exit;
                     end if;
                 end if;
-                jdisc := \CategoryRequestHelper__uset_childCategoryInterface\(this, \jm_getInstance_1__hO\(\StoreCategoryFactory__new_1\(\CategoryRequestHelper__uget_transformInfoInterface\(this)), l_childCategoryNode));
+                jdisc := \CategoryRequestHelper__uset_childCategoryInterface\(this, \jm_getInstance_1__hO__xNode\(\StoreCategoryFactory__new_1\(\CategoryRequestHelper__uget_transformInfoInterface\(this)), l_childCategoryNode));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -252,7 +252,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryRequestHelper__m_setCategoryLoader_1__pO\(this : jl; p_requestNode : jl) return jl is
+impure function \CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode\(this : jl; p_requestNode : jl) return jl is
     variable l_requestNode : jl;
     variable l_storeNameNode : jl;
     variable l_storeName : jl;
@@ -266,7 +266,7 @@ begin
         return 0;
     end if;
     if (l_storeNameNode /= 0) then
-        l_storeName := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_storeNameNode);
+        l_storeName := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_storeNameNode);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -289,7 +289,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \CategoryRequestHelper__uset_categoryLoaderInterface\(this, \CategoryLoaderFactory__s_getInstance_1__hO\(l_storeCategoryFactory));
+            jdisc := \CategoryRequestHelper__uset_categoryLoaderInterface\(this, \CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory\(l_storeCategoryFactory));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -427,7 +427,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_xmlString := \XmlDocumentHelper__s_toString_1__hO\(l_document);
+        l_xmlString := \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document);
         if (jexc /= 0) then
             exit;
         end if;

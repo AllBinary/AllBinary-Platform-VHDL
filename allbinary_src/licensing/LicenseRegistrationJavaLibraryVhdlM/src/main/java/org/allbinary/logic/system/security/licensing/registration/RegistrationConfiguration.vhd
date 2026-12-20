@@ -156,7 +156,7 @@ impure function \RegistrationConfiguration__m_write_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_fileInputStreamFactory : jl;
     variable l_fileOutputStream : jl;
-    variable jsave_N71475 : jl;
+    variable jsave_N71595 : jl;
 begin
     l_dataOutputStream := 0;
     loop
@@ -186,14 +186,14 @@ begin
         end if;
         exit;
     end loop;
-    jsave_N71475 := jexc;
+    jsave_N71595 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_dataOutputStream);
+    jdisc := \jm_close_1__hO__xAbDataOutputStream\(\StreamUtil__s_getInstance_0\, l_dataOutputStream);
     if (jexc /= 0) then
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N71475;
+        jexc := jsave_N71595;
     end if;
     if (jexc /= 0) then
         return 0;

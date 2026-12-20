@@ -70,7 +70,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setInputAutomationModuleInterfaceArray_1__hA\(this, l_inputAutomationModuleInterfaceArray);
+        jdisc := \jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA\(this, l_inputAutomationModuleInterfaceArray);
         if (jexc /= 0) then
             exit;
         end if;

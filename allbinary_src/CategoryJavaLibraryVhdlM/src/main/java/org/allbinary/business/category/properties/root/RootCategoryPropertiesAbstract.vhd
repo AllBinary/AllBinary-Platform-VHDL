@@ -83,7 +83,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO\(this : jl; p_value : jl) return jl is
+impure function \RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -132,7 +132,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO\(this : jl; p_categoryHierarchyInterface : jl) return jl is
+impure function \RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface\(this : jl; p_categoryHierarchyInterface : jl) return jl is
     variable l_categoryHierarchyInterface : jl;
     variable jdisc : jl;
 begin
@@ -143,7 +143,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RootCategoryPropertiesAbstract__m_getPath_1__pO\(this : jl; p_categoryHierarchyInterface : jl) return jl is
+impure function \RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface\(this : jl; p_categoryHierarchyInterface : jl) return jl is
     variable l_categoryHierarchyInterface : jl;
 begin
     l_categoryHierarchyInterface := p_categoryHierarchyInterface;
@@ -195,7 +195,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

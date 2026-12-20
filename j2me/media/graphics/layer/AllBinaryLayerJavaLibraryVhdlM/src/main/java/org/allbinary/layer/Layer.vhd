@@ -175,7 +175,7 @@ begin
     return \Layer__uget_visible\(this);
     return 0;
 end function;
-impure function \Layer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \Layer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_commonStrings : jl;
     variable l_canvasStrings : jl;
@@ -224,7 +224,7 @@ begin
     jdisc := \Layer__uset_height\(this, l_height);
     return 0;
 end function;
-impure function \Layer__m_toStringAppend_1__pO\(this : jl; p_stringBuffer : jl) return jl is
+impure function \Layer__m_toStringAppend_1__pO__xStringMaker\(this : jl; p_stringBuffer : jl) return jl is
     variable l_stringBuffer : jl;
 begin
     l_stringBuffer := p_stringBuffer;

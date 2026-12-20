@@ -46,7 +46,7 @@ begin
         return 0;
     end if;
     jdisc := \BooleanFileVisitor__initFields\(this);
-    jdisc := \jm_setFilterStringBasicArrayList_1__hO\(this, l_filterStringBasicArrayList);
+    jdisc := \jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList\(this, l_filterStringBasicArrayList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -68,14 +68,14 @@ begin
     end if;
     return this;
 end function;
-impure function \BooleanFileVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \BooleanFileVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
-    return \jm_visit_1__hO\(this, l_anyType);
+    return \jm_visit_1__hO__xAbFile\(this, l_anyType);
     return 0;
 end function;
-impure function \BooleanFileVisitor__m_visit_1__pO\(this : jl; p_file : jl) return jl is
+impure function \BooleanFileVisitor__m_visit_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable l_list : jl;
     variable l_size : jl;
@@ -97,7 +97,7 @@ begin
     jfirst_N68408 := true;
     loop
         if (not jfirst_N68408) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68408 := false;
         if (not (l_index < l_size)) then
@@ -107,7 +107,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(jm_booleanValue_0(\jm_visit_2__hOS\(this, l_file, l_nextFileFilterString))) then
+        if jt(jm_booleanValue_0(\jm_visit_2__hOS__xAbFile_String\(this, l_file, l_nextFileFilterString))) then
             return 1;
         end if;
     end loop;
@@ -122,7 +122,7 @@ begin
     return \BooleanFileVisitor__uget_filterStringBasicArrayList\(this);
     return 0;
 end function;
-impure function \BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO\(this : jl; p_filterStringBasicArrayList : jl) return jl is
+impure function \BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList\(this : jl; p_filterStringBasicArrayList : jl) return jl is
     variable l_filterStringBasicArrayList : jl;
     variable jdisc : jl;
 begin
@@ -130,7 +130,7 @@ begin
     jdisc := \BooleanFileVisitor__uset_filterStringBasicArrayList\(this, l_filterStringBasicArrayList);
     return 0;
 end function;
-impure function \BooleanFileVisitor__m_visit_2__pOS\(this : jl; p_file : jl; p_fileNameString : jl) return jl is
+impure function \BooleanFileVisitor__m_visit_2__pOS__xAbFile_String\(this : jl; p_file : jl; p_fileNameString : jl) return jl is
     variable l_file : jl;
     variable l_fileNameString : jl;
 begin

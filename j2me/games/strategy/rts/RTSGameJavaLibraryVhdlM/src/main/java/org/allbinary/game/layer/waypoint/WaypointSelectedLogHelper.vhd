@@ -87,7 +87,7 @@ begin
     return \WaypointSelectedLogHelper__sget_instanceC\;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_advancedRTSGameLayer : jl;
     variable l_stringBuffer : jl;
@@ -127,7 +127,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_advancedRTSGameLayer : jl;
     variable l_stringBuffer : jl;
@@ -167,7 +167,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl; p_list : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl; p_list : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_advancedRTSGameLayer : jl;
     variable l_list : jl;
@@ -189,7 +189,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_list));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xBasicArrayList\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_list));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -199,7 +199,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_index : jl; p_rtsLayer : jl; p_waypointName : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_index : jl; p_rtsLayer : jl; p_waypointName : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_index : jl;
     variable l_rtsLayer : jl;
@@ -245,7 +245,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_index : jl; p_rtsLayer : jl; p_waypointName : jl; p_list : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_index : jl; p_rtsLayer : jl; p_waypointName : jl; p_list : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_index : jl;
     variable l_rtsLayer : jl;
@@ -287,7 +287,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_list));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xBasicArrayList\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_list));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -297,7 +297,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_pathsList : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_pathsList : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_pathsList : jl;
     variable l_size : jl;
@@ -334,7 +334,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_pathsList));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xBasicArrayList\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_pathsList));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -344,7 +344,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -355,7 +355,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_needToMove_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_unitWaypointBehavior : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_unitWaypointBehavior : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_unitWaypointBehavior : jl;
     variable jdisc : jl;
@@ -368,7 +368,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable jdisc : jl;
 begin
@@ -379,7 +379,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_existingCurrentPathGeographicMapCellPosition : jl; p_currentPathGeographicMapCellPosition : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_existingCurrentPathGeographicMapCellPosition : jl; p_currentPathGeographicMapCellPosition : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_existingCurrentPathGeographicMapCellPosition : jl;
     variable l_currentPathGeographicMapCellPosition : jl;
@@ -389,14 +389,14 @@ begin
     l_existingCurrentPathGeographicMapCellPosition := p_existingCurrentPathGeographicMapCellPosition;
     l_currentPathGeographicMapCellPosition := p_currentPathGeographicMapCellPosition;
     if (l_existingCurrentPathGeographicMapCellPosition = 0) then
-        jdisc := \jm_putF_3__hSOS\(\WaypointSelectedLogHelper__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" currentPathGeographicMapCellPosition: ")), \jm_toString_1__hO\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_currentPathGeographicMapCellPosition))), this, jr_str("setCurrentPathGeographicMapCellPosition"));
+        jdisc := \jm_putF_3__hSOS\(\WaypointSelectedLogHelper__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" currentPathGeographicMapCellPosition: ")), \jm_toString_1__hO__xGeographicMapCellPosition\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_currentPathGeographicMapCellPosition))), this, jr_str("setCurrentPathGeographicMapCellPosition"));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_existingNextUnvisitedPathGeographicMapCellPosition : jl; p_nextUnvisitedPathGeographicMapCellPosition : jl) return jl is
+impure function \WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_existingNextUnvisitedPathGeographicMapCellPosition : jl; p_nextUnvisitedPathGeographicMapCellPosition : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_existingNextUnvisitedPathGeographicMapCellPosition : jl;
     variable l_nextUnvisitedPathGeographicMapCellPosition : jl;
@@ -406,7 +406,7 @@ begin
     l_existingNextUnvisitedPathGeographicMapCellPosition := p_existingNextUnvisitedPathGeographicMapCellPosition;
     l_nextUnvisitedPathGeographicMapCellPosition := p_nextUnvisitedPathGeographicMapCellPosition;
     if (l_existingNextUnvisitedPathGeographicMapCellPosition /= l_nextUnvisitedPathGeographicMapCellPosition) then
-        jdisc := \jm_putF_3__hSOS\(\WaypointSelectedLogHelper__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" nextUnvisitedPathGeographicMapCellPosition: ")), \jm_toString_1__hO\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_str("setNextUnvisitedPathGeographicMapCellPosition"));
+        jdisc := \jm_putF_3__hSOS\(\WaypointSelectedLogHelper__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" nextUnvisitedPathGeographicMapCellPosition: ")), \jm_toString_1__hO__xGeographicMapCellPosition\(\WaypointSelectedLogHelper__uget_stringUtil\(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_str("setNextUnvisitedPathGeographicMapCellPosition"));
         if (jexc /= 0) then
             return 0;
         end if;

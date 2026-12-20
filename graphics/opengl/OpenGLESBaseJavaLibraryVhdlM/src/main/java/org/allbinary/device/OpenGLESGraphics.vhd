@@ -48,13 +48,13 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLESGraphics__m_updateGL_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLESGraphics__m_updateGL_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
 begin
     l_gl := p_gl;
     return 0;
 end function;
-impure function \OpenGLESGraphics__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLESGraphics__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
 begin
     l_gl := p_gl;
@@ -81,7 +81,7 @@ begin
     return \OpenGLESGraphics__uget_gl\(this);
     return 0;
 end function;
-impure function \OpenGLESGraphics__m_setFontDebug_2__pOO\(this : jl; p_font : jl; p_fontDebug : jl) return jl is
+impure function \OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase\(this : jl; p_font : jl; p_fontDebug : jl) return jl is
     variable l_font : jl;
     variable l_fontDebug : jl;
     variable jdisc : jl;

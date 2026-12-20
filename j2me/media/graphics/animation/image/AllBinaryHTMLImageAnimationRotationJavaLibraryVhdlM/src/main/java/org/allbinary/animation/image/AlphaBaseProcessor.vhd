@@ -73,7 +73,7 @@ begin
     return \AlphaBaseProcessor__sget_instance\;
     return 0;
 end function;
-impure function \AlphaBaseProcessor__m_setAlpha_4__pOOOI\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_alpha : jl) return jl is
+impure function \AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int\(this : jl; p_imageModifierUtil : jl; p_originalImage : jl; p_imageToShow : jl; p_alpha : jl) return jl is
     variable l_imageModifierUtil : jl;
     variable l_originalImage : jl;
     variable l_imageToShow : jl;

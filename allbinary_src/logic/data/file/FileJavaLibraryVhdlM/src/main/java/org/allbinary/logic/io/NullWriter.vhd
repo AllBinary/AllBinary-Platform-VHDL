@@ -72,7 +72,7 @@ begin
     l_c := p_c;
     return 0;
 end function;
-impure function \NullWriter__m_write_3__pAII\(this : jl; p_cbuf : jl; p_off : jl; p_len : jl) return jl is
+impure function \NullWriter__m_write_3__pAII__xcharA_int_int\(this : jl; p_cbuf : jl; p_off : jl; p_len : jl) return jl is
     variable l_cbuf : jl;
     variable l_off : jl;
     variable l_len : jl;

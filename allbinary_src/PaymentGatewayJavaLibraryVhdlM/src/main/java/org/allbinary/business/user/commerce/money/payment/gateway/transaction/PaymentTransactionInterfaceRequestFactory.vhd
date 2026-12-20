@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable l_httpTransformInfoInterface : jl;
     variable l_pageContext : jl;
@@ -118,7 +118,7 @@ begin
             exit;
         end if;
         if ((l_command /= 0) and (\jm_compareTo_1__hS\(l_command, \GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR\) = 0)) then
-            return \jm_generateFromTestData_1__hO\(this, l_transformInfoInterface);
+            return \jm_generateFromTestData_1__hO__xTransformInfoInterface\(this, l_transformInfoInterface);
         else
             l_propertiesHashMap := jm_getPropertiesHashMap_0(l_httpTransformInfoInterface);
             if (jexc /= 0) then
@@ -160,7 +160,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setPaymentInfo_1__hO\(l_orderReview, l_orderPaymentInfo);
+            jdisc := \jm_setPaymentInfo_1__hO__xPayment\(l_orderReview, l_orderPaymentInfo);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -170,7 +170,7 @@ begin
                     exit;
                 end if;
             end if;
-            l_paymentTransactionInterface := \jm_getInstance_1__hO\(\PaymentTransactionInterfaceFactory__s_getInstance_0\, l_orderReview);
+            l_paymentTransactionInterface := \jm_getInstance_1__hO__xOrderHistory\(\PaymentTransactionInterfaceFactory__s_getInstance_0\, l_orderReview);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -197,7 +197,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable l_httpTransformInfoInterface : jl;
     variable l_propertiesHashMap : jl;
@@ -424,11 +424,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setTotal_1__hO\(l_orderReview, \Money__new_1\(l_amount));
+            jdisc := \jm_setTotal_1__hO__xMoney\(l_orderReview, \Money__new_1\(l_amount));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setBillingAddress_1__hO\(l_orderReview, l_streetAddress);
+            jdisc := \jm_setBillingAddress_1__hO__xStreetAddress\(l_orderReview, l_streetAddress);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -438,11 +438,11 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_setPaymentInfo_1__hO\(l_orderReview, l_payment);
+        jdisc := \jm_setPaymentInfo_1__hO__xPayment\(l_orderReview, l_payment);
         if (jexc /= 0) then
             exit;
         end if;
-        l_paymentTransactionInterface := \jm_getInstance_1__hO\(\PaymentTransactionInterfaceFactory__s_getInstance_0\, l_orderReview);
+        l_paymentTransactionInterface := \jm_getInstance_1__hO__xOrderHistory\(\PaymentTransactionInterfaceFactory__s_getInstance_0\, l_orderReview);
         if (jexc /= 0) then
             exit;
         end if;

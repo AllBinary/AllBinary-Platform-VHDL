@@ -71,7 +71,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseServiceReference__m_compareTo_1__pO\(this : jl; p_o : jl) return jl is
+impure function \BaseServiceReference__m_compareTo_1__pO__xAny\(this : jl; p_o : jl) return jl is
     variable l_o : jl;
     variable jdisc : jl;
 begin

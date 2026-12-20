@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;

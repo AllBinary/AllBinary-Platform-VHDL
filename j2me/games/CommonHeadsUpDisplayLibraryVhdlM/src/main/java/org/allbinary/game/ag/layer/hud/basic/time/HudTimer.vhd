@@ -30,7 +30,7 @@ end function;
 impure function \HudTimer__initFields\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \HudTimer__uset_startTime\(this, ((-1)));
+    jdisc := \HudTimer__uset_startTime\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;

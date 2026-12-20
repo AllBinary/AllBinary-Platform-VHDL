@@ -105,7 +105,7 @@ begin
     if (l_x > 550) then
         l_x := 550;
     end if;
-    jdisc := \jm_setLayout_1__hO\(jm_getContentPane_0(l_error), \GridLayout__new_2\(1, 1));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(jm_getContentPane_0(l_error), \GridLayout__new_2\(1, 1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -115,7 +115,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getContentPane_0(l_error), \JScrollPane__new_1\(\JTextArea__new_1\(l_msg)));
+        jdisc := \jm_add_1__hO__xJScrollPane\(jm_getContentPane_0(l_error), \JScrollPane__new_1\(\JTextArea__new_1\(l_msg)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -125,7 +125,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getContentPane_0(l_error), \JScrollPane__new_1\(\JLabel__new_1\(l_msg)));
+        jdisc := \jm_add_1__hO__xJScrollPane\(jm_getContentPane_0(l_error), \JScrollPane__new_1\(\JLabel__new_1\(l_msg)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -136,7 +136,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GuiLog__m_put_3__pSOS\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl) return jl is
+impure function \GuiLog__m_put_3__pSOS__xString_Any_String\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl) return jl is
     variable l_specialMessage : jl;
     variable l_anyType : jl;
     variable l_functionName : jl;
@@ -147,7 +147,7 @@ begin
     return \jm_put_4__hSOSN\(this, l_specialMessage, l_anyType, l_functionName, 0);
     return 0;
 end function;
-impure function \GuiLog__m_put_4__pSOSO\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl; p_exception : jl) return jl is
+impure function \GuiLog__m_put_4__pSOSO__xString_Any_String_Exception\(this : jl; p_specialMessage : jl; p_anyType : jl; p_functionName : jl; p_exception : jl) return jl is
     variable l_specialMessage : jl;
     variable l_anyType : jl;
     variable l_functionName : jl;
@@ -161,7 +161,7 @@ begin
     l_functionName := p_functionName;
     l_exception := p_exception;
     loop
-        l_data := \jm_get_4__hSSSO\(\GuiLog__uget_logFormatUtil\(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception);
+        l_data := \jm_get_4__hSSSO__xString_String_String_Exception\(\GuiLog__uget_logFormatUtil\(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception);
         if (jexc /= 0) then
             exit;
         end if;
@@ -201,7 +201,7 @@ begin
     return \jm_put_4__hSSSN\(this, l_specialMessage, l_className, l_functionName, 0);
     return 0;
 end function;
-impure function \GuiLog__m_put_4__pSSSO\(this : jl; p_specialMessage : jl; p_className : jl; p_functionName : jl; p_exception : jl) return jl is
+impure function \GuiLog__m_put_4__pSSSO__xString_String_String_Exception\(this : jl; p_specialMessage : jl; p_className : jl; p_functionName : jl; p_exception : jl) return jl is
     variable l_specialMessage : jl;
     variable l_className : jl;
     variable l_functionName : jl;
@@ -215,7 +215,7 @@ begin
     l_functionName := p_functionName;
     l_exception := p_exception;
     loop
-        l_data := \jm_get_4__hSSSO\(\GuiLog__uget_logFormatUtil\(this), l_specialMessage, l_className, l_functionName, l_exception);
+        l_data := \jm_get_4__hSSSO__xString_String_String_Exception\(\GuiLog__uget_logFormatUtil\(this), l_specialMessage, l_className, l_functionName, l_exception);
         if (jexc /= 0) then
             exit;
         end if;

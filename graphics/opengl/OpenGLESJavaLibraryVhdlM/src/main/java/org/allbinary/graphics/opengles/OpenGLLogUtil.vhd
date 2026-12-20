@@ -73,7 +73,7 @@ begin
     return \OpenGLLogUtil__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLLogUtil__m_logError_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLLogUtil__m_logError_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_error : jl;
     variable l_stringBuffer : jl;
@@ -107,7 +107,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_glGetIntegerv_3__hIAI\(l_gl, \GL10__sget_GL_MAX_TEXTURE_SIZE\, l_maxTextureSize, 0);
+            jdisc := \jm_glGetIntegerv_3__hIAI__xint_intA_int\(l_gl, \GL10__sget_GL_MAX_TEXTURE_SIZE\, l_maxTextureSize, 0);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -130,7 +130,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLLogUtil__m_logError_2__pOO\(this : jl; p_gl : jl; p_image : jl) return jl is
+impure function \OpenGLLogUtil__m_logError_2__pOO__xGL10_Image\(this : jl; p_gl : jl; p_image : jl) return jl is
     variable l_gl : jl;
     variable l_image : jl;
     variable l_error : jl;
@@ -166,7 +166,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_glGetIntegerv_3__hIAI\(l_gl, \GL10__sget_GL_MAX_TEXTURE_SIZE\, l_maxTextureSize, 0);
+            jdisc := \jm_glGetIntegerv_3__hIAI__xint_intA_int\(l_gl, \GL10__sget_GL_MAX_TEXTURE_SIZE\, l_maxTextureSize, 0);
             if (jexc /= 0) then
                 return 0;
             end if;

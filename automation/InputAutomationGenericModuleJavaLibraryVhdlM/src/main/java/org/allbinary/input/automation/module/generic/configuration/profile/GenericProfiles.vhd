@@ -116,7 +116,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_length := \jm_read_1__hA\(l_idFile, l_bytes);
+        l_length := \jm_read_1__hA__xbyteA\(l_idFile, l_bytes);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -179,11 +179,11 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfiles__m_initProfiles_1__pO\(this : jl; p_node : jl) return jl is
+impure function \GenericProfiles__m_initProfiles_1__pO__xNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N71762 : boolean;
+    variable jfirst_N73060 : boolean;
     variable l_profileNameNode : jl;
     variable l_genericProfile : jl;
     variable jdisc : jl;
@@ -194,12 +194,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71762 := true;
+    jfirst_N73060 := true;
     loop
-        if (not jfirst_N71762) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73060) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71762 := false;
+        jfirst_N73060 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -212,7 +212,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_put_2__hSO\(\GenericProfiles__uget_hashMap\(this), jm_getName_0(l_genericProfile), l_genericProfile);
+            jdisc := \jm_put_2__hSO__xString_GenericProfile\(\GenericProfiles__uget_hashMap\(this), jm_getName_0(l_genericProfile), l_genericProfile);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -261,7 +261,7 @@ impure function \GenericProfiles__m_add_1__pS\(this : jl; p_name : jl) return jl
     variable jdisc : jl;
 begin
     l_name := p_name;
-    jdisc := \jm_put_2__hSO\(\GenericProfiles__uget_hashMap\(this), l_name, \GenericProfile__new_1\(l_name));
+    jdisc := \jm_put_2__hSO__xString_GenericProfile\(\GenericProfiles__uget_hashMap\(this), l_name, \GenericProfile__new_1\(l_name));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -302,14 +302,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfiles__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GenericProfiles__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_set : jl;
     variable l_nameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73066 : boolean;
+    variable jfirst_N74364 : boolean;
     variable l_genericProfile : jl;
     variable jdisc : jl;
 begin
@@ -328,20 +328,20 @@ begin
     end if;
     l_size := jr_alen(l_nameArray);
     l_index := 0;
-    jfirst_N73066 := true;
+    jfirst_N74364 := true;
     loop
-        if (not jfirst_N73066) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74364) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73066 := false;
+        jfirst_N74364 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        l_genericProfile := \jm_get_1__hO\(\GenericProfiles__uget_hashMap\(this), jr_aget(l_nameArray, l_index));
+        l_genericProfile := \jm_get_1__hO__xString\(\GenericProfiles__uget_hashMap\(this), jr_aget(l_nameArray, l_index));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_genericProfile, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_genericProfile, l_document));
         if (jexc /= 0) then
             exit;
         end if;
@@ -361,11 +361,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \jm_toXmlNode_1__hO\(this, l_document);
+    l_node := \jm_toXmlNode_1__hO__xDocument\(this, l_document);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_document, l_node);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_document, l_node);
     if (jexc /= 0) then
         return 0;
     end if;

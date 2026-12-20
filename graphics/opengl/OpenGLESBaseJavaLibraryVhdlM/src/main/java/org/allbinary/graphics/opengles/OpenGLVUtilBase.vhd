@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLVUtilBase__m_glTexEnvix_4__pOIII\(this : jl; p_gl : jl; p_target : jl; p_pname : jl; p_param : jl) return jl is
+impure function \OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int\(this : jl; p_gl : jl; p_target : jl; p_pname : jl; p_param : jl) return jl is
     variable l_gl : jl;
     variable l_target : jl;
     variable l_pname : jl;
@@ -63,7 +63,7 @@ begin
     l_param := p_param;
     return 0;
 end function;
-impure function \OpenGLVUtilBase__m_glTexParameterix_4__pOIII\(this : jl; p_gl : jl; p_target : jl; p_pname : jl; p_param : jl) return jl is
+impure function \OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int\(this : jl; p_gl : jl; p_target : jl; p_pname : jl; p_param : jl) return jl is
     variable l_gl : jl;
     variable l_target : jl;
     variable l_pname : jl;
@@ -75,7 +75,7 @@ begin
     l_param := p_param;
     return 0;
 end function;
-impure function \OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ\(this : jl; p_gl : jl; p_textureId : jl; p_target : jl; p_generateMipMap : jl) return jl is
+impure function \OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean\(this : jl; p_gl : jl; p_textureId : jl; p_target : jl; p_generateMipMap : jl) return jl is
     variable l_gl : jl;
     variable l_textureId : jl;
     variable l_target : jl;

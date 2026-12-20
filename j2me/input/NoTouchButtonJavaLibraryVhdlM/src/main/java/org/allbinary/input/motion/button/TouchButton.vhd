@@ -92,12 +92,12 @@ begin
     end if;
     return this;
 end function;
-impure function \TouchButton__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TouchButton__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paintXY_3__hOII\(\TouchButton__uget_animationInterface\(this), l_graphics, \TouchButton__uget_animationX\(this), \TouchButton__uget_animationY\(this));
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\TouchButton__uget_animationInterface\(this), l_graphics, \TouchButton__uget_animationX\(this), \TouchButton__uget_animationY\(this));
     if (jexc /= 0) then
         return 0;
     end if;

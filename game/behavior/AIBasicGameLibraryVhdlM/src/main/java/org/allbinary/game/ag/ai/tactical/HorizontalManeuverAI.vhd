@@ -63,7 +63,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HorizontalManeuverAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_ownerLayerInterface : jl;
     variable l_x : jl;
@@ -138,7 +138,7 @@ impure function \HorizontalManeuverAI__m_accelerate_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (\HorizontalManeuverAI__uget_currentSpeed\(this) < 20) then
-        jdisc := \HorizontalManeuverAI__uset_currentSpeed\(this, ji((\HorizontalManeuverAI__uget_currentSpeed\(this) + 1)));
+        jdisc := \HorizontalManeuverAI__uset_currentSpeed\(this, ji(\HorizontalManeuverAI__uget_currentSpeed\(this) + 1));
     end if;
     return 0;
 end function;

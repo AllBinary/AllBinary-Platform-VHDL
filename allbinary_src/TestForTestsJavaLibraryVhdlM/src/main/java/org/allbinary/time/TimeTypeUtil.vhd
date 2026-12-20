@@ -90,14 +90,14 @@ begin
     return 0;
 end function;
 impure function \TimeTypeUtil__m_getNightOrDay_0\(this : jl) return jl is
-    variable jtmp1 : jl;
+    variable jtmp_N66815 : jl;
 begin
     if jt(jm_isNight_0(this)) then
-        jtmp1 := \TimeTypeUtil__uget_NIGHT\(this);
+        jtmp_N66815 := \TimeTypeUtil__uget_NIGHT\(this);
     else
-        jtmp1 := \TimeTypeUtil__uget_DAY\(this);
+        jtmp_N66815 := \TimeTypeUtil__uget_DAY\(this);
     end if;
-    return jtmp1;
+    return jtmp_N66815;
     return 0;
 end function;
 impure function \TimeTypeUtil__m_getHourOfDay_1__pL\(this : jl; p_timeInMillis : jl) return jl is
@@ -131,15 +131,15 @@ begin
 end function;
 impure function \TimeTypeUtil__m_getNightOrDay_1__pL\(this : jl; p_timeInMillis : jl) return jl is
     variable l_timeInMillis : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N67189 : jl;
 begin
     l_timeInMillis := p_timeInMillis;
     if jt(\jm_isNight_1__hL\(this, l_timeInMillis)) then
-        jtmp1 := \TimeTypeUtil__uget_NIGHT\(this);
+        jtmp_N67189 := \TimeTypeUtil__uget_NIGHT\(this);
     else
-        jtmp1 := \TimeTypeUtil__uget_DAY\(this);
+        jtmp_N67189 := \TimeTypeUtil__uget_DAY\(this);
     end if;
-    return jtmp1;
+    return jtmp_N67189;
     return 0;
 end function;
 

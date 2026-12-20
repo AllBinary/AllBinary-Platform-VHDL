@@ -83,7 +83,7 @@ begin
     end if;
     loop
         loop
-            jdisc := \Security__s_addProvider_1__hO\(\BouncyCastleProvider__new_0\);
+            jdisc := \Security__s_addProvider_1__hO__xBouncyCastleProvider\(\BouncyCastleProvider__new_0\);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -104,7 +104,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_keySpec := \jm_getInstance_2__hSA\(\KeySpecFactory__s_getInstance_0\, \AbCrypt__uget_algorithm\(this), l_key);
+        l_keySpec := \jm_getInstance_2__hSA__xString_byteA\(\KeySpecFactory__s_getInstance_0\, \AbCrypt__uget_algorithm\(this), l_key);
         if (jexc /= 0) then
             exit;
         end if;
@@ -112,7 +112,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_secretKey := \jm_generateSecret_1__hO\(l_keyFactory, l_keySpec);
+        l_secretKey := \jm_generateSecret_1__hO__xKeySpec\(l_keyFactory, l_keySpec);
         if (jexc /= 0) then
             exit;
         end if;
@@ -139,14 +139,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbCrypt__m_encrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \AbCrypt__m_encrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable l_e : jl;
     variable jdisc : jl;
 begin
     l_array := p_array;
     loop
-        return \jm_encrypt_1__hA\(\AbCrypt__uget_secretComposite\(this), l_array);
+        return \jm_encrypt_1__hA__xbyteA\(\AbCrypt__uget_secretComposite\(this), l_array);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -163,14 +163,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbCrypt__m_decrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \AbCrypt__m_decrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable l_e : jl;
     variable jdisc : jl;
 begin
     l_array := p_array;
     loop
-        return \jm_decrypt_1__hA\(\AbCrypt__uget_secretComposite\(this), l_array);
+        return \jm_decrypt_1__hA__xbyteA\(\AbCrypt__uget_secretComposite\(this), l_array);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TaxFactory__m_getInstance_2__pOO\(this : jl; p_abeClientInformation : jl; p_storeFrontInterface : jl) return jl is
+impure function \TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface\(this : jl; p_abeClientInformation : jl; p_storeFrontInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_storeFrontInterface : jl;
     variable l_stringBuffer : jl;
@@ -99,7 +99,7 @@ impure function \TaxFactory__m_getInstance_2__pOO\(this : jl; p_abeClientInforma
     variable l_document : jl;
     variable l_taxNameNodeList : jl;
     variable l_index : jl;
-    variable jfirst_N73078 : boolean;
+    variable jfirst_N74206 : boolean;
     variable l_node : jl;
     variable l_nodeList : jl;
     variable l_classNameNode : jl;
@@ -151,7 +151,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_data := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath);
+    l_data := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -164,12 +164,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73078 := true;
+    jfirst_N74206 := true;
     loop
-        if (not jfirst_N73078) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74206) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73078 := false;
+        jfirst_N74206 := false;
         if (not (l_index < jm_getLength_0(l_taxNameNodeList))) then
             exit;
         end if;
@@ -182,16 +182,16 @@ begin
             exit;
         end if;
         if (l_nodeList /= 0) then
-            l_classNameNode := \DomSearchHelper__s_getNode_2__hSO\(\DynamicObjectData__sget_NAME\, l_nodeList);
+            l_classNameNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(\DynamicObjectData__sget_NAME\, l_nodeList);
             if (jexc /= 0) then
                 exit;
             end if;
             if (l_classNameNode /= 0) then
-                l_className := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_classNameNode);
+                l_className := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_classNameNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                return \jm_getInstance_2__hOS\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, l_className);
+                return \jm_getInstance_2__hOS__xAbeClientInformationInterface_String\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, l_className);
             else
                 if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_TAX(\LogConfigTypeFactory__s_getInstance_0\))) then
                     jdisc := \jm_putF_3__hSOS\(\TaxFactory__uget_logUtil\(this), jr_str("Class Node Null"), this, jgetf_GET_INSTANCE(\TaxFactory__uget_commonStrings\(this)));

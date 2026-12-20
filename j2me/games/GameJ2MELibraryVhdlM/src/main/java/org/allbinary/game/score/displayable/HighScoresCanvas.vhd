@@ -133,7 +133,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_runTask_1__hO\(\SecondaryThreadPool__s_getInstance_0\, \HighScoreRunnable__new_1\(this));
+    jdisc := \jm_runTask_1__hO__xHighScoreRunnable\(\SecondaryThreadPool__s_getInstance_0\, \HighScoreRunnable__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -151,7 +151,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoresCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \HighScoresCanvas__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable jdisc : jl;
 begin
@@ -164,7 +164,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -196,26 +196,26 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \HighScoresCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\HighScoresCanvas__uget_colorFillPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\HighScoresCanvas__uget_colorFillPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\HighScoresCanvas__uget_paintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\HighScoresCanvas__uget_paintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     if (\HighScoresCanvas__uget_waitPaintable\(this) /= \HighScoresCanvas__uget_paintable\(this)) then
-        jdisc := \jm_paint_1__hO\(\HighScoresCanvas__uget_highScoresCanvasInputProcessor\(this), l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(\HighScoresCanvas__uget_highScoresCanvasInputProcessor\(this), l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    jdisc := \GameCommandCanvas__m_paint_1__hO\(this, l_graphics);
+    jdisc := \GameCommandCanvas__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -251,7 +251,7 @@ begin
     return \HighScoresCanvas__uget_highScoresPaintable\(this);
     return 0;
 end function;
-impure function \HighScoresCanvas__m_setHighScoresArray_1__pA\(this : jl; p_highScoresArray : jl) return jl is
+impure function \HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA\(this : jl; p_highScoresArray : jl) return jl is
     variable l_highScoresArray : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -269,7 +269,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_setHighScoresArray_1__hA\(\HighScoresCanvas__uget_highScoresHelper\(this), l_highScoresArray);
+        jdisc := \jm_setHighScoresArray_1__hA__xHighScoresA\(\HighScoresCanvas__uget_highScoresHelper\(this), l_highScoresArray);
         if (jexc /= 0) then
             exit;
         end if;
@@ -296,7 +296,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresCanvas__m_updateCommand_1__pO\(this : jl; p_command : jl) return jl is
+impure function \HighScoresCanvas__m_updateCommand_1__pO__xCommand\(this : jl; p_command : jl) return jl is
     variable l_command : jl;
     variable jdisc : jl;
     variable l_gameCommandsFactory : jl;
@@ -305,7 +305,7 @@ impure function \HighScoresCanvas__m_updateCommand_1__pO\(this : jl; p_command :
     variable l_highScoresArray : jl;
 begin
     l_command := p_command;
-    jdisc := \jm_putF_3__hSOS\(\HighScoresCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START(\HighScoresCanvas__uget_commonStrings\(this))), \jm_toString_1__hO\(\HighScoresCanvas__uget_stringUtil\(this), l_command))), this, jgetf_UPDATE(\HighScoresCanvas__uget_commonStrings\(this)));
+    jdisc := \jm_putF_3__hSOS\(\HighScoresCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START(\HighScoresCanvas__uget_commonStrings\(this))), \jm_toString_1__hO__xCommand\(\HighScoresCanvas__uget_stringUtil\(this), l_command))), this, jgetf_UPDATE(\HighScoresCanvas__uget_commonStrings\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -313,8 +313,8 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_isHighScoreCommand_1__hO\(\HighScoresCanvas__uget_highScoreCommandsFactory\(this), l_command)) then
-        l_index := \jm_getIndex_1__hO\(\HighScoresCanvas__uget_highScoreCommandsFactory\(this), l_command);
+    if jt(\jm_isHighScoreCommand_1__hO__xCommand\(\HighScoresCanvas__uget_highScoreCommandsFactory\(this), l_command)) then
+        l_index := \jm_getIndex_1__hO__xCommand\(\HighScoresCanvas__uget_highScoreCommandsFactory\(this), l_command);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -376,7 +376,7 @@ begin
     return \HighScoresCanvas__uget_gameInfo\(this);
     return 0;
 end function;
-impure function \HighScoresCanvas__m_setPaintable_1__pO\(this : jl; p_paintable : jl) return jl is
+impure function \HighScoresCanvas__m_setPaintable_1__pO__xPaintable\(this : jl; p_paintable : jl) return jl is
     variable l_paintable : jl;
     variable jdisc : jl;
 begin

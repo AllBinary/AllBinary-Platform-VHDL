@@ -121,7 +121,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \IndexedAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \IndexedAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -132,7 +132,7 @@ begin
     return \PrimitiveIntUtil__s_getArrayInstance_0\;
     return 0;
 end function;
-impure function \IndexedAnimation__m_setState_1__pO\(this : jl; p_indexedAnimation : jl) return jl is
+impure function \IndexedAnimation__m_setState_1__pO__xIndexedAnimation\(this : jl; p_indexedAnimation : jl) return jl is
     variable l_indexedAnimation : jl;
     variable jdisc : jl;
 begin

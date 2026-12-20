@@ -97,7 +97,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicGeographicMap__m_getCellPosition_2__pIO\(this : jl; p_direction : jl; p_oldGeographicMapCellPosition : jl) return jl is
+impure function \BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition\(this : jl; p_direction : jl; p_oldGeographicMapCellPosition : jl) return jl is
     variable l_direction : jl;
     variable l_oldGeographicMapCellPosition : jl;
     variable jcont_N69613 : boolean;
@@ -130,7 +130,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMap__m_getCellPositionNoThrow_2__pIO\(this : jl; p_direction : jl; p_oldGeographicMapCellPosition : jl) return jl is
+impure function \BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition\(this : jl; p_direction : jl; p_oldGeographicMapCellPosition : jl) return jl is
     variable l_direction : jl;
     variable l_oldGeographicMapCellPosition : jl;
     variable jcont_N70084 : boolean;
@@ -175,7 +175,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMap__m_isOfFourDirections_2__pOO\(this : jl; p_oldGeographicMapCellPosition : jl; p_newGeographicMapCellPosition : jl) return jl is
+impure function \BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_oldGeographicMapCellPosition : jl; p_newGeographicMapCellPosition : jl) return jl is
     variable l_oldGeographicMapCellPosition : jl;
     variable l_newGeographicMapCellPosition : jl;
     variable l_index : jl;
@@ -187,13 +187,13 @@ begin
     jfirst_N70866 := true;
     loop
         if (not jfirst_N70866) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70866 := false;
         if (not (l_index < 4)) then
             exit;
         end if;
-        if (l_newGeographicMapCellPosition = \jm_getCellPositionNoThrow_2__hIO\(this, l_index, l_oldGeographicMapCellPosition)) then
+        if (l_newGeographicMapCellPosition = \jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition\(this, l_index, l_oldGeographicMapCellPosition)) then
             return 1;
         end if;
     end loop;
@@ -267,7 +267,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMap__m_isOnMap_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_allBinaryTiledLayer : jl;
     variable l_i_column : jl;
@@ -293,7 +293,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO\(this : jl; p_x : jl; p_y : jl; p_x2 : jl; p_y2 : jl; p_geographicMapCellPositionList : jl) return jl is
+impure function \BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList\(this : jl; p_x : jl; p_y : jl; p_x2 : jl; p_y2 : jl; p_geographicMapCellPositionList : jl) return jl is
     variable l_x : jl;
     variable l_y : jl;
     variable l_x2 : jl;
@@ -343,7 +343,7 @@ begin
     jfirst_N72639 := true;
     loop
         if (not jfirst_N72639) then
-            l_columnIndex := ji((l_columnIndex + 1));
+            l_columnIndex := ji(l_columnIndex + 1);
         end if;
         jfirst_N72639 := false;
         if (not (l_columnIndex < l_i_columnMax)) then
@@ -353,7 +353,7 @@ begin
         jfirst_N72647 := true;
         loop
             if (not jfirst_N72647) then
-                l_rowIndex := ji((l_rowIndex + 1));
+                l_rowIndex := ji(l_rowIndex + 1);
             end if;
             jfirst_N72647 := false;
             if (not (l_rowIndex < l_i_rowMax)) then
@@ -376,7 +376,7 @@ begin
     return l_geographicMapCellPositionList;
     return 0;
 end function;
-impure function \BasicGeographicMap__m_getCellPositionsAt_3__pOAA\(this : jl; p_layer : jl; p_currentCellPositionArray : jl; p_cellPositionArray : jl) return jl is
+impure function \BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA\(this : jl; p_layer : jl; p_currentCellPositionArray : jl; p_cellPositionArray : jl) return jl is
     variable l_layer : jl;
     variable l_currentCellPositionArray : jl;
     variable l_cellPositionArray : jl;
@@ -414,7 +414,7 @@ begin
     jfirst_N73361 := true;
     loop
         if (not jfirst_N73361) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N73361 := false;
         if (not (l_index < l_size)) then
@@ -424,7 +424,7 @@ begin
         jfirst_N73369 := true;
         loop
             if (not jfirst_N73369) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N73369 := false;
             if (not (l_index2 < l_size2)) then
@@ -461,7 +461,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getCellTypeAt_1__hO\(this, l_cellPosition);
+    return \jm_getCellTypeAt_1__hO__xGeographicMapCellPosition\(this, l_cellPosition);
     return 0;
 end function;
 impure function \BasicGeographicMap__m_getGeographicMapCellPositionFactory_0\(this : jl) return jl is
@@ -510,11 +510,11 @@ begin
     return \SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI\(this, l_cellTypeId);
     return 0;
 end function;
-impure function \BasicGeographicMap__m_getCellTypeAt_1__pO\(this : jl; p_cellPosition : jl) return jl is
+impure function \BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition\(this : jl; p_cellPosition : jl) return jl is
     variable l_cellPosition : jl;
 begin
     l_cellPosition := p_cellPosition;
-    return \SimpleGeographicMap__m_getCellTypeAt_1__hO\(this, l_cellPosition);
+    return \SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition\(this, l_cellPosition);
     return 0;
 end function;
 impure function \BasicGeographicMap__m_getForegroundBasicColor_0\(this : jl) return jl is

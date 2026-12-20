@@ -104,7 +104,7 @@ impure function \AndroidServicesUtil__m_isServiceRunning_1__pS\(this : jl; p_nam
     variable l_serviceName : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77343 : boolean;
+    variable jfirst_N77671 : boolean;
     variable jdisc : jl;
 begin
     l_name := p_name;
@@ -124,12 +124,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N77343 := true;
+    jfirst_N77671 := true;
     loop
-        if (not jfirst_N77343) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77671) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77343 := false;
+        jfirst_N77671 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

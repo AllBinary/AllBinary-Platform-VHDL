@@ -73,7 +73,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RTSLayerCompositePaintable__m_update_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
@@ -102,7 +102,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerCompositePaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \RTSLayerCompositePaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin

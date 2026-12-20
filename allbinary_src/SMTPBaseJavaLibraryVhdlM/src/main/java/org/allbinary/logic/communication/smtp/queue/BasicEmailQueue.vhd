@@ -100,28 +100,28 @@ begin
     return \BasicEmailQueue__sget_basicEmailQueue\;
     return 0;
 end function;
-impure function \BasicEmailQueue__m_offer_1__pO\(this : jl; p_emailInterface : jl) return jl is
+impure function \BasicEmailQueue__m_offer_1__pO__xEmailInterface\(this : jl; p_emailInterface : jl) return jl is
     variable l_emailInterface : jl;
     variable jdisc : jl;
 begin
     l_emailInterface := p_emailInterface;
-    jdisc := \jm_offer_1__hO\(this, l_emailInterface);
+    jdisc := \jm_offer_1__hO__xAny\(this, l_emailInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_post_1__hO\(this, l_emailInterface);
+    jdisc := \jm_post_1__hO__xEmailInterface\(this, l_emailInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 1;
     return 0;
 end function;
-impure function \BasicEmailQueue__m_remove_1__pO\(this : jl; p_emailInterface : jl) return jl is
+impure function \BasicEmailQueue__m_remove_1__pO__xEmailInterface\(this : jl; p_emailInterface : jl) return jl is
     variable l_emailInterface : jl;
     variable jdisc : jl;
 begin
     l_emailInterface := p_emailInterface;
-    jdisc := \jm_remove_1__hO\(this, l_emailInterface);
+    jdisc := \jm_remove_1__hO__xAny\(this, l_emailInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -132,13 +132,13 @@ begin
     return 0;
     return 0;
 end function;
-impure function \BasicEmailQueue__m_post_1__pO\(this : jl; p_emailInterface : jl) return jl is
+impure function \BasicEmailQueue__m_post_1__pO__xEmailInterface\(this : jl; p_emailInterface : jl) return jl is
     variable l_emailInterface : jl;
     variable jdisc : jl;
 begin
     l_emailInterface := p_emailInterface;
-    if jt(\jm_send_1__hO\(this, l_emailInterface)) then
-        jdisc := \jm_remove_1__hO\(this, l_emailInterface);
+    if jt(\jm_send_1__hO__xEmailInterface\(this, l_emailInterface)) then
+        jdisc := \jm_remove_1__hO__xEmailInterface\(this, l_emailInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -152,7 +152,7 @@ end function;
 impure function \BasicEmailQueue__m_processAllUnsent_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69105 : boolean;
+    variable jfirst_N69207 : boolean;
     variable l_emailInterface : jl;
     variable jdisc : jl;
 begin
@@ -161,12 +161,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69105 := true;
+    jfirst_N69207 := true;
     loop
-        if (not jfirst_N69105) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69207) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69105 := false;
+        jfirst_N69207 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -174,8 +174,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_send_1__hO\(this, l_emailInterface)) then
-            jdisc := \jm_remove_1__hO\(this, l_emailInterface);
+        if jt(\jm_send_1__hO__xEmailInterface\(this, l_emailInterface)) then
+            jdisc := \jm_remove_1__hO__xEmailInterface\(this, l_emailInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -190,7 +190,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicEmailQueue__m_send_1__pO\(this : jl; p_emailInterface : jl) return jl is
+impure function \BasicEmailQueue__m_send_1__pO__xEmailInterface\(this : jl; p_emailInterface : jl) return jl is
     variable l_emailInterface : jl;
     variable jdisc : jl;
     variable l_e : jl;

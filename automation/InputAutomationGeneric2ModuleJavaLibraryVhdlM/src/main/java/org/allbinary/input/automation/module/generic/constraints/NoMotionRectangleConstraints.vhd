@@ -38,7 +38,7 @@ begin
         return 0;
     end if;
     jdisc := \NoMotionRectangleConstraints__initFields\(this);
-    jdisc := \jm_setMinDimension_1__hO\(this, \Dimension__new_2\(0, 0));
+    jdisc := \jm_setMinDimension_1__hO__xDimension\(this, \Dimension__new_2\(0, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -46,7 +46,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMaxDimension_1__hO\(this, \Dimension__new_2\(\Integer__sget_MAX_VALUE\, \Integer__sget_MAX_VALUE\));
+    jdisc := \jm_setMaxDimension_1__hO__xDimension\(this, \Dimension__new_2\(\Integer__sget_MAX_VALUE\, \Integer__sget_MAX_VALUE\));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -68,7 +68,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoMotionRectangleConstraints__m_isValid_3__pOOO\(this : jl; p_frame : jl; p_bufferedImage : jl; p_rectangle : jl) return jl is
+impure function \NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle\(this : jl; p_frame : jl; p_bufferedImage : jl; p_rectangle : jl) return jl is
     variable l_frame : jl;
     variable l_bufferedImage : jl;
     variable l_rectangle : jl;

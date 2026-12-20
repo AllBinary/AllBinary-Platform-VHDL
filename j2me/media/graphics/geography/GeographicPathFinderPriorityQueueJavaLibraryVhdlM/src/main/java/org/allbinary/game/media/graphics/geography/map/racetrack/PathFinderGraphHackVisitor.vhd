@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PathFinderGraphHackVisitor__m_visit_3__pOOO\(this : jl; p_graph : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl) return jl is
+impure function \PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList\(this : jl; p_graph : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl) return jl is
     variable l_graph : jl;
     variable l_startPathFindingNodeList : jl;
     variable l_endPathFindingNodeList : jl;
@@ -69,21 +69,21 @@ begin
     l_graph := p_graph;
     l_startPathFindingNodeList := p_startPathFindingNodeList;
     l_endPathFindingNodeList := p_endPathFindingNodeList;
-    jdisc := \jm_fixStart_2__hOO\(this, l_graph, l_startPathFindingNodeList);
+    jdisc := \jm_fixStart_2__hOO__xAny_BasicArrayList\(this, l_graph, l_startPathFindingNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fixEnd_2__hOO\(this, l_graph, l_endPathFindingNodeList);
+    jdisc := \jm_fixEnd_2__hOO__xAny_BasicArrayList\(this, l_graph, l_endPathFindingNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_fixOverPassEdges_1__hO\(this, l_graph);
+    jdisc := \jm_fixOverPassEdges_1__hO__xAny\(this, l_graph);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PathFinderGraphHackVisitor__m_fixStart_2__pOO\(this : jl; p_graph : jl; p_startPathFindingNodeList : jl) return jl is
+impure function \PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList\(this : jl; p_graph : jl; p_startPathFindingNodeList : jl) return jl is
     variable l_graph : jl;
     variable l_startPathFindingNodeList : jl;
 begin
@@ -91,7 +91,7 @@ begin
     l_startPathFindingNodeList := p_startPathFindingNodeList;
     return 0;
 end function;
-impure function \PathFinderGraphHackVisitor__m_fixEnd_2__pOO\(this : jl; p_graph : jl; p_endPathFindingNodeList : jl) return jl is
+impure function \PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList\(this : jl; p_graph : jl; p_endPathFindingNodeList : jl) return jl is
     variable l_graph : jl;
     variable l_endPathFindingNodeList : jl;
 begin
@@ -99,13 +99,13 @@ begin
     l_endPathFindingNodeList := p_endPathFindingNodeList;
     return 0;
 end function;
-impure function \PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO\(this : jl; p_graph : jl) return jl is
+impure function \PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny\(this : jl; p_graph : jl) return jl is
     variable l_graph : jl;
 begin
     l_graph := p_graph;
     return 0;
 end function;
-impure function \PathFinderGraphHackVisitor__m_fixPath_3__pOOO\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_pathList : jl) return jl is
+impure function \PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList\(this : jl; p_startPathFindingNodeList : jl; p_endPathFindingNodeList : jl; p_pathList : jl) return jl is
     variable l_startPathFindingNodeList : jl;
     variable l_endPathFindingNodeList : jl;
     variable l_pathList : jl;
@@ -115,13 +115,13 @@ begin
     l_pathList := p_pathList;
     return 0;
 end function;
-impure function \PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO\(this : jl; p_pathList : jl) return jl is
+impure function \PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList\(this : jl; p_pathList : jl) return jl is
     variable l_pathList : jl;
 begin
     l_pathList := p_pathList;
     return 0;
 end function;
-impure function \PathFinderGraphHackVisitor__m_isValid_1__pO\(this : jl; p_graphPath : jl) return jl is
+impure function \PathFinderGraphHackVisitor__m_isValid_1__pO__xAny\(this : jl; p_graphPath : jl) return jl is
     variable l_graphPath : jl;
 begin
     l_graphPath := p_graphPath;

@@ -399,7 +399,7 @@ begin
     return \PCKeyFactory__sget_SINGLETON\;
     return 0;
 end function;
-impure function \PCKeyFactory__m_isSubmission_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCKeyFactory__m_isSubmission_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
@@ -409,7 +409,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PCKeyFactory__m_isDelete_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCKeyFactory__m_isDelete_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
@@ -419,7 +419,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PCKeyFactory__m_isBackSpace_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCKeyFactory__m_isBackSpace_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
@@ -429,7 +429,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PCKeyFactory__m_isUp_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCKeyFactory__m_isUp_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
@@ -439,7 +439,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PCKeyFactory__m_isDown_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCKeyFactory__m_isDown_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
@@ -449,7 +449,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PCKeyFactory__m_isLeft_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCKeyFactory__m_isLeft_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
@@ -459,7 +459,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PCKeyFactory__m_isRight_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCKeyFactory__m_isRight_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
@@ -469,7 +469,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PCKeyFactory__m_isEnter_1__pO\(this : jl; p_input : jl) return jl is
+impure function \PCKeyFactory__m_isEnter_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;

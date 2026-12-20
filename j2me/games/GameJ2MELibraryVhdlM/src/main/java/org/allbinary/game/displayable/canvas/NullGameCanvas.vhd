@@ -206,7 +206,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullGameCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \NullGameCanvas__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable jdisc : jl;
 begin
@@ -215,7 +215,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -227,7 +227,7 @@ begin
     l_isProgress := p_isProgress;
     return 0;
 end function;
-impure function \NullGameCanvas__m_draw_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \NullGameCanvas__m_draw_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

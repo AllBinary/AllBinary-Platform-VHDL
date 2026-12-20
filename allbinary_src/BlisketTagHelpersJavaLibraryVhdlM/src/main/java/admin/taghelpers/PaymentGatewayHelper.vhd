@@ -111,7 +111,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\PaymentGatewayEntityFactory__s_getInstance_0\, l_paymentGatewayInterface);
+        jdisc := \jm_add_1__hO__xPaymentGatewayInterface\(\PaymentGatewayEntityFactory__s_getInstance_0\, l_paymentGatewayInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -185,7 +185,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_update_1__hO\(\PaymentGatewayEntityFactory__s_getInstance_0\, l_paymentGatewayInterface);
+        jdisc := \jm_update_1__hO__xPaymentGatewayInterface\(\PaymentGatewayEntityFactory__s_getInstance_0\, l_paymentGatewayInterface);
         if (jexc /= 0) then
             exit;
         end if;

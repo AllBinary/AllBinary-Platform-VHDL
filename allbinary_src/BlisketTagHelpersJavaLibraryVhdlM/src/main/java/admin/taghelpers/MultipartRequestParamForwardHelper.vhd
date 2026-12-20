@@ -58,7 +58,7 @@ begin
     jdisc := \MultipartRequestParamForwardHelper__uset_page\(this, l_page);
     jdisc := \MultipartRequestParamForwardHelper__uset_command\(this, l_command);
     jdisc := \MultipartRequestParamForwardHelper__uset_paramVector\(this, l_paramVector);
-    jdisc := \MultipartRequestParamForwardHelper__uset_requestMapInterface\(this, \jm_getRequestMapInterface_1__hO\(\InventoryItemViewParentTagHelper__s_getInstance_0\, l_parentHelperTag));
+    jdisc := \MultipartRequestParamForwardHelper__uset_requestMapInterface\(this, \jm_getRequestMapInterface_1__hO__xHelperTag\(\InventoryItemViewParentTagHelper__s_getInstance_0\, l_parentHelperTag));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -164,7 +164,7 @@ begin
     jfirst_N71143 := true;
     loop
         if (not jfirst_N71143) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71143 := false;
         if (not (l_index < l_size)) then
@@ -220,7 +220,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (jt(\jm_isEmpty_1__hS\(\StringValidationUtil__s_getInstance_0\, \MultipartRequestParamForwardHelper__uget_command\(this))) or (jt(jnot(\jm_isEmpty_1__hS\(\StringValidationUtil__s_getInstance_0\, l_requestCommand))) and (\jm_compareTo_1__hS\(\MultipartRequestParamForwardHelper__uget_command\(this), l_requestCommand) = 0))) then
+    if (jt(\jm_isEmpty_1__hS\(\StringValidationUtil__s_getInstance_0\, \MultipartRequestParamForwardHelper__uget_command\(this))) or ((jt(jnot(\jm_isEmpty_1__hS\(\StringValidationUtil__s_getInstance_0\, l_requestCommand))) and (\jm_compareTo_1__hS\(\MultipartRequestParamForwardHelper__uget_command\(this), l_requestCommand) = 0)))) then
         return 1;
     end if;
     return 0;

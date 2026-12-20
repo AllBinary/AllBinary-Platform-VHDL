@@ -58,7 +58,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TextItemNumberVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \TextItemNumberVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_value : jl;
     variable l_stringValidationUtil : jl;

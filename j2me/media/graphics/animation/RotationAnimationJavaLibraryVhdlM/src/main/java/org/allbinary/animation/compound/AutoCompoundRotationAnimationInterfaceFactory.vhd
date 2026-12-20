@@ -63,7 +63,7 @@ begin
     return jr_newArray(l_size);
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA\(this : jl; p_animationInterfaceArray : jl) return jl is
+impure function \AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA\(this : jl; p_animationInterfaceArray : jl) return jl is
     variable l_animationInterfaceArray : jl;
 begin
     l_animationInterfaceArray := p_animationInterfaceArray;

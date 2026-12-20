@@ -73,11 +73,11 @@ begin
     return \ChangedGameFeatureListener__sget_gameFeatureListener\;
     return 0;
 end function;
-impure function \ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO\(this : jl; p_gameConfiguration : jl) return jl is
+impure function \ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration\(this : jl; p_gameConfiguration : jl) return jl is
     variable l_gameConfiguration : jl;
 begin
     l_gameConfiguration := p_gameConfiguration;
-    return \jm_contains_1__hO\(\ChangedGameFeatureListener__uget_list\(this), l_gameConfiguration);
+    return \jm_contains_1__hO__xGameConfiguration\(\ChangedGameFeatureListener__uget_list\(this), l_gameConfiguration);
     return 0;
 end function;
 

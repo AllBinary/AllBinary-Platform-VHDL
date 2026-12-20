@@ -78,17 +78,17 @@ end function;
 impure function \GenericBodyCustomizerView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \GenericBodyCustomizerView__uget_body\(this));
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, \GenericBodyCustomizerView__uget_body\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GenericBodyCustomizerView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GenericBodyCustomizerView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_pageName : jl;
 begin
@@ -100,7 +100,7 @@ begin
     if jt(\jm_isEmpty_1__hS\(\StringValidationUtil__s_getInstance_0\, l_pageName)) then
         l_pageName := \GenericBodyCustomizerView__sget_NAME\;
     end if;
-    return \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, jgetf_NAME(\PageData__s_getInstance_0\), l_pageName);
+    return \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, jgetf_NAME(\PageData__s_getInstance_0\), l_pageName);
     return 0;
 end function;
 impure function \GenericBodyCustomizerView__m_view_0\(this : jl) return jl is

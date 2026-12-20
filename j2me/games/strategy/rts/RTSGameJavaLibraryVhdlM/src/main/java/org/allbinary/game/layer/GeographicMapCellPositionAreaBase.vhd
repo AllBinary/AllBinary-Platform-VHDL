@@ -93,7 +93,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellPositionAreaBase__m_update_1__pO\(this : jl; p_geographicMapInterface : jl) return jl is
+impure function \GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap\(this : jl; p_geographicMapInterface : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable jdisc : jl;
 begin

@@ -79,7 +79,7 @@ begin
     return \OpenGLESGraphicsCompositeFactory__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLESGraphicsCompositeFactory__m_set_1__pO\(this : jl; p_openGLESGraphicsFactory : jl) return jl is
+impure function \OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory\(this : jl; p_openGLESGraphicsFactory : jl) return jl is
     variable l_openGLESGraphicsFactory : jl;
     variable jdisc : jl;
 begin

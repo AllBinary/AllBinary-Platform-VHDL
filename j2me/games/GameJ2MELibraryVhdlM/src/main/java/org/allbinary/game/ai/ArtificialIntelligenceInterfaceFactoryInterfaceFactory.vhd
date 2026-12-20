@@ -88,14 +88,14 @@ begin
     return \ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON\;
     return 0;
 end function;
-impure function \ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO\(this : jl; p_hashtable : jl) return jl is
+impure function \ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable\(this : jl; p_hashtable : jl) return jl is
     variable l_hashtable : jl;
     variable l_typeInteger : jl;
     variable l_type : jl;
     variable l_artificialIntelligenceInterfaceFactoryInterface : jl;
 begin
     l_hashtable := p_hashtable;
-    l_typeInteger := \jm_get_1__hO\(l_hashtable, \BasicAI__sget_ID\);
+    l_typeInteger := \jm_get_1__hO__xAny\(l_hashtable, \BasicAI__sget_ID\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -110,12 +110,12 @@ begin
     return l_artificialIntelligenceInterfaceFactoryInterface;
     return 0;
 end function;
-impure function \ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO\(this : jl; p_artificialIntelligenceInterfaceFactoryInterface : jl) return jl is
+impure function \ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface\(this : jl; p_artificialIntelligenceInterfaceFactoryInterface : jl) return jl is
     variable l_artificialIntelligenceInterfaceFactoryInterface : jl;
     variable jdisc : jl;
 begin
     l_artificialIntelligenceInterfaceFactoryInterface := p_artificialIntelligenceInterfaceFactoryInterface;
-    jdisc := \jm_add_1__hO\(\ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list\(this), l_artificialIntelligenceInterfaceFactoryInterface);
+    jdisc := \jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface\(\ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list\(this), l_artificialIntelligenceInterfaceFactoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -97,7 +97,7 @@ begin
         return 0;
     end if;
     jdisc := \GenericCssStyleValidation__initFields\(this);
-    jdisc := \jm_getFormData_1__hO\(this, l_hashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -115,7 +115,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericCssStyleValidation__m_getFormData_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \GenericCssStyleValidation__m_getFormData_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
 begin
     l_hashMap := p_hashMap;
@@ -193,19 +193,19 @@ begin
     return 0;
     return 0;
 end function;
-impure function \GenericCssStyleValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GenericCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
     return 0;
     return 0;
 end function;
-impure function \GenericCssStyleValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GenericCssStyleValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
 begin
     l_document := p_document;
-    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, jgetf_NAME(\BodyData__s_getInstance_0\), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
+    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, jgetf_NAME(\BodyData__s_getInstance_0\), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;

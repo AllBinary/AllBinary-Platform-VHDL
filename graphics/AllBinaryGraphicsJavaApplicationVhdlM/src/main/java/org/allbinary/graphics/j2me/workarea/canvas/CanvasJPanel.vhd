@@ -128,7 +128,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setSize_1__hO\(this, l_dimension);
+        jdisc := \jm_setSize_1__hO__xDimension\(this, l_dimension);
         if (jexc /= 0) then
             exit;
         end if;
@@ -173,7 +173,7 @@ impure function \CanvasJPanel__init_3\(this : jl; p_workAreaJTreeJPanel : jl; p_
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N80077 : boolean;
+    variable jfirst_N81375 : boolean;
     variable l_graphicItemTreeNode : jl;
     variable l_e : jl;
 begin
@@ -199,7 +199,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setSize_1__hO\(this, l_dimension);
+        jdisc := \jm_setSize_1__hO__xDimension\(this, l_dimension);
         if (jexc /= 0) then
             exit;
         end if;
@@ -217,12 +217,12 @@ begin
         end if;
         l_size := jr_alen(l_graphicItemArray);
         l_index := 0;
-        jfirst_N80077 := true;
+        jfirst_N81375 := true;
         loop
-            if (not jfirst_N80077) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N81375) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N80077 := false;
+            jfirst_N81375 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -230,7 +230,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(\CanvasJPanel__uget_canvasTreeNode\(this), l_graphicItemTreeNode);
+            jdisc := \jm_add_1__hO__xMutableTreeNode\(\CanvasJPanel__uget_canvasTreeNode\(this), l_graphicItemTreeNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -298,7 +298,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \CanvasJPanel__sset_frame\(ji((\CanvasJPanel__sget_frame\ + 1)));
+    jdisc := \CanvasJPanel__sset_frame\(ji(\CanvasJPanel__sget_frame\ + 1));
     jdisc := \jm_add_1__hO\(\CanvasJPanel__uget_workAreaJTreeJPanel\(this), jm_getTreeNode_0(this));
     if (jexc /= 0) then
         return 0;
@@ -311,7 +311,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCanvasDimension_1__hO\(this, \IntegerDimension__new_2\(0, 0));
+    jdisc := \jm_setCanvasDimension_1__hO__xIntegerDimension\(this, \IntegerDimension__new_2\(0, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -342,7 +342,7 @@ end function;
 impure function \CanvasJPanel__m_initComponents_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \CanvasJPanel__u_setLayout_1__hO\(this, \GridLayout__new_2\(1, 1));
+    jdisc := \CanvasJPanel__u_setLayout_1__hO__xGridLayout\(this, \GridLayout__new_2\(1, 1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -376,14 +376,14 @@ begin
     if (l_y > jm_getHeight_0(this)) then
         jdisc := jsetf_isGridPossible(\CanvasJPanel__uget_grid\(this), 0);
     end if;
-    jdisc := \jm_setCanvasDimension_1__hO\(this, \IntegerDimension__new_2\(l_x, l_y));
+    jdisc := \jm_setCanvasDimension_1__hO__xIntegerDimension\(this, \IntegerDimension__new_2\(l_x, l_y));
     if (jexc /= 0) then
         return 0;
     end if;
     jdisc := jsetf_isChanged(\CanvasJPanel__uget_grid\(this), 1);
     return 0;
 end function;
-impure function \CanvasJPanel__m_setGrid_1__pO\(this : jl; p_point : jl) return jl is
+impure function \CanvasJPanel__m_setGrid_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin
@@ -480,7 +480,7 @@ impure function \CanvasJPanel__m_explodeAll_0\(this : jl) return jl is
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N82834 : boolean;
+    variable jfirst_N84132 : boolean;
     variable l_graphicItemNode : jl;
     variable l_graphicItem : jl;
     variable l_newGraphicItem : jl;
@@ -488,7 +488,7 @@ impure function \CanvasJPanel__m_explodeAll_0\(this : jl) return jl is
     variable l_pointTwo : jl;
     variable jdisc : jl;
     variable l_size2 : jl;
-    variable jfirst_N83527 : boolean;
+    variable jfirst_N84825 : boolean;
 begin
     l_newPoints := \BasicArrayListD__new_0\;
     if (jexc /= 0) then
@@ -500,12 +500,12 @@ begin
     end if;
     l_size := jr_alen(l_graphicItemArray);
     l_index := 0;
-    jfirst_N82834 := true;
+    jfirst_N84132 := true;
     loop
-        if (not jfirst_N82834) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N84132) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N82834 := false;
+        jfirst_N84132 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -513,7 +513,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_graphicItem := \jm_get_1__hO\(jm_getGraphicItemHashMap_0(this), l_graphicItemNode);
+        l_graphicItem := \jm_get_1__hO__xMutableTreeNode\(jm_getGraphicItemHashMap_0(this), l_graphicItemNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -532,16 +532,16 @@ begin
                     exit;
                 end if;
                 if ((l_pointOne /= 0) and (l_pointTwo /= 0)) then
-                    jdisc := \jm_addPoint_1__hO\(l_newGraphicItem, l_pointOne);
+                    jdisc := \jm_addPoint_1__hO__xGPoint\(l_newGraphicItem, l_pointOne);
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_addPoint_1__hO\(l_newGraphicItem, l_pointTwo);
+                    jdisc := \jm_addPoint_1__hO__xGPoint\(l_newGraphicItem, l_pointTwo);
                     if (jexc /= 0) then
                         exit;
                     end if;
                 end if;
-                jdisc := \jm_add_1__hO\(l_newPoints, l_newGraphicItem);
+                jdisc := \jm_add_1__hO__xGraphicItemInterface\(l_newPoints, l_newGraphicItem);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -559,12 +559,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N83527 := true;
+    jfirst_N84825 := true;
     loop
-        if (not jfirst_N83527) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N84825) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N83527 := false;
+        jfirst_N84825 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -604,7 +604,7 @@ impure function \CanvasJPanel__m_explode_2__pII\(this : jl; p_howMuch : jl; p_ex
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N83973 : boolean;
+    variable jfirst_N85271 : boolean;
     variable l_item : jl;
     variable l_basicArrayList : jl;
     variable l_newPoints : jl;
@@ -619,12 +619,12 @@ begin
     end if;
     l_size := jr_alen(l_graphicItemArray);
     l_index := 0;
-    jfirst_N83973 := true;
+    jfirst_N85271 := true;
     loop
-        if (not jfirst_N83973) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N85271) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N83973 := false;
+        jfirst_N85271 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -640,11 +640,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addPoints_1__hO\(l_newPoints, l_basicArrayList);
+        jdisc := \jm_addPoints_1__hO__xBasicArrayList\(l_newPoints, l_basicArrayList);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setPointsInterface_1__hO\(l_item, l_newPoints);
+        jdisc := \jm_setPointsInterface_1__hO__xPoints\(l_item, l_newPoints);
         if (jexc /= 0) then
             exit;
         end if;
@@ -671,7 +671,7 @@ impure function \CanvasJPanel__m_mirror_0\(this : jl) return jl is
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N84670 : boolean;
+    variable jfirst_N85968 : boolean;
     variable l_item : jl;
     variable l_basicArrayList : jl;
     variable l_newPoints : jl;
@@ -687,12 +687,12 @@ begin
     end if;
     l_size := jr_alen(l_graphicItemArray);
     l_index := 0;
-    jfirst_N84670 := true;
+    jfirst_N85968 := true;
     loop
-        if (not jfirst_N84670) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N85968) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N84670 := false;
+        jfirst_N85968 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -708,11 +708,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addPoints_1__hO\(l_newPoints, l_basicArrayList);
+        jdisc := \jm_addPoints_1__hO__xBasicArrayList\(l_newPoints, l_basicArrayList);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setPointsInterface_1__hO\(l_item, l_newPoints);
+        jdisc := \jm_setPointsInterface_1__hO__xPoints\(l_item, l_newPoints);
         if (jexc /= 0) then
             exit;
         end if;
@@ -761,7 +761,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\CanvasJPanel__uget_canvasTreeNode\(this), l_newNode);
+        jdisc := \jm_add_1__hO__xMutableTreeNode\(\CanvasJPanel__uget_canvasTreeNode\(this), l_newNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -782,7 +782,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_duplicateGraphicItem_1__pO\(this : jl; p_graphicItem : jl) return jl is
+impure function \CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface\(this : jl; p_graphicItem : jl) return jl is
     variable l_graphicItem : jl;
     variable l_graphicItemClone : jl;
     variable jdisc : jl;
@@ -802,12 +802,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable l_mutableTreeNodeArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N85809 : boolean;
+    variable jfirst_N87107 : boolean;
     variable l_treeNode : jl;
     variable l_graphicItem : jl;
     variable jdisc : jl;
@@ -819,12 +819,12 @@ begin
     end if;
     l_size := jr_alen(l_mutableTreeNodeArray);
     l_index := 0;
-    jfirst_N85809 := true;
+    jfirst_N87107 := true;
     loop
-        if (not jfirst_N85809) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N87107) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N85809 := false;
+        jfirst_N87107 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -832,11 +832,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_graphicItem := \jm_get_1__hO\(l_hashMap, l_treeNode);
+        l_graphicItem := \jm_get_1__hO__xMutableTreeNode\(l_hashMap, l_treeNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_duplicateGraphicItem_1__hO\(this, l_graphicItem);
+        jdisc := \jm_duplicateGraphicItem_1__hO__xGraphicItemInterface\(this, l_graphicItem);
         if (jexc /= 0) then
             exit;
         end if;
@@ -884,13 +884,13 @@ begin
     return \CanvasJPanel__uget_selectedTool\(this);
     return 0;
 end function;
-impure function \CanvasJPanel__m_drawItems_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CanvasJPanel__m_drawItems_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_angleDouble : jl;
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N86743 : boolean;
+    variable jfirst_N88041 : boolean;
     variable l_item : jl;
     variable jdisc : jl;
 begin
@@ -905,12 +905,12 @@ begin
     end if;
     l_size := jr_alen(l_graphicItemArray);
     l_index := 0;
-    jfirst_N86743 := true;
+    jfirst_N88041 := true;
     loop
-        if (not jfirst_N86743) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N88041) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N86743 := false;
+        jfirst_N88041 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -928,7 +928,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_drawGrid_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CanvasJPanel__m_drawGrid_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_xAdjust : jl;
     variable l_yAdjust : jl;
@@ -938,8 +938,8 @@ impure function \CanvasJPanel__m_drawGrid_1__pO\(this : jl; p_graphics : jl) ret
     variable l_yLower : jl;
     variable jdisc : jl;
     variable l_value : jl;
-    variable jfirst_N87336 : boolean;
-    variable jfirst_N87496 : boolean;
+    variable jfirst_N88634 : boolean;
+    variable jfirst_N88794 : boolean;
 begin
     l_graphics := p_graphics;
     l_xAdjust := jidiv((jirem(jm_getWidth_0(this), jm_getXPixelsPerWorkAreaPixel_0(this))), 2);
@@ -965,12 +965,12 @@ begin
         return 0;
     end if;
     l_value := l_yAdjust;
-    jfirst_N87336 := true;
+    jfirst_N88634 := true;
     loop
-        if (not jfirst_N87336) then
+        if (not jfirst_N88634) then
             l_value := ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this)));
         end if;
-        jfirst_N87336 := false;
+        jfirst_N88634 := false;
         if (not (l_value <= ji((jm_getHeight_0(this) - l_yAdjust)))) then
             exit;
         end if;
@@ -983,12 +983,12 @@ begin
         return 0;
     end if;
     l_value := l_xAdjust;
-    jfirst_N87496 := true;
+    jfirst_N88794 := true;
     loop
-        if (not jfirst_N87496) then
+        if (not jfirst_N88794) then
             l_value := ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this)));
         end if;
-        jfirst_N87496 := false;
+        jfirst_N88794 := false;
         if (not (l_value <= ji((jm_getWidth_0(this) - l_xAdjust)))) then
             exit;
         end if;
@@ -1002,7 +1002,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CanvasJPanel__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -1023,12 +1023,12 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_drawGrid_1__hO\(this, l_graphics);
+                jdisc := \jm_drawGrid_1__hO__xGraphics\(this, l_graphics);
                 if (jexc /= 0) then
                     exit;
                 end if;
             end if;
-            jdisc := \jm_drawItems_1__hO\(this, l_graphics);
+            jdisc := \jm_drawItems_1__hO__xGraphics\(this, l_graphics);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -1072,13 +1072,13 @@ begin
     jdisc := jsetf_isChanged(\CanvasJPanel__uget_grid\(this), 1);
     return 0;
 end function;
-impure function \CanvasJPanel__m_mouseClicked_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
     variable jdisc : jl;
     variable l_graphicItem : jl;
 begin
     l_mouseEvent := p_mouseEvent;
-    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_CLICKED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO\(this, l_mouseEvent))));
+    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_CLICKED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO__xMouseEvent\(this, l_mouseEvent))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1087,7 +1087,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_mouseClicked_3__hOII\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
+        jdisc := \jm_mouseClicked_3__hOII__xMouseEvent_int_int\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1101,7 +1101,7 @@ begin
             return 0;
         end if;
         if (l_graphicItem /= 0) then
-            jdisc := \jm_mouseClicked_3__hOII\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
+            jdisc := \jm_mouseClicked_3__hOII__xMouseEvent_int_int\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -1126,35 +1126,35 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_mouseEntered_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
     variable jdisc : jl;
 begin
     l_mouseEvent := p_mouseEvent;
-    jdisc := \jm_setStatusNoLog_1__hO\(\StatusFactory__s_getInstance_0\, \jm_logMouseEvent_1__hO\(this, l_mouseEvent));
+    jdisc := \jm_setStatusNoLog_1__hO\(\StatusFactory__s_getInstance_0\, \jm_logMouseEvent_1__hO__xMouseEvent\(this, l_mouseEvent));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_mouseExited_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \CanvasJPanel__m_mouseExited_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
     variable jdisc : jl;
 begin
     l_mouseEvent := p_mouseEvent;
-    jdisc := \jm_setStatusNoLog_1__hO\(\StatusFactory__s_getInstance_0\, \jm_logMouseEvent_1__hO\(this, l_mouseEvent));
+    jdisc := \jm_setStatusNoLog_1__hO\(\StatusFactory__s_getInstance_0\, \jm_logMouseEvent_1__hO__xMouseEvent\(this, l_mouseEvent));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_mousePressed_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \CanvasJPanel__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
     variable jdisc : jl;
     variable l_graphicItem : jl;
 begin
     l_mouseEvent := p_mouseEvent;
-    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_PRESSED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO\(this, l_mouseEvent))));
+    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_PRESSED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO__xMouseEvent\(this, l_mouseEvent))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1163,7 +1163,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_mousePressed_3__hOII\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
+        jdisc := \jm_mousePressed_3__hOII__xMouseEvent_int_int\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1179,13 +1179,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_mouseReleased_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
     variable jdisc : jl;
     variable l_graphicItem : jl;
 begin
     l_mouseEvent := p_mouseEvent;
-    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_RELEASED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO\(this, l_mouseEvent))));
+    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_RELEASED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO__xMouseEvent\(this, l_mouseEvent))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1194,7 +1194,7 @@ begin
         return 0;
     end if;
     if (l_graphicItem /= 0) then
-        jdisc := \jm_mouseReleased_3__hOII\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
+        jdisc := \jm_mouseReleased_3__hOII__xMouseEvent_int_int\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1210,13 +1210,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_mouseDragged_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
     variable jdisc : jl;
     variable l_graphicItem : jl;
 begin
     l_mouseEvent := p_mouseEvent;
-    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_DRAGGED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO\(this, l_mouseEvent))));
+    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_DRAGGED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO__xMouseEvent\(this, l_mouseEvent))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1225,7 +1225,7 @@ begin
         return 0;
     end if;
     if (l_graphicItem /= 0) then
-        jdisc := \jm_mouseDragged_3__hOII\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
+        jdisc := \jm_mouseDragged_3__hOII__xMouseEvent_int_int\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1241,13 +1241,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_mouseMoved_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
     variable jdisc : jl;
     variable l_graphicItem : jl;
 begin
     l_mouseEvent := p_mouseEvent;
-    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_MOVED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO\(this, l_mouseEvent))));
+    jdisc := \jm_setStatusNoLog_1__hS\(\StatusFactory__s_getInstance_0\, jr_concat(jgetf_MOUSE_MOVED_LABEL(\MouseStrings__s_getInstance_0\), jr_strOf(\jm_logMouseEvent_1__hO__xMouseEvent\(this, l_mouseEvent))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1256,7 +1256,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_mouseMoved_3__hOII\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
+        jdisc := \jm_mouseMoved_3__hOII__xMouseEvent_int_int\(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1272,7 +1272,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_logMouseEvent_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
@@ -1305,13 +1305,13 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \CanvasJPanel__m_keyPressed_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
     variable jdisc : jl;
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N90952 : boolean;
+    variable jfirst_N92250 : boolean;
     variable l_graphicItemInterface : jl;
     variable l_keyCode : jl;
     variable l_e : jl;
@@ -1330,12 +1330,12 @@ begin
         end if;
         l_size := jr_alen(l_graphicItemArray);
         l_index := 0;
-        jfirst_N90952 := true;
+        jfirst_N92250 := true;
         loop
-            if (not jfirst_N90952) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N92250) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N90952 := false;
+            jfirst_N92250 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -1349,7 +1349,7 @@ begin
             end if;
             if jt(jm_isActive_0(l_graphicItemInterface)) then
                 if (l_keyCode = jgetf_VK_UP(l_keyEvent)) then
-                    jdisc := \jm_translate_2__hII\(l_graphicItemInterface, 0, ((-1)));
+                    jdisc := \jm_translate_2__hII\(l_graphicItemInterface, 0, (-1));
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -1359,7 +1359,7 @@ begin
                         exit;
                     end if;
                 elsif (l_keyCode = jgetf_VK_LEFT(l_keyEvent)) then
-                    jdisc := \jm_translate_2__hII\(l_graphicItemInterface, ((-1)), 0);
+                    jdisc := \jm_translate_2__hII\(l_graphicItemInterface, (-1), 0);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -1400,7 +1400,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_keyPressed_1__hO\(l_graphicItem, l_keyEvent);
+        jdisc := \jm_keyPressed_1__hO__xAwtKeyEvent\(l_graphicItem, l_keyEvent);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1417,19 +1417,19 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_keyReleased_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;
     return 0;
 end function;
-impure function \CanvasJPanel__m_keyTyped_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;
     return 0;
 end function;
-impure function \CanvasJPanel__m_delete_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1452,7 +1452,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_deselect_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_graphicItemInterface : jl;
     variable jdisc : jl;
@@ -1478,7 +1478,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_highlight_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_graphicItemInterface : jl;
     variable jdisc : jl;
@@ -1539,7 +1539,7 @@ begin
     return l_newCanvasJPanel;
     return 0;
 end function;
-impure function \CanvasJPanel__m_duplicate_1__pO\(this : jl; p_event : jl) return jl is
+impure function \CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
     variable l_treeNode : jl;
     variable l_graphicItem : jl;
@@ -1550,12 +1550,12 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_graphicItem := \jm_get_1__hO\(jm_getGraphicItemHashMap_0(this), l_treeNode);
+    l_graphicItem := \jm_get_1__hO__xMutableTreeNode\(jm_getGraphicItemHashMap_0(this), l_treeNode);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_graphicItem /= 0) then
-        jdisc := \jm_duplicateGraphicItem_1__hO\(this, l_graphicItem);
+        jdisc := \jm_duplicateGraphicItem_1__hO__xGraphicItemInterface\(this, l_graphicItem);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -1574,7 +1574,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasJPanel__m_rotate_1__pO\(this : jl; p_event : jl) return jl is
+impure function \CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
     variable l_treeNode : jl;
     variable l_graphicItem : jl;
@@ -1585,7 +1585,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_graphicItem := \jm_get_1__hO\(jm_getGraphicItemHashMap_0(this), l_treeNode);
+    l_graphicItem := \jm_get_1__hO__xMutableTreeNode\(jm_getGraphicItemHashMap_0(this), l_treeNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1602,7 +1602,7 @@ begin
     return \CanvasJPanel__uget_canvasDimension\(this);
     return 0;
 end function;
-impure function \CanvasJPanel__m_setCanvasDimension_1__pO\(this : jl; p_canvasDimension : jl) return jl is
+impure function \CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension\(this : jl; p_canvasDimension : jl) return jl is
     variable l_canvasDimension : jl;
     variable jdisc : jl;
 begin

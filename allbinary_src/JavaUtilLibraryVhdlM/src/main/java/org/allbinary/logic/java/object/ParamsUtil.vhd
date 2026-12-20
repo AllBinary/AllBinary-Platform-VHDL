@@ -70,7 +70,7 @@ begin
         jfirst_N66550 := true;
         loop
             if (not jfirst_N66550) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N66550 := false;
             if (not (l_index < jr_alen(l_params))) then

@@ -102,7 +102,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA\(this : jl; p_layer : jl; p_currentCellPositionArray : jl; p_cellPositionArray : jl) return jl is
+impure function \NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA\(this : jl; p_layer : jl; p_currentCellPositionArray : jl; p_cellPositionArray : jl) return jl is
     variable l_layer : jl;
     variable l_currentCellPositionArray : jl;
     variable l_cellPositionArray : jl;
@@ -167,7 +167,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -223,7 +223,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO\(this : jl; p_aRaceTrackInfo : jl) return jl is
+impure function \NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo\(this : jl; p_aRaceTrackInfo : jl) return jl is
     variable l_aRaceTrackInfo : jl;
     variable jdisc : jl;
 begin
@@ -243,7 +243,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO\(this : jl; p_raceTrackData : jl) return jl is
+impure function \NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData\(this : jl; p_raceTrackData : jl) return jl is
     variable l_raceTrackData : jl;
     variable jdisc : jl;
 begin

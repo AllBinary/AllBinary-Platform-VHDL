@@ -58,7 +58,7 @@ impure function \GenericProfileCaptureWorkerFactory__s_getInstance_1__pO\(p_gene
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N68048 : boolean;
+    variable jfirst_N68150 : boolean;
     variable l_genericProfileDataWorkerType : jl;
 begin
     jdisc := \GenericProfileCaptureWorkerFactory__clinit\;
@@ -72,12 +72,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N68048 := true;
+    jfirst_N68150 := true;
     loop
-        if (not jfirst_N68048) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68150) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68048 := false;
+        jfirst_N68150 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

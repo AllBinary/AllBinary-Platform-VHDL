@@ -73,7 +73,7 @@ begin
     return \BaseMenuBehavior__sget_instance\;
     return 0;
 end function;
-impure function \BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO\(this : jl; p_allBinaryGameCanvas : jl; p_displayChangeEvent : jl) return jl is
+impure function \BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent\(this : jl; p_allBinaryGameCanvas : jl; p_displayChangeEvent : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable l_displayChangeEvent : jl;
 begin
@@ -81,7 +81,7 @@ begin
     l_displayChangeEvent := p_displayChangeEvent;
     return 0;
 end function;
-impure function \BaseMenuBehavior__m_initSpecialPaint_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -92,25 +92,25 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseMenuBehavior__m_initMenu_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
 begin
     l_allBinaryGameCanvas := p_allBinaryGameCanvas;
     return 0;
 end function;
-impure function \BaseMenuBehavior__m_updateMenu_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
 begin
     l_allBinaryGameCanvas := p_allBinaryGameCanvas;
     return 0;
 end function;
-impure function \BaseMenuBehavior__m_popupMenu_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
 begin
     l_allBinaryGameCanvas := p_allBinaryGameCanvas;
     return 0;
 end function;
-impure function \BaseMenuBehavior__m_closeMenu_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
 begin
     l_allBinaryGameCanvas := p_allBinaryGameCanvas;

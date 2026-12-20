@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullRecordFilter__m_matches_1__pA\(this : jl; p_candidate : jl) return jl is
+impure function \NullRecordFilter__m_matches_1__pA__xbyteA\(this : jl; p_candidate : jl) return jl is
     variable l_candidate : jl;
 begin
     l_candidate := p_candidate;

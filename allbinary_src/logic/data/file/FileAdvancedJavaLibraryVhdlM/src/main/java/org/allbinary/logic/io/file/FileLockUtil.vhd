@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \FileLockUtil__m_getAll_2__pOZ\(this : jl; p_vector : jl; p_isReturnOnFailure : jl) return jl is
+impure function \FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean\(this : jl; p_vector : jl; p_isReturnOnFailure : jl) return jl is
     variable l_vector : jl;
     variable l_isReturnOnFailure : jl;
     variable l_fileLockVector : jl;
@@ -105,7 +105,7 @@ begin
     jfirst_N69532 := true;
     loop
         if (not jfirst_N69532) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69532 := false;
         if (not (l_index < l_size)) then
@@ -115,7 +115,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_fileLock := \jm_getLock_1__hO\(this, l_file);
+        l_fileLock := \jm_getLock_1__hO__xAbFile\(this, l_file);
         if (jexc /= 0) then
             exit;
         end if;
@@ -124,7 +124,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_fileLockVector, l_fileLock);
+            jdisc := \jm_add_1__hO__xFileLock\(l_fileLockVector, l_fileLock);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -146,19 +146,19 @@ begin
     return l_fileLockVector;
     return 0;
 end function;
-impure function \FileLockUtil__m_getAllPossible_1__pO\(this : jl; p_vector : jl) return jl is
+impure function \FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList\(this : jl; p_vector : jl) return jl is
     variable l_vector : jl;
 begin
     l_vector := p_vector;
-    return \jm_getAll_2__hOZ\(this, l_vector, 0);
+    return \jm_getAll_2__hOZ__xBasicArrayList_boolean\(this, l_vector, 0);
     return 0;
 end function;
-impure function \FileLockUtil__m_getAllOrNone_1__pO\(this : jl; p_vector : jl) return jl is
+impure function \FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList\(this : jl; p_vector : jl) return jl is
     variable l_vector : jl;
     variable l_fileLockVector : jl;
 begin
     l_vector := p_vector;
-    l_fileLockVector := \jm_getAll_2__hOZ\(this, l_vector, 1);
+    l_fileLockVector := \jm_getAll_2__hOZ__xBasicArrayList_boolean\(this, l_vector, 1);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -169,7 +169,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \FileLockUtil__m_getLock_1__pO\(this : jl; p_file : jl) return jl is
+impure function \FileLockUtil__m_getLock_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable l_e : jl;
     variable jdisc : jl;
@@ -177,7 +177,7 @@ impure function \FileLockUtil__m_getLock_1__pO\(this : jl; p_file : jl) return j
 begin
     l_file := p_file;
     loop
-        return \jm_getLock_1__hU\(this, \AbFileOutputStream__s_createFromAbFileAppend_2__hOZ\(l_file, 1));
+        return \jm_getLock_1__hU\(this, \AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean\(l_file, 1));
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -199,7 +199,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \FileLockUtil__m_getLock_1__pO\(this : jl; p_fileOutputStream : jl) return jl is
+impure function \FileLockUtil__m_getLock_1__pO__xAbFileOutputStream\(this : jl; p_fileOutputStream : jl) return jl is
     variable l_fileOutputStream : jl;
     variable l_fileLock : jl;
     variable l_e : jl;
@@ -230,7 +230,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_fileOutputStream);
+    jdisc := \jm_close_1__hO__xAbFileOutputStream\(\StreamUtil__s_getInstance_0\, l_fileOutputStream);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -242,7 +242,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \FileLockUtil__m_getLock_1__pO\(this : jl; p_fileChannel : jl) return jl is
+impure function \FileLockUtil__m_getLock_1__pO__xFileChannel\(this : jl; p_fileChannel : jl) return jl is
     variable l_fileChannel : jl;
     variable l_fileLock : jl;
     variable l_e : jl;

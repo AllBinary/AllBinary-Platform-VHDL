@@ -63,7 +63,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(l_numberStringArray, 0, jr_strOfLong(((-1))));
+    jdisc := jr_aset(l_numberStringArray, 0, jr_strOfLong((-1)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -71,7 +71,7 @@ begin
     jfirst_N72797 := true;
     loop
         if (not jfirst_N72797) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N72797 := false;
         if (not (l_index < 100)) then
@@ -85,7 +85,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setModel_1__hO\(\ResizeImageJPanel__uget_jComboBox1\(this), \DefaultComboBoxModel__new_1\(l_numberStringArray));
+    jdisc := \jm_setModel_1__hO__xDefaultComboBoxModel\(\ResizeImageJPanel__uget_jComboBox1\(this), \DefaultComboBoxModel__new_1\(l_numberStringArray));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -159,7 +159,7 @@ begin
     return \ResizeImageJPanel__uget_imageProcessorInput\(this);
     return 0;
 end function;
-impure function \ResizeImageJPanel__m_setImageProcessorInput_1__pO\(this : jl; p_imageProcessorInput : jl) return jl is
+impure function \ResizeImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput\(this : jl; p_imageProcessorInput : jl) return jl is
     variable l_imageProcessorInput : jl;
     variable jdisc : jl;
 begin
@@ -219,7 +219,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setModel_1__hO\(\ResizeImageJPanel__uget_jComboBox1\(this), \DefaultComboBoxModel__new_1\(jr_arrayOf(jl_vec'(jr_str("Item 1"), jr_str("Item 2"), jr_str("Item 3"), jr_str("Item 4")))));
+    jdisc := \jm_setModel_1__hO__xDefaultComboBoxModel\(\ResizeImageJPanel__uget_jComboBox1\(this), \DefaultComboBoxModel__new_1\(jr_arrayOf(jl_vec'(jr_str("Item 1"), jr_str("Item 2"), jr_str("Item 3"), jr_str("Item 4")))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -227,7 +227,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ResizeImageJPanel__uget_aboveJButton\(this), \ResizeImageJPanel_5__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ResizeImageJPanel__uget_aboveJButton\(this), \ResizeImageJPanel_5__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -243,7 +243,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ResizeImageJPanel__uget_updateJButton\(this), \ResizeImageJPanel_6__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ResizeImageJPanel__uget_updateJButton\(this), \ResizeImageJPanel_6__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -251,7 +251,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\ResizeImageJPanel__uget_floatPercentJTextField\(this), \Dimension__new_2\(120, 22));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\ResizeImageJPanel__uget_floatPercentJTextField\(this), \Dimension__new_2\(120, 22));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -259,7 +259,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ResizeImageJPanel__uget_adjustFor16AboveJButton\(this), \ResizeImageJPanel_7__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ResizeImageJPanel__uget_adjustFor16AboveJButton\(this), \ResizeImageJPanel_7__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -267,7 +267,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\ResizeImageJPanel__uget_adjustFor16BelowJButton\(this), \ResizeImageJPanel_8__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\ResizeImageJPanel__uget_adjustFor16BelowJButton\(this), \ResizeImageJPanel_8__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -275,21 +275,21 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hUI\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_jLabel1\(this)), \ResizeImageJPanel__uget_jLabel2\(this)), \ResizeImageJPanel__uget_jLabel3\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_addComponent_4__hOIUI\(\jm_createParallelGroup_2__hUZ\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\), 0), \ResizeImageJPanel__uget_jComboBox1\(this), 0, \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\), \ResizeImageJPanel__uget_jTextField1\(this)), \ResizeImageJPanel__uget_jTextField2\(this))), jgetf_UNRELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_addComponent_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_floatPercentJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \ResizeImageJPanel__uget_adjustFor16AboveJButton\(this)), \ResizeImageJPanel__uget_adjustFor16BelowJButton\(this))), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\)), \jm_addGap_3__hIII\(\jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_layout), \ResizeImageJPanel__uget_updateJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \ResizeImageJPanel__uget_aboveJButton\(this)), 0, 250, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hUI\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), \jm_addComponent_1__hO__xJLabel\(\jm_addComponent_1__hO__xJLabel\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_jLabel1\(this)), \ResizeImageJPanel__uget_jLabel2\(this)), \ResizeImageJPanel__uget_jLabel3\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_1__hO__xJTextField\(\jm_addComponent_1__hO__xJTextField\(\jm_addComponent_4__hOIUI\(\jm_createParallelGroup_2__hUZ\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\), 0), \ResizeImageJPanel__uget_jComboBox1\(this), 0, \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\), \ResizeImageJPanel__uget_jTextField1\(this)), \ResizeImageJPanel__uget_jTextField2\(this))), jgetf_UNRELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJButton\(\jm_addComponent_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_floatPercentJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \ResizeImageJPanel__uget_adjustFor16AboveJButton\(this)), \ResizeImageJPanel__uget_adjustFor16BelowJButton\(this))), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\)), \jm_addGap_3__hIII\(\jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJButton\(jm_createSequentialGroup_0(l_layout), \ResizeImageJPanel__uget_updateJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \ResizeImageJPanel__uget_aboveJButton\(this)), 0, 250, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addGroup_1__hU\(\jm_addGap_3__hIII\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), \jm_addComponent_4__hOUUU\(\jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_jLabel1\(this)), \ResizeImageJPanel__uget_jComboBox1\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \ResizeImageJPanel__uget_floatPercentJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_addComponent_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_jTextField1\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \ResizeImageJPanel__uget_jLabel2\(this)), \ResizeImageJPanel__uget_adjustFor16AboveJButton\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_1__hO\(\jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_jLabel3\(this)), \ResizeImageJPanel__uget_jTextField2\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \ResizeImageJPanel__uget_adjustFor16BelowJButton\(this))), 18, 18, 18), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_aboveJButton\(this)), \ResizeImageJPanel__uget_updateJButton\(this))), 175, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addGroup_1__hU\(\jm_addGap_3__hIII\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), \jm_addComponent_4__hOUUU\(\jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_jLabel1\(this)), \ResizeImageJPanel__uget_jComboBox1\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \ResizeImageJPanel__uget_floatPercentJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJLabel\(\jm_addComponent_4__hOUUU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_jTextField1\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \ResizeImageJPanel__uget_jLabel2\(this)), \ResizeImageJPanel__uget_adjustFor16AboveJButton\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_1__hO__xJButton\(\jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_jLabel3\(this)), \ResizeImageJPanel__uget_jTextField2\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \ResizeImageJPanel__uget_adjustFor16BelowJButton\(this))), 18, 18, 18), \jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJButton\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \ResizeImageJPanel__uget_aboveJButton\(this)), \ResizeImageJPanel__uget_updateJButton\(this))), 175, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -300,7 +300,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -311,7 +311,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -322,7 +322,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -386,7 +386,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_percent := \Integer__s_valueOf_1__hO\(jm_getSelectedItem_0(\ResizeImageJPanel_1__uget_jComboBox1\(this)));
+        l_percent := \Integer__s_valueOf_1__hO__xString\(jm_getSelectedItem_0(\ResizeImageJPanel_1__uget_jComboBox1\(this)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -403,22 +403,22 @@ begin
             exit;
         end if;
         l_generatedBufferedImageArray := 0;
-        if (jm_intValue_0(l_percentAsFloat) /= ((-1))) then
+        if (jm_intValue_0(l_percentAsFloat) /= (-1)) then
             l_generatedBufferedImageArray := \jm_createBufferedImage2_3__hUOZ\(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percentAsFloat, 1);
             if (jexc /= 0) then
                 exit;
             end if;
-        elsif (jm_intValue_0(l_percent) /= ((-1))) then
+        elsif (jm_intValue_0(l_percent) /= (-1)) then
             l_generatedBufferedImageArray := \jm_createBufferedImageForResize_3__hUOZ\(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percent, 1);
             if (jexc /= 0) then
                 exit;
             end if;
         else
-            l_width := \Integer__s_valueOf_1__hO\(jm_getText_0(\ResizeImageJPanel_1__uget_jTextField1\(this)));
+            l_width := \Integer__s_valueOf_1__hO__xString\(jm_getText_0(\ResizeImageJPanel_1__uget_jTextField1\(this)));
             if (jexc /= 0) then
                 exit;
             end if;
-            l_height := \Integer__s_valueOf_1__hO\(jm_getText_0(\ResizeImageJPanel_1__uget_jTextField2\(this)));
+            l_height := \Integer__s_valueOf_1__hO__xString\(jm_getText_0(\ResizeImageJPanel_1__uget_jTextField2\(this)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -450,7 +450,7 @@ begin
         jfirst_N74331 := true;
         loop
             if (not jfirst_N74331) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N74331 := false;
             if (not (l_index < jr_alen(l_generatedBufferedImageArray))) then
@@ -543,7 +543,7 @@ begin
         jfirst_N74955 := true;
         loop
             if (not jfirst_N74955) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N74955 := false;
             if (not (l_index < l_size)) then
@@ -644,7 +644,7 @@ begin
         jfirst_N75654 := true;
         loop
             if (not jfirst_N75654) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N75654 := false;
             if (not (l_index < l_size)) then
@@ -745,7 +745,7 @@ begin
         jfirst_N76389 := true;
         loop
             if (not jfirst_N76389) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N76389 := false;
             if (not (l_index < l_size)) then
@@ -813,12 +813,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ResizeImageJPanel_5__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ResizeImageJPanel_5__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -851,12 +851,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ResizeImageJPanel_6__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ResizeImageJPanel_6__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -889,12 +889,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ResizeImageJPanel_7__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ResizeImageJPanel_7__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -927,12 +927,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ResizeImageJPanel_8__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ResizeImageJPanel_8__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

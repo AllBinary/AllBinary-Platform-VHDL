@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AbeFactory__m_getInstance_2__pOS\(this : jl; p_abeClientInformation : jl; p_className : jl) return jl is
+impure function \AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String\(this : jl; p_abeClientInformation : jl; p_className : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_className : jl;
     variable l_e : jl;
@@ -93,7 +93,7 @@ begin
     l_abeClientInformation := p_abeClientInformation;
     l_className := p_className;
     loop
-        return jm_newInstance_0(\jm_getClass_2__hOS\(this, l_abeClientInformation, l_className));
+        return jm_newInstance_0(\jm_getClass_2__hOS__xAbeClientInformationInterface_String\(this, l_abeClientInformation, l_className));
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_LicensingException))) then
@@ -125,7 +125,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbeFactory__m_getInstance_4__pOSAA\(this : jl; p_abeClientInformation : jl; p_className : jl; p_classes : jl; p_params : jl) return jl is
+impure function \AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA\(this : jl; p_abeClientInformation : jl; p_className : jl; p_classes : jl; p_params : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_className : jl;
     variable l_classes : jl;
@@ -149,7 +149,7 @@ begin
             exit;
         end if;
         if jt(\AbeFactory__uget_useCustomLoader\(this)) then
-            l_loader := \AbeClassLoader__new_2\(l_parent, \jm_getKey_2__hOS\(\AbKeys__s_getInstance_0\, l_abeClientInformation, l_className));
+            l_loader := \AbeClassLoader__new_2\(l_parent, \jm_getKey_2__hOS__xAbeClientInformationInterface_String\(\AbKeys__s_getInstance_0\, l_abeClientInformation, l_className));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -157,21 +157,21 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_constructor := \jm_getConstructor_1__hA\(l_myClass, l_classes);
+            l_constructor := \jm_getConstructor_1__hA__xClassA\(l_myClass, l_classes);
             if (jexc /= 0) then
                 exit;
             end if;
-            return \jm_newInstance_1__hA\(l_constructor, l_params);
+            return \jm_newInstance_1__hA__xAnyA\(l_constructor, l_params);
         else
             l_myClass := \jm_loadClass_1__hS\(l_parent, l_className);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_constructor := \jm_getConstructor_1__hA\(l_myClass, l_classes);
+            l_constructor := \jm_getConstructor_1__hA__xClassA\(l_myClass, l_classes);
             if (jexc /= 0) then
                 exit;
             end if;
-            return \jm_newInstance_1__hA\(l_constructor, l_params);
+            return \jm_newInstance_1__hA__xAnyA\(l_constructor, l_params);
         end if;
         exit;
     end loop;
@@ -195,7 +195,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_append_1__hS\(l_stringBuffer, \ConstructorUtil__s_view_2__hOS\(l_constructor, jgetf_NEW_LINE(\CommonSeps__s_getInstance_0\)));
+            jdisc := \jm_append_1__hS\(l_stringBuffer, \ConstructorUtil__s_view_2__hOS__xConstructor_String\(l_constructor, jgetf_NEW_LINE(\CommonSeps__s_getInstance_0\)));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -228,7 +228,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_append_1__hS\(l_stringBuffer, \ConstructorUtil__s_view_2__hOS\(l_constructor, jgetf_NEW_LINE(\CommonSeps__s_getInstance_0\)));
+            jdisc := \jm_append_1__hS\(l_stringBuffer, \ConstructorUtil__s_view_2__hOS__xConstructor_String\(l_constructor, jgetf_NEW_LINE(\CommonSeps__s_getInstance_0\)));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -244,7 +244,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbeFactory__m_getClass_2__pOS\(this : jl; p_abeClientInformation : jl; p_className : jl) return jl is
+impure function \AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String\(this : jl; p_abeClientInformation : jl; p_className : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_className : jl;
     variable l_parent : jl;
@@ -261,7 +261,7 @@ begin
             exit;
         end if;
         if jt(\AbeFactory__uget_useCustomLoader\(this)) then
-            l_loader := \AbeClassLoader__new_2\(l_parent, \jm_getKey_2__hOS\(\AbKeys__s_getInstance_0\, l_abeClientInformation, l_className));
+            l_loader := \AbeClassLoader__new_2\(l_parent, \jm_getKey_2__hOS__xAbeClientInformationInterface_String\(\AbKeys__s_getInstance_0\, l_abeClientInformation, l_className));
             if (jexc /= 0) then
                 exit;
             end if;

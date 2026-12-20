@@ -78,7 +78,7 @@ impure function \Animation__m_nextFrame_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \Animation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \Animation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -93,7 +93,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Animation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -115,7 +115,7 @@ begin
     return \Animation__uget_basicColor\(this);
     return 0;
 end function;
-impure function \Animation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \Animation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -127,7 +127,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \Animation__m_setBackgroundBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
 begin
     l_basicColor := p_basicColor;
@@ -138,7 +138,7 @@ begin
     return \Animation__uget_changeBasicColorP\(this);
     return 0;
 end function;
-impure function \Animation__m_changeBasicColor_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \Animation__m_changeBasicColor_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -176,7 +176,7 @@ begin
     l_maxScaleY := p_maxScaleY;
     return 0;
 end function;
-impure function \Animation__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \Animation__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
 begin
     l_gl := p_gl;

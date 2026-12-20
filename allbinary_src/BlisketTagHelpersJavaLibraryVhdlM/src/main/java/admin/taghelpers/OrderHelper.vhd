@@ -55,7 +55,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_storeName := \jm_get_1__hU\(l_propertiesHashMap, jgetf_NAME(\StoreFrontData__s_getInstance_0\));
+    l_storeName := \jm_get_1__hS\(l_propertiesHashMap, jgetf_NAME(\StoreFrontData__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -131,7 +131,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_paymentGatewayInterface := \jm_getPaymentGatewayInterface_2__hSO\(l_paymentGatewayEntityInterface, jm_getStoreName_0(\OrderHelper__uget_weblisketSession\(this)), l_paymentType);
+            l_paymentGatewayInterface := \jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType\(l_paymentGatewayEntityInterface, jm_getStoreName_0(\OrderHelper__uget_weblisketSession\(this)), l_paymentType);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -252,7 +252,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_result := \jm_process_2__hSO\(\OrderProcessorUtil__s_getInstance_0\, jm_getUserName_0(\OrderHelper__uget_weblisketSession\(this)), l_order);
+        l_result := \jm_process_2__hSO__xString_Order\(\OrderProcessorUtil__s_getInstance_0\, jm_getUserName_0(\OrderHelper__uget_weblisketSession\(this)), l_order);
         if (jexc /= 0) then
             exit;
         end if;

@@ -69,14 +69,14 @@ begin
     end if;
     return this;
 end function;
-impure function \TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
     variable l_geographicMapCompositeInterface : jl;
     variable l_geographicMapInterface : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \RTSFormInput__m_setAllBinaryGameLayerManager_1__hO\(this, l_allBinaryGameLayerManager);
+    jdisc := \RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(this, l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -91,7 +91,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TechRTSFormInput__m_processGameSpecific_5__pOOOOI\(this : jl; p_associatedRtsLayer : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_item : jl; p_itemIndex : jl) return jl is
+impure function \TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int\(this : jl; p_associatedRtsLayer : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_item : jl; p_itemIndex : jl) return jl is
     variable l_associatedRtsLayer : jl;
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerManager : jl;
@@ -110,7 +110,7 @@ begin
     l_layerManager := p_layerManager;
     l_item := p_item;
     l_itemIndex := p_itemIndex;
-    jdisc := \RTSFormInput__m_process_1__hO\(this, l_layerManager);
+    jdisc := \RTSFormInput__m_process_1__hO__xAllBinaryLayerManager\(this, l_layerManager);
     if (jexc /= 0) then
         return 0;
     end if;

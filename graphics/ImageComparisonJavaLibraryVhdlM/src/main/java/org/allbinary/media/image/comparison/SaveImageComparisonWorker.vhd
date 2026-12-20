@@ -66,12 +66,12 @@ begin
     end if;
     return this;
 end function;
-impure function \SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO\(this : jl; p_imageComparisonResultsEvent : jl) return jl is
+impure function \SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent\(this : jl; p_imageComparisonResultsEvent : jl) return jl is
     variable l_imageComparisonResultsEvent : jl;
     variable jdisc : jl;
 begin
     l_imageComparisonResultsEvent := p_imageComparisonResultsEvent;
-    jdisc := \jm_add_1__hO\(\SaveImageComparisonWorker__uget_imageComparisonInfoVector\(this), l_imageComparisonResultsEvent);
+    jdisc := \jm_add_1__hO__xImageComparisonResultsEvent\(\SaveImageComparisonWorker__uget_imageComparisonInfoVector\(this), l_imageComparisonResultsEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -81,12 +81,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \SaveImageComparisonWorker__m_onEvent_1__pO\(this : jl; p_allBinaryEventObject : jl) return jl is
+impure function \SaveImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_allBinaryEventObject : jl) return jl is
     variable l_allBinaryEventObject : jl;
     variable jdisc : jl;
 begin
     l_allBinaryEventObject := p_allBinaryEventObject;
-    jdisc := \jm_onImageComparisonResultsEvent_1__hO\(this, l_allBinaryEventObject);
+    jdisc := \jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent\(this, l_allBinaryEventObject);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -145,7 +145,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_remove_1__hO\(\SaveImageComparisonWorker__uget_imageComparisonInfoVector\(this), l_imageComparisonInfo);
+        jdisc := \jm_remove_1__hO__xImageComparisonResult\(\SaveImageComparisonWorker__uget_imageComparisonInfoVector\(this), l_imageComparisonInfo);
         if (jexc /= 0) then
             exit;
         end if;

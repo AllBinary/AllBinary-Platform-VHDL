@@ -72,7 +72,7 @@ begin
         return 0;
     end if;
     jdisc := \CssStyleValidation__initFields\(this);
-    jdisc := \CssStyleValidation__uset_cssStyleElementVector\(this, \jm_getInstance_1__hO\(\StylesValidationFactory__s_getInstance_0\, l_document));
+    jdisc := \CssStyleValidation__uset_cssStyleElementVector\(this, \jm_getInstance_1__hO__xDocument\(\StylesValidationFactory__s_getInstance_0\, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -100,7 +100,7 @@ begin
         return 0;
     end if;
     jdisc := \CssStyleValidation__initFields\(this);
-    jdisc := \CssStyleValidation__uset_cssStyleElementVector\(this, \StylesValidationFactory__s_getInstance_1__hO\(l_hashMap));
+    jdisc := \CssStyleValidation__uset_cssStyleElementVector\(this, \StylesValidationFactory__s_getInstance_1__hO__xHashMap\(l_hashMap));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,7 +123,7 @@ impure function \CssStyleValidation__m_isValid_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N70899 : boolean;
+    variable jfirst_N72197 : boolean;
     variable l_styleValidationInterface : jl;
     variable l_e : jl;
 begin
@@ -140,12 +140,12 @@ begin
             exit;
         end if;
         l_i := 0;
-        jfirst_N70899 := true;
+        jfirst_N72197 := true;
         loop
-            if (not jfirst_N70899) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N72197) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N70899 := false;
+            jfirst_N72197 := false;
             if (not (l_i < l_size)) then
                 exit;
             end if;
@@ -219,21 +219,21 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CssStyleValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
     return 0;
     return 0;
 end function;
-impure function \CssStyleValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CssStyleValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_styleNode : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N72013 : boolean;
+    variable jfirst_N73311 : boolean;
     variable l_styleDomNodeInterface : jl;
 begin
     l_document := p_document;
@@ -245,7 +245,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_node, l_styleNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_styleNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -254,12 +254,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N72013 := true;
+    jfirst_N73311 := true;
     loop
-        if (not jfirst_N72013) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N73311) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N72013 := false;
+        jfirst_N73311 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -267,7 +267,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_styleNode, \jm_toXmlNode_1__hO\(l_styleDomNodeInterface, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_styleNode, \jm_toXmlNode_1__hO__xDocument\(l_styleDomNodeInterface, l_document));
         if (jexc /= 0) then
             exit;
         end if;

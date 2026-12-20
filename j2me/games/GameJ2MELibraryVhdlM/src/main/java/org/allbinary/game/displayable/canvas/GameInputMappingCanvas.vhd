@@ -166,7 +166,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameInputMappingCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable jdisc : jl;
 begin
@@ -187,7 +187,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -266,7 +266,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_processInputMapping_2__hOO\(this, l_gameKey, l_input);
+        jdisc := \jm_processInputMapping_2__hOO__xGameKey_Input\(this, l_gameKey, l_input);
         if (jexc /= 0) then
             exit;
         end if;
@@ -285,7 +285,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameInputMappingCanvas__m_processInputMapping_2__pOO\(this : jl; p_gameKey : jl; p_input : jl) return jl is
+impure function \GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input\(this : jl; p_gameKey : jl; p_input : jl) return jl is
     variable l_gameKey : jl;
     variable l_input : jl;
     variable l_stringBuffer : jl;
@@ -301,7 +301,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\GameInputMappingCanvas__uget_stringUtil\(this), l_gameKey));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xGameKey\(\GameInputMappingCanvas__uget_stringUtil\(this), l_gameKey));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -309,7 +309,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\GameInputMappingCanvas__uget_stringUtil\(this), l_input));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xInput\(\GameInputMappingCanvas__uget_stringUtil\(this), l_input));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -318,24 +318,24 @@ begin
         return 0;
     end if;
     if (\GameInputMappingCanvas__uget_selectedGameKey\(this) /= \GameInputMappingCanvas__uget_NONE\(this)) then
-        jdisc := \jm_gameActionCrud_2__hOO\(this, l_gameKey, l_input);
+        jdisc := \jm_gameActionCrud_2__hOO__xGameKey_Input\(this, l_gameKey, l_input);
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        jdisc := \jm_setSelectedAction_1__hO\(this, l_gameKey);
+        jdisc := \jm_setSelectedAction_1__hO__xGameKey\(this, l_gameKey);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \GameInputMappingCanvas__m_setSelectedAction_1__pO\(this : jl; p_gameKey : jl) return jl is
+impure function \GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey\(this : jl; p_gameKey : jl) return jl is
     variable l_gameKey : jl;
     variable jdisc : jl;
 begin
     l_gameKey := p_gameKey;
-    jdisc := \jm_putF_3__hSOS\(\GameInputMappingCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Selected GameKey: ")), \jm_toString_1__hO\(\GameInputMappingCanvas__uget_stringUtil\(this), l_gameKey))), this, jr_str("setSelectedAction"));
+    jdisc := \jm_putF_3__hSOS\(\GameInputMappingCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Selected GameKey: ")), \jm_toString_1__hO__xGameKey\(\GameInputMappingCanvas__uget_stringUtil\(this), l_gameKey))), this, jr_str("setSelectedAction"));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -351,7 +351,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameInputMappingCanvas__m_gameActionCrud_2__pOO\(this : jl; p_gameKey : jl; p_input : jl) return jl is
+impure function \GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input\(this : jl; p_gameKey : jl; p_input : jl) return jl is
     variable l_gameKey : jl;
     variable l_input : jl;
     variable l_stringBuffer : jl;
@@ -390,12 +390,12 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_isInputAlreadyMappedToSelectedAction := \jm_contains_1__hO\(l_list, l_input);
+        l_isInputAlreadyMappedToSelectedAction := \jm_contains_1__hO__xInput\(l_list, l_input);
         if (jexc /= 0) then
             return 0;
         end if;
         if jt(l_isInputAlreadyMappedToSelectedAction) then
-            jdisc := \jm_putF_3__hSOS\(\GameInputMappingCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Already Mapped Input: ")), \jm_toString_1__hO\(\GameInputMappingCanvas__uget_stringUtil\(this), l_input))), this, jr_str("gameActionCrud"));
+            jdisc := \jm_putF_3__hSOS\(\GameInputMappingCanvas__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Already Mapped Input: ")), \jm_toString_1__hO__xInput\(\GameInputMappingCanvas__uget_stringUtil\(this), l_input))), this, jr_str("gameActionCrud"));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -409,25 +409,25 @@ begin
                 return 0;
             end if;
         else
-            jdisc := \jm_addNewMapping_2__hOO\(this, l_gameKey, l_input);
+            jdisc := \jm_addNewMapping_2__hOO__xGameKey_Input\(this, l_gameKey, l_input);
             if (jexc /= 0) then
                 return 0;
             end if;
         end if;
-    elsif jt(\jm_isDelete_1__hO\(\GameInputMappingCanvas__uget_inputMapping\(this), l_input)) then
+    elsif jt(\jm_isDelete_1__hO__xInput\(\GameInputMappingCanvas__uget_inputMapping\(this), l_input)) then
         jdisc := jm_deleteCurrentMapping_0(this);
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        jdisc := \jm_setSelectedAction_1__hO\(this, l_gameKey);
+        jdisc := \jm_setSelectedAction_1__hO__xGameKey\(this, l_gameKey);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \GameInputMappingCanvas__m_addNewMapping_2__pOO\(this : jl; p_gameKey : jl; p_input : jl) return jl is
+impure function \GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input\(this : jl; p_gameKey : jl; p_input : jl) return jl is
     variable l_gameKey : jl;
     variable l_input : jl;
     variable l_METHOD_NAME : jl;
@@ -442,11 +442,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_isInputAlreadyMapped := \jm_isMapped_1__hO\(jm_getInputMapping_0(\GameInputMappingCanvas__uget_inputMapping\(this)), l_input);
+    l_isInputAlreadyMapped := \jm_isMapped_1__hO__xInput\(jm_getInputMapping_0(\GameInputMappingCanvas__uget_inputMapping\(this)), l_input);
     if (jexc /= 0) then
         return 0;
     end if;
-    if (jt(jnot(l_isInputAlreadyMapped)) and jt(jnot(\jm_isSystemInput_1__hO\(\GameInputMappingCanvas__uget_inputMapping\(this), l_input)))) then
+    if (jt(jnot(l_isInputAlreadyMapped)) and jt(jnot(\jm_isSystemInput_1__hO__xInput\(\GameInputMappingCanvas__uget_inputMapping\(this), l_input)))) then
         l_stringBuffer := \StringMaker__new_0\;
         if (jexc /= 0) then
             return 0;
@@ -485,7 +485,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setSelectedAction_1__hO\(this, l_gameKey);
+        jdisc := \jm_setSelectedAction_1__hO__xGameKey\(this, l_gameKey);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -583,24 +583,24 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameInputMappingCanvas__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GameInputMappingCanvas__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\GameInputMappingCanvas__uget_colorFillPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\GameInputMappingCanvas__uget_colorFillPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\GameInputMappingCanvas__uget_helpPaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\GameInputMappingCanvas__uget_helpPaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\GameInputMappingCanvas__uget_paintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\GameInputMappingCanvas__uget_paintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GameCommandCanvas__m_paint_1__hO\(this, l_graphics);
+    jdisc := \GameCommandCanvas__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

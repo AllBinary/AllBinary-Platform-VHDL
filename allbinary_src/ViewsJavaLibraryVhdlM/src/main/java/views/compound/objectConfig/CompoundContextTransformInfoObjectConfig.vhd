@@ -141,7 +141,7 @@ impure function \CompoundContextTransformInfoObjectConfig__m_get_0\(this : jl) r
     variable l_endXMLHeader : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73973 : boolean;
+    variable jfirst_N75101 : boolean;
     variable l_objectConfigTransformInfoDomNode : jl;
     variable l_templateKey : jl;
     variable l_componentInterface : jl;
@@ -157,7 +157,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_templateNameOverride := \jm_getNonNull_1__hO\(\StringUtil__s_getInstance_0\, \jm_get_1__hS\(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(\TransformInfoData__s_getInstance_0\)));
+    l_templateNameOverride := \jm_getNonNull_1__hO__xString\(\StringUtil__s_getInstance_0\, \jm_get_1__hS\(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(\TransformInfoData__s_getInstance_0\)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -206,12 +206,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73973 := true;
+    jfirst_N75101 := true;
     loop
-        if (not jfirst_N73973) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75101) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73973 := false;
+        jfirst_N75101 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

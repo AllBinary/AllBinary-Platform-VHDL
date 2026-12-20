@@ -150,11 +150,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_receiveEmailInfo_2__hOO\(l_storeAdminUserEmailEventHandler, l_userEmailEventNameData, l_storeAdminEmailInfo);
+        jdisc := \jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo\(l_storeAdminUserEmailEventHandler, l_userEmailEventNameData, l_storeAdminEmailInfo);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_receiveEmailInfo_2__hOO\(l_adminUserEmailEventHandler, l_userEmailEventNameData, l_adminEmailInfo);
+        jdisc := \jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo\(l_adminUserEmailEventHandler, l_userEmailEventNameData, l_adminEmailInfo);
         if (jexc /= 0) then
             exit;
         end if;
@@ -216,7 +216,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_receiveEmailInfo_2__hOO\(l_userEmailEventHandler, l_userEmailEventNameData, l_emailInfo);
+        jdisc := \jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo\(l_userEmailEventHandler, l_userEmailEventNameData, l_emailInfo);
         if (jexc /= 0) then
             exit;
         end if;

@@ -67,32 +67,32 @@ begin
     return \Hashtable__m_elements_0\(this);
     return 0;
 end function;
-impure function \ABHashtable__m_contains_1__pO\(this : jl; p_value : jl) return jl is
+impure function \ABHashtable__m_contains_1__pO__xAny\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
 begin
     l_value := p_value;
-    return \Hashtable__m_contains_1__hO\(this, l_value);
+    return \Hashtable__m_contains_1__hO__xAny\(this, l_value);
     return 0;
 end function;
-impure function \ABHashtable__m_containsValue_1__pO\(this : jl; p_value : jl) return jl is
+impure function \ABHashtable__m_containsValue_1__pO__xAny\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
 begin
     l_value := p_value;
-    return \Hashtable__m_containsValue_1__hO\(this, l_value);
+    return \Hashtable__m_containsValue_1__hO__xAny\(this, l_value);
     return 0;
 end function;
-impure function \ABHashtable__m_containsKey_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ABHashtable__m_containsKey_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
 begin
     l_key := p_key;
-    return \Hashtable__m_containsKey_1__hO\(this, l_key);
+    return \Hashtable__m_containsKey_1__hO__xAny\(this, l_key);
     return 0;
 end function;
-impure function \ABHashtable__m_get_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ABHashtable__m_get_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
 begin
     l_key := p_key;
-    return \Hashtable__m_get_1__hO\(this, l_key);
+    return \Hashtable__m_get_1__hO__xAny\(this, l_key);
     return 0;
 end function;
 impure function \ABHashtable__m_clear_0\(this : jl) return jl is
@@ -114,11 +114,11 @@ begin
     return \Hashtable__m_toString_0\(this);
     return 0;
 end function;
-impure function \ABHashtable__m_equals_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABHashtable__m_equals_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Hashtable__m_equals_1__hO\(this, l_obj);
+    return \Hashtable__m_equals_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
 impure function \ABHashtable__m_hashCode_0\(this : jl) return jl is

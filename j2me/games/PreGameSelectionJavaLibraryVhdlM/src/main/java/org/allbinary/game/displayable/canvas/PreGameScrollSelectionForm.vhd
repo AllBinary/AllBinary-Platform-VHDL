@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PreGameScrollSelectionForm__m_init_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \PreGameScrollSelectionForm__m_init_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
     variable jdisc : jl;
 begin

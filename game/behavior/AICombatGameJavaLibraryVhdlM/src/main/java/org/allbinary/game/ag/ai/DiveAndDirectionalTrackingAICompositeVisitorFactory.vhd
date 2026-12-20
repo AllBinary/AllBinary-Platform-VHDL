@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO\(this : jl; p_diveBombAI : jl) return jl is
+impure function \DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI\(this : jl; p_diveBombAI : jl) return jl is
     variable l_diveBombAI : jl;
 begin
     l_diveBombAI := p_diveBombAI;

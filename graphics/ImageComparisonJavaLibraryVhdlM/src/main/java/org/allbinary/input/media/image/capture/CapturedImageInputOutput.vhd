@@ -57,7 +57,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CapturedImageInputOutput__m_save_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \CapturedImageInputOutput__m_save_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable l_commonStrings : jl;
     variable l_capturedBufferedImageCacheable : jl;
@@ -68,7 +68,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_capturedBufferedImageCacheable := (\jm_get_1__hO\((\CapturedBufferedImagesCacheSingleton__s_getInstance_0\), l_frame));
+    l_capturedBufferedImageCacheable := (\jm_get_1__hO__xLong\((\CapturedBufferedImagesCacheSingleton__s_getInstance_0\), l_frame));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -82,7 +82,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CapturedImageInputOutput__m_save_2__pOO\(this : jl; p_bufferedImage : jl; p_frame : jl) return jl is
+impure function \CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long\(this : jl; p_bufferedImage : jl; p_frame : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_frame : jl;
     variable l_commonStrings : jl;
@@ -122,7 +122,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(\CapturedImageInputOutput__uget_logUtil\(this), (jr_concat(jr_concat(jr_str("Image File Path: "), l_filePath), \jm_toString_1__hO\(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings));
+    jdisc := \jm_putF_3__hSOS\(\CapturedImageInputOutput__uget_logUtil\(this), (jr_concat(jr_concat(jr_str("Image File Path: "), l_filePath), \jm_toString_1__hO__xBufferedImage\(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -130,7 +130,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_saveWithImageIO_2__hSO\(l_imagePersistanceUtil, l_filePath, l_bufferedImage);
+    jdisc := \jm_saveWithImageIO_2__hSO__xString_BufferedImage\(l_imagePersistanceUtil, l_filePath, l_bufferedImage);
     if (jexc /= 0) then
         return 0;
     end if;

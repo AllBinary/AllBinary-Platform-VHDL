@@ -232,7 +232,7 @@ begin
     l_b := p_b;
     l_name := p_name;
     l_ALPHA_MASK := ji(4278190080);
-    return \BasicColor__new_3\(l_alphaValue, ji((ji((ji((((jr_band((jishl(l_alphaValue, 24)), l_ALPHA_MASK))) + ((jr_band((jishl(l_r, 16)), 16711680))))) + ((jr_band((jishl(l_g, 8)), 65280))))) + ((jr_band(l_b, 255))))), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
+    return \BasicColor__new_3\(l_alphaValue, ji((ji((ji(((jr_band((jishl(l_alphaValue, 24)), l_ALPHA_MASK)) + (jr_band((jishl(l_r, 16)), 16711680)))) + (jr_band((jishl(l_g, 8)), 65280)))) + (jr_band(l_b, 255)))), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
     return 0;
 end function;
 

@@ -88,7 +88,7 @@ begin
     end if;
     jdisc := \TransformHttpRequestDocument__initFields\(this);
     loop
-        l_contentType := \jm_get_1__hO\(\AcceptableResponseGenerator__s_getInstance_0\, jm_getRequest_0(l_pageContext));
+        l_contentType := \jm_get_1__hO__xHttpServletRequest\(\AcceptableResponseGenerator__s_getInstance_0\, jm_getRequest_0(l_pageContext));
         if (jexc /= 0) then
             exit;
         end if;
@@ -109,15 +109,15 @@ begin
             exit;
         end if;
         jdisc := \TransformHttpRequestDocument__uset_baseNode\(this, l_localTypeNode);
-        jdisc := \jm_appendChild_1__hO\(l_languageTypeNode, l_localTypeNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_languageTypeNode, l_localTypeNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_contentTypeNode, l_languageTypeNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_contentTypeNode, l_languageTypeNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(\TransformHttpRequestDocument__uget_document\(this), l_contentTypeNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(\TransformHttpRequestDocument__uget_document\(this), l_contentTypeNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -197,15 +197,15 @@ begin
             exit;
         end if;
         jdisc := \TransformHttpRequestDocument__uset_baseNode\(this, l_localTypeNode);
-        jdisc := \jm_appendChild_1__hO\(l_languageTypeNode, l_localTypeNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_languageTypeNode, l_localTypeNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_contentTypeNode, l_languageTypeNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_contentTypeNode, l_languageTypeNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hO\(\TransformHttpRequestDocument__uget_document\(this), l_contentTypeNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(\TransformHttpRequestDocument__uget_document\(this), l_contentTypeNode);
         if (jexc /= 0) then
             exit;
         end if;

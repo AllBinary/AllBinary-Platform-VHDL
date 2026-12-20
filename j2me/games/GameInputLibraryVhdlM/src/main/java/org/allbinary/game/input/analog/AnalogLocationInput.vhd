@@ -25,7 +25,7 @@ begin
     end if;
     \AnalogLocationInput__sinit\ := 1;
     jdisc := \Object__clinit\;
-    \AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT\ := \AnalogLocationInput__new_1\(((-1)));
+    \AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT\ := \AnalogLocationInput__new_1\((-1));
     return 0;
 end function;
 impure function \AnalogLocationInput__initFields\(this : jl) return jl is

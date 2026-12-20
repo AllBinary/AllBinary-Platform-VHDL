@@ -99,7 +99,7 @@ begin
     if (\CircularIndexUtil__uget_index\(this) >= \CircularIndexUtil__uget_lastIndex\(this)) then
         jdisc := \CircularIndexUtil__uset_index\(this, 0);
     else
-        jdisc := \CircularIndexUtil__uset_index\(this, ji((\CircularIndexUtil__uget_index\(this) + 1)));
+        jdisc := \CircularIndexUtil__uset_index\(this, ji(\CircularIndexUtil__uget_index\(this) + 1));
     end if;
     return \CircularIndexUtil__uget_index\(this);
     return 0;
@@ -110,7 +110,7 @@ begin
     if (\CircularIndexUtil__uget_index\(this) < 1) then
         jdisc := \CircularIndexUtil__uset_index\(this, \CircularIndexUtil__uget_lastIndex\(this));
     else
-        jdisc := \CircularIndexUtil__uset_index\(this, ji((\CircularIndexUtil__uget_index\(this) - 1)));
+        jdisc := \CircularIndexUtil__uset_index\(this, ji(\CircularIndexUtil__uget_index\(this) - 1));
     end if;
     return \CircularIndexUtil__uget_index\(this);
     return 0;

@@ -87,13 +87,13 @@ begin
     return \MyFormUtil__sget_instance\;
     return 0;
 end function;
-impure function \MyFormUtil__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MyFormUtil__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable l_displayInfo : jl;
     variable l_features : jl;
     variable l_isOpenGL : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N77301 : jl;
     variable l_TOTAL_CHAR_WIDTH : jl;
     variable l_width : jl;
     variable l_pointFactory : jl;
@@ -117,15 +117,15 @@ begin
         return 0;
     end if;
     if (jt(jm_isJOGL_0(\SWTJOGLProcessor__s_getInstance_0\)) and jt(l_isOpenGL)) then
-        jtmp1 := 2;
+        jtmp_N77301 := 2;
     else
-        jtmp1 := 3;
+        jtmp_N77301 := 3;
     end if;
-    l_TOTAL_CHAR_WIDTH := jtmp1;
+    l_TOTAL_CHAR_WIDTH := jtmp_N77301;
     if (jexc /= 0) then
         return 0;
     end if;
-    l_width := \MyFontProcessor__s_defaultStringWidth_2__hOI\(l_font, l_TOTAL_CHAR_WIDTH);
+    l_width := \MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int\(l_font, l_TOTAL_CHAR_WIDTH);
     if (jexc /= 0) then
         return 0;
     end if;

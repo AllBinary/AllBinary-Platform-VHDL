@@ -179,7 +179,7 @@ begin
     end if;
     return this;
 end function;
-impure function \XmlRpcAbeClient__m_get_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \XmlRpcAbeClient__m_get_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
@@ -191,7 +191,7 @@ begin
     return jgetf_NULL_OBJECT(\NullUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \XmlRpcAbeClient__m_tryAnother_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \XmlRpcAbeClient__m_tryAnother_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
@@ -208,7 +208,7 @@ begin
         end if;
     end if;
     if ((\XmlRpcAbeClient__u_getServer_0\(this) /= \XmlRpcAbeClient__u_getStart_0\(this)) and jt(jnot(\XmlRpcAbeClient__u_isIsDone_0\(this)))) then
-        return \jm_get_1__hO\(this, l_anyType);
+        return \jm_get_1__hO__xAny\(this, l_anyType);
     else
         jdisc := \jm_setIsDone_1__hZ\(this, 1);
         if (jexc /= 0) then
@@ -231,7 +231,7 @@ begin
     return \XmlRpcAbeClient__uget_client\(this);
     return 0;
 end function;
-impure function \XmlRpcAbeClient__m_setClient_1__pO\(this : jl; p_client : jl) return jl is
+impure function \XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient\(this : jl; p_client : jl) return jl is
     variable l_client : jl;
     variable jdisc : jl;
 begin

@@ -67,12 +67,12 @@ begin
     end if;
     return this;
 end function;
-impure function \SecretComposite__m_encrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \SecretComposite__m_encrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable jdisc : jl;
 begin
     l_array := p_array;
-    l_array := \jm_mutilate_1__hA\(this, l_array);
+    l_array := \jm_mutilate_1__hA__xbyteA\(this, l_array);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -80,10 +80,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_doFinal_1__hA\(\SecretComposite__uget_cipher\(this), l_array);
+    return \jm_doFinal_1__hA__xbyteA\(\SecretComposite__uget_cipher\(this), l_array);
     return 0;
 end function;
-impure function \SecretComposite__m_decrypt_1__pA\(this : jl; p_array : jl) return jl is
+impure function \SecretComposite__m_decrypt_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable jdisc : jl;
 begin
@@ -92,10 +92,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_mutilate_1__hU\(this, \jm_doFinal_1__hA\(\SecretComposite__uget_cipher\(this), l_array));
+    return \jm_mutilate_1__hU\(this, \jm_doFinal_1__hA__xbyteA\(\SecretComposite__uget_cipher\(this), l_array));
     return 0;
 end function;
-impure function \SecretComposite__m_mutilate_1__pA\(this : jl; p_array : jl) return jl is
+impure function \SecretComposite__m_mutilate_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable l_index : jl;
     variable jfirst_N66844 : boolean;
@@ -106,7 +106,7 @@ begin
     jfirst_N66844 := true;
     loop
         if (not jfirst_N66844) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66844 := false;
         if (not (l_index < jr_alen(\SecretComposite__uget_key\(this)))) then
@@ -117,7 +117,7 @@ begin
             exit;
         end if;
         if ((l_value < 8) and (l_value > 0)) then
-            l_array := \jm_xorByte_2__hAI\(\SecretComposite__uget_byteUtil\(this), l_array, l_value);
+            l_array := \jm_xorByte_2__hAI__xbyteA_int\(\SecretComposite__uget_byteUtil\(this), l_array, l_value);
             if (jexc /= 0) then
                 exit;
             end if;

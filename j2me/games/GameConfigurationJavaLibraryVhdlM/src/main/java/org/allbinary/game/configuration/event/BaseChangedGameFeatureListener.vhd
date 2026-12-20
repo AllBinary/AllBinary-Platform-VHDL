@@ -69,7 +69,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BaseChangedGameFeatureListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -80,7 +80,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO\(this : jl; p_gameFeatureEvent : jl) return jl is
+impure function \BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent\(this : jl; p_gameFeatureEvent : jl) return jl is
     variable l_gameFeatureEvent : jl;
     variable jdisc : jl;
 begin
@@ -99,23 +99,23 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseChangedGameFeatureListener__m_add_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \BaseChangedGameFeatureListener__m_add_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable jdisc : jl;
 begin
     l_gameFeature := p_gameFeature;
-    jdisc := \jm_add_1__hO\(\BaseChangedGameFeatureListener__uget_list\(this), l_gameFeature);
+    jdisc := \jm_add_1__hO__xFeature\(\BaseChangedGameFeatureListener__uget_list\(this), l_gameFeature);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BaseChangedGameFeatureListener__m_remove_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \BaseChangedGameFeatureListener__m_remove_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable jdisc : jl;
 begin
     l_gameFeature := p_gameFeature;
-    jdisc := \jm_remove_1__hO\(\BaseChangedGameFeatureListener__uget_list\(this), l_gameFeature);
+    jdisc := \jm_remove_1__hO__xFeature\(\BaseChangedGameFeatureListener__uget_list\(this), l_gameFeature);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -135,14 +135,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \BaseChangedGameFeatureListener__m_isChangedFeature_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable l_isChanged : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
 begin
     l_gameFeature := p_gameFeature;
-    l_isChanged := \jm_contains_1__hO\(\BaseChangedGameFeatureListener__uget_list\(this), l_gameFeature);
+    l_isChanged := \jm_contains_1__hO__xFeature\(\BaseChangedGameFeatureListener__uget_list\(this), l_gameFeature);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -154,7 +154,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_gameFeature));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xFeature\(\StringUtil__s_getInstance_0\, l_gameFeature));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -162,7 +162,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendboolean_1__hZ\(l_stringBuffer, \jm_isFeature_1__hO\(\Features__s_getInstance_0\, l_gameFeature));
+    jdisc := \jm_appendboolean_1__hZ\(l_stringBuffer, \jm_isFeature_1__hO__xFeature\(\Features__s_getInstance_0\, l_gameFeature));
     if (jexc /= 0) then
         return 0;
     end if;

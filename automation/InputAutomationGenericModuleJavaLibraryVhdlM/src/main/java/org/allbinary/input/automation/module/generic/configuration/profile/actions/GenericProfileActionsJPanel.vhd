@@ -117,7 +117,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\GenericProfileActionsJPanel__uget_newProfileActionJDialog\(this), \Dimension__new_2\(250, 150));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\GenericProfileActionsJPanel__uget_newProfileActionJDialog\(this), \Dimension__new_2\(250, 150));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -133,7 +133,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\GenericProfileActionsJPanel__uget_okNewProfileActionJButton\(this), \GenericProfileActionsJPanel_1__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\GenericProfileActionsJPanel__uget_okNewProfileActionJButton\(this), \GenericProfileActionsJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -141,23 +141,23 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(jm_getContentPane_0(\GenericProfileActionsJPanel__uget_newProfileActionJDialog\(this)), l_newProfileActionJDialogLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(jm_getContentPane_0(\GenericProfileActionsJPanel__uget_newProfileActionJDialog\(this)), l_newProfileActionJDialogLayout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_newProfileActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_newProfileActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_newProfileActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout), 93, 93, 93), \GenericProfileActionsJPanel__uget_okNewProfileActionJButton\(this))), \jm_addComponent_1__hO\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout), 75, 75, 75), \GenericProfileActionsJPanel__uget_newProfileActionJLabel\(this))), \jm_addComponent_4__hOUIU\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout), 29, 29, 29), \GenericProfileActionsJPanel__uget_newProfileActionJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, 178, \GroupLayout__sget_PREFERRED_SIZE\))), 34, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_newProfileActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_newProfileActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_newProfileActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO__xJButton\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout), 93, 93, 93), \GenericProfileActionsJPanel__uget_okNewProfileActionJButton\(this))), \jm_addComponent_1__hO__xJLabel\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout), 75, 75, 75), \GenericProfileActionsJPanel__uget_newProfileActionJLabel\(this))), \jm_addComponent_4__hOUIU\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout), 29, 29, 29), \GenericProfileActionsJPanel__uget_newProfileActionJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, 178, \GroupLayout__sget_PREFERRED_SIZE\))), 34, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_newProfileActionJDialogLayout, \jm_addGroup_2__hUU\(\jm_createParallelGroup_1__hU\(l_newProfileActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jgetf_TRAILING(\GroupLayout__sget_Alignment\), jm_addContainerGap_0(\jm_addComponent_1__hO\(\jm_addPreferredGap_3__hUII\(\jm_addComponent_4__hOUUU\(\jm_addGap_3__hIII\(\jm_addComponent_1__hO\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout)), \GenericProfileActionsJPanel__uget_newProfileActionJLabel\(this)), 21, 21, 21), \GenericProfileActionsJPanel__uget_newProfileActionJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), 20, \Short__sget_MAX_VALUE\), \GenericProfileActionsJPanel__uget_okNewProfileActionJButton\(this)))));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_newProfileActionJDialogLayout, \jm_addGroup_2__hUU\(\jm_createParallelGroup_1__hU\(l_newProfileActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jgetf_TRAILING(\GroupLayout__sget_Alignment\), jm_addContainerGap_0(\jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_3__hUII\(\jm_addComponent_4__hOUUU\(\jm_addGap_3__hIII\(\jm_addComponent_1__hO__xJLabel\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout)), \GenericProfileActionsJPanel__uget_newProfileActionJLabel\(this)), 21, 21, 21), \GenericProfileActionsJPanel__uget_newProfileActionJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), 20, \Short__sget_MAX_VALUE\), \GenericProfileActionsJPanel__uget_okNewProfileActionJButton\(this)))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPreferredSize_1__hO\(\GenericProfileActionsJPanel__uget_genericProfileActionsJPanel\(this), \Dimension__new_2\(10000, 10000));
+    jdisc := \jm_setPreferredSize_1__hO__xDimension\(\GenericProfileActionsJPanel__uget_genericProfileActionsJPanel\(this), \Dimension__new_2\(10000, 10000));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListSelectionListener_1__hO\(\GenericProfileActionsJPanel__uget_genericProfileActionsJList\(this), \GenericProfileActionsJPanel_2__new_1\(this));
+    jdisc := \jm_addListSelectionListener_1__hO__xListSelectionListener\(\GenericProfileActionsJPanel__uget_genericProfileActionsJList\(this), \GenericProfileActionsJPanel_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -169,7 +169,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\GenericProfileActionsJPanel__uget_newActionJButton\(this), \GenericProfileActionsJPanel_3__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\GenericProfileActionsJPanel__uget_newActionJButton\(this), \GenericProfileActionsJPanel_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -177,7 +177,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\GenericProfileActionsJPanel__uget_deleteActionJButton\(this), \GenericProfileActionsJPanel_4__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\GenericProfileActionsJPanel__uget_deleteActionJButton\(this), \GenericProfileActionsJPanel_4__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -185,11 +185,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\GenericProfileActionsJPanel__uget_saveJButton\(this), \GenericProfileActionsJPanel_5__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\GenericProfileActionsJPanel__uget_saveJButton\(this), \GenericProfileActionsJPanel_5__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel\(this), \Dimension__new_2\(500, 300));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel\(this), \Dimension__new_2\(500, 300));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -197,7 +197,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel\(this), l_blankGenericProfileActionJPanelLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel\(this), l_blankGenericProfileActionJPanelLayout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -213,15 +213,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\GenericProfileActionsJPanel__uget_genericProfileActionsJPanel\(this), l_genericProfileActionsJPanelLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\GenericProfileActionsJPanel__uget_genericProfileActionsJPanel\(this), l_genericProfileActionsJPanelLayout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_genericProfileActionsJPanelLayout, \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_genericProfileActionsJPanelLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_4__hOUUI\(\jm_addPreferredGap_1__hU\(\jm_addComponent_4__hOUIU\(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout), \GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane\(this), \GroupLayout__sget_PREFERRED_SIZE\, 95, \GroupLayout__sget_PREFERRED_SIZE\), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel\(this), \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\)), jm_addContainerGap_0(\jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout), \GenericProfileActionsJPanel__uget_newActionJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionsJPanel__uget_deleteActionJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionsJPanel__uget_saveJButton\(this)))));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_genericProfileActionsJPanelLayout, \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_genericProfileActionsJPanelLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_4__hOUUI\(\jm_addPreferredGap_1__hU\(\jm_addComponent_4__hOUIU\(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout), \GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane\(this), \GroupLayout__sget_PREFERRED_SIZE\, 95, \GroupLayout__sget_PREFERRED_SIZE\), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel\(this), \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\)), jm_addContainerGap_0(\jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJButton\(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout), \GenericProfileActionsJPanel__uget_newActionJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionsJPanel__uget_deleteActionJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionsJPanel__uget_saveJButton\(this)))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_genericProfileActionsJPanelLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_genericProfileActionsJPanelLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hUI\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_genericProfileActionsJPanelLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \GenericProfileActionsJPanel__uget_newActionJButton\(this)), \GenericProfileActionsJPanel__uget_deleteActionJButton\(this)), \GenericProfileActionsJPanel__uget_saveJButton\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_4__hOUII\(\jm_addComponent_4__hOIII\(\jm_createParallelGroup_2__hUZ\(l_genericProfileActionsJPanelLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\), 0), \GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel\(this), 0, 296, \Short__sget_MAX_VALUE\), \GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane\(this), \GroupLayout__sget_DEFAULT_SIZE\, 296, \Short__sget_MAX_VALUE\)), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_genericProfileActionsJPanelLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_genericProfileActionsJPanelLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hUI\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout), \jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJButton\(\jm_createParallelGroup_1__hU\(l_genericProfileActionsJPanelLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \GenericProfileActionsJPanel__uget_newActionJButton\(this)), \GenericProfileActionsJPanel__uget_deleteActionJButton\(this)), \GenericProfileActionsJPanel__uget_saveJButton\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_4__hOUII\(\jm_addComponent_4__hOIII__xJPanel_int_int_short\(\jm_createParallelGroup_2__hUZ\(l_genericProfileActionsJPanelLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\), 0), \GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel\(this), 0, 296, \Short__sget_MAX_VALUE\), \GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane\(this), \GroupLayout__sget_DEFAULT_SIZE\, 296, \Short__sget_MAX_VALUE\)), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -229,7 +229,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -259,7 +259,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -301,11 +301,11 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setGenericProfileActionJPanel_1__hO\(this, \GenericProfileActionJPanel__new_0\);
+        jdisc := \jm_setGenericProfileActionJPanel_1__hO__xGenericProfileActionJPanel\(this, \GenericProfileActionJPanel__new_0\);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setGenericProfileAction_1__hO\(jm_getGenericProfileActionJPanel_0(this), l_genericProfileAction);
+        jdisc := \jm_setGenericProfileAction_1__hO__xGenericProfileAction\(jm_getGenericProfileActionJPanel_0(this), l_genericProfileAction);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -332,7 +332,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO__xListSelectionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_profileActionNameString : jl;
     variable jdisc : jl;
@@ -363,7 +363,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_newActionName : jl;
     variable jdisc : jl;
@@ -410,11 +410,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_anyType : jl;
     variable l_index : jl;
-    variable jfirst_N75673 : boolean;
+    variable jfirst_N75775 : boolean;
     variable l_nextSelectedValueString : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -426,12 +426,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N75673 := true;
+        jfirst_N75775 := true;
         loop
-            if (not jfirst_N75673) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N75775) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N75673 := false;
+            jfirst_N75775 := false;
             if (not (l_index < jr_alen(l_anyType))) then
                 exit;
             end if;
@@ -478,7 +478,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_updateProfileActionUI_1__hO\(this, \jm_getElementAt_1__hI\(jm_getModel_0(\GenericProfileActionsJPanel__uget_genericProfileActionsJList\(this)), 0));
+        jdisc := \jm_updateProfileActionUI_1__hO__xString\(this, \jm_getElementAt_1__hI\(jm_getModel_0(\GenericProfileActionsJPanel__uget_genericProfileActionsJList\(this)), 0));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -499,7 +499,7 @@ begin
     return \GenericProfileActionsJPanel__uget_genericProfileActionJPanel\(this);
     return 0;
 end function;
-impure function \GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO\(this : jl; p_genericProfileActionJPanel : jl) return jl is
+impure function \GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO__xGenericProfileActionJPanel\(this : jl; p_genericProfileActionJPanel : jl) return jl is
     variable l_genericProfileActionJPanel : jl;
     variable jdisc : jl;
 begin
@@ -512,7 +512,7 @@ begin
     return \GenericProfileActionsJPanel__uget_genericProfileActions\(this);
     return 0;
 end function;
-impure function \GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO\(this : jl; p_genericProfileActions : jl) return jl is
+impure function \GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO__xGenericProfileActions\(this : jl; p_genericProfileActions : jl) return jl is
     variable l_genericProfileActions : jl;
     variable jdisc : jl;
 begin
@@ -520,7 +520,7 @@ begin
     jdisc := \GenericProfileActionsJPanel__uset_genericProfileActions\(this, l_genericProfileActions);
     return 0;
 end function;
-impure function \GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -558,12 +558,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionsJPanel_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionsJPanel_1__u_okNewProfileActionJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionsJPanel_1__u_okNewProfileActionJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -596,12 +596,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionsJPanel_2__m_valueChanged_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel_2__m_valueChanged_1__pO__xListSelectionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionsJPanel_2__u_genericProfileActionsJListValueChanged_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionsJPanel_2__u_genericProfileActionsJListValueChanged_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -634,12 +634,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionsJPanel_3__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel_3__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionsJPanel_3__u_newActionJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionsJPanel_3__u_newActionJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -672,12 +672,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionsJPanel_4__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel_4__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionsJPanel_4__u_deleteActionJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionsJPanel_4__u_deleteActionJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -710,12 +710,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionsJPanel_5__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionsJPanel_5__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionsJPanel_5__u_saveJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionsJPanel_5__u_saveJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameKeyFromMotionGestureEventListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -72,7 +72,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO\(this : jl; p_completeMotionGestureInputEvent : jl) return jl is
+impure function \GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent\(this : jl; p_completeMotionGestureInputEvent : jl) return jl is
     variable l_completeMotionGestureInputEvent : jl;
     variable l_gameKeyCompleteMotionGestureInputEvent : jl;
     variable l_gameKeyEvent : jl;
@@ -96,7 +96,7 @@ begin
             end if;
             jdisc := \GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent\(this, l_gameKeyEvent);
             if ((l_gameKeyEvent /= 0) and (l_gameKeyEvent /= \GameKeyEvent__sget_NONE\)) then
-                jdisc := \jm_fireEvent_1__hO\(\DownGameKeyEventHandler__s_getInstance_0\, l_gameKeyEvent);
+                jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\DownGameKeyEventHandler__s_getInstance_0\, l_gameKeyEvent);
                 if (jexc /= 0) then
                     exit;
                 end if;

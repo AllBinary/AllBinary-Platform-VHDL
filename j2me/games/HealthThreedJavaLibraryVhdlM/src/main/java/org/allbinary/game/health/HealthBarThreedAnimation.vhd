@@ -91,7 +91,7 @@ impure function \HealthBarThreedAnimation__m_updateColor_0\(this : jl) return jl
     variable l_colorBufferList : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73483 : boolean;
+    variable jfirst_N73510 : boolean;
     variable jdisc : jl;
 begin
     l_colorBufferList := jm_getColor4BufferList_0(jm_getVertices_0(\HealthBarThreedAnimation__uget_rectangle\(this)));
@@ -103,9 +103,9 @@ begin
         return 0;
     end if;
     l_index := l_size;
-    jfirst_N73483 := true;
+    jfirst_N73510 := true;
     loop
-        jfirst_N73483 := false;
+        jfirst_N73510 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -133,10 +133,10 @@ impure function \HealthBarThreedAnimation__m_updateSize_0\(this : jl) return jl 
     variable l_width5 : jl;
     variable l_height5 : jl;
     variable l_index : jl;
-    variable jfirst_N74046 : boolean;
-    variable jfirst_N74054 : boolean;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jfirst_N74073 : boolean;
+    variable jfirst_N74081 : boolean;
+    variable jtmp_N74099 : jl;
+    variable jtmp_N74109 : jl;
     variable jdisc : jl;
 begin
     l_number3dBufferList := jm_getPointsOnFacesNumber3dBufferList_0(jm_getVertices_0(\HealthBarThreedAnimation__uget_rectangle\(this)));
@@ -155,29 +155,29 @@ begin
     l_height5 := jd2f(jd((jf(jd2f(jl2d(l_height))) / jf(jd(2.0)))));
     l_index := 0;
     l_row := 0;
-    jfirst_N74046 := true;
+    jfirst_N74073 := true;
     loop
-        if (not jfirst_N74046) then
-            l_row := ji((l_row + 1));
+        if (not jfirst_N74073) then
+            l_row := ji(l_row + 1);
         end if;
-        jfirst_N74046 := false;
+        jfirst_N74073 := false;
         if (not (l_row <= l_segsH)) then
             exit;
         end if;
         l_col := 0;
-        jfirst_N74054 := true;
+        jfirst_N74081 := true;
         loop
-            if (not jfirst_N74054) then
-                l_col := ji((l_col + 1));
+            if (not jfirst_N74081) then
+                l_col := ji(l_col + 1);
             end if;
-            jfirst_N74054 := false;
+            jfirst_N74081 := false;
             if (not (l_col <= l_segsW)) then
                 exit;
             end if;
-            jtmp2 := l_number3dBufferList;
-            jtmp1 := l_index;
+            jtmp_N74099 := l_number3dBufferList;
+            jtmp_N74109 := l_index;
             l_index := ji(l_index + 1);
-            jdisc := \jm_set_4__hIDDD\(jtmp2, jtmp1, jd2f(jd((jf(jd2f(jd((jf(jd2f(jl2d(l_col))) * jf(l_w))))) - jf(l_width5)))), jd2f(jd((jf(jd2f(jd((jf(jd2f(jl2d(l_row))) * jf(l_h))))) - jf(l_height5)))), jd(0.0));
+            jdisc := \jm_set_4__hIDDD\(jtmp_N74099, jtmp_N74109, jd2f(jd((jf(jd2f(jd((jf(jd2f(jl2d(l_col))) * jf(l_w))))) - jf(l_width5)))), jd2f(jd((jf(jd2f(jd((jf(jd2f(jl2d(l_row))) * jf(l_h))))) - jf(l_height5)))), jd(0.0));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -210,7 +210,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -238,11 +238,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jsetf_x(l_positionNumber3d, jd((0.0 - jf((jd2f(jl2d(jm_getX_0(l_viewPosition))))))));
+    jdisc := jsetf_x(l_positionNumber3d, jd(0.0 - jf((jd2f(jl2d(jm_getX_0(l_viewPosition)))))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jsetf_z(l_positionNumber3d, jd((0.0 - jf((jd2f(jl2d(jm_getY_0(l_viewPosition))))))));
+    jdisc := jsetf_z(l_positionNumber3d, jd(0.0 - jf((jd2f(jl2d(jm_getY_0(l_viewPosition)))))));
     if (jexc /= 0) then
         return 0;
     end if;

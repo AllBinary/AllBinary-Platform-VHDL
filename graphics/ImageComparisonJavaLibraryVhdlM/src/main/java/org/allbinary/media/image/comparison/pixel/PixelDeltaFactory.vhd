@@ -137,7 +137,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_pixelDelta := \jm_get_1__hU\(\PixelDeltaFactory__sget_cacheInterface\, \PixelDelta__s_getKey_2__hOO\(l_point, l_colorDelta));
+    l_pixelDelta := \jm_get_1__hU\(\PixelDeltaFactory__sget_cacheInterface\, \PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta\(l_point, l_colorDelta));
     if (jexc /= 0) then
         return 0;
     end if;

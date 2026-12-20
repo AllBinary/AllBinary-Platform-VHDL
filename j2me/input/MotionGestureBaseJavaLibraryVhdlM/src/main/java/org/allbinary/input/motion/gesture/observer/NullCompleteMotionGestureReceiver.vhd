@@ -67,7 +67,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO\(this : jl; p_list : jl) return jl is
+impure function \NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
 begin
     l_list := p_list;

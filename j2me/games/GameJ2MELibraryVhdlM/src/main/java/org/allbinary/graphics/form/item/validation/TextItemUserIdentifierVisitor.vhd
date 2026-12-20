@@ -58,7 +58,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TextItemUserIdentifierVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \TextItemUserIdentifierVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_value : jl;
     variable l_charValue : jl;
@@ -118,7 +118,7 @@ impure function \TextItemUserIdentifierVisitor__m_isLetter_1__pC\(this : jl; p_c
 begin
     l_charValue := p_charValue;
     l_value := l_charValue;
-    return jb((((l_value > 64) and (l_value < 91)) or ((l_value > 96) and (l_value < 123))));
+    return jb(((((l_value > 64) and (l_value < 91))) or (((l_value > 96) and (l_value < 123)))));
     return 0;
 end function;
 

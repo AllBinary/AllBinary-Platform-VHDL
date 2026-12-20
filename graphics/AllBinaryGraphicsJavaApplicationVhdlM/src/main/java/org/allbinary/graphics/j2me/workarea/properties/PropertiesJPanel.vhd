@@ -57,12 +57,12 @@ begin
     end if;
     return this;
 end function;
-impure function \PropertiesJPanel__m_set_1__pO\(this : jl; p_panel : jl) return jl is
+impure function \PropertiesJPanel__m_set_1__pO__xJPanel\(this : jl; p_panel : jl) return jl is
     variable l_panel : jl;
     variable jdisc : jl;
 begin
     l_panel := p_panel;
-    jdisc := \jm_add_1__hO\(\PropertiesJPanel__uget_workAreaPropertiesJPanel\(this), l_panel);
+    jdisc := \jm_add_1__hO__xJPanel\(\PropertiesJPanel__uget_workAreaPropertiesJPanel\(this), l_panel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -127,11 +127,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PropertiesJPanel__u_setLayout_1__hO\(this, \GridLayout__new_2\(2, 1));
+    jdisc := \PropertiesJPanel__u_setLayout_1__hO__xGridLayout\(this, \GridLayout__new_2\(2, 1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\PropertiesJPanel__uget_workAreaPropertiesJPanel\(this), \GridLayout__new_0\);
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\PropertiesJPanel__uget_workAreaPropertiesJPanel\(this), \GridLayout__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -139,11 +139,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\PropertiesJPanel__uget_modifierJPanel\(this), \GridLayout__new_2\(6, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\PropertiesJPanel__uget_modifierJPanel\(this), \GridLayout__new_2\(6, 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\PropertiesJPanel__uget_copyVerticalJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\PropertiesJPanel__uget_copyVerticalJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -155,7 +155,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\PropertiesJPanel__uget_copyHorizontalJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\PropertiesJPanel__uget_copyHorizontalJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -167,11 +167,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\PropertiesJPanel__uget_rotateJPanel\(this), \GridLayout__new_2\(1, 2));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\PropertiesJPanel__uget_rotateJPanel\(this), \GridLayout__new_2\(1, 2));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\PropertiesJPanel__uget_rotateJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\PropertiesJPanel__uget_rotateJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -195,11 +195,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\PropertiesJPanel__uget_jPanel7\(this), \GridLayout__new_2\(1, 2));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\PropertiesJPanel__uget_jPanel7\(this), \GridLayout__new_2\(1, 2));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\PropertiesJPanel__uget_upJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\PropertiesJPanel__uget_upJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -211,7 +211,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\PropertiesJPanel__uget_downJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\PropertiesJPanel__uget_downJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -227,11 +227,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\PropertiesJPanel__uget_jPanel8\(this), \GridLayout__new_2\(1, 2));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\PropertiesJPanel__uget_jPanel8\(this), \GridLayout__new_2\(1, 2));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\PropertiesJPanel__uget_leftJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\PropertiesJPanel__uget_leftJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -243,7 +243,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\PropertiesJPanel__uget_rightJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\PropertiesJPanel__uget_rightJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;

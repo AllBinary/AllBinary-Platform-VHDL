@@ -161,7 +161,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InitInfo__m_set_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \InitInfo__m_set_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -344,7 +344,7 @@ begin
     jdisc := \InitInfo__uset_testing\(this, l_value);
     return 0;
 end function;
-impure function \InitInfo__m_setTestHtmlPath_1__pO\(this : jl; p_value : jl) return jl is
+impure function \InitInfo__m_setTestHtmlPath_1__pO__xAbPath\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -352,7 +352,7 @@ begin
     jdisc := \InitInfo__uset_testHtmlPath\(this, l_value);
     return 0;
 end function;
-impure function \InitInfo__m_setMainPath_1__pO\(this : jl; p_value : jl) return jl is
+impure function \InitInfo__m_setMainPath_1__pO__xAbPath\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -360,14 +360,14 @@ begin
     jdisc := \InitInfo__uset_mainPath\(this, l_value);
     return 0;
 end function;
-impure function \InitInfo__m_isMainPathValid_1__pO\(this : jl; p_abPath : jl) return jl is
+impure function \InitInfo__m_isMainPathValid_1__pO__xAbPath\(this : jl; p_abPath : jl) return jl is
     variable l_abPath : jl;
 begin
     l_abPath := p_abPath;
     return 1;
     return 0;
 end function;
-impure function \InitInfo__m_isTestHtmlPathValid_1__pO\(this : jl; p_abPath : jl) return jl is
+impure function \InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath\(this : jl; p_abPath : jl) return jl is
     variable l_abPath : jl;
 begin
     l_abPath := p_abPath;

@@ -95,7 +95,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ExceptionUtil__m_getStackTrace_1__pO\(this : jl; p_e : jl) return jl is
+impure function \ExceptionUtil__m_getStackTrace_1__pO__xThrowable\(this : jl; p_e : jl) return jl is
     variable l_e : jl;
     variable l_byteArrayOutputStream : jl;
     variable l_printStream : jl;
@@ -112,7 +112,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_printStackTrace_1__hO\(l_e, l_printStream);
+        jdisc := \jm_printStackTrace_1__hO__xPrintStream\(l_e, l_printStream);
         if (jexc /= 0) then
             return 0;
         end if;

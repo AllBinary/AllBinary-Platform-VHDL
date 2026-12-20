@@ -62,7 +62,7 @@ impure function \KeyboardActionScriptInput__init_1\(this : jl; p_node : jl) retu
     variable l_nodeList : jl;
     variable l_vector : jl;
     variable l_index : jl;
-    variable jfirst_N71479 : boolean;
+    variable jfirst_N72777 : boolean;
     variable l_childNode : jl;
     variable l_keyString : jl;
     variable l_time : jl;
@@ -92,12 +92,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N71479 := true;
+        jfirst_N72777 := true;
         loop
-            if (not jfirst_N71479) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72777) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71479 := false;
+            jfirst_N72777 := false;
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 exit;
             end if;
@@ -106,7 +106,7 @@ begin
                 exit;
             end if;
             if jt(\jm_startsWith_1__hS\(jm_getNodeName_0(l_childNode), \KeyboardActionScriptInputData__sget_KEY\)) then
-                l_keyString := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_keyString := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -115,7 +115,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS\) = 0) then
-                l_time := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_time := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -124,7 +124,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \KeyboardActionScriptInputData__sget_PRESS\) = 0) then
-                l_value := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_value := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -133,7 +133,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \KeyboardActionScriptInputData__sget_RELEASE\) = 0) then
-                l_value := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_value := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -151,7 +151,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setKeyArray_1__hA\(this, \jm_toArrayType_1__hA\(l_vector, jr_newArray(jm_size_0(l_vector))));
+        jdisc := \jm_setKeyArray_1__hA\(this, \jm_toArrayType_1__hA__xIntegerA\(l_vector, jr_newArray(jm_size_0(l_vector))));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -291,7 +291,7 @@ begin
     return \KeyboardActionScriptInput__uget_keyArray\(this);
     return 0;
 end function;
-impure function \KeyboardActionScriptInput__m_setKeyArray_1__pA\(this : jl; p_keyArray : jl) return jl is
+impure function \KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA\(this : jl; p_keyArray : jl) return jl is
     variable l_keyArray : jl;
     variable jdisc : jl;
 begin
@@ -333,7 +333,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setKeyArray_1__hA\(this, l_integerArray);
+    jdisc := \jm_setKeyArray_1__hA__xIntegerA\(this, l_integerArray);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -358,8 +358,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\KeyUtil__s_isNormallyDisplayed_1__hO\(l_nextInteger)) then
-            jdisc := \jm_append_1__hU\(l_stringBuffer, \AwtKeyEvent__s_getKeyText_1__hO\(l_nextInteger));
+        if jt(\KeyUtil__s_isNormallyDisplayed_1__hO__xInteger\(l_nextInteger)) then
+            jdisc := \jm_append_1__hU\(l_stringBuffer, \AwtKeyEvent__s_getKeyText_1__hO__xInteger\(l_nextInteger));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -369,7 +369,7 @@ begin
                 exit;
             end if;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -408,7 +408,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                if (l_endIndex /= ((-1))) then
+                if (l_endIndex /= (-1)) then
                     l_nextCharString := \jm_substring_2__hII\(l_text, ji((l_index + 2)), l_endIndex);
                     if (jexc /= 0) then
                         exit;
@@ -433,12 +433,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
-    l_integerArray := \jm_toArrayType_1__hA\(l_vector, jr_newArray(jm_size_0(l_vector)));
+    l_integerArray := \jm_toArrayType_1__hA__xIntegerA\(l_vector, jr_newArray(jm_size_0(l_vector)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -448,7 +448,7 @@ end function;
 impure function \KeyboardActionScriptInput__m_toHashMap_0\(this : jl) return jl is
     variable l_hashMap : jl;
     variable l_index : jl;
-    variable jfirst_N75165 : boolean;
+    variable jfirst_N76463 : boolean;
     variable jdisc : jl;
 begin
     l_hashMap := jm_createHashMap_0(\StdUtil__s_getInstance_0\);
@@ -456,12 +456,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N75165 := true;
+    jfirst_N76463 := true;
     loop
-        if (not jfirst_N75165) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N76463) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75165 := false;
+        jfirst_N76463 := false;
         if (not (l_index < jr_alen(jm_getKeyArray_0(this)))) then
             exit;
         end if;
@@ -492,13 +492,13 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \KeyboardActionScriptInput__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_node := \BasicProfileActionScriptInput__m_toXmlNode_1__hO\(this, l_document);
+    l_node := \BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument\(this, l_document);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -509,7 +509,7 @@ begin
     return l_node;
     return 0;
 end function;
-impure function \KeyboardActionScriptInput__m_process_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \KeyboardActionScriptInput__m_process_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable jdisc : jl;
 begin

@@ -61,12 +61,12 @@ begin
     return \IIOImageCacheable__uget_key\(this);
     return 0;
 end function;
-impure function \IIOImageCacheable__m_setBufferedImage_1__pO\(this : jl; p_bufferedImage : jl) return jl is
+impure function \IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage\(this : jl; p_bufferedImage : jl) return jl is
     variable l_bufferedImage : jl;
     variable jdisc : jl;
 begin
     l_bufferedImage := p_bufferedImage;
-    jdisc := \jm_setIioImage_1__hO\(this, \IIOImage__new_3\(l_bufferedImage, 0, 0));
+    jdisc := \jm_setIioImage_1__hO__xIIOImage\(this, \IIOImage__new_3\(l_bufferedImage, 0, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -77,7 +77,7 @@ begin
     return \IIOImageCacheable__uget_iioImage\(this);
     return 0;
 end function;
-impure function \IIOImageCacheable__m_setIioImage_1__pO\(this : jl; p_iioImage : jl) return jl is
+impure function \IIOImageCacheable__m_setIioImage_1__pO__xIIOImage\(this : jl; p_iioImage : jl) return jl is
     variable l_iioImage : jl;
     variable jdisc : jl;
 begin

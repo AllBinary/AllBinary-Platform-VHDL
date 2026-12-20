@@ -79,14 +79,14 @@ begin
     return \BuildingPropertiesFactory__sget_instance\;
     return 0;
 end function;
-impure function \BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO\(this : jl; p_buildingLayer : jl) return jl is
+impure function \BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer\(this : jl; p_buildingLayer : jl) return jl is
     variable l_buildingLayer : jl;
 begin
     l_buildingLayer := p_buildingLayer;
     return ji((jidiv(10000, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000, jm_getMaxLevel_0(l_buildingLayer))));
     return 0;
 end function;
-impure function \BuildingPropertiesFactory__m_getDamageFloaters_1__pO\(this : jl; p_buildingLayer : jl) return jl is
+impure function \BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer\(this : jl; p_buildingLayer : jl) return jl is
     variable l_buildingLayer : jl;
     variable l_damageFloaters : jl;
     variable jdisc : jl;
@@ -111,7 +111,7 @@ begin
     return l_damageFloaters;
     return 0;
 end function;
-impure function \BuildingPropertiesFactory__m_getHealthBar_1__pO\(this : jl; p_buildingLayer : jl) return jl is
+impure function \BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer\(this : jl; p_buildingLayer : jl) return jl is
     variable l_buildingLayer : jl;
     variable l_healthBar : jl;
 begin
@@ -121,7 +121,7 @@ begin
         return 0;
     end if;
     if jt(\jm_isFeature_1__hU\(\Features__s_getInstance_0\, jgetf_HEALTH_BARS(\GameFeatureFactory__s_getInstance_0\))) then
-        l_healthBar := \HealthBar__new_4\(l_buildingLayer, jm_getHealthInterface_0(l_buildingLayer), \HealthBarTwodAnimation__new_2\(l_buildingLayer, jgetf_BOTTOMLEFT(\BasicHudFactory__s_getInstance_0\)), ((-1)));
+        l_healthBar := \HealthBar__new_4\(l_buildingLayer, jm_getHealthInterface_0(l_buildingLayer), \HealthBarTwodAnimation__new_2\(l_buildingLayer, jgetf_BOTTOMLEFT(\BasicHudFactory__s_getInstance_0\)), (-1));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -134,7 +134,7 @@ begin
     return jm_createHashtable_0(\StdUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \BuildingPropertiesFactory__m_getTrackingEvent_1__pO\(this : jl; p_buildingLayer : jl) return jl is
+impure function \BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer\(this : jl; p_buildingLayer : jl) return jl is
     variable l_buildingLayer : jl;
 begin
     l_buildingLayer := p_buildingLayer;

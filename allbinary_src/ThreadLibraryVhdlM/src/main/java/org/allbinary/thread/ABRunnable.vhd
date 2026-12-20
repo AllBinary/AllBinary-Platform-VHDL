@@ -57,7 +57,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ABRunnable__m_setThread_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \ABRunnable__m_setThread_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
 begin
     l_thread := p_thread;
@@ -82,7 +82,7 @@ begin
 end function;
 impure function \ABRunnable__m_getType_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

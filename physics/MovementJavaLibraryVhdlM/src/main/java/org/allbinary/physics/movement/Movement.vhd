@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \Movement__m_init_3__pOII\(this : jl; p_speedBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \Movement__m_init_3__pOII__xBasicDecimal_int_int\(this : jl; p_speedBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_speedBasicDecimal : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -62,7 +62,7 @@ begin
     l_otherAngle := p_otherAngle;
     return 0;
 end function;
-impure function \Movement__m_process_1__pO\(this : jl; p_layer : jl) return jl is
+impure function \Movement__m_process_1__pO__xAllBinaryGameLayer\(this : jl; p_layer : jl) return jl is
     variable l_layer : jl;
 begin
     l_layer := p_layer;

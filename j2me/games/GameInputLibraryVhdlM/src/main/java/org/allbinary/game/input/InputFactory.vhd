@@ -104,7 +104,7 @@ begin
     jfirst_N68488 := true;
     loop
         if (not jfirst_N68488) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68488 := false;
         if (not (l_index < l_size)) then
@@ -132,7 +132,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputFactory__m_add_2__pIO\(this : jl; p_id : jl; p_input : jl) return jl is
+impure function \InputFactory__m_add_2__pIO__xint_Input\(this : jl; p_id : jl; p_input : jl) return jl is
     variable l_id : jl;
     variable l_input : jl;
     variable jdisc : jl;
@@ -151,7 +151,7 @@ impure function \InputFactory__m_getInstanceById_1__pI\(this : jl; p_id : jl) re
 begin
     l_id := p_id;
     if (l_id < 0) then
-        l_id := ji((0 - l_id));
+        l_id := ji(0 - l_id);
     end if;
     if (l_id > jr_alen(\InputFactory__uget_inputIntegerArray\(this))) then
         jdisc := \jm_putF_3__hSOS\(\InputFactory__uget_logUtil\(this), jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Warning id: ")), l_id)), this, jgetf_GET_INSTANCE(\InputFactory__uget_commonStrings\(this)));

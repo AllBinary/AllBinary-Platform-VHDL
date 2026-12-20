@@ -37,7 +37,7 @@ impure function \DemoCanvasBasicStartInputProcessor__init_2\(this : jl; p_gameKe
 begin
     l_gameKeyEventList := p_gameKeyEventList;
     l_gameCanvas := p_gameCanvas;
-    jdisc := \BasicMenuInputProcessor__init_3\(this, l_gameKeyEventList, ((-1)), l_gameCanvas);
+    jdisc := \BasicMenuInputProcessor__init_3\(this, l_gameKeyEventList, (-1), l_gameCanvas);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -61,7 +61,7 @@ impure function \DemoCanvasBasicStartInputProcessor__m_processInputList_0\(this 
     variable l_size : jl;
     variable l_gameKeyEvent : jl;
     variable l_index : jl;
-    variable jfirst_N76742 : boolean;
+    variable jfirst_N76820 : boolean;
     variable jdisc : jl;
 begin
     l_list := jm_getGameKeyEventList_0(this);
@@ -74,12 +74,12 @@ begin
     end if;
     l_gameKeyEvent := 0;
     l_index := 0;
-    jfirst_N76742 := true;
+    jfirst_N76820 := true;
     loop
-        if (not jfirst_N76742) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N76820) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N76742 := false;
+        jfirst_N76820 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -87,7 +87,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\DemoCanvasBasicStartInputProcessor__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Start GameKey: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(\GameInputStrings__s_getInstance_0\));
+        jdisc := \jm_putF_3__hSOS\(\DemoCanvasBasicStartInputProcessor__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Start GameKey: ")), \jm_toString_1__hO__xGameKeyEvent\(\StringUtil__s_getInstance_0\, l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(\GameInputStrings__s_getInstance_0\));
         if (jexc /= 0) then
             exit;
         end if;

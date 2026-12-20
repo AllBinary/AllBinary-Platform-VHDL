@@ -81,7 +81,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicGameResources__m_init_2__pSA\(this : jl; p_ROOT : jl; p_SIZE : jl) return jl is
+impure function \BasicGameResources__m_init_2__pSA__xString_StringA\(this : jl; p_ROOT : jl; p_SIZE : jl) return jl is
     variable l_ROOT : jl;
     variable l_SIZE : jl;
     variable l_scale : jl;

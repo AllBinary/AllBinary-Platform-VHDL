@@ -73,7 +73,7 @@ begin
     return \DisposalUtil__sget_instance\;
     return 0;
 end function;
-impure function \DisposalUtil__m_dispose_1__pO\(this : jl; p_resource : jl) return jl is
+impure function \DisposalUtil__m_dispose_1__pO__xResource\(this : jl; p_resource : jl) return jl is
     variable l_resource : jl;
     variable jdisc : jl;
 begin

@@ -94,7 +94,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LevelHudWidget__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LevelHudWidget__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -112,7 +112,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicHud__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \BasicHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -146,7 +146,7 @@ end function;
 impure function \LevelHudWidget__m_nextLevel_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \LevelHudWidget__uset_level\(this, ji((\LevelHudWidget__uget_level\(this) + 1)));
+    jdisc := \LevelHudWidget__uset_level\(this, ji(\LevelHudWidget__uget_level\(this) + 1));
     jdisc := jm_update_0(this);
     if (jexc /= 0) then
         return 0;
@@ -156,7 +156,7 @@ end function;
 impure function \LevelHudWidget__m_previousLevel_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \LevelHudWidget__uset_level\(this, ji((\LevelHudWidget__uget_level\(this) - 1)));
+    jdisc := \LevelHudWidget__uset_level\(this, ji(\LevelHudWidget__uget_level\(this) - 1));
     if (\LevelHudWidget__uget_level\(this) < 0) then
         jdisc := \LevelHudWidget__uset_level\(this, 0);
     end if;
@@ -175,7 +175,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LevelHudWidget__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LevelHudWidget__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -186,7 +186,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LevelHudWidget__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \LevelHudWidget__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

@@ -62,17 +62,17 @@ begin
     end if;
     return this;
 end function;
-impure function \LurchAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \LurchAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
     variable l_ownerLayerInterface : jl;
     variable l_x : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;
-    if (\LurchAI__uget_currentSpeed\(this) = ((-1))) then
+    if (\LurchAI__uget_currentSpeed\(this) = (-1)) then
         jdisc := \LurchAI__uset_currentSpeed\(this, 5);
     else
-        jdisc := \LurchAI__uset_currentSpeed\(this, ((-1)));
+        jdisc := \LurchAI__uset_currentSpeed\(this, (-1));
     end if;
     l_ownerLayerInterface := jm_getOwnerLayerInterface_0(this);
     if (jexc /= 0) then
@@ -142,7 +142,7 @@ impure function \LurchAI__m_accelerate_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (\LurchAI__uget_currentSpeed\(this) < 20) then
-        jdisc := \LurchAI__uset_currentSpeed\(this, ji((\LurchAI__uget_currentSpeed\(this) + 1)));
+        jdisc := \LurchAI__uset_currentSpeed\(this, ji(\LurchAI__uget_currentSpeed\(this) + 1));
     end if;
     return 0;
 end function;

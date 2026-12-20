@@ -213,7 +213,7 @@ impure function \LinesGraphicItem__init_1\(this : jl; p_linesNode : jl) return j
     variable l_lineNodes : jl;
     variable l_numberOfLines : jl;
     variable l_index : jl;
-    variable jfirst_N77546 : boolean;
+    variable jfirst_N78886 : boolean;
     variable l_lineNode : jl;
     variable l_pointNodes : jl;
     variable l_pointOneNode : jl;
@@ -243,12 +243,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N77546 := true;
+    jfirst_N78886 := true;
     loop
-        if (not jfirst_N77546) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78886) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77546 := false;
+        jfirst_N78886 := false;
         if (not (l_index < l_numberOfLines)) then
             exit;
         end if;
@@ -260,7 +260,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_pointOneNode := \jm_searchNodeList_2__hSO\(\DomHelper__s_getInstance_0\, jgetf_POINTONE(\PointsDomUtil__s_getInstance_0\), l_pointNodes);
+        l_pointOneNode := \jm_searchNodeList_2__hSO__xString_BasicArrayList\(\DomHelper__s_getInstance_0\, jgetf_POINTONE(\PointsDomUtil__s_getInstance_0\), l_pointNodes);
         if (jexc /= 0) then
             exit;
         end if;
@@ -269,7 +269,7 @@ begin
             exit;
         end if;
         if (l_index = ji((l_numberOfLines - 1))) then
-            l_pointTwoNode := \jm_searchNodeList_2__hSO\(\DomHelper__s_getInstance_0\, jgetf_POINTTWO(\PointsDomUtil__s_getInstance_0\), l_pointNodes);
+            l_pointTwoNode := \jm_searchNodeList_2__hSO__xString_BasicArrayList\(\DomHelper__s_getInstance_0\, jgetf_POINTTWO(\PointsDomUtil__s_getInstance_0\), l_pointNodes);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -309,7 +309,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LinesGraphicItem__sset_item\(ji((\LinesGraphicItem__sget_item\ + 1)));
+    jdisc := \LinesGraphicItem__sset_item\(ji(\LinesGraphicItem__sget_item\ + 1));
     jdisc := jm_init_0(\LinesGraphicItem__uget_points\(this));
     if (jexc /= 0) then
         return 0;
@@ -418,7 +418,7 @@ begin
     return \LinesGraphicItem__sget_NAME\;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_addPoint_1__pO\(this : jl; p_pointNodes : jl) return jl is
+impure function \LinesGraphicItem__m_addPoint_1__pO__xNodeList\(this : jl; p_pointNodes : jl) return jl is
     variable l_pointNodes : jl;
     variable l_list : jl;
     variable l_xNode : jl;
@@ -431,11 +431,11 @@ impure function \LinesGraphicItem__m_addPoint_1__pO\(this : jl; p_pointNodes : j
     variable jdisc : jl;
 begin
     l_pointNodes := p_pointNodes;
-    l_list := \jm_getWithoutTextNodes_1__hO\(\DomHelper__s_getInstance_0\, l_pointNodes);
+    l_list := \jm_getWithoutTextNodes_1__hO__xNodeList\(\DomHelper__s_getInstance_0\, l_pointNodes);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_xNode := \jm_searchNodeList_2__hSO\(\DomHelper__s_getInstance_0\, jgetf_X(\PositionStrings__s_getInstance_0\), l_list);
+    l_xNode := \jm_searchNodeList_2__hSO__xString_BasicArrayList\(\DomHelper__s_getInstance_0\, jgetf_X(\PositionStrings__s_getInstance_0\), l_list);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -447,7 +447,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_yNode := \jm_searchNodeList_2__hSO\(\DomHelper__s_getInstance_0\, jgetf_Y(\PositionStrings__s_getInstance_0\), l_list);
+    l_yNode := \jm_searchNodeList_2__hSO__xString_BasicArrayList\(\DomHelper__s_getInstance_0\, jgetf_Y(\PositionStrings__s_getInstance_0\), l_list);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -463,18 +463,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addPoint_1__hO\(this, l_point);
+    jdisc := \jm_addPoint_1__hO__xGPoint\(this, l_point);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_addPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \LinesGraphicItem__m_addPoint_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin
     l_point := p_point;
-    jdisc := \jm_add_1__hO\(jm_getPoints_0(\LinesGraphicItem__uget_points\(this)), l_point);
+    jdisc := \jm_add_1__hO__xGPoint\(jm_getPoints_0(\LinesGraphicItem__uget_points\(this)), l_point);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -482,11 +482,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), \DefaultMutableTreeNode__new_1\(jm_toString_0(l_point)));
+    jdisc := \jm_add_1__hO__xDefaultMutableTreeNode\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), \DefaultMutableTreeNode__new_1\(jm_toString_0(l_point)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\LinesGraphicItem__uget_treeNode\(this), \jm_get_1__hI\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), ji((jm_size_0(\LinesGraphicItem__uget_pointTreeNodeVector\(this)) - 1))));
+    jdisc := \jm_add_1__hO__xDefaultMutableTreeNode\(\LinesGraphicItem__uget_treeNode\(this), \jm_get_1__hI\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), ji((jm_size_0(\LinesGraphicItem__uget_pointTreeNodeVector\(this)) - 1))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -513,7 +513,7 @@ begin
             return 0;
         end if;
         if (l_index > 0) then
-            jdisc := \jm_remove_1__hO\(\LinesGraphicItem__uget_treeNode\(this), \jm_get_1__hI\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), l_index));
+            jdisc := \jm_remove_1__hO__xDefaultMutableTreeNode\(\LinesGraphicItem__uget_treeNode\(this), \jm_get_1__hI\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), l_index));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -543,11 +543,11 @@ begin
     jdisc := \LinesGraphicItem__uset_active\(this, 1);
     return 0;
 end function;
-impure function \LinesGraphicItem__m_duplicatePoints_1__pO\(this : jl; p_list : jl) return jl is
+impure function \LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N80879 : boolean;
+    variable jfirst_N82219 : boolean;
     variable l_point : jl;
     variable jdisc : jl;
 begin
@@ -557,12 +557,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N80879 := true;
+    jfirst_N82219 := true;
     loop
-        if (not jfirst_N80879) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N82219) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N80879 := false;
+        jfirst_N82219 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -575,11 +575,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), \DefaultMutableTreeNode__new_1\(jm_toString_0(l_point)));
+            jdisc := \jm_add_1__hO__xDefaultMutableTreeNode\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), \DefaultMutableTreeNode__new_1\(jm_toString_0(l_point)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(\LinesGraphicItem__uget_treeNode\(this), \jm_get_1__hI\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), ji((jm_size_0(\LinesGraphicItem__uget_pointTreeNodeVector\(this)) - 1))));
+            jdisc := \jm_add_1__hO__xDefaultMutableTreeNode\(\LinesGraphicItem__uget_treeNode\(this), \jm_get_1__hI\(\LinesGraphicItem__uget_pointTreeNodeVector\(this), ji((jm_size_0(\LinesGraphicItem__uget_pointTreeNodeVector\(this)) - 1))));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -614,7 +614,7 @@ begin
     return \Math__s_toDegrees_1\(\LinesGraphicItem__uget_theta\(this));
     return 0;
 end function;
-impure function \LinesGraphicItem__m_setFulcrumPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin
@@ -622,7 +622,7 @@ begin
     jdisc := \LinesGraphicItem__uset_fulcrumPoint\(this, l_point);
     return 0;
 end function;
-impure function \LinesGraphicItem__m_paint_5__pOOOII\(this : jl; p_g : jl; p_canvasAngle : jl; p_dimension : jl; p_x : jl; p_y : jl) return jl is
+impure function \LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int\(this : jl; p_g : jl; p_canvasAngle : jl; p_dimension : jl; p_x : jl; p_y : jl) return jl is
     variable l_g : jl;
     variable l_canvasAngle : jl;
     variable l_dimension : jl;
@@ -634,7 +634,7 @@ impure function \LinesGraphicItem__m_paint_5__pOOOII\(this : jl; p_g : jl; p_can
     variable l_size : jl;
     variable l_firstPoint : jl;
     variable l_index : jl;
-    variable jfirst_N82275 : boolean;
+    variable jfirst_N83615 : boolean;
     variable l_secondPoint : jl;
     variable l_e : jl;
 begin
@@ -649,7 +649,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setStroke_1__hO\(l_graphics, \BasicStroke__new_1\(l_x));
+        jdisc := \jm_setStroke_1__hO__xBasicStroke\(l_graphics, \BasicStroke__new_1\(l_x));
         if (jexc /= 0) then
             exit;
         end if;
@@ -681,12 +681,12 @@ begin
             end if;
         end if;
         l_index := 1;
-        jfirst_N82275 := true;
+        jfirst_N83615 := true;
         loop
-            if (not jfirst_N82275) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N83615) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N82275 := false;
+            jfirst_N83615 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -718,7 +718,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_toDom_1__pO\(this : jl; p_canvasDom : jl) return jl is
+impure function \LinesGraphicItem__m_toDom_1__pO__xCanvasDom\(this : jl; p_canvasDom : jl) return jl is
     variable l_canvasDom : jl;
 begin
     l_canvasDom := p_canvasDom;
@@ -735,7 +735,7 @@ begin
     return \LinesGraphicItem__uget_points\(this);
     return 0;
 end function;
-impure function \LinesGraphicItem__m_setPointsInterface_1__pO\(this : jl; p_points : jl) return jl is
+impure function \LinesGraphicItem__m_setPointsInterface_1__pO__xPoints\(this : jl; p_points : jl) return jl is
     variable l_points : jl;
     variable jdisc : jl;
 begin
@@ -748,7 +748,7 @@ begin
     return \LinesGraphicItem__uget_color\(this);
     return 0;
 end function;
-impure function \LinesGraphicItem__m_setColor_1__pO\(this : jl; p_color : jl) return jl is
+impure function \LinesGraphicItem__m_setColor_1__pO__xColor\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
     variable jdisc : jl;
 begin
@@ -756,7 +756,7 @@ begin
     jdisc := \LinesGraphicItem__uset_color\(this, l_color);
     return 0;
 end function;
-impure function \LinesGraphicItem__m_mouseClicked_3__pOII\(this : jl; p_mouseEvent : jl; p_x : jl; p_y : jl) return jl is
+impure function \LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_x : jl; p_y : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -773,7 +773,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (((jr_band(jm_getModifiers_0(l_mouseEvent), jgetf_BUTTON1_MASK(l_mouseEvent)))) = jgetf_BUTTON1_MASK(l_mouseEvent)) then
+        if ((jr_band(jm_getModifiers_0(l_mouseEvent), jgetf_BUTTON1_MASK(l_mouseEvent))) = jgetf_BUTTON1_MASK(l_mouseEvent)) then
             l_point := \jm_createXY_2__hII\(\PointFactory__s_getInstance_0\, jidiv(jm_getX_0(l_mousePoint), l_x), jidiv(jm_getY_0(l_mousePoint), l_y));
             if (jexc /= 0) then
                 exit;
@@ -782,11 +782,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_addPoint_1__hO\(this, l_point);
+            jdisc := \jm_addPoint_1__hO__xGPoint\(this, l_point);
             if (jexc /= 0) then
                 exit;
             end if;
-        elsif (((jr_band(jm_getModifiers_0(l_mouseEvent), jgetf_BUTTON3_MASK(l_mouseEvent)))) = jgetf_BUTTON3_MASK(l_mouseEvent)) then
+        elsif ((jr_band(jm_getModifiers_0(l_mouseEvent), jgetf_BUTTON3_MASK(l_mouseEvent))) = jgetf_BUTTON3_MASK(l_mouseEvent)) then
             jdisc := \jm_setStatus_1__hS\(\StatusFactory__s_getInstance_0\, jr_str("Line Point Removed"));
             if (jexc /= 0) then
                 exit;
@@ -812,29 +812,19 @@ begin
     end if;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_mouseEntered_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
 begin
     l_mouseEvent := p_mouseEvent;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_mouseExited_1__pO\(this : jl; p_mouseEvent : jl) return jl is
+impure function \LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent\(this : jl; p_mouseEvent : jl) return jl is
     variable l_mouseEvent : jl;
 begin
     l_mouseEvent := p_mouseEvent;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_mousePressed_3__pOII\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
-    variable l_mouseEvent : jl;
-    variable l_xPixelsPerCell : jl;
-    variable l_yPixelsPerCell : jl;
-begin
-    l_mouseEvent := p_mouseEvent;
-    l_xPixelsPerCell := p_xPixelsPerCell;
-    l_yPixelsPerCell := p_yPixelsPerCell;
-    return 0;
-end function;
-impure function \LinesGraphicItem__m_mouseReleased_3__pOII\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
+impure function \LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_xPixelsPerCell : jl;
     variable l_yPixelsPerCell : jl;
@@ -844,7 +834,7 @@ begin
     l_yPixelsPerCell := p_yPixelsPerCell;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_mouseDragged_3__pOII\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
+impure function \LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_xPixelsPerCell : jl;
     variable l_yPixelsPerCell : jl;
@@ -854,7 +844,17 @@ begin
     l_yPixelsPerCell := p_yPixelsPerCell;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_mouseMoved_3__pOII\(this : jl; p_mouseEvent : jl; p_x : jl; p_y : jl) return jl is
+impure function \LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_xPixelsPerCell : jl; p_yPixelsPerCell : jl) return jl is
+    variable l_mouseEvent : jl;
+    variable l_xPixelsPerCell : jl;
+    variable l_yPixelsPerCell : jl;
+begin
+    l_mouseEvent := p_mouseEvent;
+    l_xPixelsPerCell := p_xPixelsPerCell;
+    l_yPixelsPerCell := p_yPixelsPerCell;
+    return 0;
+end function;
+impure function \LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int\(this : jl; p_mouseEvent : jl; p_x : jl; p_y : jl) return jl is
     variable l_mouseEvent : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -891,7 +891,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_keyPressed_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
     variable l_keyCode : jl;
     variable jdisc : jl;
@@ -913,7 +913,7 @@ begin
                 exit;
             end if;
         elsif (l_keyCode = jgetf_VK_UP(l_keyEvent)) then
-            jdisc := \jm_translate_2__hII\(this, 0, ((-1)));
+            jdisc := \jm_translate_2__hII\(this, 0, (-1));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -923,7 +923,7 @@ begin
                 exit;
             end if;
         elsif (l_keyCode = jgetf_VK_LEFT(l_keyEvent)) then
-            jdisc := \jm_translate_2__hII\(this, ((-1)), 0);
+            jdisc := \jm_translate_2__hII\(this, (-1), 0);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -948,13 +948,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_keyReleased_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;
     return 0;
 end function;
-impure function \LinesGraphicItem__m_keyTyped_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;

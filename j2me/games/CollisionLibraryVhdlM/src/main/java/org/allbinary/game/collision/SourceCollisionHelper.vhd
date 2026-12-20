@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SourceCollisionHelper__m_isCollidable_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;

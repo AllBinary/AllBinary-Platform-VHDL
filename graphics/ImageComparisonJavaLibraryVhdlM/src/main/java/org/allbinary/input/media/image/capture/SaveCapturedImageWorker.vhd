@@ -79,12 +79,12 @@ begin
     jdisc := \SaveCapturedImageWorker__uset_running\(this, l_running);
     return 0;
 end function;
-impure function \SaveCapturedImageWorker__m_onCaptureEvent_1__pO\(this : jl; p_capturedImageEvent : jl) return jl is
+impure function \SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent\(this : jl; p_capturedImageEvent : jl) return jl is
     variable l_capturedImageEvent : jl;
     variable jdisc : jl;
 begin
     l_capturedImageEvent := p_capturedImageEvent;
-    jdisc := \jm_add_1__hO\(\SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector\(this), l_capturedImageEvent);
+    jdisc := \jm_add_1__hO__xCapturedImageWorkerResultsEvent\(\SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector\(this), l_capturedImageEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -94,12 +94,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \SaveCapturedImageWorker__m_onEvent_1__pO\(this : jl; p_allBinaryEventObject : jl) return jl is
+impure function \SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_allBinaryEventObject : jl) return jl is
     variable l_allBinaryEventObject : jl;
     variable jdisc : jl;
 begin
     l_allBinaryEventObject := p_allBinaryEventObject;
-    jdisc := \jm_onCaptureEvent_1__hO\(this, l_allBinaryEventObject);
+    jdisc := \jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent\(this, l_allBinaryEventObject);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -141,7 +141,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_remove_1__hO\(\SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector\(this), l_capturedImageWorkerResultsEvent);
+        jdisc := \jm_remove_1__hO__xCapturedImageWorkerResultsEvent\(\SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector\(this), l_capturedImageWorkerResultsEvent);
         if (jexc /= 0) then
             exit;
         end if;

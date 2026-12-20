@@ -154,7 +154,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfo__m_override_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \TransformInfo__m_override_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable l_transformInfoData : jl;
     variable l_stringValidationUtil : jl;
@@ -264,7 +264,7 @@ begin
                 return 0;
             end if;
         end if;
-        l_fileDataString := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectData__s_getInstance_0\)), \AbPath__new_2\(jm_toString_0(l_fileAbPath), l_aObject));
+        l_fileDataString := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoObjectData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoObjectData__s_getInstance_0\)), \AbPath__new_2\(jm_toString_0(l_fileAbPath), l_aObject));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -272,14 +272,14 @@ begin
             jdisc := \TransformInfo__uset_anyType\(this, l_fileDataString);
         end if;
     end if;
-    if jt(jnot(\jm_isEmpty_1__hO\(l_stringValidationUtil, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))))) then
+    if jt(jnot(\jm_isEmpty_1__hO__xString\(l_stringValidationUtil, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))))) then
         if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_VIEW(\LogConfigTypeFactory__s_getInstance_0\))) then
             jdisc := \jm_putF_3__hSOS\(\TransformInfo__uget_logUtil\(this), jr_concat(jr_str("TransformInfo override ObjectConfig for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
             if (jexc /= 0) then
                 return 0;
             end if;
         end if;
-        jdisc := \jm_setObjectConfig_1__hO\(this, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)));
+        jdisc := \jm_setObjectConfig_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -306,7 +306,7 @@ begin
     end if;
     if jt(jnot(\jm_isEmpty_1__hS\(l_stringValidationUtil, l_type))) then
         if (jm_getObjectConfigInterface_0(this) = 0) then
-            jdisc := \jm_setObjectConfigInterface_1__hO\(this, \TransformInfoObjectConfig__new_1\(this));
+            jdisc := \jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfig\(this, \TransformInfoObjectConfig__new_1\(this));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -334,7 +334,7 @@ begin
                 return 0;
             end if;
         end if;
-        l_fileDataString := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoTemplateData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoTemplateData__s_getInstance_0\)), \AbPath__new_2\(jm_toString_0(l_fileAbPath), l_aTemplate));
+        l_fileDataString := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoTemplateData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoTemplateData__s_getInstance_0\)), \AbPath__new_2\(jm_toString_0(l_fileAbPath), l_aTemplate));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -360,7 +360,7 @@ begin
                 return 0;
             end if;
         end if;
-        l_fileDataString := \jm_get_1__hO\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoDataData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoDataData__s_getInstance_0\)), \AbPath__new_2\(jm_toString_0(l_fileAbPath), l_aData));
+        l_fileDataString := \jm_get_1__hO__xAbPath\(\CryptFileReader__new_2\(jgetf_UNCRYPTED_EXTENSION(\TransformInfoDataData__s_getInstance_0\), jgetf_ENCRYPTED_EXTENSION(\TransformInfoDataData__s_getInstance_0\)), \AbPath__new_2\(jm_toString_0(l_fileAbPath), l_aData));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -542,7 +542,7 @@ begin
     return \TransformInfo__uget_storeName\(this);
     return 0;
 end function;
-impure function \TransformInfo__m_setObject_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \TransformInfo__m_setObject_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
@@ -978,7 +978,7 @@ begin
     return \TransformInfo__uget_objectConfigInterface\(this);
     return 0;
 end function;
-impure function \TransformInfo__m_setObjectConfigInterface_1__pO\(this : jl; p_objectConfigInterface : jl) return jl is
+impure function \TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface\(this : jl; p_objectConfigInterface : jl) return jl is
     variable l_objectConfigInterface : jl;
     variable jdisc : jl;
 begin

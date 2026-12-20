@@ -61,7 +61,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addListenerInterface_1__hO\(l_gameInitializedEventHandler, this);
+    jdisc := \jm_addListenerInterface_1__hO__xGameInitializedListenerInterface\(l_gameInitializedEventHandler, this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -79,7 +79,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DefaultGameInitializationListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -90,7 +90,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DefaultGameInitializationListener__m_onGameInitialized_1__pO\(this : jl; p_gameInitializedEvent : jl) return jl is
+impure function \DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent\(this : jl; p_gameInitializedEvent : jl) return jl is
     variable l_gameInitializedEvent : jl;
     variable l_ON_GAME_INITIALIZED : jl;
     variable l_commonStrings : jl;

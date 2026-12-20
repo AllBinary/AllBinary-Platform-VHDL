@@ -80,24 +80,24 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicColorCacheFactory__m_add_1__pO\(this : jl; p_basicDefaultColor : jl) return jl is
+impure function \BasicColorCacheFactory__m_add_1__pO__xBasicColor\(this : jl; p_basicDefaultColor : jl) return jl is
     variable l_basicDefaultColor : jl;
     variable jdisc : jl;
 begin
     l_basicDefaultColor := p_basicDefaultColor;
-    jdisc := \jm_put_2__hOO\(\BasicColorCacheFactory__uget_hashtable\(this), \Integer__new_1\(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
+    jdisc := \jm_put_2__hOO__xInteger_BasicColor\(\BasicColorCacheFactory__uget_hashtable\(this), \Integer__new_1\(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BasicColorCacheFactory__m_getAndOrCreate_1__pO\(this : jl; p_integer : jl) return jl is
+impure function \BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger\(this : jl; p_integer : jl) return jl is
     variable l_integer : jl;
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_integer := p_integer;
-    l_basicColor := \jm_get_1__hO\(\BasicColorCacheFactory__uget_hashtable\(this), l_integer);
+    l_basicColor := \jm_get_1__hO__xInteger\(\BasicColorCacheFactory__uget_hashtable\(this), l_integer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -106,7 +106,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hOO\(\BasicColorCacheFactory__uget_hashtable\(this), l_integer, l_basicColor);
+        jdisc := \jm_put_2__hOO__xInteger_BasicColor\(\BasicColorCacheFactory__uget_hashtable\(this), l_integer, l_basicColor);
         if (jexc /= 0) then
             return 0;
         end if;

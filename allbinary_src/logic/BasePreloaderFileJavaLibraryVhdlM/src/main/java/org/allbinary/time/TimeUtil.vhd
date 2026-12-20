@@ -88,7 +88,7 @@ begin
     return \TimeUtil__sget_instance\;
     return 0;
 end function;
-impure function \TimeUtil__m_setCalendar_5__pOSSSS\(this : jl; p_calendar : jl; p_yearString : jl; p_monthString : jl; p_dayString : jl; p_hourString : jl) return jl is
+impure function \TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String\(this : jl; p_calendar : jl; p_yearString : jl; p_monthString : jl; p_dayString : jl; p_hourString : jl) return jl is
     variable l_calendar : jl;
     variable l_yearString : jl;
     variable l_monthString : jl;
@@ -127,7 +127,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TimeUtil__m_setCalendarWithTime_7__pOSSSSSS\(this : jl; p_calendar : jl; p_yearString : jl; p_monthString : jl; p_dayString : jl; p_hourString : jl; p_minuteString : jl; p_secondString : jl) return jl is
+impure function \TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String\(this : jl; p_calendar : jl; p_yearString : jl; p_monthString : jl; p_dayString : jl; p_hourString : jl; p_minuteString : jl; p_secondString : jl) return jl is
     variable l_calendar : jl;
     variable l_yearString : jl;
     variable l_monthString : jl;
@@ -180,7 +180,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TimeUtil__m_setExpirationCalendar_7__pOSSSSSS\(this : jl; p_calendar : jl; p_yearsString : jl; p_monthsString : jl; p_daysString : jl; p_hoursString : jl; p_minutesString : jl; p_secondsString : jl) return jl is
+impure function \TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String\(this : jl; p_calendar : jl; p_yearsString : jl; p_monthsString : jl; p_daysString : jl; p_hoursString : jl; p_minutesString : jl; p_secondsString : jl) return jl is
     variable l_calendar : jl;
     variable l_yearsString : jl;
     variable l_monthsString : jl;

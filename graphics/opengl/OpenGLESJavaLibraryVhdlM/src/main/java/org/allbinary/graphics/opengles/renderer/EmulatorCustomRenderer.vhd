@@ -65,7 +65,7 @@ begin
     end if;
     return this;
 end function;
-impure function \EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO\(this : jl; p_gl : jl; p_eglConfig : jl) return jl is
+impure function \EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig\(this : jl; p_gl : jl; p_eglConfig : jl) return jl is
     variable l_gl : jl;
     variable l_eglConfig : jl;
     variable jdisc : jl;

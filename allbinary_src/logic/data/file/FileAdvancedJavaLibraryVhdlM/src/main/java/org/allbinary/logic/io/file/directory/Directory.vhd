@@ -74,14 +74,14 @@ begin
     end if;
     return this;
 end function;
-impure function \Directory__m_create_1__pO\(this : jl; p_directoryAbPath : jl) return jl is
+impure function \Directory__m_create_1__pO__xAbPath\(this : jl; p_directoryAbPath : jl) return jl is
     variable l_directoryAbPath : jl;
 begin
     l_directoryAbPath := p_directoryAbPath;
     return \jm_create_1__hS\(this, jm_toFileSystemString_0(l_directoryAbPath));
     return 0;
 end function;
-impure function \Directory__m_remove_1__pO\(this : jl; p_existingDirectoryAbPath : jl) return jl is
+impure function \Directory__m_remove_1__pO__xAbPath\(this : jl; p_existingDirectoryAbPath : jl) return jl is
     variable l_existingDirectoryAbPath : jl;
     variable jdisc : jl;
 begin
@@ -160,16 +160,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \Directory__m_search_2__pOO\(this : jl; p_fileFilter : jl; p_file : jl) return jl is
+impure function \Directory__m_search_2__pOO__xFileFilter_AbFile\(this : jl; p_fileFilter : jl; p_file : jl) return jl is
     variable l_fileFilter : jl;
     variable l_file : jl;
 begin
     l_fileFilter := p_fileFilter;
     l_file := p_file;
-    return \jm_search_3__hOOZ\(this, l_fileFilter, l_file, 0);
+    return \jm_search_3__hOOZ__xFileFilter_AbFile_boolean\(this, l_fileFilter, l_file, 0);
     return 0;
 end function;
-impure function \Directory__m_search_3__pOOZ\(this : jl; p_fileFilter : jl; p_file : jl; p_isRecursiveSearch : jl) return jl is
+impure function \Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean\(this : jl; p_fileFilter : jl; p_file : jl; p_isRecursiveSearch : jl) return jl is
     variable l_fileFilter : jl;
     variable l_file : jl;
     variable l_isRecursiveSearch : jl;
@@ -179,7 +179,7 @@ impure function \Directory__m_search_3__pOOZ\(this : jl; p_fileFilter : jl; p_fi
     variable l_files : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69872 : boolean;
+    variable jfirst_N69992 : boolean;
     variable jdisc : jl;
 begin
     l_fileFilter := p_fileFilter;
@@ -191,14 +191,14 @@ begin
     end if;
     l_recursiveFileList := 0;
     if jt(jm_isDirectory_0(l_file)) then
-        l_fileArray := \jm_listFilesFileFilter_1__hO\(l_file, l_fileFilter);
+        l_fileArray := \jm_listFilesFileFilter_1__hO__xFileFilter\(l_file, l_fileFilter);
         if (jexc /= 0) then
             return 0;
         end if;
         if (l_fileArray = 0) then
             return l_fileList;
         end if;
-        l_files := \FileWrapperUtil__s_wrapFiles_1__hA\(l_fileArray);
+        l_files := \FileWrapperUtil__s_wrapFiles_1__hA__xAnyA\(l_fileArray);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -207,12 +207,12 @@ begin
         end if;
         l_size := jr_alen(l_files);
         l_index := 0;
-        jfirst_N69872 := true;
+        jfirst_N69992 := true;
         loop
-            if (not jfirst_N69872) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N69992) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N69872 := false;
+            jfirst_N69992 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -225,7 +225,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_addAllList_1__hO\(l_fileList, l_recursiveFileList);
+                jdisc := \jm_addAllList_1__hO__xBasicArrayList\(l_fileList, l_recursiveFileList);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -238,14 +238,14 @@ begin
     return l_fileList;
     return 0;
 end function;
-impure function \Directory__m_search_1__pO\(this : jl; p_file : jl) return jl is
+impure function \Directory__m_search_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
 begin
     l_file := p_file;
-    return \jm_search_2__hOZ\(this, l_file, 0);
+    return \jm_search_2__hOZ__xAbFile_boolean\(this, l_file, 0);
     return 0;
 end function;
-impure function \Directory__m_search_2__pOZ\(this : jl; p_file : jl; p_isRecursiveSearch : jl) return jl is
+impure function \Directory__m_search_2__pOZ__xAbFile_boolean\(this : jl; p_file : jl; p_isRecursiveSearch : jl) return jl is
     variable l_file : jl;
     variable l_isRecursiveSearch : jl;
     variable l_fileList : jl;
@@ -253,7 +253,7 @@ impure function \Directory__m_search_2__pOZ\(this : jl; p_file : jl; p_isRecursi
     variable l_fileArray : jl;
     variable l_files : jl;
     variable l_index : jl;
-    variable jfirst_N70609 : boolean;
+    variable jfirst_N70729 : boolean;
     variable jdisc : jl;
 begin
     l_file := p_file;
@@ -271,7 +271,7 @@ begin
         if (l_fileArray = 0) then
             return l_fileList;
         end if;
-        l_files := \FileWrapperUtil__s_wrapFiles_1__hA\(l_fileArray);
+        l_files := \FileWrapperUtil__s_wrapFiles_1__hA__xAnyA\(l_fileArray);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -279,12 +279,12 @@ begin
             return l_fileList;
         end if;
         l_index := 0;
-        jfirst_N70609 := true;
+        jfirst_N70729 := true;
         loop
-            if (not jfirst_N70609) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N70729) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70609 := false;
+            jfirst_N70729 := false;
             if (not (l_index < jr_alen(l_files))) then
                 exit;
             end if;
@@ -297,7 +297,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_addAllList_1__hO\(l_fileList, l_recursiveFileList);
+                jdisc := \jm_addAllList_1__hO__xBasicArrayList\(l_fileList, l_recursiveFileList);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -310,16 +310,16 @@ begin
     return l_fileList;
     return 0;
 end function;
-impure function \Directory__m_search_2__pSO\(this : jl; p_searchValue : jl; p_file : jl) return jl is
+impure function \Directory__m_search_2__pSO__xString_AbFile\(this : jl; p_searchValue : jl; p_file : jl) return jl is
     variable l_searchValue : jl;
     variable l_file : jl;
 begin
     l_searchValue := p_searchValue;
     l_file := p_file;
-    return \jm_search_3__hSOZ\(this, l_searchValue, l_file, 0);
+    return \jm_search_3__hSOZ__xString_AbFile_boolean\(this, l_searchValue, l_file, 0);
     return 0;
 end function;
-impure function \Directory__m_search_3__pSOZ\(this : jl; p_searchValue : jl; p_file : jl; p_isRecursiveSearch : jl) return jl is
+impure function \Directory__m_search_3__pSOZ__xString_AbFile_boolean\(this : jl; p_searchValue : jl; p_file : jl; p_isRecursiveSearch : jl) return jl is
     variable l_searchValue : jl;
     variable l_file : jl;
     variable l_isRecursiveSearch : jl;
@@ -328,7 +328,7 @@ impure function \Directory__m_search_3__pSOZ\(this : jl; p_searchValue : jl; p_f
     variable l_fileArray : jl;
     variable l_files : jl;
     variable l_index : jl;
-    variable jfirst_N71354 : boolean;
+    variable jfirst_N71474 : boolean;
     variable jdisc : jl;
 begin
     l_searchValue := p_searchValue;
@@ -347,7 +347,7 @@ begin
         if (l_fileArray = 0) then
             return l_fileList;
         end if;
-        l_files := \FileWrapperUtil__s_wrapFiles_1__hA\(l_fileArray);
+        l_files := \FileWrapperUtil__s_wrapFiles_1__hA__xAnyA\(l_fileArray);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -355,12 +355,12 @@ begin
             return l_fileList;
         end if;
         l_index := 0;
-        jfirst_N71354 := true;
+        jfirst_N71474 := true;
         loop
-            if (not jfirst_N71354) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71474) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71354 := false;
+            jfirst_N71474 := false;
             if (not (l_index < jr_alen(l_files))) then
                 exit;
             end if;
@@ -375,7 +375,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_addAllList_1__hO\(l_fileList, l_recursiveFileList);
+                jdisc := \jm_addAllList_1__hO__xBasicArrayList\(l_fileList, l_recursiveFileList);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -388,16 +388,16 @@ begin
     return l_fileList;
     return 0;
 end function;
-impure function \Directory__m_search_2__pIO\(this : jl; p_level : jl; p_file : jl) return jl is
+impure function \Directory__m_search_2__pIO__xint_AbFile\(this : jl; p_level : jl; p_file : jl) return jl is
     variable l_level : jl;
     variable l_file : jl;
 begin
     l_level := p_level;
     l_file := p_file;
-    return \jm_search_3__hIOZ\(this, l_level, l_file, 0);
+    return \jm_search_3__hIOZ__xint_AbFile_boolean\(this, l_level, l_file, 0);
     return 0;
 end function;
-impure function \Directory__m_search_3__pIOZ\(this : jl; p_level : jl; p_file : jl; p_isRecursiveSearch : jl) return jl is
+impure function \Directory__m_search_3__pIOZ__xint_AbFile_boolean\(this : jl; p_level : jl; p_file : jl; p_isRecursiveSearch : jl) return jl is
     variable l_level : jl;
     variable l_file : jl;
     variable l_isRecursiveSearch : jl;
@@ -406,7 +406,7 @@ impure function \Directory__m_search_3__pIOZ\(this : jl; p_level : jl; p_file : 
     variable l_fileArray : jl;
     variable l_files : jl;
     variable l_index : jl;
-    variable jfirst_N72194 : boolean;
+    variable jfirst_N72314 : boolean;
     variable jdisc : jl;
 begin
     l_level := p_level;
@@ -425,7 +425,7 @@ begin
         if (l_fileArray = 0) then
             return l_fileList;
         end if;
-        l_files := \FileWrapperUtil__s_wrapFiles_1__hA\(l_fileArray);
+        l_files := \FileWrapperUtil__s_wrapFiles_1__hA__xAnyA\(l_fileArray);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -433,12 +433,12 @@ begin
             return l_fileList;
         end if;
         l_index := 0;
-        jfirst_N72194 := true;
+        jfirst_N72314 := true;
         loop
-            if (not jfirst_N72194) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72314) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N72194 := false;
+            jfirst_N72314 := false;
             if (not (l_index < jr_alen(l_files))) then
                 exit;
             end if;
@@ -453,7 +453,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_addAllList_1__hO\(l_fileList, l_recursiveFileList);
+            jdisc := \jm_addAllList_1__hO__xBasicArrayList\(l_fileList, l_recursiveFileList);
             if (jexc /= 0) then
                 exit;
             end if;

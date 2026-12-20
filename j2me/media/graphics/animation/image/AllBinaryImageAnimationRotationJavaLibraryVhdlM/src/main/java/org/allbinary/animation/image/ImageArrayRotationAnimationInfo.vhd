@@ -68,7 +68,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageArrayRotationAnimationInfo__m_setImageArray_1__pA\(this : jl; p_imageArray : jl) return jl is
+impure function \ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA\(this : jl; p_imageArray : jl) return jl is
     variable l_imageArray : jl;
     variable jdisc : jl;
 begin

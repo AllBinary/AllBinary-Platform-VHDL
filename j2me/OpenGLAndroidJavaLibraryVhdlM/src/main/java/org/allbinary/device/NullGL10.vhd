@@ -205,7 +205,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glColorPointer_4__pIIIO\(this : jl; p_size : jl; p_type : jl; p_stride : jl; p_pointer : jl) return jl is
+impure function \NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer\(this : jl; p_size : jl; p_type : jl; p_stride : jl; p_pointer : jl) return jl is
     variable l_size : jl;
     variable l_type : jl;
     variable l_stride : jl;
@@ -218,7 +218,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO\(this : jl; p_target : jl; p_level : jl; p_internalformat : jl; p_width : jl; p_height : jl; p_border : jl; p_imageSize : jl; p_data : jl) return jl is
+impure function \NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer\(this : jl; p_target : jl; p_level : jl; p_internalformat : jl; p_width : jl; p_height : jl; p_border : jl; p_imageSize : jl; p_data : jl) return jl is
     variable l_target : jl;
     variable l_level : jl;
     variable l_internalformat : jl;
@@ -239,7 +239,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO\(this : jl; p_target : jl; p_level : jl; p_xoffset : jl; p_yoffset : jl; p_width : jl; p_height : jl; p_format : jl; p_imageSize : jl; p_data : jl) return jl is
+impure function \NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer\(this : jl; p_target : jl; p_level : jl; p_xoffset : jl; p_yoffset : jl; p_width : jl; p_height : jl; p_format : jl; p_imageSize : jl; p_data : jl) return jl is
     variable l_target : jl;
     variable l_level : jl;
     variable l_xoffset : jl;
@@ -311,7 +311,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glDeleteTextures_3__pIAI\(this : jl; p_n : jl; p_textures : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int\(this : jl; p_n : jl; p_textures : jl; p_offset : jl) return jl is
     variable l_n : jl;
     variable l_textures : jl;
     variable l_offset : jl;
@@ -322,7 +322,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glDeleteTextures_2__pIO\(this : jl; p_n : jl; p_textures : jl) return jl is
+impure function \NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer\(this : jl; p_n : jl; p_textures : jl) return jl is
     variable l_n : jl;
     variable l_textures : jl;
 begin
@@ -387,7 +387,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glDrawElements_4__pIIIO\(this : jl; p_mode : jl; p_count : jl; p_type : jl; p_indices : jl) return jl is
+impure function \NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer\(this : jl; p_mode : jl; p_count : jl; p_type : jl; p_indices : jl) return jl is
     variable l_mode : jl;
     variable l_count : jl;
     variable l_type : jl;
@@ -433,7 +433,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glFogfv_3__pIAI\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glFogfv_3__pIAI__xint_floatA_int\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
     variable l_offset : jl;
@@ -444,7 +444,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glFogfv_2__pIO\(this : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer\(this : jl; p_pname : jl; p_params : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
 begin
@@ -461,7 +461,7 @@ begin
     l_param := p_param;
     return 0;
 end function;
-impure function \NullGL10__m_glFogxv_3__pIAI\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glFogxv_3__pIAI__xint_intA_int\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
     variable l_offset : jl;
@@ -471,7 +471,7 @@ begin
     l_offset := p_offset;
     return 0;
 end function;
-impure function \NullGL10__m_glFogxv_2__pIO\(this : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glFogxv_2__pIO__xint_IntBuffer\(this : jl; p_pname : jl; p_params : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
 begin
@@ -519,7 +519,7 @@ begin
     l_zFar := p_zFar;
     return 0;
 end function;
-impure function \NullGL10__m_glGenTextures_3__pIAI\(this : jl; p_n : jl; p_textures : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glGenTextures_3__pIAI__xint_intA_int\(this : jl; p_n : jl; p_textures : jl; p_offset : jl) return jl is
     variable l_n : jl;
     variable l_textures : jl;
     variable l_offset : jl;
@@ -530,7 +530,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glGenTextures_2__pIO\(this : jl; p_n : jl; p_textures : jl) return jl is
+impure function \NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer\(this : jl; p_n : jl; p_textures : jl) return jl is
     variable l_n : jl;
     variable l_textures : jl;
 begin
@@ -544,7 +544,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glGetIntegerv_3__pIAI\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
     variable l_offset : jl;
@@ -555,7 +555,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glGetIntegerv_2__pIO\(this : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer\(this : jl; p_pname : jl; p_params : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
 begin
@@ -589,7 +589,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glLightModelfv_3__pIAI\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
     variable l_offset : jl;
@@ -600,7 +600,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glLightModelfv_2__pIO\(this : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer\(this : jl; p_pname : jl; p_params : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
 begin
@@ -617,7 +617,7 @@ begin
     l_param := p_param;
     return 0;
 end function;
-impure function \NullGL10__m_glLightModelxv_3__pIAI\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glLightModelxv_3__pIAI__xint_intA_int\(this : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
     variable l_offset : jl;
@@ -627,7 +627,7 @@ begin
     l_offset := p_offset;
     return 0;
 end function;
-impure function \NullGL10__m_glLightModelxv_2__pIO\(this : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glLightModelxv_2__pIO__xint_IntBuffer\(this : jl; p_pname : jl; p_params : jl) return jl is
     variable l_pname : jl;
     variable l_params : jl;
 begin
@@ -646,7 +646,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glLightfv_4__pIIAI\(this : jl; p_light : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int\(this : jl; p_light : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_light : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -659,7 +659,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glLightfv_3__pIIO\(this : jl; p_light : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer\(this : jl; p_light : jl; p_pname : jl; p_params : jl) return jl is
     variable l_light : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -680,7 +680,7 @@ begin
     l_param := p_param;
     return 0;
 end function;
-impure function \NullGL10__m_glLightxv_4__pIIAI\(this : jl; p_light : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glLightxv_4__pIIAI__xint_int_intA_int\(this : jl; p_light : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_light : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -692,7 +692,7 @@ begin
     l_offset := p_offset;
     return 0;
 end function;
-impure function \NullGL10__m_glLightxv_3__pIIO\(this : jl; p_light : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glLightxv_3__pIIO__xint_int_IntBuffer\(this : jl; p_light : jl; p_pname : jl; p_params : jl) return jl is
     variable l_light : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -720,7 +720,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glLoadMatrixf_2__pAI\(this : jl; p_m : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int\(this : jl; p_m : jl; p_offset : jl) return jl is
     variable l_m : jl;
     variable l_offset : jl;
 begin
@@ -729,14 +729,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glLoadMatrixf_1__pO\(this : jl; p_m : jl) return jl is
+impure function \NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer\(this : jl; p_m : jl) return jl is
     variable l_m : jl;
 begin
     l_m := p_m;
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glLoadMatrixx_2__pAI\(this : jl; p_m : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glLoadMatrixx_2__pAI__xintA_int\(this : jl; p_m : jl; p_offset : jl) return jl is
     variable l_m : jl;
     variable l_offset : jl;
 begin
@@ -744,7 +744,7 @@ begin
     l_offset := p_offset;
     return 0;
 end function;
-impure function \NullGL10__m_glLoadMatrixx_1__pO\(this : jl; p_m : jl) return jl is
+impure function \NullGL10__m_glLoadMatrixx_1__pO__xIntBuffer\(this : jl; p_m : jl) return jl is
     variable l_m : jl;
 begin
     l_m := p_m;
@@ -768,7 +768,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glMaterialfv_4__pIIAI\(this : jl; p_face : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int\(this : jl; p_face : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_face : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -781,7 +781,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glMaterialfv_3__pIIO\(this : jl; p_face : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer\(this : jl; p_face : jl; p_pname : jl; p_params : jl) return jl is
     variable l_face : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -802,7 +802,7 @@ begin
     l_param := p_param;
     return 0;
 end function;
-impure function \NullGL10__m_glMaterialxv_4__pIIAI\(this : jl; p_face : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glMaterialxv_4__pIIAI__xint_int_intA_int\(this : jl; p_face : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_face : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -814,7 +814,7 @@ begin
     l_offset := p_offset;
     return 0;
 end function;
-impure function \NullGL10__m_glMaterialxv_3__pIIO\(this : jl; p_face : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glMaterialxv_3__pIIO__xint_int_IntBuffer\(this : jl; p_face : jl; p_pname : jl; p_params : jl) return jl is
     variable l_face : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -831,7 +831,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glMultMatrixf_2__pAI\(this : jl; p_m : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int\(this : jl; p_m : jl; p_offset : jl) return jl is
     variable l_m : jl;
     variable l_offset : jl;
 begin
@@ -840,14 +840,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glMultMatrixf_1__pO\(this : jl; p_m : jl) return jl is
+impure function \NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer\(this : jl; p_m : jl) return jl is
     variable l_m : jl;
 begin
     l_m := p_m;
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glMultMatrixx_2__pAI\(this : jl; p_m : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glMultMatrixx_2__pAI__xintA_int\(this : jl; p_m : jl; p_offset : jl) return jl is
     variable l_m : jl;
     variable l_offset : jl;
 begin
@@ -855,7 +855,7 @@ begin
     l_offset := p_offset;
     return 0;
 end function;
-impure function \NullGL10__m_glMultMatrixx_1__pO\(this : jl; p_m : jl) return jl is
+impure function \NullGL10__m_glMultMatrixx_1__pO__xIntBuffer\(this : jl; p_m : jl) return jl is
     variable l_m : jl;
 begin
     l_m := p_m;
@@ -911,7 +911,7 @@ begin
     l_nz := p_nz;
     return 0;
 end function;
-impure function \NullGL10__m_glNormalPointer_3__pIIO\(this : jl; p_type : jl; p_stride : jl; p_pointer : jl) return jl is
+impure function \NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer\(this : jl; p_type : jl; p_stride : jl; p_pointer : jl) return jl is
     variable l_type : jl;
     variable l_stride : jl;
     variable l_pointer : jl;
@@ -1004,7 +1004,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glReadPixels_7__pIIIIIIO\(this : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl; p_format : jl; p_type : jl; p_pixels : jl) return jl is
+impure function \NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer\(this : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl; p_format : jl; p_type : jl; p_pixels : jl) return jl is
     variable l_x : jl;
     variable l_y : jl;
     variable l_width : jl;
@@ -1137,7 +1137,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glTexCoordPointer_4__pIIIO\(this : jl; p_size : jl; p_type : jl; p_stride : jl; p_pointer : jl) return jl is
+impure function \NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer\(this : jl; p_size : jl; p_type : jl; p_stride : jl; p_pointer : jl) return jl is
     variable l_size : jl;
     variable l_type : jl;
     variable l_stride : jl;
@@ -1161,7 +1161,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glTexEnvfv_4__pIIAI\(this : jl; p_target : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int\(this : jl; p_target : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_target : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -1174,7 +1174,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \NullGL10__m_glTexEnvfv_3__pIIO\(this : jl; p_target : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer\(this : jl; p_target : jl; p_pname : jl; p_params : jl) return jl is
     variable l_target : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -1195,7 +1195,7 @@ begin
     l_param := p_param;
     return 0;
 end function;
-impure function \NullGL10__m_glTexEnvxv_4__pIIAI\(this : jl; p_target : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
+impure function \NullGL10__m_glTexEnvxv_4__pIIAI__xint_int_intA_int\(this : jl; p_target : jl; p_pname : jl; p_params : jl; p_offset : jl) return jl is
     variable l_target : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -1207,7 +1207,7 @@ begin
     l_offset := p_offset;
     return 0;
 end function;
-impure function \NullGL10__m_glTexEnvxv_3__pIIO\(this : jl; p_target : jl; p_pname : jl; p_params : jl) return jl is
+impure function \NullGL10__m_glTexEnvxv_3__pIIO__xint_int_IntBuffer\(this : jl; p_target : jl; p_pname : jl; p_params : jl) return jl is
     variable l_target : jl;
     variable l_pname : jl;
     variable l_params : jl;
@@ -1217,7 +1217,7 @@ begin
     l_params := p_params;
     return 0;
 end function;
-impure function \NullGL10__m_glTexImage2D_9__pIIIIIIIIO\(this : jl; p_target : jl; p_level : jl; p_internalformat : jl; p_width : jl; p_height : jl; p_border : jl; p_format : jl; p_type : jl; p_pixels : jl) return jl is
+impure function \NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer\(this : jl; p_target : jl; p_level : jl; p_internalformat : jl; p_width : jl; p_height : jl; p_border : jl; p_format : jl; p_type : jl; p_pixels : jl) return jl is
     variable l_target : jl;
     variable l_level : jl;
     variable l_internalformat : jl;
@@ -1261,7 +1261,7 @@ begin
     l_param := p_param;
     return 0;
 end function;
-impure function \NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO\(this : jl; p_target : jl; p_level : jl; p_xoffset : jl; p_yoffset : jl; p_width : jl; p_height : jl; p_format : jl; p_type : jl; p_pixels : jl) return jl is
+impure function \NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer\(this : jl; p_target : jl; p_level : jl; p_xoffset : jl; p_yoffset : jl; p_width : jl; p_height : jl; p_format : jl; p_type : jl; p_pixels : jl) return jl is
     variable l_target : jl;
     variable l_level : jl;
     variable l_xoffset : jl;
@@ -1305,7 +1305,7 @@ begin
     l_z := p_z;
     return 0;
 end function;
-impure function \NullGL10__m_glVertexPointer_4__pIIIO\(this : jl; p_size : jl; p_type : jl; p_stride : jl; p_pointer : jl) return jl is
+impure function \NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer\(this : jl; p_size : jl; p_type : jl; p_stride : jl; p_pointer : jl) return jl is
     variable l_size : jl;
     variable l_type : jl;
     variable l_stride : jl;

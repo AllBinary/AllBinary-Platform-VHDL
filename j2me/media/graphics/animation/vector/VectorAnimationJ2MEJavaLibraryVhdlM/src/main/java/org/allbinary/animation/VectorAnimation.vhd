@@ -63,7 +63,7 @@ begin
     jfirst_N69151 := true;
     loop
         if (not jfirst_N69151) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69151 := false;
         if (not (l_index < l_size)) then
@@ -98,11 +98,11 @@ begin
         return 0;
     end if;
     jdisc := \VectorAnimation__initFields\(this);
-    jdisc := \jm_setPoints_1__hA\(this, l_currentPoints);
+    jdisc := \jm_setPoints_1__hA__xintAAA\(this, l_currentPoints);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -120,7 +120,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VectorAnimation__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \VectorAnimation__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_changed : jl;
     variable jdisc : jl;
@@ -130,7 +130,7 @@ begin
     if ((jm_getBasicColorP_0(this) = 0) or (jm_intValue_0(jm_getBasicColorP_0(this)) /= jm_intValue_0(l_basicColor))) then
         l_changed := 1;
     end if;
-    jdisc := \IndexedAnimation__m_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -142,7 +142,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VectorAnimation__m_changeBasicColor_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \VectorAnimation__m_changeBasicColor_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_changed : jl;
     variable jdisc : jl;
@@ -152,7 +152,7 @@ begin
     if ((jm_getChangeBasicColor_0(this) = 0) or (jm_intValue_0(jm_getChangeBasicColor_0(this)) /= jm_intValue_0(l_basicColor))) then
         l_changed := 1;
     end if;
-    jdisc := \IndexedAnimation__m_changeBasicColor_1__hO\(this, l_basicColor);
+    jdisc := \IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -216,7 +216,7 @@ begin
     return jr_alen(\VectorAnimation__uget_currentPoints\(this));
     return 0;
 end function;
-impure function \VectorAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \VectorAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -245,7 +245,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VectorAnimation__m_paintVectors_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -298,7 +298,7 @@ begin
                     exit;
                 end if;
             else
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
         end loop;
         if (jexc /= 0) then
@@ -319,7 +319,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VectorAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -332,7 +332,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintVectors_3__hOII\(this, l_graphics, l_x, l_y);
+    jdisc := \jm_paintVectors_3__hOII__xGraphics_int_int\(this, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -361,7 +361,7 @@ begin
     return jr_aget(\VectorAnimation__uget_currentPoints\(this), l_frame);
     return 0;
 end function;
-impure function \VectorAnimation__m_setPoints_1__pA\(this : jl; p_currentPoints : jl) return jl is
+impure function \VectorAnimation__m_setPoints_1__pA__xintAAA\(this : jl; p_currentPoints : jl) return jl is
     variable l_currentPoints : jl;
     variable jdisc : jl;
 begin

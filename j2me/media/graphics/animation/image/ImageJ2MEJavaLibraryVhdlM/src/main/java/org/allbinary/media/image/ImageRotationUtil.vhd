@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageRotationUtil__m_createRotatedImage_2__pOI\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
+impure function \ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
     variable l_originalImage : jl;
     variable l_rotationInDegrees : jl;
 begin

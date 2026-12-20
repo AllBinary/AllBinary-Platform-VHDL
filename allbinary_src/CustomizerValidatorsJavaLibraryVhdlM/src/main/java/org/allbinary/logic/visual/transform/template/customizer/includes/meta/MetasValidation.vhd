@@ -74,15 +74,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\MetasValidation__uget_metaValidationVector\(this), l_keywordsMetaValidation);
+    jdisc := \jm_add_1__hO__xMetaValidation\(\MetasValidation__uget_metaValidationVector\(this), l_keywordsMetaValidation);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\MetasValidation__uget_metaValidationVector\(this), l_abstractMetaValidation);
+    jdisc := \jm_add_1__hO__xMetaValidation\(\MetasValidation__uget_metaValidationVector\(this), l_abstractMetaValidation);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\MetasValidation__uget_metaValidationVector\(this), l_descriptionMetaValidation);
+    jdisc := \jm_add_1__hO__xMetaValidation\(\MetasValidation__uget_metaValidationVector\(this), l_descriptionMetaValidation);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -188,40 +188,40 @@ begin
     return 0;
     return 0;
 end function;
-impure function \MetasValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \MetasValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
     return 0;
     return 0;
 end function;
-impure function \MetasValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \MetasValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_metaArray : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N73285 : boolean;
+    variable jfirst_N74583 : boolean;
     variable l_metaValidation : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_node := \jm_createElement_1__hU\(l_document, jgetf_NAME(\HtmlMetasData__s_getInstance_0\));
+    l_node := \jm_createElement_1__hS\(l_document, jgetf_NAME(\HtmlMetasData__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_metaArray := \jm_toArrayType_1__hA\(\MetasValidation__uget_metaValidationVector\(this), jr_newArray(jm_size_0(\MetasValidation__uget_metaValidationVector\(this))));
+    l_metaArray := \jm_toArrayType_1__hA__xMetaValidationA\(\MetasValidation__uget_metaValidationVector\(this), jr_newArray(jm_size_0(\MetasValidation__uget_metaValidationVector\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
     l_size := jr_alen(l_metaArray);
     l_i := 0;
-    jfirst_N73285 := true;
+    jfirst_N74583 := true;
     loop
-        if (not jfirst_N73285) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N74583) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N73285 := false;
+        jfirst_N74583 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -229,7 +229,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_metaValidation, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_metaValidation, l_document));
         if (jexc /= 0) then
             exit;
         end if;

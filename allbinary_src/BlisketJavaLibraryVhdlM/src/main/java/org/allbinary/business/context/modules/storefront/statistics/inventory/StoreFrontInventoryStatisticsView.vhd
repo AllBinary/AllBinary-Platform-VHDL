@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable l_node : jl;
@@ -66,7 +66,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, jgetf_NAME(\StoreFrontInventoryStatisticsData__s_getInstance_0\), l_hashMap);
+    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, jgetf_NAME(\StoreFrontInventoryStatisticsData__s_getInstance_0\), l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;

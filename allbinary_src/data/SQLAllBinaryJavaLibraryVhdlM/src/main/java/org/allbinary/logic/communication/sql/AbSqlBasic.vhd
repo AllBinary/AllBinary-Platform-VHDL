@@ -179,7 +179,7 @@ begin
         end if;
         l_tempConnection := \AbSqlBasic__uget_conn\(this);
         jdisc := \AbSqlBasic__uset_conn\(this, 0);
-        jdisc := \jm_add_2__hSO\(\AbSqlBasic__uget_sqlConnectionPool\(this), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this)), l_tempConnection);
+        jdisc := \jm_add_2__hSO__xString_Connection\(\AbSqlBasic__uget_sqlConnectionPool\(this), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this)), l_tempConnection);
         if (jexc /= 0) then
             exit;
         end if;
@@ -273,7 +273,7 @@ begin
                 exit;
             end if;
             if (\AbSqlBasic__uget_connectAttemptCounter\(this) < 10) then
-                jdisc := \AbSqlBasic__uset_connectAttemptCounter\(this, ji((\AbSqlBasic__uget_connectAttemptCounter\(this) + 1)));
+                jdisc := \AbSqlBasic__uset_connectAttemptCounter\(this, ji(\AbSqlBasic__uget_connectAttemptCounter\(this) + 1));
                 jdisc := jm_initialize_0(this);
                 if (jexc /= 0) then
                     exit;
@@ -362,7 +362,7 @@ begin
     return \AbSqlBasic__uget_databaseConnectionInfoInterface\(this);
     return 0;
 end function;
-impure function \AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO\(this : jl; p_databaseConnectionInfoInterface : jl) return jl is
+impure function \AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo\(this : jl; p_databaseConnectionInfoInterface : jl) return jl is
     variable l_databaseConnectionInfoInterface : jl;
     variable jdisc : jl;
 begin

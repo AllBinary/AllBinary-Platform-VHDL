@@ -49,7 +49,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \CellPositionFactory__uset_NONE\(this, \CellPosition__new_4\(((-1)), ((-1)), ((-1)), ((-1))));
+    jdisc := \CellPositionFactory__uset_NONE\(this, \CellPosition__new_4\((-1), (-1), (-1), (-1)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -139,7 +139,7 @@ begin
     jfirst_N68153 := true;
     loop
         if (not jfirst_N68153) then
-            l_column := ji((l_column + 1));
+            l_column := ji(l_column + 1);
         end if;
         jfirst_N68153 := false;
         if (not (l_column < l_columns)) then
@@ -149,7 +149,7 @@ begin
         jfirst_N68161 := true;
         loop
             if (not jfirst_N68161) then
-                l_row := ji((l_row + 1));
+                l_row := ji(l_row + 1);
             end if;
             jfirst_N68161 := false;
             if (not (l_row < l_rows)) then

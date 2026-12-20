@@ -73,7 +73,7 @@ begin
     return \AnalogInputBuilder__sget_instance\;
     return 0;
 end function;
-impure function \AnalogInputBuilder__m_disable_2__pAO\(this : jl; p_inputProcessorArray : jl; p_collidableDestroyableDamageableLayer : jl) return jl is
+impure function \AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer\(this : jl; p_inputProcessorArray : jl; p_collidableDestroyableDamageableLayer : jl) return jl is
     variable l_inputProcessorArray : jl;
     variable l_collidableDestroyableDamageableLayer : jl;
     variable jdisc : jl;
@@ -106,7 +106,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AnalogInputBuilder__m_enable_2__pAO\(this : jl; p_inputProcessorArray : jl; p_collidableDestroyableDamageableLayer : jl) return jl is
+impure function \AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer\(this : jl; p_inputProcessorArray : jl; p_collidableDestroyableDamageableLayer : jl) return jl is
     variable l_inputProcessorArray : jl;
     variable l_collidableDestroyableDamageableLayer : jl;
     variable jdisc : jl;

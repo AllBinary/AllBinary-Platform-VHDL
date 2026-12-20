@@ -56,7 +56,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setGameKey_1__hO\(this, l_gameKey);
+    jdisc := \jm_setGameKey_1__hO__xGameKey\(this, l_gameKey);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameInputMapping__m_setGameKey_1__pO\(this : jl; p_gameKey : jl) return jl is
+impure function \GameInputMapping__m_setGameKey_1__pO__xGameKey\(this : jl; p_gameKey : jl) return jl is
     variable l_gameKey : jl;
     variable jdisc : jl;
 begin

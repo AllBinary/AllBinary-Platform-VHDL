@@ -60,7 +60,7 @@ begin
     jdisc := \DomDocumentFileHelper__clinit\;
     l_xmlFile := p_xmlFile;
     loop
-        return \DomDocumentHelper__s_create_1__hU\(\AbFileInputStream__s_createFromAbFile_1__hO\(l_xmlFile));
+        return \DomDocumentHelper__s_create_1__hU\(\AbFileInputStream__s_createFromAbFile_1__hO__xAbFile\(l_xmlFile));
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -86,7 +86,7 @@ impure function \DomDocumentFileHelper__s_save_2__pOO\(p_file : jl; p_document :
     variable l_domSource : jl;
     variable l_streamResult : jl;
     variable l_e : jl;
-    variable jsave_N70172 : jl;
+    variable jsave_N71470 : jl;
 begin
     jdisc := \DomDocumentFileHelper__clinit\;
     l_file := p_file;
@@ -115,7 +115,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_dataOutputStream := \jm_getInstanceForAbFile_1__hO\(\DataOutputStreamFactory__s_getInstance_0\, l_file);
+        l_dataOutputStream := \jm_getInstanceForAbFile_1__hO__xAbFile\(\DataOutputStreamFactory__s_getInstance_0\, l_file);
         if (jexc /= 0) then
             exit;
         end if;
@@ -123,7 +123,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_transform_2__hOO\(l_copyTransformer, l_domSource, l_streamResult);
+        jdisc := \jm_transform_2__hOO__xDOMSource_StreamResult\(l_copyTransformer, l_domSource, l_streamResult);
         if (jexc /= 0) then
             exit;
         end if;
@@ -141,14 +141,14 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N70172 := jexc;
+    jsave_N71470 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_dataOutputStream);
+    jdisc := \jm_close_1__hO__xAbDataOutputStream\(\StreamUtil__s_getInstance_0\, l_dataOutputStream);
     if (jexc /= 0) then
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N70172;
+        jexc := jsave_N71470;
     end if;
     if (jexc /= 0) then
         return 0;

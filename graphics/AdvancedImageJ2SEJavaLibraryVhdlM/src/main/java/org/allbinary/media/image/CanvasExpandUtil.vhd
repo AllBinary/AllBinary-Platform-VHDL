@@ -83,7 +83,7 @@ begin
     return \CanvasExpandUtil__sget_instance\;
     return 0;
 end function;
-impure function \CanvasExpandUtil__m_process_4__pOIIO\(this : jl; p_imageProcessorInput : jl; p_increaseX : jl; p_increaseY : jl; p_visitor : jl) return jl is
+impure function \CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor\(this : jl; p_imageProcessorInput : jl; p_increaseX : jl; p_increaseY : jl; p_visitor : jl) return jl is
     variable l_imageProcessorInput : jl;
     variable l_increaseX : jl;
     variable l_increaseY : jl;
@@ -119,7 +119,7 @@ begin
     jfirst_N69664 := true;
     loop
         if (not jfirst_N69664) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69664 := false;
         if (not (l_index < l_size)) then
@@ -129,7 +129,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(l_subBufferedImageArray, l_index, \jm_createBufferedImage_4__hOIIZ\(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0));
+        jdisc := jr_aset(l_subBufferedImageArray, l_index, \jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean\(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0));
         if (jexc /= 0) then
             exit;
         end if;

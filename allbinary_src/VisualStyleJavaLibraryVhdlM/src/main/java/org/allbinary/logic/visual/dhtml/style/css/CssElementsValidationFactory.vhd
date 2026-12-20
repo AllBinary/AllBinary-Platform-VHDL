@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CssElementsValidationFactory__s_getInstance_1__pO\(p_cssElementStyleNodeList : jl) return jl is
+impure function \CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList\(p_cssElementStyleNodeList : jl) return jl is
     variable jdisc : jl;
     variable l_cssElementStyleNodeList : jl;
     variable l_styles : jl;
@@ -60,7 +60,7 @@ impure function \CssElementsValidationFactory__s_getInstance_1__pO\(p_cssElement
     variable l_cssElementStyleNode : jl;
     variable l_cssValidationInterface : jl;
     variable l_index : jl;
-    variable jfirst_N68173 : boolean;
+    variable jfirst_N69471 : boolean;
 begin
     jdisc := \CssElementsValidationFactory__clinit\;
     l_cssElementStyleNodeList := p_cssElementStyleNodeList;
@@ -75,12 +75,12 @@ begin
     l_cssElementStyleNode := 0;
     l_cssValidationInterface := 0;
     l_index := 0;
-    jfirst_N68173 := true;
+    jfirst_N69471 := true;
     loop
-        if (not jfirst_N68173) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69471) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68173 := false;
+        jfirst_N69471 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -88,11 +88,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_cssValidationInterface := \CssElementValidationFactory__s_getInstance_1__hO\(l_cssElementStyleNode);
+        l_cssValidationInterface := \CssElementValidationFactory__s_getInstance_1__hO__xNode\(l_cssElementStyleNode);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_styles, l_cssValidationInterface);
+        jdisc := \jm_add_1__hO__xValidationInterface\(l_styles, l_cssValidationInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -103,7 +103,7 @@ begin
     return l_styles;
     return 0;
 end function;
-impure function \CssElementsValidationFactory__s_getInstance_1__pO\(p_hashMap : jl) return jl is
+impure function \CssElementsValidationFactory__s_getInstance_1__pO__xHashMap\(p_hashMap : jl) return jl is
     variable jdisc : jl;
     variable l_hashMap : jl;
     variable l_styles : jl;

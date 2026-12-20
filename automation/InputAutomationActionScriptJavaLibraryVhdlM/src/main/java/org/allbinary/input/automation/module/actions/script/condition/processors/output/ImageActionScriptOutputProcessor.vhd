@@ -68,7 +68,7 @@ impure function \ImageActionScriptOutputProcessor__s_process_2__pOO\(p_imageActi
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N68658 : boolean;
+    variable jfirst_N68760 : boolean;
     variable l_imageType : jl;
     variable l_imageIOInterface : jl;
 begin
@@ -100,12 +100,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N68658 := true;
+    jfirst_N68760 := true;
     loop
-        if (not jfirst_N68658) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N68760) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68658 := false;
+        jfirst_N68760 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -113,11 +113,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_imageIOInterface := \InputImageIOInterfaceFactory__s_getInstance_1__hO\(l_imageType);
+        l_imageIOInterface := \InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType\(l_imageType);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_save_1__hO\(l_imageIOInterface, l_frame);
+        jdisc := \jm_save_1__hO__xLong\(l_imageIOInterface, l_frame);
         if (jexc /= 0) then
             exit;
         end if;

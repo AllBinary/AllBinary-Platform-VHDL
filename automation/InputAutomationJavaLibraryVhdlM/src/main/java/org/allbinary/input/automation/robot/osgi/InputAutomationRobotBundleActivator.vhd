@@ -75,7 +75,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationRobotBundleActivator__m_registerAsService_1__pO\(this : jl; p_bundleContext : jl) return jl is
+impure function \InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext\(this : jl; p_bundleContext : jl) return jl is
     variable l_bundleContext : jl;
     variable jdisc : jl;
 begin
@@ -86,7 +86,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable l_serviceReference : jl;
     variable l_inputAutomationRobotChangeListener : jl;
@@ -98,7 +98,7 @@ begin
         return 0;
     end if;
     if (l_serviceReference /= 0) then
-        l_inputAutomationRobotChangeListener := \jm_getService_1__hO\(l_context, l_serviceReference);
+        l_inputAutomationRobotChangeListener := \jm_getService_1__hO__xServiceReference\(l_context, l_serviceReference);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -118,7 +118,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationRobotBundleActivator__m_addRobots_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
     variable l_inputAutomationRobotChangeListener : jl;
@@ -133,7 +133,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_inputAutomationRobotChangeListener := \jm_getInputAutomationRobotChangeListener_1__hO\(this, l_context);
+        l_inputAutomationRobotChangeListener := \jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext\(this, l_context);
         if (jexc /= 0) then
             exit;
         end if;
@@ -142,7 +142,7 @@ begin
             jfirst_N69417 := true;
             loop
                 if (not jfirst_N69417) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N69417 := false;
                 if (not (l_index < jr_alen(jm_getInputRobotInterface_0(this)))) then
@@ -152,7 +152,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_onAdd_1__hO\(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent);
+                jdisc := \jm_onAdd_1__hO__xInputAutomationRobotChangeEvent\(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -176,7 +176,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationRobotBundleActivator__m_removeRobots_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
     variable l_inputAutomationRobotChangeListener : jl;
@@ -191,7 +191,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_inputAutomationRobotChangeListener := \jm_getInputAutomationRobotChangeListener_1__hO\(this, l_context);
+        l_inputAutomationRobotChangeListener := \jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext\(this, l_context);
         if (jexc /= 0) then
             exit;
         end if;
@@ -200,7 +200,7 @@ begin
             jfirst_N69869 := true;
             loop
                 if (not jfirst_N69869) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N69869 := false;
                 if (not (l_index < jr_alen(jm_getInputRobotInterface_0(this)))) then
@@ -210,7 +210,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_onRemove_1__hO\(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent);
+                jdisc := \jm_onRemove_1__hO__xInputAutomationRobotChangeEvent\(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -234,7 +234,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationRobotBundleActivator__m_start_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
 begin
@@ -243,17 +243,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addRobots_1__hO\(this, l_context);
+    jdisc := \jm_addRobots_1__hO__xBundleContext\(this, l_context);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_registerAsService_1__hO\(this, l_context);
+    jdisc := \jm_registerAsService_1__hO__xBundleContext\(this, l_context);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputAutomationRobotBundleActivator__m_stop_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
 begin
@@ -262,7 +262,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_removeRobots_1__hO\(this, l_context);
+    jdisc := \jm_removeRobots_1__hO__xBundleContext\(this, l_context);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -273,7 +273,7 @@ begin
     return \InputAutomationRobotBundleActivator__uget_serviceFactory\(this);
     return 0;
 end function;
-impure function \InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO\(this : jl; p_serviceObject : jl) return jl is
+impure function \InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory\(this : jl; p_serviceObject : jl) return jl is
     variable l_serviceObject : jl;
     variable jdisc : jl;
 begin
@@ -286,7 +286,7 @@ begin
     return \InputAutomationRobotBundleActivator__uget_inputRobotInterface\(this);
     return 0;
 end function;
-impure function \InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA\(this : jl; p_inputRobotInterface : jl) return jl is
+impure function \InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA\(this : jl; p_inputRobotInterface : jl) return jl is
     variable l_inputRobotInterface : jl;
     variable jdisc : jl;
 begin

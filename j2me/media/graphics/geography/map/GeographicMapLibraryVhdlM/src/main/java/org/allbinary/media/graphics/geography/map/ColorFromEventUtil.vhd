@@ -83,7 +83,7 @@ begin
     return \ColorFromEventUtil__sget_instance\;
     return 0;
 end function;
-impure function \ColorFromEventUtil__m_getForegroundColor_1__pO\(this : jl; p_gameCanvasInterface : jl) return jl is
+impure function \ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas\(this : jl; p_gameCanvasInterface : jl) return jl is
     variable l_gameCanvasInterface : jl;
     variable l_color : jl;
     variable l_geographicMapCompositeInterface : jl;

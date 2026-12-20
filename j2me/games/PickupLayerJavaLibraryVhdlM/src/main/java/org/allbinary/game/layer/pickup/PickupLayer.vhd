@@ -74,7 +74,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_init_2__hOO\(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface);
+    jdisc := \jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation\(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -92,7 +92,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PickupLayer__m_init_2__pOO\(this : jl; p_pickedUpLayerInterfaceFactoryInterface : jl; p_animationInterface : jl) return jl is
+impure function \PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation\(this : jl; p_pickedUpLayerInterfaceFactoryInterface : jl; p_animationInterface : jl) return jl is
     variable l_pickedUpLayerInterfaceFactoryInterface : jl;
     variable l_animationInterface : jl;
     variable jdisc : jl;
@@ -122,7 +122,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PickupLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PickupLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_viewPosition : jl;
     variable l_viewX : jl;
@@ -142,13 +142,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(\PickupLayer__uget_animationInterface\(this), l_graphics, l_viewX, l_viewY);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\PickupLayer__uget_animationInterface\(this), l_graphics, l_viewX, l_viewY);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PickupLayer__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PickupLayer__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_viewPosition : jl;
     variable l_viewX : jl;
@@ -168,7 +168,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintThreedXYZ_4__hOIII\(\PickupLayer__uget_animationInterface\(this), l_graphics, l_viewX, l_viewY, 3);
+    jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(\PickupLayer__uget_animationInterface\(this), l_graphics, l_viewX, l_viewY, 3);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -222,14 +222,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PickupLayer__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \PickupLayer__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_openGLSurfaceChangedInterface : jl;
     variable jdisc : jl;
 begin
     l_gl := p_gl;
     l_openGLSurfaceChangedInterface := \PickupLayer__uget_animationInterface\(this);
-    jdisc := \jm_set_1__hO\(l_openGLSurfaceChangedInterface, l_gl);
+    jdisc := \jm_set_1__hO__xGL\(l_openGLSurfaceChangedInterface, l_gl);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -41,7 +41,7 @@ begin
         return 0;
     end if;
     jdisc := \InputAutomationRobotInterfaceWrapper__initFields\(this);
-    jdisc := \jm_setInputRobotInterface_1__hO\(this, l_inputRobotInterface);
+    jdisc := \jm_setInputRobotInterface_1__hO__xInputRobotInterface\(this, l_inputRobotInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -64,7 +64,7 @@ begin
     return \InputAutomationRobotInterfaceWrapper__uget_inputRobotInterface\(this);
     return 0;
 end function;
-impure function \InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO\(this : jl; p_inputRobotInterface : jl) return jl is
+impure function \InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO__xInputRobotInterface\(this : jl; p_inputRobotInterface : jl) return jl is
     variable l_inputRobotInterface : jl;
     variable jdisc : jl;
 begin

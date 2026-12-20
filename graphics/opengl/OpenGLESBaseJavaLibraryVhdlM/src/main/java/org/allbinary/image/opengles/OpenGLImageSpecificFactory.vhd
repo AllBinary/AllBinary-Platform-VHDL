@@ -83,7 +83,7 @@ begin
     return \OpenGLImageSpecificFactory__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLImageSpecificFactory__m_setImageFactory_1__pO\(this : jl; p_imageFactory : jl) return jl is
+impure function \OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory\(this : jl; p_imageFactory : jl) return jl is
     variable l_imageFactory : jl;
     variable jdisc : jl;
 begin

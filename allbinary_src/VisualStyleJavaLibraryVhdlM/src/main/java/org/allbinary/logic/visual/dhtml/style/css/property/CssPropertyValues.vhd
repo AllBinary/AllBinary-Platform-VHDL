@@ -69,14 +69,14 @@ impure function \CssPropertyValues__init_1\(this : jl; p_node : jl) return jl is
     variable l_cssPropertyNodeVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70629 : boolean;
+    variable jfirst_N71927 : boolean;
     variable l_cssPropertyValueNode : jl;
     variable l_valueNode : jl;
     variable l_propertyValue : jl;
     variable l_indexNode : jl;
     variable l_indexValue : jl;
     variable l_size2 : jl;
-    variable jfirst_N71238 : boolean;
+    variable jfirst_N72536 : boolean;
     variable l_indexInt : jl;
 begin
     l_node := p_node;
@@ -108,12 +108,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70629 := true;
+    jfirst_N71927 := true;
     loop
-        if (not jfirst_N70629) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71927) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70629 := false;
+        jfirst_N71927 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -125,7 +125,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_propertyValue := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_valueNode);
+        l_propertyValue := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_valueNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -139,7 +139,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_indexValue := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_indexNode);
+        l_indexValue := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_indexNode);
         if (jexc /= 0) then
             exit;
         end if;
@@ -156,12 +156,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71238 := true;
+    jfirst_N72536 := true;
     loop
-        if (not jfirst_N71238) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72536) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71238 := false;
+        jfirst_N72536 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -202,7 +202,7 @@ impure function \CssPropertyValues__m_toHashMap_0\(this : jl) return jl is
     variable l_stringBuffer : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71776 : boolean;
+    variable jfirst_N73074 : boolean;
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -227,12 +227,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71776 := true;
+    jfirst_N73074 := true;
     loop
-        if (not jfirst_N71776) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73074) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71776 := false;
+        jfirst_N73074 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -264,7 +264,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -272,7 +272,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \CssPropertyValues__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CssPropertyValues__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable jdisc : jl;
@@ -288,7 +288,7 @@ begin
             return 0;
         end if;
     end if;
-    return \ModDomHelper__s_createNameValueIndexNodes_4__hOUSO\(l_document, jgetf_VALUES(\CssPropertyData__s_getInstance_0\), jgetf_NAME(\CssPropertyValueData__s_getInstance_0\), \CssPropertyValues__uget_propertyValueVector\(this));
+    return \ModDomHelper__s_createNameValueIndexNodes_4__hOSSO\(l_document, jgetf_VALUES(\CssPropertyData__s_getInstance_0\), jgetf_NAME(\CssPropertyValueData__s_getInstance_0\), \CssPropertyValues__uget_propertyValueVector\(this));
     return 0;
 end function;
 

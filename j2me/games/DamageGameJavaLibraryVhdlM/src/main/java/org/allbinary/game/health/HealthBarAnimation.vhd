@@ -132,7 +132,7 @@ begin
     elsif (\HealthBarAnimation__uget_location\(this) = jgetf_BOTTOMLEFT(l_basicHudFactory)) then
         return ji((jm_getY2_0(jm_getViewPosition_0(\HealthBarAnimation__uget_allbinaryLayer\(this))) + 4));
     end if;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

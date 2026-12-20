@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CryptServiceFactory__m_getService_2__pOO\(this : jl; p_bundle : jl; p_registration : jl) return jl is
+impure function \CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration\(this : jl; p_bundle : jl; p_registration : jl) return jl is
     variable l_bundle : jl;
     variable l_registration : jl;
     variable jdisc : jl;
@@ -80,7 +80,7 @@ begin
     return \CryptServiceFactory__uget_cryptService\(this);
     return 0;
 end function;
-impure function \CryptServiceFactory__m_ungetService_3__pOOO\(this : jl; p_bundle : jl; p_registration : jl; p_service : jl) return jl is
+impure function \CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any\(this : jl; p_bundle : jl; p_registration : jl; p_service : jl) return jl is
     variable l_bundle : jl;
     variable l_registration : jl;
     variable l_service : jl;

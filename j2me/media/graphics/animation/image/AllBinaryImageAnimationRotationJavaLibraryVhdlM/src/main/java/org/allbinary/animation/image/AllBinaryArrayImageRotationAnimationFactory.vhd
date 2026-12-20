@@ -147,7 +147,7 @@ impure function \AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__p
     variable l_size : jl;
     variable l_image : jl;
     variable l_index : jl;
-    variable jfirst_N74391 : boolean;
+    variable jfirst_N74418 : boolean;
     variable jdisc : jl;
 begin
     l_instanceId := p_instanceId;
@@ -161,16 +161,16 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N74391 := true;
+    jfirst_N74418 := true;
     loop
-        if (not jfirst_N74391) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74418) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74391 := false;
+        jfirst_N74418 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        jdisc := jr_aset(l_scaledImageArray, l_index, \jm_createImage_5__hOIIII\(\AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil\(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(\AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties\(this)), jgetf_scaleHeight(\AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties\(this))));
+        jdisc := jr_aset(l_scaledImageArray, l_index, \jm_createImage_5__hOIIII__xImage_int_int_int_int\(\AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil\(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(\AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties\(this)), jgetf_scaleHeight(\AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties\(this))));
         if (jexc /= 0) then
             exit;
         end if;
@@ -189,7 +189,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA\(this : jl; p_imageArray : jl) return jl is
+impure function \AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA\(this : jl; p_imageArray : jl) return jl is
     variable l_imageArray : jl;
     variable jdisc : jl;
 begin

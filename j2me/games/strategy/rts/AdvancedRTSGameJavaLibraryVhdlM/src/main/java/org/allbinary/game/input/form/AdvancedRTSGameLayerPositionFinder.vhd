@@ -74,17 +74,17 @@ begin
     end if;
     return this;
 end function;
-impure function \AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_layerInterface : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_layerInterface := \jm_getLayerInterface_1__hO\(\DropCellPositionHistory__s_getInstance_0\, l_geographicMapCellPosition);
+    l_layerInterface := \jm_getLayerInterface_1__hO__xGeographicMapCellPosition\(\DropCellPositionHistory__s_getInstance_0\, l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_layerInterface = \AllBinaryLayer__sget_NULL_ALLBINARY_LAYER\) then
-        l_layerInterface := \jm_getLayerInterface_1__hO\(\WaypointCellPositionHistory__s_getInstance_0\, l_geographicMapCellPosition);
+        l_layerInterface := \jm_getLayerInterface_1__hO__xGeographicMapCellPosition\(\WaypointCellPositionHistory__s_getInstance_0\, l_geographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;

@@ -58,15 +58,15 @@ begin
         return 0;
     end if;
     jdisc := \Aggression__initFields\(this);
-    jdisc := \jm_setRam_1__hO\(this, l_ram);
+    jdisc := \jm_setRam_1__hO__xInteger\(this, l_ram);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setProjectile_1__hO\(this, l_projectile);
+    jdisc := \jm_setProjectile_1__hO__xInteger\(this, l_projectile);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setDrops_1__hO\(this, l_drops);
+    jdisc := \jm_setDrops_1__hO__xInteger\(this, l_drops);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -89,7 +89,7 @@ begin
     return \Aggression__uget_ram\(this);
     return 0;
 end function;
-impure function \Aggression__m_setRam_1__pO\(this : jl; p_ram : jl) return jl is
+impure function \Aggression__m_setRam_1__pO__xInteger\(this : jl; p_ram : jl) return jl is
     variable l_ram : jl;
     variable jdisc : jl;
 begin
@@ -102,7 +102,7 @@ begin
     return \Aggression__uget_projectile\(this);
     return 0;
 end function;
-impure function \Aggression__m_setProjectile_1__pO\(this : jl; p_projectile : jl) return jl is
+impure function \Aggression__m_setProjectile_1__pO__xInteger\(this : jl; p_projectile : jl) return jl is
     variable l_projectile : jl;
     variable jdisc : jl;
 begin
@@ -115,7 +115,7 @@ begin
     return \Aggression__uget_drops\(this);
     return 0;
 end function;
-impure function \Aggression__m_setDrops_1__pO\(this : jl; p_drops : jl) return jl is
+impure function \Aggression__m_setDrops_1__pO__xInteger\(this : jl; p_drops : jl) return jl is
     variable l_drops : jl;
     variable jdisc : jl;
 begin

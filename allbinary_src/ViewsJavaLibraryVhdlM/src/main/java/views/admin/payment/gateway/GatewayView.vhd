@@ -60,12 +60,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GatewayView__m_getFormData_1__pO\(this : jl; p_request : jl) return jl is
+impure function \GatewayView__m_getFormData_1__pO__xHttpServletRequest\(this : jl; p_request : jl) return jl is
     variable l_request : jl;
     variable jdisc : jl;
 begin
     l_request := p_request;
-    jdisc := \PaymentGatewayViewAbstract__m_getFormData_1__hO\(this, l_request);
+    jdisc := \PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest\(this, l_request);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -60,12 +60,12 @@ impure function \GameCanvasPaintHelper__m_process_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \GameCanvasPaintHelper__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GameCanvasPaintHelper__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_draw_1__hO\(\GameCanvasPaintHelper__uget_gameCanvas\(this), l_graphics);
+    jdisc := \jm_draw_1__hO__xGraphics\(\GameCanvasPaintHelper__uget_gameCanvas\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

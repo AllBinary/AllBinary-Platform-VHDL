@@ -91,7 +91,7 @@ begin
     l_className := p_className;
     l_functionName := p_functionName;
     l_exception := p_exception;
-    return \LogFactory__s_getInstance_4__hSSSO\(l_specialMessage, l_className, l_functionName, l_exception);
+    return \LogFactory__s_getInstance_4__hSSSO__xString_String_String_Any\(l_specialMessage, l_className, l_functionName, l_exception);
     return 0;
 end function;
 

@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CategoryModifierTree__m_insert_2__pOO\(this : jl; p_parentCategoryInterface : jl; p_newChildCategoryInterface : jl) return jl is
+impure function \CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface\(this : jl; p_parentCategoryInterface : jl; p_newChildCategoryInterface : jl) return jl is
     variable l_parentCategoryInterface : jl;
     variable l_newChildCategoryInterface : jl;
     variable jdisc : jl;
@@ -91,7 +91,7 @@ begin
             end if;
         end if;
         if jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) then
-            jdisc := \jm_addChild_1__hO\(l_parentCategoryInterface, l_newChildCategoryInterface);
+            jdisc := \jm_addChild_1__hO__xCategoryInterface\(l_parentCategoryInterface, l_newChildCategoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -99,7 +99,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_create_1__hO\(\CategoryModifierTree__uget_directory\(this), l_directoryToBeCreatedAbPath);
+            jdisc := \jm_create_1__hO__xAbPath\(\CategoryModifierTree__uget_directory\(this), l_directoryToBeCreatedAbPath);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -109,11 +109,11 @@ begin
                     exit;
                 end if;
             end if;
-            jdisc := \jm_save_1__hO\(this, l_parentCategoryInterface);
+            jdisc := \jm_save_1__hO__xCategoryInterface\(this, l_parentCategoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_save_1__hO\(this, l_newChildCategoryInterface);
+            jdisc := \jm_save_1__hO__xCategoryInterface\(this, l_newChildCategoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -140,7 +140,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryModifierTree__m_delete_2__pOO\(this : jl; p_parentCategoryInterface : jl; p_existingChildCategoryInterface : jl) return jl is
+impure function \CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface\(this : jl; p_parentCategoryInterface : jl; p_existingChildCategoryInterface : jl) return jl is
     variable l_parentCategoryInterface : jl;
     variable l_existingChildCategoryInterface : jl;
     variable jdisc : jl;
@@ -151,7 +151,7 @@ begin
     l_existingChildCategoryInterface := p_existingChildCategoryInterface;
     loop
         if jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) then
-            jdisc := \jm_addChild_1__hO\(l_parentCategoryInterface, l_existingChildCategoryInterface);
+            jdisc := \jm_addChild_1__hO__xCategoryInterface\(l_parentCategoryInterface, l_existingChildCategoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -159,19 +159,19 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_delete_1__hO\(this, l_existingChildCategoryInterface);
+            jdisc := \jm_delete_1__hO__xCategoryInterface\(this, l_existingChildCategoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_removeChild_1__hO\(l_parentCategoryInterface, l_existingChildCategoryInterface);
+            jdisc := \jm_removeChild_1__hO__xCategoryInterface\(l_parentCategoryInterface, l_existingChildCategoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_save_1__hO\(this, l_parentCategoryInterface);
+            jdisc := \jm_save_1__hO__xCategoryInterface\(this, l_parentCategoryInterface);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_remove_1__hO\(\CategoryModifierTree__uget_directory\(this), l_directoryToBeDeletedAbPath);
+            jdisc := \jm_remove_1__hO__xAbPath\(\CategoryModifierTree__uget_directory\(this), l_directoryToBeDeletedAbPath);
             if (jexc /= 0) then
                 exit;
             end if;

@@ -77,7 +77,7 @@ begin
     return \BasicLayerPlacement__uget_layerType\(this);
     return 0;
 end function;
-impure function \BasicLayerPlacement__m_setLayerType_1__pO\(this : jl; p_layerType : jl) return jl is
+impure function \BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType\(this : jl; p_layerType : jl) return jl is
     variable l_layerType : jl;
     variable jdisc : jl;
 begin

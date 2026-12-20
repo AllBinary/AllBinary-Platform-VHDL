@@ -53,7 +53,7 @@ begin
     end if;
     jdisc := \PathFindingNode__initFields\(this);
     jdisc := \PathFindingNode__uset_parent\(this, l_parent);
-    jdisc := \jm_setGeographicMapCellPositionP_1__hO\(this, l_geographicMapCellPosition);
+    jdisc := \jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition\(this, l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -82,7 +82,7 @@ begin
     return \PathFindingNode__uget_parent\(this);
     return 0;
 end function;
-impure function \PathFindingNode__m_setGeographicMapCellPositionP_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin

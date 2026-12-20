@@ -75,13 +75,13 @@ begin
     return \ImagePersistanceUtil__sget_instance\;
     return 0;
 end function;
-impure function \ImagePersistanceUtil__m_saveWithBatik_2__pOO\(this : jl; p_file : jl; p_bufferedImage : jl) return jl is
+impure function \ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage\(this : jl; p_file : jl; p_bufferedImage : jl) return jl is
     variable l_file : jl;
     variable l_bufferedImage : jl;
     variable l_batikPNGImageWriter : jl;
     variable l_fileOutputStream : jl;
     variable jdisc : jl;
-    variable jsave_N69321 : jl;
+    variable jsave_N69347 : jl;
 begin
     l_file := p_file;
     l_bufferedImage := p_bufferedImage;
@@ -89,29 +89,29 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_fileOutputStream := \AbFileOutputStream__s_createFromAbFile_1__hO\(l_file);
+    l_fileOutputStream := \AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
     if (jexc /= 0) then
         return 0;
     end if;
     loop
-        jdisc := \jm_writeImage_2__hOO\(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream);
+        jdisc := \jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream\(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream);
         if (jexc /= 0) then
             exit;
         end if;
         exit;
     end loop;
-    jsave_N69321 := jexc;
+    jsave_N69347 := jexc;
     jexc := 0;
     jdisc := jm_flush_0(l_fileOutputStream);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_fileOutputStream);
+    jdisc := \jm_close_1__hO__xAbFileOutputStream\(\StreamUtil__s_getInstance_0\, l_fileOutputStream);
     if (jexc /= 0) then
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N69321;
+        jexc := jsave_N69347;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -122,20 +122,20 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImagePersistanceUtil__m_saveWithImageIO_2__pSO\(this : jl; p_filePath : jl; p_bufferedImage : jl) return jl is
+impure function \ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage\(this : jl; p_filePath : jl; p_bufferedImage : jl) return jl is
     variable l_filePath : jl;
     variable l_bufferedImage : jl;
     variable jdisc : jl;
 begin
     l_filePath := p_filePath;
     l_bufferedImage := p_bufferedImage;
-    jdisc := \jm_saveWithImageIO_2__hOO\(this, \File__new_1\(l_filePath), l_bufferedImage);
+    jdisc := \jm_saveWithImageIO_2__hOO__xFile_BufferedImage\(this, \File__new_1\(l_filePath), l_bufferedImage);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ImagePersistanceUtil__m_saveWithImageIO_2__pOO\(this : jl; p_file : jl; p_bufferedImage : jl) return jl is
+impure function \ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage\(this : jl; p_file : jl; p_bufferedImage : jl) return jl is
     variable l_file : jl;
     variable l_bufferedImage : jl;
     variable l_writer : jl;
@@ -144,7 +144,7 @@ impure function \ImagePersistanceUtil__m_saveWithImageIO_2__pOO\(this : jl; p_fi
     variable jdisc : jl;
     variable l_iwp : jl;
     variable l_e : jl;
-    variable jsave_N69786 : jl;
+    variable jsave_N69812 : jl;
     variable l_e2 : jl;
 begin
     l_file := p_file;
@@ -167,11 +167,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_ios := \ImageIO__s_createImageOutputStream_1__hO\(l_file);
+        l_ios := \ImageIO__s_createImageOutputStream_1__hO__xFile\(l_file);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setOutput_1__hO\(l_writer, l_ios);
+        jdisc := \jm_setOutput_1__hO__xImageOutputStream\(l_writer, l_ios);
         if (jexc /= 0) then
             exit;
         end if;
@@ -205,7 +205,7 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N69786 := jexc;
+    jsave_N69812 := jexc;
     jexc := 0;
     loop
         if (l_ios /= 0) then
@@ -215,7 +215,7 @@ begin
             end if;
             loop
                 if (l_ios /= 0) then
-                    jdisc := \jm_putF_3__hSOS\(\ImagePersistanceUtil__uget_logUtil\(this), jm_toString_0(l_ios), l_ios, jgetf_CLOSE(\ImagePersistanceUtil__uget_commonStrings\(this)));
+                    jdisc := \jm_putF_3__hSOS__xString_ImageOutputStream_String\(\ImagePersistanceUtil__uget_logUtil\(this), jm_toString_0(l_ios), l_ios, jgetf_CLOSE(\ImagePersistanceUtil__uget_commonStrings\(this)));
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -258,7 +258,7 @@ begin
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N69786;
+        jexc := jsave_N69812;
     end if;
     if (jexc /= 0) then
         return 0;

@@ -75,7 +75,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UpDownVectorAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_y : jl;
     variable l_basicDecimal : jl;
@@ -99,7 +99,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \UpDownVectorAI__uset_index\(this, ji((\UpDownVectorAI__uget_index\(this) + 1)));
+        jdisc := \UpDownVectorAI__uset_index\(this, ji(\UpDownVectorAI__uget_index\(this) + 1));
     elsif (\UpDownVectorAI__uget_index\(this) < 10) then
         l_basicDecimal := jm_getVelocityYBasicDecimalP_0(\UpDownVectorAI__uget_velocityInterface\(this));
         if (jexc /= 0) then
@@ -113,10 +113,10 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \UpDownVectorAI__uset_index\(this, ji((\UpDownVectorAI__uget_index\(this) + 1)));
+        jdisc := \UpDownVectorAI__uset_index\(this, ji(\UpDownVectorAI__uget_index\(this) + 1));
     else
         jdisc := \UpDownVectorAI__uset_index\(this, 0);
-        jdisc := \jm_processAI_1__hO\(this, l_allBinaryLayerManager);
+        jdisc := \jm_processAI_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
         if (jexc /= 0) then
             return 0;
         end if;

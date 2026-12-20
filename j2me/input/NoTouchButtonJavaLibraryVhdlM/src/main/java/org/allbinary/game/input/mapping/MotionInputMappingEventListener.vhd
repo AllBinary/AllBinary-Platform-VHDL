@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MotionInputMappingEventListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -62,7 +62,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MotionInputMappingEventListener__m_onInputMappingEvent_1__pO\(this : jl; p_inputMappingEvent : jl) return jl is
+impure function \MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent\(this : jl; p_inputMappingEvent : jl) return jl is
     variable l_inputMappingEvent : jl;
 begin
     l_inputMappingEvent := p_inputMappingEvent;

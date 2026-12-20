@@ -138,7 +138,7 @@ begin
         jfirst_N70721 := true;
         loop
             if (not jfirst_N70721) then
-                l_i := ji((l_i + 1));
+                l_i := ji(l_i + 1);
             end if;
             jfirst_N70721 := false;
             if (not (l_i < \ThreadPool__uget_numThreads\(this))) then
@@ -172,7 +172,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ThreadPool__m_runTaskWithPriority_1__pO\(this : jl; p_task : jl) return jl is
+impure function \ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable\(this : jl; p_task : jl) return jl is
     variable l_task : jl;
     variable jdisc : jl;
     variable l_size : jl;
@@ -199,7 +199,7 @@ begin
         jfirst_N71167 := true;
         loop
             if (not jfirst_N71167) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N71167 := false;
             if (not (l_index < l_size)) then
@@ -218,16 +218,16 @@ begin
             return 0;
         end if;
         if (l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(\ThreadPool__uget_threadObjectUtil\(this))) then
-            jdisc := \jm_add_1__hO\(\ThreadPool__uget_taskQueue\(this), l_task);
+            jdisc := \jm_add_1__hO__xPriorityRunnable\(\ThreadPool__uget_taskQueue\(this), l_task);
             if (jexc /= 0) then
                 return 0;
             end if;
         else
-            l_index := \jm_indexOf_1__hO\(\ThreadPool__uget_taskQueue\(this), l_lowerPriorityRunnable);
+            l_index := \jm_indexOf_1__hO__xPriorityRunnable\(\ThreadPool__uget_taskQueue\(this), l_lowerPriorityRunnable);
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_addAt_2__hIO\(\ThreadPool__uget_taskQueue\(this), l_index, l_task);
+            jdisc := \jm_addAt_2__hIO__xint_PriorityRunnable\(\ThreadPool__uget_taskQueue\(this), l_index, l_task);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -239,7 +239,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ThreadPool__m_runTask_1__pO\(this : jl; p_task : jl) return jl is
+impure function \ThreadPool__m_runTask_1__pO__xRunnable\(this : jl; p_task : jl) return jl is
     variable l_task : jl;
     variable jdisc : jl;
 begin
@@ -251,7 +251,7 @@ begin
         end if;
     end if;
     if (l_task /= 0) then
-        jdisc := \jm_add_1__hO\(\ThreadPool__uget_taskQueue\(this), l_task);
+        jdisc := \jm_add_1__hO__xRunnable\(\ThreadPool__uget_taskQueue\(this), l_task);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -352,13 +352,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \ThreadPool__m_startTask_1__pO\(this : jl; p_task : jl) return jl is
+impure function \ThreadPool__m_startTask_1__pO__xRunnable\(this : jl; p_task : jl) return jl is
     variable l_task : jl;
 begin
     l_task := p_task;
     return 0;
 end function;
-impure function \ThreadPool__m_completedTask_1__pO\(this : jl; p_task : jl) return jl is
+impure function \ThreadPool__m_completedTask_1__pO__xRunnable\(this : jl; p_task : jl) return jl is
     variable l_task : jl;
 begin
     l_task := p_task;
@@ -366,7 +366,7 @@ begin
 end function;
 impure function \ThreadPool__m_createName_0\(this : jl) return jl is
 begin
-    return jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \ThreadPool__uget_poolName\(this)), \ThreadPool__sget_ROOT_NAME\), ji((\ThreadPool__uset_threadID\(this, ji((\ThreadPool__uget_threadID\(this) + 1))) - 1))));
+    return jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \ThreadPool__uget_poolName\(this)), \ThreadPool__sget_ROOT_NAME\), ji(\ThreadPool__uset_threadID\(this, ji(\ThreadPool__uget_threadID\(this) + 1)) - 1)));
     return 0;
 end function;
 

@@ -57,7 +57,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TouchButtonsListBuilder__m_addList_1__pO\(this : jl; p_list : jl) return jl is
+impure function \TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_baseTouchInput : jl;
@@ -75,7 +75,7 @@ begin
     jfirst_N66811 := true;
     loop
         if (not jfirst_N66811) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66811 := false;
         if (not (l_index < l_size)) then
@@ -95,12 +95,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \TouchButtonsListBuilder__m_add_1__pO\(this : jl; p_baseTouchInput : jl) return jl is
+impure function \TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput\(this : jl; p_baseTouchInput : jl) return jl is
     variable l_baseTouchInput : jl;
     variable jdisc : jl;
 begin
     l_baseTouchInput := p_baseTouchInput;
-    jdisc := \jm_add_1__hO\(\TouchButtonsListBuilder__uget_baseTouchInputList\(this), l_baseTouchInput);
+    jdisc := \jm_add_1__hO__xBaseTouchInput\(\TouchButtonsListBuilder__uget_baseTouchInputList\(this), l_baseTouchInput);
     if (jexc /= 0) then
         return 0;
     end if;

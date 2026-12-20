@@ -44,11 +44,11 @@ begin
         return 0;
     end if;
     jdisc := \StaticPagesTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \StaticPagesHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xStaticPagesHelperFactory\(this, \StaticPagesHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \StaticPagesRequestHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xStaticPagesRequestHelperFactory\(this, \StaticPagesRequestHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

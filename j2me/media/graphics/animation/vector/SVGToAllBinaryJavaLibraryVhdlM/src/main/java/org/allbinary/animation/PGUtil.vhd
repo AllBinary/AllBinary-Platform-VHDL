@@ -59,7 +59,7 @@ begin
     return \PGUtil__sget_instance\;
     return 0;
 end function;
-impure function \PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI\(this : jl; p_x0 : jl; p_y0 : jl; p_x1 : jl; p_y1 : jl; p_x2 : jl; p_y2 : jl; p_x3 : jl; p_y3 : jl; p_outX : jl; p_outY : jl; p_count : jl; p_maxPoints : jl) return jl is
+impure function \PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int\(this : jl; p_x0 : jl; p_y0 : jl; p_x1 : jl; p_y1 : jl; p_x2 : jl; p_y2 : jl; p_x3 : jl; p_y3 : jl; p_outX : jl; p_outY : jl; p_count : jl; p_maxPoints : jl) return jl is
     variable l_x0 : jl;
     variable l_y0 : jl;
     variable l_x1 : jl;
@@ -107,7 +107,7 @@ begin
     jfirst_N65848 := true;
     loop
         if (not jfirst_N65848) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N65848 := false;
         if (not (l_i <= l_steps)) then
@@ -151,7 +151,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := jr_aset(l_count, 0, ji((jr_aget(l_count, 0) + 1)));
+            jdisc := jr_aset(l_count, 0, ji(jr_aget(l_count, 0) + 1));
             if (jexc /= 0) then
                 exit;
             end if;

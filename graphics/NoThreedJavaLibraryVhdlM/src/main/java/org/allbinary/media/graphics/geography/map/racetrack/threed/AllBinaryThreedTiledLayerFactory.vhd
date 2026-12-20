@@ -73,7 +73,7 @@ begin
     return \AllBinaryThreedTiledLayerFactory__sget_instance\;
     return 0;
 end function;
-impure function \AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO\(this : jl; p_raceTrackInfo : jl; p_raceTrackData : jl) return jl is
+impure function \AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData\(this : jl; p_raceTrackInfo : jl; p_raceTrackData : jl) return jl is
     variable l_raceTrackInfo : jl;
     variable l_raceTrackData : jl;
     variable jdisc : jl;

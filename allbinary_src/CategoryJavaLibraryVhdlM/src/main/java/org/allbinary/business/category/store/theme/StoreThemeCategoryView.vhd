@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StoreThemeCategoryView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_storeThemeCategoryInterface : jl;
@@ -62,11 +62,11 @@ impure function \StoreThemeCategoryView__m_toXmlNode_1__pO\(this : jl; p_documen
     variable jdisc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N68743 : boolean;
+    variable jfirst_N69871 : boolean;
     variable l_themeValidation : jl;
 begin
     l_document := p_document;
-    l_node := \CategoryView__m_toXmlNode_1__hO\(this, l_document);
+    l_node := \CategoryView__m_toXmlNode_1__hO__xDocument\(this, l_document);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,18 +78,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \Arrays__s_sort_2__hAO\(l_themeValidationArray, \ThemeComparator__new_0\);
+    jdisc := \Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator\(l_themeValidationArray, \ThemeComparator__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
     l_size := jr_alen(l_themeValidationArray);
     l_index := 0;
-    jfirst_N68743 := true;
+    jfirst_N69871 := true;
     loop
-        if (not jfirst_N68743) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69871) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N68743 := false;
+        jfirst_N69871 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -97,7 +97,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_themeValidation, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_themeValidation, l_document));
         if (jexc /= 0) then
             exit;
         end if;

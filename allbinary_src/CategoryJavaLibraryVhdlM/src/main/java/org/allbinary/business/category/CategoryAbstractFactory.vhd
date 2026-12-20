@@ -71,7 +71,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryAbstractFactory__m_getRootInstance_1__pO\(this : jl; p_categoryAbPath : jl) return jl is
+impure function \CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath\(this : jl; p_categoryAbPath : jl) return jl is
     variable l_categoryAbPath : jl;
     variable jdisc : jl;
 begin
@@ -82,7 +82,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO\(this : jl; p_node : jl) return jl is
+impure function \CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable jdisc : jl;
 begin
@@ -130,7 +130,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryAbstractFactory__m_getInstance_3__pOOS\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_categoryName : jl) return jl is
+impure function \CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_categoryName : jl) return jl is
     variable l_rootCategoryInterface : jl;
     variable l_parentCategoryInterface : jl;
     variable l_categoryName : jl;
@@ -171,7 +171,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryAbstractFactory__m_getInstance_1__pO\(this : jl; p_node : jl) return jl is
+impure function \CategoryAbstractFactory__m_getInstance_1__pO__xNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable jdisc : jl;
     variable l_categoryPropertiesFactoryInterface : jl;
@@ -208,7 +208,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryAbstractFactory__m_getInstance_3__pOOO\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_node : jl) return jl is
+impure function \CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_node : jl) return jl is
     variable l_rootCategoryInterface : jl;
     variable l_parentCategoryInterface : jl;
     variable l_node : jl;
@@ -249,7 +249,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CategoryAbstractFactory__m_getInstance_3__pOOO\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_categoryPropertiesHashMap : jl) return jl is
+impure function \CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap\(this : jl; p_rootCategoryInterface : jl; p_parentCategoryInterface : jl; p_categoryPropertiesHashMap : jl) return jl is
     variable l_rootCategoryInterface : jl;
     variable l_parentCategoryInterface : jl;
     variable l_categoryPropertiesHashMap : jl;

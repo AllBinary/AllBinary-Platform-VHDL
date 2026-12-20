@@ -95,7 +95,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ExceptionUtil__m_getStackTrace_1__pO\(this : jl; p_e : jl) return jl is
+impure function \ExceptionUtil__m_getStackTrace_1__pO__xThrowable\(this : jl; p_e : jl) return jl is
     variable l_e : jl;
     variable jdisc : jl;
 begin

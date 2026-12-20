@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformFactory__m_getInstance_3__pOSO\(this : jl; p_abeClientInformation : jl; p_viewName : jl; p_ownerTransformInfoInterface : jl) return jl is
+impure function \TransformFactory__m_getInstance_3__pOSO__xAbeClientInformationInterface_String_TransformInfoInterface\(this : jl; p_abeClientInformation : jl; p_viewName : jl; p_ownerTransformInfoInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_viewName : jl;
     variable l_ownerTransformInfoInterface : jl;
@@ -124,7 +124,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_anyType := \jm_getInstance_2__hOO\(\TransformInfoObjectFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
+        l_anyType := \jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface\(\TransformInfoObjectFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -156,7 +156,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TransformFactory__m_getInstance_3__pOOO\(this : jl; p_abeClientInformation : jl; p_propertiesHashMap : jl; p_pageContext : jl) return jl is
+impure function \TransformFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext\(this : jl; p_abeClientInformation : jl; p_propertiesHashMap : jl; p_pageContext : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_propertiesHashMap : jl;
     variable l_pageContext : jl;
@@ -186,22 +186,22 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_transformInfoInterface := \jm_get_3__hOOO\(l_transformInfoEntity, \jm_get_1__hS\(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext);
+        l_transformInfoInterface := \jm_get_3__hOOO__xString_HashMap_PageContext\(l_transformInfoEntity, \jm_get_1__hS\(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext);
         if (jexc /= 0) then
             exit;
         end if;
         if (l_transformInfoInterface /= 0) then
-            jdisc := \jm_override_1__hO\(l_transformInfoInterface, l_propertiesHashMap);
+            jdisc := \jm_override_1__hO__xHashMap\(l_transformInfoInterface, l_propertiesHashMap);
             if (jexc /= 0) then
                 exit;
             end if;
         else
-            l_transformInfoInterface := \TransformInfoHttpFactory__s_getInstance_2__hOO\(l_propertiesHashMap, l_pageContext);
+            l_transformInfoInterface := \TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext\(l_propertiesHashMap, l_pageContext);
             if (jexc /= 0) then
                 exit;
             end if;
         end if;
-        l_anyType := \jm_getInstance_2__hOO\(\TransformInfoObjectFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
+        l_anyType := \jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface\(\TransformInfoObjectFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -249,7 +249,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TransformFactory__m_getInstance_2__pOO\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl) return jl is
+impure function \TransformFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface\(this : jl; p_abeClientInformation : jl; p_transformInfoInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_transformInfoInterface : jl;
     variable jdisc : jl;
@@ -265,7 +265,7 @@ begin
                 exit;
             end if;
         end if;
-        l_anyType := \jm_getInstance_2__hOO\(\TransformInfoObjectFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
+        l_anyType := \jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface\(\TransformInfoObjectFactory__s_getInstance_0\, l_abeClientInformation, l_transformInfoInterface);
         if (jexc /= 0) then
             exit;
         end if;

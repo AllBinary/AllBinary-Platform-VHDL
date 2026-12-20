@@ -113,10 +113,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_readAsString_2__hSA\(this, l_fileName, l_bytes);
+    return \jm_readAsString_2__hSA__xString_byteA\(this, l_fileName, l_bytes);
     return 0;
 end function;
-impure function \AbFileSystem__m_readAsString_2__pSA\(this : jl; p_fileName : jl; p_bytes : jl) return jl is
+impure function \AbFileSystem__m_readAsString_2__pSA__xString_byteA\(this : jl; p_fileName : jl; p_bytes : jl) return jl is
     variable l_fileName : jl;
     variable l_bytes : jl;
 begin
@@ -125,7 +125,7 @@ begin
     return jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \AbFileSystem__m_close_1__pO\(this : jl; p_closeable : jl) return jl is
+impure function \AbFileSystem__m_close_1__pO__xAny\(this : jl; p_closeable : jl) return jl is
     variable l_closeable : jl;
     variable l_inputStream : jl;
     variable jdisc : jl;

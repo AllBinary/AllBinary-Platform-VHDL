@@ -175,7 +175,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ViewHelper__m_setTransformDocumentInterface_1__pO\(this : jl; p_viewDocumentInterface : jl) return jl is
+impure function \ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface\(this : jl; p_viewDocumentInterface : jl) return jl is
     variable l_viewDocumentInterface : jl;
 begin
     l_viewDocumentInterface := p_viewDocumentInterface;

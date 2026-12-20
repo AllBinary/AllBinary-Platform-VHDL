@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaintableLayerComposite__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PaintableLayerComposite__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable jfirst_N67620 : boolean;
@@ -71,7 +71,7 @@ begin
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_paint_1__hO\(jr_aget(\PaintableLayerComposite__uget_paintableArray\(this), l_index), l_graphics);
+        jdisc := \jm_paint_1__hO__xGraphics\(jr_aget(\PaintableLayerComposite__uget_paintableArray\(this), l_index), l_graphics);
         if (jexc /= 0) then
             exit;
         end if;
@@ -81,7 +81,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PaintableLayerComposite__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PaintableLayerComposite__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_paintableInterface : jl;
     variable l_index : jl;
@@ -102,7 +102,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_paintThreed_1__hO\(l_paintableInterface, l_graphics);
+        jdisc := \jm_paintThreed_1__hO__xGraphics\(l_paintableInterface, l_graphics);
         if (jexc /= 0) then
             exit;
         end if;

@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DbWorkFlowFactory__m_getInstance_2__pOO\(this : jl; p_abeClientInformation : jl; p_hashMap : jl) return jl is
+impure function \DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap\(this : jl; p_abeClientInformation : jl; p_hashMap : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_hashMap : jl;
     variable l_className : jl;
@@ -114,7 +114,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_anyType := \jm_getInstance_4__hOSAA\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, l_className, l_classes, l_params);
+        l_anyType := \jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, l_className, l_classes, l_params);
         if (jexc /= 0) then
             exit;
         end if;

@@ -144,7 +144,7 @@ begin
     l_foregroundBasicColor := p_foregroundBasicColor;
     loop
         if (l_formPaintableFactory = \ItemPaintableFactory__s_getInstance_0\) then
-            return \ScrollSelectionForm__new_7\(l_title, l_items, l_formPaintableFactory, l_border, ((-3)), l_backgroundBasicColor, l_foregroundBasicColor);
+            return \ScrollSelectionForm__new_7\(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor);
         else
             l_commonStrings := \CommonStrings__s_getInstance_0\;
             if (jexc /= 0) then
@@ -154,7 +154,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_putF_3__hSOS\(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings));
+            jdisc := \jm_putF_3__hSOS__xString_LogUtil_String\(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -254,7 +254,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScrollSelectionForm__m_init_2__pOO\(this : jl; p_rectangle : jl; p_formType : jl) return jl is
+impure function \ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType\(this : jl; p_rectangle : jl; p_formType : jl) return jl is
     variable l_rectangle : jl;
     variable l_formType : jl;
     variable jdisc : jl;
@@ -262,7 +262,7 @@ impure function \ScrollSelectionForm__m_init_2__pOO\(this : jl; p_rectangle : jl
 begin
     l_rectangle := p_rectangle;
     l_formType := p_formType;
-    jdisc := \PaintableForm__m_init_2__hOO\(this, l_rectangle, l_formType);
+    jdisc := \PaintableForm__m_init_2__hOO__xRectangle_FormType\(this, l_rectangle, l_formType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -306,7 +306,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
+impure function \ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -326,7 +326,7 @@ begin
     return ji((ji((l_x + l_width)) + \ScrollSelectionForm__uget_border\(this)));
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_paintItemVertical_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
+impure function \ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -346,7 +346,7 @@ begin
     return ji((ji((l_y + l_height)) + \ScrollSelectionForm__uget_border\(this)));
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
+impure function \ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -361,7 +361,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_dx : jl;
@@ -374,7 +374,7 @@ begin
     return ji((l_dx - \ScrollSelectionForm__uget_halfBorder\(this)));
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_dx : jl;
@@ -384,10 +384,10 @@ begin
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    return ji((l_dx + \jm_getDiffX_1__hO\(this, l_item)));
+    return ji((l_dx + \jm_getDiffX_1__hO__xABCustomItem\(this, l_item)));
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_dx : jl;
@@ -397,38 +397,38 @@ begin
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    return ji((l_dx + \jm_getDiffX_1__hO\(this, l_item)));
+    return ji((l_dx + \jm_getDiffX_1__hO__xABCustomItem\(this, l_item)));
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_append_1__pO\(this : jl; p_item : jl) return jl is
+impure function \ScrollSelectionForm__m_append_1__pO__xABCustomItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
 begin
     l_item := p_item;
-    return \PaintableForm__m_append_1__hO\(this, l_item);
+    return \PaintableForm__m_append_1__hO__xABCustomItem\(this, l_item);
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_getSelectedItem_1__pO\(this : jl; p_point : jl) return jl is
+impure function \ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable l_index : jl;
 begin
     l_point := p_point;
-    l_index := \jm_getSelectedIndexForPoint_1__hO\(this, l_point);
+    l_index := \jm_getSelectedIndexForPoint_1__hO__xGPoint\(this, l_point);
     if (jexc /= 0) then
         return 0;
     end if;
-    if (l_index /= ((-1))) then
+    if (l_index /= (-1)) then
         return \jm_get_1__hI\(this, l_index);
     else
         return \ABCustomItem__s_getNullInstance_0\;
     end if;
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_getItemIndex_1__pO\(this : jl; p_item : jl) return jl is
+impure function \ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
     variable l_nextItem : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N84409 : boolean;
+    variable jfirst_N84507 : boolean;
 begin
     l_item := p_item;
     l_nextItem := 0;
@@ -437,12 +437,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N84409 := true;
+    jfirst_N84507 := true;
     loop
-        if (not jfirst_N84409) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N84507) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N84409 := false;
+        jfirst_N84507 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -457,7 +457,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \ScrollSelectionForm__m_getStartIndex_0\(this : jl) return jl is
@@ -465,7 +465,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO\(this : jl; p_point : jl) return jl is
+impure function \ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable l_start : jl;
     variable l_size : jl;
@@ -480,7 +480,7 @@ impure function \ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO\(this : j
     variable l_height : jl;
     variable l_diffX : jl;
     variable l_index : jl;
-    variable jfirst_N85371 : boolean;
+    variable jfirst_N85469 : boolean;
 begin
     l_point := p_point;
     l_start := jm_getStartIndex_0(this);
@@ -540,12 +540,12 @@ begin
     l_height := 0;
     l_diffX := 0;
     l_index := l_start;
-    jfirst_N85371 := true;
+    jfirst_N85469 := true;
     loop
-        if (not jfirst_N85371) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N85469) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N85371 := false;
+        jfirst_N85469 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -561,7 +561,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_diffX := \jm_getDx_4__hIOII\(\ScrollSelectionForm__uget_formTypeItemIndexDx\(this), l_index, l_item, l_dx, l_dy);
+        l_diffX := \jm_getDx_4__hIOII__xint_ABCustomItem_int_int\(\ScrollSelectionForm__uget_formTypeItemIndexDx\(this), l_index, l_item, l_dx, l_dy);
         if (jexc /= 0) then
             exit;
         end if;
@@ -617,7 +617,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \ScrollSelectionForm__m_processInputKey_1__pI\(this : jl; p_gameKeyCode : jl) return jl is
@@ -633,7 +633,7 @@ begin
         return 0;
     end if;
     if (jm_size_0(this) = 0) then
-        return ((-1));
+        return (-1);
     end if;
     l_index := jm_getSelectedIndex_0(this);
     if (jexc /= 0) then
@@ -641,15 +641,15 @@ begin
     end if;
     if ((\ScrollSelectionForm__uget_formType\(this) = jgetf_HORIZONTAL_FORM(l_formTypeFactory)) or (\ScrollSelectionForm__uget_formType\(this) = jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory))) then
         if (l_gameKeyCode = \Canvas__sget_RIGHT\) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         elsif (l_gameKeyCode = \Canvas__sget_LEFT\) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
     elsif (\ScrollSelectionForm__uget_formType\(this) = jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory)) then
         if (l_gameKeyCode = \Canvas__sget_DOWN\) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         elsif (l_gameKeyCode = \Canvas__sget_UP\) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
     elsif (\ScrollSelectionForm__uget_formType\(this) = jgetf_NULL_FORM_TYPE(l_formTypeFactory)) then
     else
@@ -678,16 +678,16 @@ begin
             return 0;
         end if;
     end if;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_isInForm_1__pO\(this : jl; p_point : jl) return jl is
+impure function \ScrollSelectionForm__m_isInForm_1__pO__xGPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin
     l_point := p_point;
     if jt(\jm_isInside_6__hUUIIII\(\ScrollSelectionForm__uget_rectangleCollisionUtil\(this), \ScrollSelectionForm__uget_x\(this), ji((\ScrollSelectionForm__uget_y\(this) - \ScrollSelectionForm__uget_halfBorder\(this))), ji((jm_getMaxX_0(\ScrollSelectionForm__uget_rectangle\(this)) + \ScrollSelectionForm__uget_border\(this))), ji((jm_getMaxY_0(\ScrollSelectionForm__uget_rectangle\(this)) + \ScrollSelectionForm__uget_border\(this))), jm_getX_0(l_point), jm_getY_0(l_point))) then
-        jdisc := \jm_putF_3__hSOS\(\ScrollSelectionForm__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_point)), \ScrollSelectionForm__sget_INSIDE_FORM\)), this, \ScrollSelectionForm__sget_IS_IN_FORM\);
+        jdisc := \jm_putF_3__hSOS\(\ScrollSelectionForm__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, \jm_toString_1__hO__xGPoint\(\StringUtil__s_getInstance_0\, l_point)), \ScrollSelectionForm__sget_INSIDE_FORM\)), this, \ScrollSelectionForm__sget_IS_IN_FORM\);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -696,7 +696,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_paintItem_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
+impure function \ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -712,7 +712,7 @@ begin
     l_item := p_item;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_paintXY_3__hOII\(l_item, l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(l_item, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -733,10 +733,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_paint_5__hOIOII\(\ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable\(this), l_graphics, l_index, l_item, l_x, l_y);
+    return \jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(\ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable\(this), l_graphics, l_index, l_item, l_x, l_y);
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
+impure function \ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -753,14 +753,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintUnselected_3__hOII\(l_item, l_graphics, l_x, l_y);
+    jdisc := \jm_paintUnselected_3__hOII__xGraphics_int_int\(l_item, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_paint_5__hOIOII\(\ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable\(this), l_graphics, l_index, l_item, l_x, l_y);
+    return \jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(\ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable\(this), l_graphics, l_index, l_item, l_x, l_y);
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_getDiffX_1__pO\(this : jl; p_item : jl) return jl is
+impure function \ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
 begin
     l_item := p_item;
@@ -777,7 +777,7 @@ begin
     return \ScrollSelectionForm__uget_y\(this);
     return 0;
 end function;
-impure function \ScrollSelectionForm__m_setButtonBasicColor_1__pO\(this : jl; p_buttonBasicColor : jl) return jl is
+impure function \ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor\(this : jl; p_buttonBasicColor : jl) return jl is
     variable l_buttonBasicColor : jl;
     variable jdisc : jl;
 begin

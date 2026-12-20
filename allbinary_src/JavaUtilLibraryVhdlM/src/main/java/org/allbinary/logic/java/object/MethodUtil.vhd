@@ -59,7 +59,7 @@ impure function \MethodUtil__s_viewAll_2__pOS\(p_myClass : jl; p_lineBreak : jl)
     variable l_stringBuffer : jl;
     variable l_method : jl;
     variable l_index : jl;
-    variable jfirst_N67152 : boolean;
+    variable jfirst_N67170 : boolean;
 begin
     jdisc := \MethodUtil__clinit\;
     l_myClass := p_myClass;
@@ -81,12 +81,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N67152 := true;
+    jfirst_N67170 := true;
     loop
-        if (not jfirst_N67152) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N67170) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N67152 := false;
+        jfirst_N67170 := false;
         if (not (l_index < jr_alen(l_method))) then
             exit;
         end if;

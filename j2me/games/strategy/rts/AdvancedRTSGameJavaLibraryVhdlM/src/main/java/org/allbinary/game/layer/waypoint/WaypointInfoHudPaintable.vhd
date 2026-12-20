@@ -62,13 +62,13 @@ begin
     end if;
     return this;
 end function;
-impure function \WaypointInfoHudPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_font : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \SelectionHudPaintable__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -101,7 +101,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointInfoHudPaintable__m_setRtsLayer_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
@@ -114,16 +114,16 @@ begin
     return \WaypointInfoHudPaintable__uget_rtsLayerP\(this);
     return 0;
 end function;
-impure function \WaypointInfoHudPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \WaypointInfoHudPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \SelectionHudPaintable__m_paint_1__hO\(this, l_graphics);
+    jdisc := \SelectionHudPaintable__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_2__hOI\(\WaypointInfoHudPaintable__uget_keyvalueDrawString\(this), l_graphics, \WaypointInfoHudPaintable__uget_textLine2Y\(this));
+    jdisc := \jm_paint_2__hOI__xGraphics_int\(\WaypointInfoHudPaintable__uget_keyvalueDrawString\(this), l_graphics, \WaypointInfoHudPaintable__uget_textLine2Y\(this));
     if (jexc /= 0) then
         return 0;
     end if;

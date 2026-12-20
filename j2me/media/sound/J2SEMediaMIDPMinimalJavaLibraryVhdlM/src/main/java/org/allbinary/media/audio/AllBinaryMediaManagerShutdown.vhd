@@ -82,11 +82,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(l_logUtil, jgetf_START(l_commonStrings), \AllBinaryMediaManagerShutdown__uget_instance\(0), jr_str("shutdown"));
+    jdisc := \jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String\(l_logUtil, jgetf_START(l_commonStrings), \AllBinaryMediaManagerShutdown__uget_instance\(0), jr_str("shutdown"));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AllBinaryMediaManager__s_shutdown_1__hO\(l_soundsFactoryInterface);
+    jdisc := \AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface\(l_soundsFactoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;

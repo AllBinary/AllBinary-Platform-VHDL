@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageRotationUtil__m_createRotatedImage_2__pOI\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
+impure function \ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
     variable l_originalImage : jl;
     variable l_rotationInDegrees : jl;
     variable l_image : jl;
@@ -125,7 +125,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_drawImage_4__hOIII\(jm_getGraphics_0(l_image), l_originalImage, 0, 0, \ImageRotationUtil__uget_anchor\(this));
+        jdisc := \jm_drawImage_4__hOIII__xImage_int_int_int\(jm_getGraphics_0(l_image), l_originalImage, 0, 0, \ImageRotationUtil__uget_anchor\(this));
         if (jexc /= 0) then
             return 0;
         end if;

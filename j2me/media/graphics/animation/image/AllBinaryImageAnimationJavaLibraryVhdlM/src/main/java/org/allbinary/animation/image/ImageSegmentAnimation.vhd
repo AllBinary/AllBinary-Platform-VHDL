@@ -113,7 +113,7 @@ begin
     return jm_getSize_0(\ImageSegmentAnimation__uget_circularIndexUtil\(this));
     return 0;
 end function;
-impure function \ImageSegmentAnimation__m_setSequence_1__pA\(this : jl; p_sequenceArray : jl) return jl is
+impure function \ImageSegmentAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequenceArray : jl) return jl is
     variable l_sequenceArray : jl;
     variable jdisc : jl;
 begin
@@ -126,7 +126,7 @@ begin
     return \ImageSegmentAnimation__uget_sequenceArray\(this);
     return 0;
 end function;
-impure function \ImageSegmentAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

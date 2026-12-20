@@ -83,7 +83,7 @@ begin
     jdisc := \RemoteHighScores__initFields\(this);
     jdisc := \RemoteHighScores__uset_abeClientInformation\(this, l_abeClientInformation);
     jdisc := \RemoteHighScores__uset_softwareInformation\(this, l_softwareInformation);
-    jdisc := \jm_setAscending_1__hO\(this, l_ascending);
+    jdisc := \jm_setAscending_1__hO__xBoolean\(this, l_ascending);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,7 +123,7 @@ begin
     l_heading := p_heading;
     l_columnTwoHeading := p_columnTwoHeading;
     l_isAscending := p_isAscending;
-    return \RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ\(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1);
+    return \RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean\(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1);
     return 0;
 end function;
 impure function \RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ\(p_abeClientInformation : jl; p_softwareInformation : jl; p_gameInfo : jl; p_heading : jl; p_columnTwoHeading : jl; p_isAscending : jl; p_preload : jl) return jl is
@@ -153,7 +153,7 @@ begin
         return 0;
     end if;
     loop
-        l_highScores := \jm_get_1__hO\(\RemoteHighScores__sget_hashTable\, l_gameInfo);
+        l_highScores := \jm_get_1__hO__xGameInfo\(\RemoteHighScores__sget_hashTable\, l_gameInfo);
         if (jexc /= 0) then
             exit;
         end if;
@@ -162,7 +162,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_put_2__hOO\(\RemoteHighScores__sget_hashTable\, l_gameInfo, l_highScores);
+            jdisc := \jm_put_2__hOO__xGameInfo_HighScores\(\RemoteHighScores__sget_hashTable\, l_gameInfo, l_highScores);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -188,7 +188,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RemoteHighScores__m_addHighScore_1__pO\(this : jl; p_newHighScore : jl) return jl is
+impure function \RemoteHighScores__m_addHighScore_1__pO__xHighScore\(this : jl; p_newHighScore : jl) return jl is
     variable l_newHighScore : jl;
     variable jdisc : jl;
 begin
@@ -199,13 +199,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \RemoteHighScores__m_update_1__pO\(this : jl; p_hashtable : jl) return jl is
+impure function \RemoteHighScores__m_update_1__pO__xABHashtable\(this : jl; p_hashtable : jl) return jl is
     variable l_hashtable : jl;
     variable jdisc : jl;
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72817 : boolean;
+    variable jfirst_N72860 : boolean;
     variable l_highScoreVector : jl;
     variable l_displayName : jl;
     variable l_score : jl;
@@ -221,7 +221,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_vector := \jm_get_1__hO\(l_hashtable, jgetf_HIGH_SCORES(\RemoteHighScoresData__s_getInstance_0\));
+    l_vector := \jm_get_1__hO__xAny\(l_hashtable, jgetf_HIGH_SCORES(\RemoteHighScoresData__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -231,12 +231,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N72817 := true;
+        jfirst_N72860 := true;
         loop
-            if (not jfirst_N72817) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72860) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N72817 := false;
+            jfirst_N72860 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -256,11 +256,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_highScore := \HighScore__new_4\(((-1)), l_displayName, 0, l_longScore);
+            l_highScore := \HighScore__new_4\((-1), l_displayName, 0, l_longScore);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(jm_getList_0(this), l_highScore);
+            jdisc := \jm_add_1__hO__xHighScore\(jm_getList_0(this), l_highScore);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -282,8 +282,8 @@ begin
             return 0;
         end if;
         l_nextElement := 0;
-        while jt(\jm_hasMoreElements_1__hO\(\RemoteHighScores__uget_enumerationUtil\(this), l_enumeration)) loop
-            l_nextElement := \jm_nextElement_1__hO\(\RemoteHighScores__uget_enumerationUtil\(this), l_enumeration);
+        while jt(\jm_hasMoreElements_1__hO__xEnumeration\(\RemoteHighScores__uget_enumerationUtil\(this), l_enumeration)) loop
+            l_nextElement := \jm_nextElement_1__hO__xEnumeration\(\RemoteHighScores__uget_enumerationUtil\(this), l_enumeration);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -298,7 +298,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RemoteHighScores__m_setAscending_1__pO\(this : jl; p_ascending : jl) return jl is
+impure function \RemoteHighScores__m_setAscending_1__pO__xBoolean\(this : jl; p_ascending : jl) return jl is
     variable l_ascending : jl;
     variable jdisc : jl;
 begin

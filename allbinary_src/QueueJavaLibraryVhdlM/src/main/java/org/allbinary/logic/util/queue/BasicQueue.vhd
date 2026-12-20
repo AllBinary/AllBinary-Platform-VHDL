@@ -58,24 +58,24 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicQueue__m_offer_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \BasicQueue__m_offer_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
     l_anyType := p_anyType;
-    jdisc := \jm_add_1__hO\(\BasicQueue__uget_queueVector\(this), l_anyType);
+    jdisc := \jm_add_1__hO__xAny\(\BasicQueue__uget_queueVector\(this), l_anyType);
     if (jexc /= 0) then
         return 0;
     end if;
     return 1;
     return 0;
 end function;
-impure function \BasicQueue__m_remove_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \BasicQueue__m_remove_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
     l_anyType := p_anyType;
-    jdisc := \jm_remove_1__hO\(\BasicQueue__uget_queueVector\(this), l_anyType);
+    jdisc := \jm_remove_1__hO__xAny\(\BasicQueue__uget_queueVector\(this), l_anyType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -89,7 +89,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_remove_1__hO\(\BasicQueue__uget_queueVector\(this), l_anyType);
+    jdisc := \jm_remove_1__hO__xAny\(\BasicQueue__uget_queueVector\(this), l_anyType);
     if (jexc /= 0) then
         return 0;
     end if;

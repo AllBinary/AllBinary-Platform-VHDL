@@ -67,7 +67,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -78,7 +78,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO\(this : jl; p_completeMotionGestureInputEvent : jl) return jl is
+impure function \NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent\(this : jl; p_completeMotionGestureInputEvent : jl) return jl is
     variable l_completeMotionGestureInputEvent : jl;
 begin
     l_completeMotionGestureInputEvent := p_completeMotionGestureInputEvent;

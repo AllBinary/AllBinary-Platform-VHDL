@@ -42,7 +42,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLBitmap__m_getPixels_7__pAIIIIII\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
+impure function \OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
     variable l_pixels : jl;
     variable l_offset : jl;
     variable l_stride : jl;
@@ -60,7 +60,7 @@ begin
     l_height := p_height;
     return 0;
 end function;
-impure function \OpenGLBitmap__m_setPixels_7__pAIIIIII\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
+impure function \OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int\(this : jl; p_pixels : jl; p_offset : jl; p_stride : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl) return jl is
     variable l_pixels : jl;
     variable l_offset : jl;
     variable l_stride : jl;

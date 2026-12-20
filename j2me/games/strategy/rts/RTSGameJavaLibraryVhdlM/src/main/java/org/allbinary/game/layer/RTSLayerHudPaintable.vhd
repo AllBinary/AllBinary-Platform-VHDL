@@ -84,13 +84,13 @@ begin
     end if;
     return this;
 end function;
-impure function \RTSLayerHudPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_font : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \SelectionHudPaintable__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -129,26 +129,26 @@ begin
     jdisc := \RTSLayerHudPaintable__uset_myFontProcessor\(this, \RTSLayerHudPaintable__uget_updateMyFontProcessor\(this));
     return 0;
 end function;
-impure function \RTSLayerHudPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \RTSLayerHudPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77858 : boolean;
+    variable jfirst_N77873 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \SelectionHudPaintable__m_paint_1__hO\(this, l_graphics);
+    jdisc := \SelectionHudPaintable__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     l_size := jr_alen(\RTSLayerHudPaintable__uget_weaponProperties\(this));
     l_index := 0;
-    jfirst_N77858 := true;
+    jfirst_N77873 := true;
     loop
-        if (not jfirst_N77858) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77873) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77858 := false;
+        jfirst_N77873 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -162,7 +162,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerHudPaintable__m_setRtsLayer_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin

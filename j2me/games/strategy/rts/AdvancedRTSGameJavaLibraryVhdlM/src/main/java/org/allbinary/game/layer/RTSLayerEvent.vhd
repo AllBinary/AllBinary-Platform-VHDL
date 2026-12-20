@@ -87,7 +87,7 @@ begin
     return \RTSLayerEvent__uget_rtsLayer\(this);
     return 0;
 end function;
-impure function \RTSLayerEvent__m_setRtsLayer_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin

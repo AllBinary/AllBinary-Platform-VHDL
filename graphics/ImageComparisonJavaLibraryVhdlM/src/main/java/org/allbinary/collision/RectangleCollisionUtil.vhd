@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RectangleCollisionUtil__s_isCollision_2__pOO\(p_rectangle : jl; p_point : jl) return jl is
+impure function \RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint\(p_rectangle : jl; p_point : jl) return jl is
     variable jdisc : jl;
     variable l_rectangle : jl;
     variable l_point : jl;
@@ -67,7 +67,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RectangleCollisionUtil__s_isCollision_2__pOO\(p_rectangle1 : jl; p_rectangle2 : jl) return jl is
+impure function \RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle\(p_rectangle1 : jl; p_rectangle2 : jl) return jl is
     variable jdisc : jl;
     variable l_rectangle1 : jl;
     variable l_rectangle2 : jl;

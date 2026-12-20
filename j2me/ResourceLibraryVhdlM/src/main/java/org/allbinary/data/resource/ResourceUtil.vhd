@@ -108,7 +108,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ResourceUtil__m_setClassLoader_1__pO\(this : jl; p_classLoader : jl) return jl is
+impure function \ResourceUtil__m_setClassLoader_1__pO__xClassLoader\(this : jl; p_classLoader : jl) return jl is
     variable l_classLoader : jl;
     variable jdisc : jl;
 begin
@@ -193,7 +193,7 @@ begin
     return l_inputStream;
     return 0;
 end function;
-impure function \ResourceUtil__m_addResource_2__pSO\(this : jl; p_resource : jl; p_value : jl) return jl is
+impure function \ResourceUtil__m_addResource_2__pSO__xString_Integer\(this : jl; p_resource : jl; p_value : jl) return jl is
     variable l_resource : jl;
     variable l_value : jl;
 begin

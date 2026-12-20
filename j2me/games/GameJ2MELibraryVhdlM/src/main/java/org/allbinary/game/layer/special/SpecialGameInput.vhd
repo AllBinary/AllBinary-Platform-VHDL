@@ -75,7 +75,7 @@ impure function \SpecialGameInput__m_strafeRight_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \SpecialGameInput__m_fire_2__pOO\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_layerManager : jl;
     variable l_gameKeyEvent : jl;
 begin
@@ -83,7 +83,7 @@ begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \SpecialGameInput__m_special1_2__pOO\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_layerManager : jl;
     variable l_gameKeyEvent : jl;
 begin
@@ -91,7 +91,7 @@ begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \SpecialGameInput__m_special2_2__pOO\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_layerManager : jl;
     variable l_gameKeyEvent : jl;
 begin
@@ -99,7 +99,7 @@ begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \SpecialGameInput__m_special3_2__pOO\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_layerManager : jl;
     variable l_gameKeyEvent : jl;
 begin
@@ -107,7 +107,7 @@ begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \SpecialGameInput__m_special4_2__pOO\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_layerManager : jl;
     variable l_gameKeyEvent : jl;
 begin
@@ -115,7 +115,7 @@ begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \SpecialGameInput__m_special5_2__pOO\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_layerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_layerManager : jl;
     variable l_gameKeyEvent : jl;
 begin
@@ -123,13 +123,13 @@ begin
     l_gameKeyEvent := p_gameKeyEvent;
     return 0;
 end function;
-impure function \SpecialGameInput__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \SpecialGameInput__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \SpecialGameInput__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \SpecialGameInput__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

@@ -94,7 +94,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO\(this : jl; p_userEmailEventNameData : jl; p_abeClientInformation : jl; p_storeFrontInterface : jl) return jl is
+impure function \StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface\(this : jl; p_userEmailEventNameData : jl; p_abeClientInformation : jl; p_storeFrontInterface : jl) return jl is
     variable l_userEmailEventNameData : jl;
     variable l_abeClientInformation : jl;
     variable l_storeFrontInterface : jl;
@@ -112,7 +112,7 @@ begin
             return 0;
         end if;
     end if;
-    l_userEmailEventHandler := \jm_get_1__hO\(\StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData);
+    l_userEmailEventHandler := \jm_get_1__hO__xUserEmailEventNameData\(\StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,15 +123,15 @@ begin
                 return 0;
             end if;
         end if;
-        l_userVector := \jm_getStoreManagers_1__hO\(\UserEntityFactory__s_getInstance_0\, l_storeFrontInterface);
+        l_userVector := \jm_getStoreManagers_1__hO__xStoreFrontInterface\(\UserEntityFactory__s_getInstance_0\, l_storeFrontInterface);
         if (jexc /= 0) then
             return 0;
         end if;
-        l_newUserEmailEventHandler := \jm_getEventHandler_3__hOOO\(\EmailEventHandlerUtil__s_getInstance_0\, l_abeClientInformation, l_userEmailEventNameData, l_userVector);
+        l_newUserEmailEventHandler := \jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList\(\EmailEventHandlerUtil__s_getInstance_0\, l_abeClientInformation, l_userEmailEventNameData, l_userVector);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hOO\(\StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
+        jdisc := \jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler\(\StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
         if (jexc /= 0) then
             return 0;
         end if;

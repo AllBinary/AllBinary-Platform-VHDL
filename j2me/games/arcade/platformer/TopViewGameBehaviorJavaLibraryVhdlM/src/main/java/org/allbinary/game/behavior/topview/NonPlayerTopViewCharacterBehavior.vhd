@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO\(this : jl; p_layer : jl; p_direction : jl; p_x : jl; p_y : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition\(this : jl; p_layer : jl; p_direction : jl; p_x : jl; p_y : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_layer : jl;
     variable l_direction : jl;
     variable l_x : jl;
@@ -104,11 +104,11 @@ begin
                 return 0;
             end if;
         end if;
-        jdisc := \jm_getCellTypeAt_3__hAAO\(\NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior\(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition);
+        jdisc := \jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition\(\NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior\(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
-        l_hasSolidBlock := \jm_hasSolidBlock_2__hAA\(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray);
+        l_hasSolidBlock := \jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA\(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -117,7 +117,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\TerrainEventHandler__s_getInstance_1__hO\(l_layer), l_terrainEvent);
+            jdisc := \jm_fireEvent_1__hO__xTerrainEvent\(\TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer\(l_layer), l_terrainEvent);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -125,7 +125,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII\(this : jl; p_layer : jl; p_geographicMapInterfaceArray : jl; p_x : jl; p_y : jl) return jl is
+impure function \NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int\(this : jl; p_layer : jl; p_geographicMapInterfaceArray : jl; p_x : jl; p_y : jl) return jl is
     variable l_layer : jl;
     variable l_geographicMapInterfaceArray : jl;
     variable l_x : jl;

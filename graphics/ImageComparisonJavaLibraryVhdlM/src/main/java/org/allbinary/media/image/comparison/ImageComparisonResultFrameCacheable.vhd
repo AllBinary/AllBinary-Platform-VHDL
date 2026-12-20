@@ -43,7 +43,7 @@ begin
         return 0;
     end if;
     jdisc := \ImageComparisonResultFrameCacheable__initFields\(this);
-    jdisc := \jm_setImageComparisonResult_1__hO\(this, l_imageComparisonResult);
+    jdisc := \jm_setImageComparisonResult_1__hO__xImageComparisonResult\(this, l_imageComparisonResult);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -72,7 +72,7 @@ begin
     return \ImageComparisonResultFrameCacheable__uget_frame\(this);
     return 0;
 end function;
-impure function \ImageComparisonResultFrameCacheable__m_setFrame_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable jdisc : jl;
 begin
@@ -85,7 +85,7 @@ begin
     return \ImageComparisonResultFrameCacheable__uget_imageComparisonResult\(this);
     return 0;
 end function;
-impure function \ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO\(this : jl; p_imageComparisonResult : jl) return jl is
+impure function \ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult\(this : jl; p_imageComparisonResult : jl) return jl is
     variable l_imageComparisonResult : jl;
     variable jdisc : jl;
 begin

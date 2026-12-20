@@ -274,7 +274,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_insert_1__hO\(jm_getBasicGroupItemsEntityInstance_0(\BasicGroupItemsEntityFactory__s_getInstance_0\), l_values);
+        jdisc := \jm_insert_1__hO__xBasicArrayList\(jm_getBasicGroupItemsEntityInstance_0(\BasicGroupItemsEntityFactory__s_getInstance_0\), l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -356,7 +356,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_1__hO\(jm_getBasicGroupItemsEntityInstance_0(\BasicGroupItemsEntityFactory__s_getInstance_0\), l_values);
+        jdisc := \jm_update_1__hO__xHashMap\(jm_getBasicGroupItemsEntityInstance_0(\BasicGroupItemsEntityFactory__s_getInstance_0\), l_values);
         if (jexc /= 0) then
             exit;
         end if;

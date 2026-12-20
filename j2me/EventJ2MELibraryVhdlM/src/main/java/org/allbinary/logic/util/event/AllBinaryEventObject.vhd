@@ -76,7 +76,7 @@ begin
     return \AllBinaryEventObject__uget_source\(this);
     return 0;
 end function;
-impure function \AllBinaryEventObject__m_setSource_1__pO\(this : jl; p_source : jl) return jl is
+impure function \AllBinaryEventObject__m_setSource_1__pO__xAny\(this : jl; p_source : jl) return jl is
     variable l_source : jl;
     variable jdisc : jl;
 begin

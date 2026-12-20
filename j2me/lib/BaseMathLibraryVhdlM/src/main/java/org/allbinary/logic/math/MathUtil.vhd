@@ -73,7 +73,7 @@ begin
     l_total := 0;
     while (l_digits > 0) loop
         l_digits := jidiv(l_digits, 10);
-        l_total := ji((l_total + 1));
+        l_total := ji(l_total + 1);
     end loop;
     return l_total;
     return 0;
@@ -113,14 +113,14 @@ begin
         return jd(0.0);
     end if;
     if (l_x < 0) then
-        return jd((0.0 - jf(jd(1.0))));
+        return jd(0.0 - jf(jd(1.0)));
     end if;
     l_result := jl2d(l_x);
     l_index := 0;
     jfirst_N66452 := true;
     loop
         if (not jfirst_N66452) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66452 := false;
         if (not (l_index < \MathUtil__uget_ACCURACY\(this))) then
@@ -133,58 +133,58 @@ begin
 end function;
 impure function \MathUtil__m_abs_1__pI\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N66654 : jl;
 begin
     l_value := p_value;
-    if (l_value < 0) then
-        jtmp1 := ji((0 - l_value));
+    if ((l_value < 0)) then
+        jtmp_N66654 := ji(0 - l_value);
     else
-        jtmp1 := l_value;
+        jtmp_N66654 := l_value;
     end if;
-    return jtmp1;
+    return jtmp_N66654;
     return 0;
 end function;
 impure function \MathUtil__m_abslong_1__pL\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N66746 : jl;
 begin
     l_value := p_value;
-    if (l_value < 0) then
-        jtmp1 := jlneg(l_value);
+    if ((l_value < 0)) then
+        jtmp_N66746 := jlneg(l_value);
     else
-        jtmp1 := l_value;
+        jtmp_N66746 := l_value;
     end if;
-    return jtmp1;
+    return jtmp_N66746;
     return 0;
 end function;
 impure function \MathUtil__m_min_2__pII\(this : jl; p_value : jl; p_value2 : jl) return jl is
     variable l_value : jl;
     variable l_value2 : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N66838 : jl;
 begin
     l_value := p_value;
     l_value2 := p_value2;
-    if (l_value <= l_value2) then
-        jtmp1 := l_value;
+    if ((l_value <= l_value2)) then
+        jtmp_N66838 := l_value;
     else
-        jtmp1 := l_value2;
+        jtmp_N66838 := l_value2;
     end if;
-    return jtmp1;
+    return jtmp_N66838;
     return 0;
 end function;
 impure function \MathUtil__m_max_2__pII\(this : jl; p_value : jl; p_value2 : jl) return jl is
     variable l_value : jl;
     variable l_value2 : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N66942 : jl;
 begin
     l_value := p_value;
     l_value2 := p_value2;
-    if (l_value >= l_value2) then
-        jtmp1 := l_value;
+    if ((l_value >= l_value2)) then
+        jtmp_N66942 := l_value;
     else
-        jtmp1 := l_value2;
+        jtmp_N66942 := l_value2;
     end if;
-    return jtmp1;
+    return jtmp_N66942;
     return 0;
 end function;
 

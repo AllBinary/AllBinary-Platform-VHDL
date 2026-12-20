@@ -97,29 +97,29 @@ begin
     return \PathFindingInfo__uget_pathFinder\(this);
     return 0;
 end function;
-impure function \PathFindingInfo__m_addStartPathFindingNode_1__pO\(this : jl; p_startPathFindingNode : jl) return jl is
+impure function \PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode\(this : jl; p_startPathFindingNode : jl) return jl is
     variable l_startPathFindingNode : jl;
     variable jdisc : jl;
 begin
     l_startPathFindingNode := p_startPathFindingNode;
-    jdisc := \jm_add_1__hO\(\PathFindingInfo__uget_startPathFindingNodeList\(this), l_startPathFindingNode);
+    jdisc := \jm_add_1__hO__xPathFindingNode\(\PathFindingInfo__uget_startPathFindingNodeList\(this), l_startPathFindingNode);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PathFindingInfo__m_addEndPathFindingNode_1__pO\(this : jl; p_endPathFindingNode : jl) return jl is
+impure function \PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode\(this : jl; p_endPathFindingNode : jl) return jl is
     variable l_endPathFindingNode : jl;
     variable jdisc : jl;
 begin
     l_endPathFindingNode := p_endPathFindingNode;
-    jdisc := \jm_add_1__hO\(\PathFindingInfo__uget_endPathFindingNodeList\(this), l_endPathFindingNode);
+    jdisc := \jm_add_1__hO__xPathFindingNode\(\PathFindingInfo__uget_endPathFindingNodeList\(this), l_endPathFindingNode);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PathFindingInfo__m_setPathFinder_1__pO\(this : jl; p_pathFinder : jl) return jl is
+impure function \PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase\(this : jl; p_pathFinder : jl) return jl is
     variable l_pathFinder : jl;
     variable jdisc : jl;
 begin

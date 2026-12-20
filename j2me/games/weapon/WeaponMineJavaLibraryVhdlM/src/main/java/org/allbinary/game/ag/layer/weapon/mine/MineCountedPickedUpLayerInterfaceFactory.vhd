@@ -49,7 +49,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MineCountedPickedUpLayerInterfaceFactory__uset_weaponProperties\(this, \WeaponProperties__new_5\(((-1)), ((-1)), 0, 8000, jr_i16(10)));
+    jdisc := \MineCountedPickedUpLayerInterfaceFactory__uset_weaponProperties\(this, \WeaponProperties__new_5\((-1), (-1), 0, 8000, jr_i16(10)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -103,7 +103,7 @@ begin
     return 3;
     return 0;
 end function;
-impure function \MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII\(this : jl; p_hashtable : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int\(this : jl; p_hashtable : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_hashtable : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -116,11 +116,11 @@ begin
     l_x := p_x;
     l_y := p_y;
     l_z := p_z;
-    l_sourceLayerInterface := \jm_get_1__hO\(l_hashtable, \jm_getAt_1__hI\(\MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory\(this), 0));
+    l_sourceLayerInterface := \jm_get_1__hO__xAny\(l_hashtable, \jm_getAt_1__hI\(\MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory\(this), 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_angle := \jm_get_1__hO\(l_hashtable, \jm_getAt_1__hI\(\MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory\(this), 1));
+    l_angle := \jm_get_1__hO__xAny\(l_hashtable, \jm_getAt_1__hI\(\MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory\(this), 1));
     if (jexc /= 0) then
         return 0;
     end if;

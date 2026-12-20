@@ -73,7 +73,7 @@ begin
     return \PointsUtil__sget_instance\;
     return 0;
 end function;
-impure function \PointsUtil__m_doTransforms_3__pOOO\(this : jl; p_pointVector : jl; p_angle : jl; p_fulcrumPoint : jl) return jl is
+impure function \PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint\(this : jl; p_pointVector : jl; p_angle : jl; p_fulcrumPoint : jl) return jl is
     variable l_pointVector : jl;
     variable l_angle : jl;
     variable l_fulcrumPoint : jl;

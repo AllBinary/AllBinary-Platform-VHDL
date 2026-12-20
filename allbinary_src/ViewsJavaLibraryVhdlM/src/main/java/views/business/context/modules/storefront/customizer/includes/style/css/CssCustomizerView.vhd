@@ -63,7 +63,7 @@ end function;
 impure function \CssCustomizerView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \CssCustomizerView__uget_styleValidationInterface\(this));
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, \CssCustomizerView__uget_styleValidationInterface\(this));
     if (jexc /= 0) then
         return 0;
     end if;

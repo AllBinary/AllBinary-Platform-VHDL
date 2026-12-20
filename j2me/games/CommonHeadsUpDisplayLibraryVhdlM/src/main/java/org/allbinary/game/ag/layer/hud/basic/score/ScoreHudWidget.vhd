@@ -76,7 +76,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScoreHudWidget__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -90,7 +90,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \NumberStringHud__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \NumberStringHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -59,7 +59,7 @@ impure function \IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO\(p_widt
     variable l_size : jl;
     variable l_imageArray : jl;
     variable l_index : jl;
-    variable jfirst_N71234 : boolean;
+    variable jfirst_N71261 : boolean;
 begin
     jdisc := \IndexedAnimationToImageArrayUtil__clinit\;
     l_width := p_width;
@@ -74,12 +74,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71234 := true;
+    jfirst_N71261 := true;
     loop
-        if (not jfirst_N71234) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71261) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71234 := false;
+        jfirst_N71261 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -87,7 +87,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(l_imageArray, l_index, \jm_getInstanceWH_3__hIIO\(\AnimationFrameToImageUtil__s_getInstance_0\, l_width, l_height, l_sequentialAnimationInterface));
+        jdisc := jr_aset(l_imageArray, l_index, \jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation\(\AnimationFrameToImageUtil__s_getInstance_0\, l_width, l_height, l_sequentialAnimationInterface));
         if (jexc /= 0) then
             exit;
         end if;

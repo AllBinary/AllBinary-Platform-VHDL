@@ -62,12 +62,12 @@ begin
     end if;
     return this;
 end function;
-impure function \LogBuffer__m_add_1__pO\(this : jl; p_log : jl) return jl is
+impure function \LogBuffer__m_add_1__pO__xLog\(this : jl; p_log : jl) return jl is
     variable l_log : jl;
     variable jdisc : jl;
 begin
     l_log := p_log;
-    jdisc := \jm_add_1__hO\(\LogBuffer__uget_logEntryVector\(this), l_log);
+    jdisc := \jm_add_1__hO__xLog\(\LogBuffer__uget_logEntryVector\(this), l_log);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -88,7 +88,7 @@ begin
     jfirst_N68526 := true;
     loop
         if (not jfirst_N68526) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68526 := false;
         if (not (l_index < l_size)) then
@@ -98,7 +98,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_putL_1__hO\(\LogBuffer__uget_logUtil\(this), l_log);
+        jdisc := \jm_putL_1__hO__xLog\(\LogBuffer__uget_logUtil\(this), l_log);
         if (jexc /= 0) then
             exit;
         end if;

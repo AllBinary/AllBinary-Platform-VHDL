@@ -74,7 +74,7 @@ begin
     return \GameAdStateFactory__uget_gameAdState\(this);
     return 0;
 end function;
-impure function \GameAdStateFactory__m_getInstanceForApp_1__pO\(this : jl; p_softwareInformation : jl) return jl is
+impure function \GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation\(this : jl; p_softwareInformation : jl) return jl is
     variable l_softwareInformation : jl;
     variable jdisc : jl;
 begin

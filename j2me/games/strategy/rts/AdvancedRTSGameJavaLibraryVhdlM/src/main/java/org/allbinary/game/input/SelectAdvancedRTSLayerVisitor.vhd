@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SelectAdvancedRTSLayerVisitor__m_visit_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable l_selectedLayer : jl;
     variable l_rtsGameLayer : jl;
@@ -65,7 +65,7 @@ impure function \SelectAdvancedRTSLayerVisitor__m_visit_1__pO\(this : jl; p_anyT
     variable l_currentRTSLayer : jl;
     variable l_unitLayer : jl;
     variable l_index : jl;
-    variable jfirst_N78922 : boolean;
+    variable jfirst_N78937 : boolean;
     variable jdisc : jl;
 begin
     l_anyType := p_anyType;
@@ -83,12 +83,12 @@ begin
         l_currentRTSLayer := 0;
         l_unitLayer := 0;
         l_index := ji((jm_size_0(l_list) - 1));
-        jfirst_N78922 := true;
+        jfirst_N78937 := true;
         loop
-            if (not jfirst_N78922) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N78937) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N78922 := false;
+            jfirst_N78937 := false;
             if (not (l_index >= 0)) then
                 exit;
             end if;
@@ -98,11 +98,11 @@ begin
             end if;
             if (jm_getType_0(l_currentRTSLayer) = \UnitLayer__s_getStaticType_0\) then
                 l_unitLayer := l_currentRTSLayer;
-                jdisc := \jm_setParentLayer_1__hO\(l_unitLayer, l_rtsGameLayer);
+                jdisc := \jm_setParentLayer_1__hO__xAdvancedRTSGameLayer\(l_unitLayer, l_rtsGameLayer);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_set_2__hOO\(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer);
+                jdisc := \jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer\(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer);
                 if (jexc /= 0) then
                     exit;
                 end if;

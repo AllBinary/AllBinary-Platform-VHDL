@@ -66,14 +66,14 @@ begin
     end if;
     return this;
 end function;
-impure function \QuoteRequestEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \QuoteRequestEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_values := p_values;
     loop
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -121,7 +121,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_quoteRequestHashMap := \AbSqlBean__m_getRow_1__hO\(this, l_row);
+    l_quoteRequestHashMap := \AbSqlBean__m_getRow_1__hO__xHashMap\(this, l_row);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -290,14 +290,14 @@ begin
     return l_result;
     return 0;
 end function;
-impure function \QuoteRequestEntity__m_update_2__pSO\(this : jl; p_userName : jl; p_updatedValues : jl) return jl is
+impure function \QuoteRequestEntity__m_update_2__pSO__xString_HashMap\(this : jl; p_userName : jl; p_updatedValues : jl) return jl is
     variable l_userName : jl;
     variable l_updatedValues : jl;
     variable jdisc : jl;
 begin
     l_userName := p_userName;
     l_updatedValues := p_updatedValues;
-    jdisc := \AbSqlBean__m_updateWhere_3__hSSO\(this, \UserData__sget_USERNAME\, l_userName, l_updatedValues);
+    jdisc := \AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap\(this, \UserData__sget_USERNAME\, l_userName, l_updatedValues);
     if (jexc /= 0) then
         return 0;
     end if;

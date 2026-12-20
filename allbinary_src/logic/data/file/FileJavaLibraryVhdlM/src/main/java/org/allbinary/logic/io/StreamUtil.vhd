@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StreamUtil__m_get_3__pOOA\(this : jl; p_inputStream : jl; p_outputStream : jl; p_buffer : jl) return jl is
+impure function \StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA\(this : jl; p_inputStream : jl; p_outputStream : jl; p_buffer : jl) return jl is
     variable l_inputStream : jl;
     variable l_outputStream : jl;
     variable l_buffer : jl;
@@ -92,15 +92,15 @@ begin
     l_buffer := p_buffer;
     l_len := 0;
     while jt(1) loop
-        l_len := \jm_read_3__hAII\(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
+        l_len := \jm_read_3__hAII__xbyteA_int_int\(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
         if (jexc /= 0) then
             exit;
         end if;
-        if (l_len /= ((-1))) then
+        if (l_len /= (-1)) then
         else
             exit;
         end if;
-        jdisc := \jm_write_3__hAII\(l_outputStream, l_buffer, 0, l_len);
+        jdisc := \jm_write_3__hAII__xbyteA_int_int\(l_outputStream, l_buffer, 0, l_len);
         if (jexc /= 0) then
             exit;
         end if;
@@ -111,7 +111,7 @@ begin
     return l_outputStream;
     return 0;
 end function;
-impure function \StreamUtil__m_getByteArray_3__pOOA\(this : jl; p_inputStream : jl; p_outputStream2 : jl; p_byteArray : jl) return jl is
+impure function \StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA\(this : jl; p_inputStream : jl; p_outputStream2 : jl; p_byteArray : jl) return jl is
     variable l_inputStream : jl;
     variable l_outputStream2 : jl;
     variable l_byteArray : jl;
@@ -125,7 +125,7 @@ begin
     l_byteArray := p_byteArray;
     l_outputStream := l_outputStream2;
     loop
-        jdisc := \jm_get_3__hOOA\(this, l_inputStream, l_outputStream, l_byteArray);
+        jdisc := \jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA\(this, l_inputStream, l_outputStream, l_byteArray);
         if (jexc /= 0) then
             exit;
         end if;
@@ -142,7 +142,7 @@ begin
     end if;
     jsave_N69233 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(this, l_outputStream);
+    jdisc := \jm_close_1__hO__xByteArrayOutputStream\(this, l_outputStream);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -154,7 +154,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \StreamUtil__m_close_1__pO\(this : jl; p_closeable : jl) return jl is
+impure function \StreamUtil__m_close_1__pO__xCloseable\(this : jl; p_closeable : jl) return jl is
     variable l_closeable : jl;
     variable jdisc : jl;
     variable l_e : jl;

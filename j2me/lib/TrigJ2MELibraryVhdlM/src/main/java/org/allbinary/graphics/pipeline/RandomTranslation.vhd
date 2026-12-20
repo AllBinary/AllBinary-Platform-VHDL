@@ -67,7 +67,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_x := ji((0 - \jm_getNextInt_1__hI\(l_myRandomFactory, l_howMuch)));
+    l_x := ji(0 - \jm_getNextInt_1__hI\(l_myRandomFactory, l_howMuch));
     if (jexc /= 0) then
         return 0;
     end if;

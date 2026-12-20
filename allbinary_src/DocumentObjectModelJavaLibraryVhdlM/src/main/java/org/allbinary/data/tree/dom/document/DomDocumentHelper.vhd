@@ -138,7 +138,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_document := \jm_parse_1__hO\(l_builder, l_inputStream);
+        l_document := \jm_parse_1__hO__xInputStream\(l_builder, l_inputStream);
         if (jexc /= 0) then
             exit;
         end if;
@@ -177,7 +177,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_document := \jm_parse_1__hO\(l_builder, \StringBufferInputStream__new_1\(l_xmlString));
+        l_document := \jm_parse_1__hO__xStringBufferInputStream\(l_builder, \StringBufferInputStream__new_1\(l_xmlString));
         if (jexc /= 0) then
             exit;
         end if;

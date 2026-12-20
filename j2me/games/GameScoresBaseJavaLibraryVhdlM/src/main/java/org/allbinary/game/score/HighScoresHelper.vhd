@@ -34,7 +34,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \HighScoresHelper__uset_lastIndex\(this, ((-1)));
+    jdisc := \HighScoresHelper__uset_lastIndex\(this, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -61,12 +61,12 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoresHelper__m_setHighScoresArray_1__pA\(this : jl; p_highScoresArrayP : jl) return jl is
+impure function \HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA\(this : jl; p_highScoresArrayP : jl) return jl is
     variable l_highScoresArrayP : jl;
     variable jdisc : jl;
 begin
     l_highScoresArrayP := p_highScoresArrayP;
-    jdisc := \HighScoresHelperBase__m_setHighScoresArray_1__hA\(this, l_highScoresArrayP);
+    jdisc := \HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA\(this, l_highScoresArrayP);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -86,7 +86,7 @@ begin
         return 0;
     end if;
     l_index := 0;
-    while (((jm_getTotal_0(l_highScores) < 1) or (\HighScoresHelper__uget_lastIndex\(this) = jm_getIndex_0(\HighScoresHelper__uget_circularIndexUtil\(this)))) and (l_index < jr_alen(\HighScoresHelper__uget_highScoresArrayP\(this)))) loop
+    while ((((jm_getTotal_0(l_highScores) < 1) or (\HighScoresHelper__uget_lastIndex\(this) = jm_getIndex_0(\HighScoresHelper__uget_circularIndexUtil\(this))))) and (l_index < jr_alen(\HighScoresHelper__uget_highScoresArrayP\(this)))) loop
         jdisc := jm_next_0(\HighScoresHelper__uget_circularIndexUtil\(this));
         if (jexc /= 0) then
             exit;
@@ -95,7 +95,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -122,7 +122,7 @@ begin
     jfirst_N67266 := true;
     loop
         if (not jfirst_N67266) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N67266 := false;
         if (not (l_index >= 0)) then

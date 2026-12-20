@@ -73,7 +73,7 @@ begin
         return 0;
     end if;
     jdisc := \GameSkill__initFields\(this);
-    jdisc := \jm_setGameSkillType_1__hO\(this, l_gameSkillType);
+    jdisc := \jm_setGameSkillType_1__hO__xGameSkillType\(this, l_gameSkillType);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -112,7 +112,7 @@ begin
     return \GameSkill__uget_gameSkillType\(this);
     return 0;
 end function;
-impure function \GameSkill__m_setGameSkillType_1__pO\(this : jl; p_gameSkillType : jl) return jl is
+impure function \GameSkill__m_setGameSkillType_1__pO__xGameSkillType\(this : jl; p_gameSkillType : jl) return jl is
     variable l_gameSkillType : jl;
     variable jdisc : jl;
 begin
@@ -146,12 +146,12 @@ begin
     jdisc := \GameSkill__uset_time\(this, l_time);
     return 0;
 end function;
-impure function \GameSkill__m_addProperty_1__pO\(this : jl; p_gameSkillPropertyInterface : jl) return jl is
+impure function \GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface\(this : jl; p_gameSkillPropertyInterface : jl) return jl is
     variable l_gameSkillPropertyInterface : jl;
     variable jdisc : jl;
 begin
     l_gameSkillPropertyInterface := p_gameSkillPropertyInterface;
-    jdisc := \jm_add_1__hO\(\GameSkill__uget_vector\(this), l_gameSkillPropertyInterface);
+    jdisc := \jm_add_1__hO__xGameSkillPropertyInterface\(\GameSkill__uget_vector\(this), l_gameSkillPropertyInterface);
     if (jexc /= 0) then
         return 0;
     end if;

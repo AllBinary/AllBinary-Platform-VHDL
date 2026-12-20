@@ -54,14 +54,14 @@ begin
     end if;
     return this;
 end function;
-impure function \Special2GameInputInterfaceProcessor__m_processEvent_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
+impure function \Special2GameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \jm_special2_2__hOO\(\Special2GameInputInterfaceProcessor__uget_specialGameInputInterface\(this), l_allbinaryLayerManager, l_gameKeyEvent);
+    jdisc := \jm_special2_2__hOO__xAllBinaryLayerManager_GameKeyEvent\(\Special2GameInputInterfaceProcessor__uget_specialGameInputInterface\(this), l_allbinaryLayerManager, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;

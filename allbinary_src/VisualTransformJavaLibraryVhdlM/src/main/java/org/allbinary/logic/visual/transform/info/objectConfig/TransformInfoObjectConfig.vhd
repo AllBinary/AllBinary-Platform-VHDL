@@ -124,7 +124,7 @@ begin
         return 0;
     end if;
     if (l_node /= 0) then
-        jdisc := \jm_setOutputTypeName_1__hS\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_node));
+        jdisc := \jm_setOutputTypeName_1__hS\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_node));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -210,7 +210,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_objectConfigNode, l_configNameAttr);
+    jdisc := \jm_appendChild_1__hO__xAttr\(l_objectConfigNode, l_configNameAttr);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -273,7 +273,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(\TransformInfoObjectConfig__uget_document\(this), l_objectConfigNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(\TransformInfoObjectConfig__uget_document\(this), l_objectConfigNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -289,7 +289,7 @@ begin
     return \TransformInfoObjectConfig__uget_document\(this);
     return 0;
 end function;
-impure function \TransformInfoObjectConfig__m_setDocument_1__pO\(this : jl; p_document : jl) return jl is
+impure function \TransformInfoObjectConfig__m_setDocument_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable jdisc : jl;
 begin
@@ -297,13 +297,13 @@ begin
     jdisc := \TransformInfoObjectConfig__uset_document\(this, l_document);
     return 0;
 end function;
-impure function \TransformInfoObjectConfig__m_containsView_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable l_objectConfigNode : jl;
     variable l_viewNodeList : jl;
     variable l_numberOfViews : jl;
     variable l_index : jl;
-    variable jfirst_N73165 : boolean;
+    variable jfirst_N74293 : boolean;
     variable l_viewNode : jl;
     variable l_viewAttributes : jl;
     variable l_attrNode : jl;
@@ -322,12 +322,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73165 := true;
+    jfirst_N74293 := true;
     loop
-        if (not jfirst_N73165) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74293) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73165 := false;
+        jfirst_N74293 := false;
         if (not (l_index < l_numberOfViews)) then
             exit;
         end if;
@@ -448,7 +448,7 @@ impure function \TransformInfoObjectConfig__m_getTransformDomNodes_1__pS\(this :
     variable l_viewNodeVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N74757 : boolean;
+    variable jfirst_N75885 : boolean;
     variable l_viewNode : jl;
     variable jdisc : jl;
 begin
@@ -466,12 +466,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N74757 := true;
+    jfirst_N75885 := true;
     loop
-        if (not jfirst_N74757) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N75885) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74757 := false;
+        jfirst_N75885 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -479,7 +479,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_viewVector, \TransformInfoDomNode__new_1\(l_viewNode));
+        jdisc := \jm_add_1__hO__xTransformInfoDomNode\(l_viewVector, \TransformInfoDomNode__new_1\(l_viewNode));
         if (jexc /= 0) then
             exit;
         end if;
@@ -496,7 +496,7 @@ impure function \TransformInfoObjectConfig__m_getTransforms_1__pS\(this : jl; p_
     variable l_viewNodeVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75154 : boolean;
+    variable jfirst_N76282 : boolean;
     variable l_viewNode : jl;
     variable jdisc : jl;
 begin
@@ -514,12 +514,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N75154 := true;
+    jfirst_N76282 := true;
     loop
-        if (not jfirst_N75154) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N76282) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N75154 := false;
+        jfirst_N76282 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -547,7 +547,7 @@ impure function \TransformInfoObjectConfig__m_getTransformsGroup_1__pS\(this : j
     variable l_componentsNode : jl;
     variable l_length : jl;
     variable l_index : jl;
-    variable jfirst_N76007 : boolean;
+    variable jfirst_N77135 : boolean;
     variable l_node : jl;
     variable l_attributes : jl;
     variable l_attrNode : jl;
@@ -555,7 +555,7 @@ impure function \TransformInfoObjectConfig__m_getTransformsGroup_1__pS\(this : j
     variable l_viewNodeVector : jl;
     variable l_numberOfViews : jl;
     variable l_size : jl;
-    variable jfirst_N76645 : boolean;
+    variable jfirst_N77773 : boolean;
     variable l_viewNode : jl;
 begin
     l_group := p_group;
@@ -587,12 +587,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N76007 := true;
+        jfirst_N77135 := true;
         loop
-            if (not jfirst_N76007) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N77135) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N76007 := false;
+            jfirst_N77135 := false;
             if (not (l_index < l_length)) then
                 exit;
             end if;
@@ -639,12 +639,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N76645 := true;
+        jfirst_N77773 := true;
         loop
-            if (not jfirst_N76645) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N77773) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N76645 := false;
+            jfirst_N77773 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -652,7 +652,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_viewVector, \TransformInfoDomNode__new_1\(l_viewNode));
+            jdisc := \jm_add_1__hO__xTransformInfoDomNode\(l_viewVector, \TransformInfoDomNode__new_1\(l_viewNode));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -723,17 +723,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \DomNodeHelper__s_getTextNodeValue_1__hO\(l_node);
+    return \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_node);
     return 0;
 end function;
 impure function \TransformInfoObjectConfig__m_getInputOutputTypeFile_0\(this : jl) return jl is
     variable l_node : jl;
 begin
-    l_node := \DomSearchHelper__s_getNode_2__hUU\(jgetf_FILE(\InputOutputTypeData__s_getInstance_0\), jm_getChildNodes_0(jm_getRootNode_0(this)));
+    l_node := \DomSearchHelper__s_getNode_2__hSU\(jgetf_FILE(\InputOutputTypeData__s_getInstance_0\), jm_getChildNodes_0(jm_getRootNode_0(this)));
     if (jexc /= 0) then
         return 0;
     end if;
-    return \DomNodeHelper__s_getTextNodeValue_1__hO\(l_node);
+    return \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_node);
     return 0;
 end function;
 impure function \TransformInfoObjectConfig__m_getImportUriPath_0\(this : jl) return jl is
@@ -743,7 +743,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \DomNodeHelper__s_getTextNodeValue_1__hO\(l_node);
+    return \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_node);
     return 0;
 end function;
 impure function \TransformInfoObjectConfig__m_toString_0\(this : jl) return jl is

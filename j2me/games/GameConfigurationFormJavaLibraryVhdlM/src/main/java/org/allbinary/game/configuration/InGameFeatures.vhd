@@ -68,7 +68,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_exclusiveOrientationSensorVector := \jm_get_1__hO\(jm_get_0(\GameFeatureChoiceGroups__s_getExclusiveInstance_0\), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData));
+    l_exclusiveOrientationSensorVector := \jm_get_1__hO__xAny\(jm_get_0(\GameFeatureChoiceGroups__s_getExclusiveInstance_0\), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -77,7 +77,7 @@ begin
         return 0;
     end if;
     if (l_exclusiveOrientationSensorVector /= 0) then
-        l_inGameExclusiveOrientationSensorVectorCanBeNull := \jm_get_1__hO\(jm_get_0(l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData));
+        l_inGameExclusiveOrientationSensorVectorCanBeNull := \jm_get_1__hO__xAny\(jm_get_0(l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -121,7 +121,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_2__hSO\(l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector);
+        jdisc := \jm_add_2__hSO__xString_BasicArrayList\(l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -149,7 +149,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_2__hSO\(\InGameFeatureChoiceGroups__s_getExclusiveInstance_0\, jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData), l_inGameExclusiveOrientationSensorVector);
+    jdisc := \jm_add_2__hSO__xString_BasicArrayList\(\InGameFeatureChoiceGroups__s_getExclusiveInstance_0\, jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData), l_inGameExclusiveOrientationSensorVector);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -171,7 +171,7 @@ begin
     if ((jt(\jm_isFeature_1__hU\(l_features, jgetf_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))) or jt(\jm_isFeature_1__hU\(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory)))) or jt(\jm_isFeature_1__hU\(l_features, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory)))) then
         return 1;
     end if;
-    l_exclusiveOrientationSensorVector := \jm_get_1__hO\(jm_get_0(\GameFeatureChoiceGroups__s_getExclusiveInstance_0\), jgetf_ORIENTATION_SENSOR_INPUT(\OrientationData__s_getInstance_0\));
+    l_exclusiveOrientationSensorVector := \jm_get_1__hO__xAny\(jm_get_0(\GameFeatureChoiceGroups__s_getExclusiveInstance_0\), jgetf_ORIENTATION_SENSOR_INPUT(\OrientationData__s_getInstance_0\));
     if (jexc /= 0) then
         return 0;
     end if;

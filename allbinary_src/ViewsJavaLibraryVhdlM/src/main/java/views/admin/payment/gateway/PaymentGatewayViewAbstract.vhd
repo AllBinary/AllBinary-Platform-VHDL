@@ -41,7 +41,7 @@ begin
         return 0;
     end if;
     jdisc := \PaymentGatewayViewAbstract__initFields\(this);
-    jdisc := \jm_getFormData_1__hO\(this, jm_getRequest_0(jm_getPageContext_0(this)));
+    jdisc := \jm_getFormData_1__hO__xHttpServletRequest\(this, jm_getRequest_0(jm_getPageContext_0(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -59,7 +59,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentGatewayViewAbstract__m_getFormData_1__pO\(this : jl; p_request : jl) return jl is
+impure function \PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest\(this : jl; p_request : jl) return jl is
     variable l_request : jl;
     variable l_storeName : jl;
     variable l_gatewayName : jl;
@@ -74,7 +74,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPaymentGatewayPrimaryKey_1__hO\(this, \PaymentGatewayPrimaryKey__new_2\(l_storeName, l_gatewayName));
+    jdisc := \jm_setPaymentGatewayPrimaryKey_1__hO__xPaymentGatewayPrimaryKey\(this, \PaymentGatewayPrimaryKey__new_2\(l_storeName, l_gatewayName));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -85,7 +85,7 @@ begin
     return \PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey\(this);
     return 0;
 end function;
-impure function \PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO\(this : jl; p_paymentGatewayPrimaryKey : jl) return jl is
+impure function \PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey\(this : jl; p_paymentGatewayPrimaryKey : jl) return jl is
     variable l_paymentGatewayPrimaryKey : jl;
     variable jdisc : jl;
 begin

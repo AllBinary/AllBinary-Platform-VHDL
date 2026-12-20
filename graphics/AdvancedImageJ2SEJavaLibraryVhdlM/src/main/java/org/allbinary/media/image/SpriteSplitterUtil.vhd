@@ -111,7 +111,7 @@ begin
     return \SpriteSplitterUtil__sget_instance\;
     return 0;
 end function;
-impure function \SpriteSplitterUtil__m_process_9__pOIIIIIISO\(this : jl; p_imageProcessorInput : jl; p_totalFrames : jl; p_totalAnimations : jl; p_widthReduction : jl; p_heightReduction : jl; p_increaseWidth : jl; p_increaseHeight : jl; p_spriteType : jl; p_visitor : jl) return jl is
+impure function \SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor\(this : jl; p_imageProcessorInput : jl; p_totalFrames : jl; p_totalAnimations : jl; p_widthReduction : jl; p_heightReduction : jl; p_increaseWidth : jl; p_increaseHeight : jl; p_spriteType : jl; p_visitor : jl) return jl is
     variable l_imageProcessorInput : jl;
     variable l_totalFrames : jl;
     variable l_totalAnimations : jl;
@@ -170,7 +170,7 @@ begin
     jfirst_N70170 := true;
     loop
         if (not jfirst_N70170) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70170 := false;
         if (not (l_index < jr_alen(l_bufferedImageArray))) then
@@ -218,7 +218,7 @@ begin
             jfirst_N73134 := true;
             loop
                 if (not jfirst_N73134) then
-                    l_index2 := ji((l_index2 + 1));
+                    l_index2 := ji(l_index2 + 1);
                 end if;
                 jfirst_N73134 := false;
                 if (not (l_index2 < l_rows)) then
@@ -229,7 +229,7 @@ begin
                 jfirst_N73180 := true;
                 loop
                     if (not jfirst_N73180) then
-                        l_index3 := ji((l_index3 + 1));
+                        l_index3 := ji(l_index3 + 1);
                     end if;
                     jfirst_N73180 := false;
                     if (not (l_index3 < l_columns)) then
@@ -282,7 +282,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setImageUnifierCell_1__hO\(l_imageUnifierProperties, l_imageUnifierCell);
+            jdisc := \jm_setImageUnifierCell_1__hO__xImageUnifierCell\(l_imageUnifierProperties, l_imageUnifierCell);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -290,7 +290,7 @@ begin
             jfirst_N74276 := true;
             loop
                 if (not jfirst_N74276) then
-                    l_index2 := ji((l_index2 + 1));
+                    l_index2 := ji(l_index2 + 1);
                 end if;
                 jfirst_N74276 := false;
                 if (not (l_index2 < l_rows)) then
@@ -305,7 +305,7 @@ begin
                 jfirst_N74388 := true;
                 loop
                     if (not jfirst_N74388) then
-                        l_index3 := ji((l_index3 + 1));
+                        l_index3 := ji(l_index3 + 1);
                     end if;
                     jfirst_N74388 := false;
                     if (not (l_index3 < l_columns)) then
@@ -323,11 +323,11 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_generatedBufferedImage := \jm_getImage_2__hAO\(\ImageUnifierUtil__s_getInstance_0\, l_tempBufferedImageArray, l_imageUnifierProperties);
+                l_generatedBufferedImage := \jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties\(\ImageUnifierUtil__s_getInstance_0\, l_tempBufferedImageArray, l_imageUnifierProperties);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_visit_3__hOSI\(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
+                jdisc := \jm_visit_3__hOSI__xBufferedImage_String_int\(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -363,7 +363,7 @@ begin
             jfirst_N70774 := true;
             loop
                 if (not jfirst_N70774) then
-                    l_index2 := ji((l_index2 + 1));
+                    l_index2 := ji(l_index2 + 1);
                 end if;
                 jfirst_N70774 := false;
                 if (not (l_index2 < l_rows)) then
@@ -374,7 +374,7 @@ begin
                 jfirst_N70820 := true;
                 loop
                     if (not jfirst_N70820) then
-                        l_index3 := ji((l_index3 + 1));
+                        l_index3 := ji(l_index3 + 1);
                     end if;
                     jfirst_N70820 := false;
                     if (not (l_index3 < l_columns)) then
@@ -423,7 +423,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_setImageUnifierCell_1__hO\(l_imageUnifierProperties, l_imageUnifierCell);
+            jdisc := \jm_setImageUnifierCell_1__hO__xImageUnifierCell\(l_imageUnifierProperties, l_imageUnifierCell);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -435,7 +435,7 @@ begin
             jfirst_N71973 := true;
             loop
                 if (not jfirst_N71973) then
-                    l_index2 := ji((l_index2 + 1));
+                    l_index2 := ji(l_index2 + 1);
                 end if;
                 jfirst_N71973 := false;
                 if (not (l_index2 < l_rows)) then
@@ -450,7 +450,7 @@ begin
                 jfirst_N72085 := true;
                 loop
                     if (not jfirst_N72085) then
-                        l_index3 := ji((l_index3 + 1));
+                        l_index3 := ji(l_index3 + 1);
                     end if;
                     jfirst_N72085 := false;
                     if (not (l_index3 < l_columns)) then
@@ -468,11 +468,11 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_generatedBufferedImage := \jm_getImage_2__hAO\(\ImageUnifierUtil__s_getInstance_0\, l_tempBufferedImageArray, l_imageUnifierProperties);
+                l_generatedBufferedImage := \jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties\(\ImageUnifierUtil__s_getInstance_0\, l_tempBufferedImageArray, l_imageUnifierProperties);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_visit_3__hOSI\(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
+                jdisc := \jm_visit_3__hOSI__xBufferedImage_String_int\(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
                 if (jexc /= 0) then
                     exit;
                 end if;

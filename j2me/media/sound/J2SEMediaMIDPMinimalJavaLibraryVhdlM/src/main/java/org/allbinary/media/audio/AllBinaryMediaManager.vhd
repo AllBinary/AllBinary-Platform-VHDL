@@ -165,8 +165,8 @@ impure function \AllBinaryMediaManager__s_createPlayer_1__pS\(p_resource : jl) r
 begin
     jdisc := \AllBinaryMediaManager__clinit\;
     l_resource := p_resource;
-    if jt(\jm_startsWith_1__hS\(l_resource, \Manager__sget_TONE_DEVICE_LOCATOR\)) then
-        return \AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS\(\ByteArrayInputStream__new_1\(jgetf_NULL_BYTE_ARRAY(\NullUtil__s_getInstance_0\)), jm_getName_0(jgetf_MIME_AUDIO_TONE(\AudioContentTypeDataFactory__s_getInstance_0\)));
+    if (((l_resource /= 0) and (\Manager__sget_TONE_DEVICE_LOCATOR\ /= 0)) and jt(\jm_startsWith_1__hS\(l_resource, \Manager__sget_TONE_DEVICE_LOCATOR\))) then
+        return \AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String\(\ByteArrayInputStream__new_1\(jgetf_NULL_BYTE_ARRAY(\NullUtil__s_getInstance_0\)), jm_getName_0(jgetf_MIME_AUDIO_TONE(\AudioContentTypeDataFactory__s_getInstance_0\)));
     elsif jt(\jm_isFeature_1__hU\(\Features__s_getInstance_0\, jgetf_SOUND(\GameFeatureFactory__s_getInstance_0\))) then
         loop
             l_inputStream := \jm_getResourceAsStream_1__hS\(\ResourceUtil__s_getInstance_0\, l_resource);

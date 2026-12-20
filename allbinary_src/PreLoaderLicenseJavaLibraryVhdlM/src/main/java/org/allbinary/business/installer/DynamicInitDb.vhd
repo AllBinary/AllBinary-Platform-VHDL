@@ -40,7 +40,7 @@ begin
         return 0;
     end if;
     jdisc := \DynamicInitDb__initFields\(this);
-    jdisc := \jm_setHelper_1__hU\(this, \InitDbHelperFactory__s_getInstance_1__hO\(l_abeClientInformation));
+    jdisc := \jm_setHelper_1__hU\(this, \InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface\(l_abeClientInformation));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -70,7 +70,7 @@ begin
         return 0;
     end if;
     jdisc := \DynamicInitDb__initFields\(this);
-    jdisc := \jm_setHelper_1__hU\(this, \InitDbHelperFactory__s_getInstance_2__hOO\(l_abeClientInformation, l_databaseConnectionInfoInterface));
+    jdisc := \jm_setHelper_1__hU\(this, \InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface\(l_abeClientInformation, l_databaseConnectionInfoInterface));
     if (jexc /= 0) then
         return 0;
     end if;

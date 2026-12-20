@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StatesView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \StatesView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_statesFile : jl;
@@ -90,7 +90,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \StreetAddressData__sget_STATE\, l_option));
+            jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \StreetAddressData__sget_STATE\, l_option));
             if (jexc /= 0) then
                 exit;
             end if;

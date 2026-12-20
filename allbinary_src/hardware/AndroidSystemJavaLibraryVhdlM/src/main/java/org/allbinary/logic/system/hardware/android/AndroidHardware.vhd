@@ -98,7 +98,7 @@ impure function \AndroidHardware__m_init_1__pS\(this : jl; p_filePath : jl) retu
     variable l_lineNumberReader : jl;
     variable l_e : jl;
     variable jdisc : jl;
-    variable jsave_N69939 : jl;
+    variable jsave_N69982 : jl;
 begin
     l_filePath := p_filePath;
     l_lineNumberReader := \NullCloseable__sget_NULL_CLOSEABLE\;
@@ -121,7 +121,7 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N69939 := jexc;
+    jsave_N69982 := jexc;
     jexc := 0;
     if (l_lineNumberReader /= 0) then
         jdisc := jm_close_0(l_lineNumberReader);
@@ -130,7 +130,7 @@ begin
         end if;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N69939;
+        jexc := jsave_N69982;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -170,7 +170,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\AndroidHardware__uget_componentInterfaceVector\(this), \UnknownHardware__new_1\(l_nextLine));
+        jdisc := \jm_add_1__hO__xUnknownHardware\(\AndroidHardware__uget_componentInterfaceVector\(this), \UnknownHardware__new_1\(l_nextLine));
         if (jexc /= 0) then
             exit;
         end if;
@@ -192,7 +192,7 @@ impure function \AndroidHardware__m_toString_0\(this : jl) return jl is
     variable l_stringBuilder : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70873 : boolean;
+    variable jfirst_N70916 : boolean;
     variable l_componentInterface : jl;
     variable jdisc : jl;
 begin
@@ -205,12 +205,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70873 := true;
+    jfirst_N70916 := true;
     loop
-        if (not jfirst_N70873) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70916) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70873 := false;
+        jfirst_N70916 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -233,14 +233,14 @@ begin
     return jm_toString_0(l_stringBuilder);
     return 0;
 end function;
-impure function \AndroidHardware__m_compareTo_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \AndroidHardware__m_compareTo_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;
     return 1;
     return 0;
 end function;
-impure function \AndroidHardware__m_difference_1__pO\(this : jl; p_hardwareInterface : jl) return jl is
+impure function \AndroidHardware__m_difference_1__pO__xHardwareInterface\(this : jl; p_hardwareInterface : jl) return jl is
     variable l_hardwareInterface : jl;
 begin
     l_hardwareInterface := p_hardwareInterface;

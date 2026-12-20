@@ -117,14 +117,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLESGL10Image__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLESGL10Image__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_gl10 : jl;
     variable jdisc : jl;
 begin
     l_gl := p_gl;
     l_gl10 := l_gl;
-    if jt(\OpenGLESImage__m_initTexture_1__hO\(this, l_gl10)) then
+    if jt(\OpenGLESImage__m_initTexture_1__hO__xGL10\(this, l_gl10)) then
         jdisc := \jm_load_6__hOIIOIZ\(\OpenGLESGL10Image__uget_textureFactory\(this), l_gl10, \GL10__sget_GL_TEXTURE_2D\, 0, this, 0, 1);
         if (jexc /= 0) then
             return 0;
@@ -141,7 +141,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII\(this : jl; p_gl : jl; p_viewHeight : jl; p_x_src : jl; p_y_src : jl; p_width : jl; p_height : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int\(this : jl; p_gl : jl; p_viewHeight : jl; p_x_src : jl; p_y_src : jl; p_width : jl; p_height : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_gl : jl;
     variable l_viewHeight : jl;
     variable l_x_src : jl;
@@ -162,13 +162,13 @@ begin
     l_x := p_x;
     l_y := p_y;
     l_z := p_z;
-    jdisc := \jm_drawRegion_9__hOIDDDDIII\(\OpenGLESGL10Image__uget_openGLESImageDraw\(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
+    jdisc := \jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int\(\OpenGLESGL10Image__uget_openGLESImageDraw\(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \OpenGLESGL10Image__m_draw_4__pOIII\(this : jl; p_gl : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int\(this : jl; p_gl : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_gl : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -179,7 +179,7 @@ begin
     l_x := p_x;
     l_y := p_y;
     l_z := p_z;
-    jdisc := \jm_draw_4__hOIII\(\OpenGLESGL10Image__uget_openGLESImageDraw\(this), l_gl, l_x, l_y, l_z);
+    jdisc := \jm_draw_4__hOIII__xGL10_int_int_int\(\OpenGLESGL10Image__uget_openGLESImageDraw\(this), l_gl, l_x, l_y, l_z);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -245,7 +245,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII\(this : jl; p_gl : jl; p_viewHeight : jl; p_x_src : jl; p_y_src : jl; p_width : jl; p_height : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int\(this : jl; p_gl : jl; p_viewHeight : jl; p_x_src : jl; p_y_src : jl; p_width : jl; p_height : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_gl : jl;
     variable l_viewHeight : jl;
     variable l_x_src : jl;
@@ -343,7 +343,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_rotateUVs_4__hUDDD\(\OpenGLESGL10Image_1__uget_glUtil\(this), \OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray\(this), jd2f(jl2d(ji((0 - jgetf_angle(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)))))), l_u_center, l_v_center);
+    jdisc := \jm_rotateUVs_4__hUDDD\(\OpenGLESGL10Image_1__uget_glUtil\(this), \OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray\(this), jd2f(jl2d(ji(0 - jgetf_angle(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this))))), l_u_center, l_v_center);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -352,15 +352,15 @@ begin
         return 0;
     end if;
     l_imageProcessor := \OpenGLESGL10Image_1__uget_imageProcessor\(this);
-    jdisc := \jm_translate_4__hUODD\(\OpenGLESGL10Image_1__uget_openGLESImageTranslate\(this), l_gl, \OpenGLESGL10Image_1__uget_jouter\(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y)))));
+    jdisc := \jm_translate_4__hUODD\(\OpenGLESGL10Image_1__uget_openGLESImageTranslate\(this), l_gl, \OpenGLESGL10Image_1__uget_jouter\(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji(0 - l_y))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_scale_3__hUDD\(l_imageProcessor, l_gl, jgetf_scaleX(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_scaleY(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)));
+    jdisc := \jm_scale_3__hUDD__xGL10_float_float\(l_imageProcessor, l_gl, jgetf_scaleX(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_scaleY(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_colorMask_5__hUDDDD\(l_imageProcessor, l_gl, jgetf_redf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_greenf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_bluef(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_alphaf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)));
+    jdisc := \jm_colorMask_5__hUDDDD__xGL10_float_float_float_float\(l_imageProcessor, l_gl, jgetf_redf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_greenf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_bluef(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_alphaf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -430,7 +430,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLESGL10Image_1__m_draw_4__pOIII\(this : jl; p_gl : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int\(this : jl; p_gl : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_gl : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -512,16 +512,16 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_translate_4__hUODD\(\OpenGLESGL10Image_1__uget_openGLESImageTranslate\(this), l_gl, \OpenGLESGL10Image_1__uget_jouter\(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y)))));
+    jdisc := \jm_translate_4__hUODD\(\OpenGLESGL10Image_1__uget_openGLESImageTranslate\(this), l_gl, \OpenGLESGL10Image_1__uget_jouter\(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji(0 - l_y))));
     if (jexc /= 0) then
         return 0;
     end if;
     l_imageProcessor := \OpenGLESGL10Image_1__uget_imageProcessor\(this);
-    jdisc := \jm_scale_3__hUDD\(l_imageProcessor, l_gl, jgetf_scaleX(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_scaleY(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)));
+    jdisc := \jm_scale_3__hUDD__xGL10_float_float\(l_imageProcessor, l_gl, jgetf_scaleX(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_scaleY(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_colorMask_5__hUDDDD\(l_imageProcessor, l_gl, jgetf_redf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_greenf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_bluef(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_alphaf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)));
+    jdisc := \jm_colorMask_5__hUDDDD__xGL10_float_float_float_float\(l_imageProcessor, l_gl, jgetf_redf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_greenf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_bluef(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)), jgetf_alphaf(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -557,7 +557,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_rotateUVs_4__hUDDD\(\OpenGLESGL10Image_1__uget_glUtil\(this), \OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray\(this), jd2f(jl2d(ji((0 - jgetf_angle(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this)))))), jd(0.5), jd(0.5));
+    jdisc := \jm_rotateUVs_4__hUDDD\(\OpenGLESGL10Image_1__uget_glUtil\(this), \OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray\(this), jd2f(jl2d(ji(0 - jgetf_angle(\OpenGLESGL10Image_1__uget_openGLESImageProperties\(this))))), jd(0.5), jd(0.5));
     if (jexc /= 0) then
         return 0;
     end if;

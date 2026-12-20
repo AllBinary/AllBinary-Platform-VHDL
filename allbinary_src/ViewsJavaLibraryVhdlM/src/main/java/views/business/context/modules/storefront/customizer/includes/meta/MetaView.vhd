@@ -67,20 +67,20 @@ end function;
 impure function \MetaView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \MetaView__uget_metasValidation\(this));
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, \MetaView__uget_metasValidation\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \MetaView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \MetaView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_e : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
     loop
-        return \jm_toXmlNode_1__hO\(\MetaView__uget_metasValidation\(this), l_document);
+        return \jm_toXmlNode_1__hO__xDocument\(\MetaView__uget_metasValidation\(this), l_document);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

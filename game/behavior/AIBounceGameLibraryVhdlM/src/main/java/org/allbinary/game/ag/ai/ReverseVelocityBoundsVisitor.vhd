@@ -81,7 +81,7 @@ impure function \ReverseVelocityBoundsVisitor__m_minX_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this))) < 0) then
-        jdisc := \jm_multiplyint_1__hI\(jm_getVelocityXBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this)), ((-1)));
+        jdisc := \jm_multiplyint_1__hI\(jm_getVelocityXBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this)), (-1));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -92,7 +92,7 @@ impure function \ReverseVelocityBoundsVisitor__m_maxX_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this))) > 0) then
-        jdisc := \jm_multiplyint_1__hI\(jm_getVelocityXBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this)), ((-1)));
+        jdisc := \jm_multiplyint_1__hI\(jm_getVelocityXBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this)), (-1));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -103,7 +103,7 @@ impure function \ReverseVelocityBoundsVisitor__m_minY_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this))) < 0) then
-        jdisc := \jm_multiplyint_1__hI\(jm_getVelocityYBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this)), ((-1)));
+        jdisc := \jm_multiplyint_1__hI\(jm_getVelocityYBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this)), (-1));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -114,7 +114,7 @@ impure function \ReverseVelocityBoundsVisitor__m_maxY_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this))) > 0) then
-        jdisc := \jm_multiplyint_1__hI\(jm_getVelocityYBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this)), ((-1)));
+        jdisc := \jm_multiplyint_1__hI\(jm_getVelocityYBasicDecimalP_0(\ReverseVelocityBoundsVisitor__uget_velocityInterface\(this)), (-1));
         if (jexc /= 0) then
             return 0;
         end if;

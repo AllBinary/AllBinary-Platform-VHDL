@@ -41,7 +41,7 @@ begin
         return 0;
     end if;
     jdisc := \TimeCreatedView__initFields\(this);
-    jdisc := \jm_setTimeCreated_1__hO\(this, l_timeCreated);
+    jdisc := \jm_setTimeCreated_1__hO__xTimeCreated\(this, l_timeCreated);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -69,7 +69,7 @@ begin
         return 0;
     end if;
     jdisc := \TimeCreatedView__initFields\(this);
-    jdisc := \jm_setTimeCreated_1__hO\(this, \TimeCreated__new_1\(\DomNodeHelper__s_getTextNodeValue_1__hO\(l_node)));
+    jdisc := \jm_setTimeCreated_1__hO__xTimeCreated\(this, \TimeCreated__new_1\(\DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_node)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -87,11 +87,11 @@ begin
     end if;
     return this;
 end function;
-impure function \TimeCreatedView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \TimeCreatedView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
-    return \ModDomHelper__s_createTextNode_3__hOSS\(l_document, jgetf_TIMECREATED(\EntryData__s_getInstance_0\), jm_toString_0(jm_getTimeCreated_0(this)));
+    return \ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String\(l_document, jgetf_TIMECREATED(\EntryData__s_getInstance_0\), jm_toString_0(jm_getTimeCreated_0(this)));
     return 0;
 end function;
 impure function \TimeCreatedView__m_getTimeCreated_0\(this : jl) return jl is
@@ -99,7 +99,7 @@ begin
     return \TimeCreatedView__uget_timeCreated\(this);
     return 0;
 end function;
-impure function \TimeCreatedView__m_setTimeCreated_1__pO\(this : jl; p_timeCreated : jl) return jl is
+impure function \TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated\(this : jl; p_timeCreated : jl) return jl is
     variable l_timeCreated : jl;
     variable jdisc : jl;
 begin

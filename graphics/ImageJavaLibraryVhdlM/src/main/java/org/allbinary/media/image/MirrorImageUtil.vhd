@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MirrorImageUtil__m_getImage_3__pOZZ\(this : jl; p_bufferedImage : jl; p_verticle : jl; p_horizontal : jl) return jl is
+impure function \MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean\(this : jl; p_bufferedImage : jl; p_verticle : jl; p_horizontal : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_verticle : jl;
     variable l_horizontal : jl;
@@ -110,11 +110,11 @@ begin
         return 0;
     end if;
     if jt(l_verticle) then
-        l_tx := \AffineTransform__s_getScaleInstance_2__hII\(1, ((-1)));
+        l_tx := \AffineTransform__s_getScaleInstance_2__hII\(1, (-1));
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_translate_2__hIU\(l_tx, 0, ji((0 - \jm_getHeight_1__hN\(l_bufferedImage, 0))));
+        jdisc := \jm_translate_2__hIU\(l_tx, 0, ji(0 - \jm_getHeight_1__hN\(l_bufferedImage, 0)));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -128,11 +128,11 @@ begin
         end if;
     end if;
     if jt(l_horizontal) then
-        l_tx := \AffineTransform__s_getScaleInstance_2__hII\(((-1)), 1);
+        l_tx := \AffineTransform__s_getScaleInstance_2__hII\((-1), 1);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_translate_2__hUI\(l_tx, ji((0 - \jm_getWidth_1__hN\(l_bufferedImage, 0))), 0);
+        jdisc := \jm_translate_2__hUI\(l_tx, ji(0 - \jm_getWidth_1__hN\(l_bufferedImage, 0)), 0);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -156,7 +156,7 @@ begin
     return l_newBufferedImage;
     return 0;
 end function;
-impure function \MirrorImageUtil__m_getImages_3__pOZZ\(this : jl; p_bufferedImage : jl; p_verticle : jl; p_horizontal : jl) return jl is
+impure function \MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean\(this : jl; p_bufferedImage : jl; p_verticle : jl; p_horizontal : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_verticle : jl;
     variable l_horizontal : jl;
@@ -208,7 +208,7 @@ begin
     jfirst_N70448 := true;
     loop
         if (not jfirst_N70448) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70448 := false;
         if (not (l_index < l_numberOfFramesPerOrientation)) then
@@ -227,7 +227,7 @@ begin
     jfirst_N70646 := true;
     loop
         if (not jfirst_N70646) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70646 := false;
         if (not (l_index < l_numberOfFramesPerOrientation)) then

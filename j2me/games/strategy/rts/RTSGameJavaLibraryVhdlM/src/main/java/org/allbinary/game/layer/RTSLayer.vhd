@@ -280,7 +280,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RTSLayer__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
     variable l_geographicMapCompositeInterface : jl;
@@ -289,7 +289,7 @@ impure function \RTSLayer__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_al
     variable l_viewPosition2 : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO\(this, l_allBinaryGameLayerManager);
+    jdisc := \MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(this, l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -306,33 +306,33 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTiledLayer_1__hO\(l_viewPosition2, l_tiledLayer);
+    jdisc := \jm_setTiledLayer_1__hO__xAllBinaryTiledLayer\(l_viewPosition2, l_tiledLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_updateWaypointBehavior_1__hO\(this, l_geographicMapInterface);
+    jdisc := \jm_updateWaypointBehavior_1__hO__xBasicGeographicMap\(this, l_geographicMapInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \RTSLayer__m_updateWaypointBehavior_1__pO\(this : jl; p_geographicMapInterface : jl) return jl is
+impure function \RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap\(this : jl; p_geographicMapInterface : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable jdisc : jl;
 begin
     l_geographicMapInterface := p_geographicMapInterface;
-    jdisc := \jm_update_1__hO\(\RTSLayer__uget_geographicMapCellPositionAreaBase\(this), l_geographicMapInterface);
+    jdisc := \jm_update_1__hO__xBasicGeographicMap\(\RTSLayer__uget_geographicMapCellPositionAreaBase\(this), l_geographicMapInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \RTSLayer__m_construct_1__pO\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
+impure function \RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface\(this : jl; p_rtsPlayerLayerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable jdisc : jl;
 begin
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-    jdisc := \jm_addListener_1__hO\(\ViewPositionEventHandler__s_getInstance_0\, this);
+    jdisc := \jm_addListener_1__hO__xAllBinaryLayer\(\ViewPositionEventHandler__s_getInstance_0\, this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -399,7 +399,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayer__m_processBuiltTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -407,7 +407,7 @@ begin
     jdisc := \RTSLayer__uset_animationInterface\(this, \RTSLayer__uget_indexedButShouldBeRotationAnimationInterface\(this));
     return 0;
 end function;
-impure function \RTSLayer__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -415,7 +415,7 @@ begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;
     loop
         if jt(jm_isCompleted_0(this)) then
-            jdisc := \jm_processBuiltTick_1__hO\(this, l_allBinaryLayerManager);
+            jdisc := \jm_processBuiltTick_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -440,7 +440,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayer__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
 begin
     l_layerManager := p_layerManager;
@@ -450,19 +450,19 @@ impure function \RTSLayer__m_reload_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \RTSLayer__m_onMovement_1__pO\(this : jl; p_trackingEvent : jl) return jl is
+impure function \RTSLayer__m_onMovement_1__pO__xTrackingEvent\(this : jl; p_trackingEvent : jl) return jl is
     variable l_trackingEvent : jl;
 begin
     l_trackingEvent := p_trackingEvent;
     return 0;
 end function;
-impure function \RTSLayer__m_onMovementFound_1__pO\(this : jl; p_trackingEvent : jl) return jl is
+impure function \RTSLayer__m_onMovementFound_1__pO__xTrackingEvent\(this : jl; p_trackingEvent : jl) return jl is
     variable l_trackingEvent : jl;
 begin
     l_trackingEvent := p_trackingEvent;
     return 0;
 end function;
-impure function \RTSLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \RTSLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_viewPosition : jl;
@@ -470,7 +470,7 @@ impure function \RTSLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl 
     variable l_viewY : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \MultiPlayerGameLayer__m_paintFirst_1__hO\(this, l_graphics);
+    jdisc := \MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -486,7 +486,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -541,7 +541,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \RTSLayer__uset_hackVerticleBuild\(this, ji((\RTSLayer__uget_hackVerticleBuild\(this) + 1)));
+        jdisc := \RTSLayer__uset_hackVerticleBuild\(this, ji(\RTSLayer__uget_hackVerticleBuild\(this) + 1));
     end if;
     jdisc := \RTSLayer__uset_percentCompleteP\(this, jidiv(ji((100 * \RTSLayer__uget_hackVerticleBuild\(this))), \RTSLayer__uget_BUILD_VALUE\(this)));
     jdisc := jm_updateInfo_0(jm_getHudPaintable_0(this));
@@ -611,7 +611,7 @@ begin
     return \RTSLayer__uget_animationInterface\(this);
     return 0;
 end function;
-impure function \RTSLayer__m_setAnimationInterface_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \RTSLayer__m_setAnimationInterface_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
     variable jdisc : jl;
 begin
@@ -619,14 +619,14 @@ begin
     jdisc := \RTSLayer__uset_animationInterface\(this, l_animationInterface);
     return 0;
 end function;
-impure function \RTSLayer__m_setTarget_1__pO\(this : jl; p_targetGameLayer : jl) return jl is
+impure function \RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface\(this : jl; p_targetGameLayer : jl) return jl is
     variable l_targetGameLayer : jl;
     variable l_anotherTargetDistance : jl;
     variable l_waypointBehaviorBase : jl;
     variable jdisc : jl;
 begin
     l_targetGameLayer := p_targetGameLayer;
-    l_anotherTargetDistance := \jm_getDistance_2__hOO\(\RTSLayer__uget_layerDistanceUtil\(this), this, l_targetGameLayer);
+    l_anotherTargetDistance := \jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer\(\RTSLayer__uget_layerDistanceUtil\(this), this, l_targetGameLayer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -634,7 +634,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTargetWithDistance_2__hOI\(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance);
+    jdisc := \jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int\(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -676,7 +676,7 @@ begin
     return \RTSLayer__uget_healthInterface\(this);
     return 0;
 end function;
-impure function \RTSLayer__m_setHealthInterface_1__pO\(this : jl; p_healthInterface : jl) return jl is
+impure function \RTSLayer__m_setHealthInterface_1__pO__xHealth\(this : jl; p_healthInterface : jl) return jl is
     variable l_healthInterface : jl;
     variable jdisc : jl;
 begin
@@ -727,7 +727,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \RTSLayer__m_handleCost_1__pO\(this : jl; p_ownerLayer : jl) return jl is
+impure function \RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface\(this : jl; p_ownerLayer : jl) return jl is
     variable l_ownerLayer : jl;
 begin
     l_ownerLayer := p_ownerLayer;
@@ -790,7 +790,7 @@ begin
     return \RTSLayer__uget_showMoreCaptionStates\(this);
     return 0;
 end function;
-impure function \RTSLayer__m_init_2__pOO\(this : jl; p_geographicMapCellHistory : jl; p_geographicMapCellPositionBasicArrayList : jl) return jl is
+impure function \RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList\(this : jl; p_geographicMapCellHistory : jl; p_geographicMapCellPositionBasicArrayList : jl) return jl is
     variable l_geographicMapCellHistory : jl;
     variable l_geographicMapCellPositionBasicArrayList : jl;
 begin
@@ -816,7 +816,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -827,13 +827,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayer__m_setClosestGeographicMapCellHistory_1__pO\(this : jl; p_pathsList : jl) return jl is
+impure function \RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList\(this : jl; p_pathsList : jl) return jl is
     variable l_pathsList : jl;
 begin
     l_pathsList := p_pathsList;
     return 0;
 end function;
-impure function \RTSLayer__m_teleportTo_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
@@ -882,7 +882,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayer__m_buildingChase_2__pOO\(this : jl; p_allbinaryLayer : jl; p_cellPosition : jl) return jl is
+impure function \RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition\(this : jl; p_allbinaryLayer : jl; p_cellPosition : jl) return jl is
     variable l_allbinaryLayer : jl;
     variable l_cellPosition : jl;
 begin
@@ -952,7 +952,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayer__m_setRotationAnimationInterface_1__pO\(this : jl; p_rotationAnimationInterface : jl) return jl is
+impure function \RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation\(this : jl; p_rotationAnimationInterface : jl) return jl is
     variable l_rotationAnimationInterface : jl;
     variable jdisc : jl;
 begin

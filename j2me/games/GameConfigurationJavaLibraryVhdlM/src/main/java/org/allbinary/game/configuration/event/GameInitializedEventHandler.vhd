@@ -74,7 +74,7 @@ begin
     return \GameInitializedEventHandler__sget_gameKeyEventHandler\;
     return 0;
 end function;
-impure function \GameInitializedEventHandler__m_process_2__pOO\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
+impure function \GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventObject : jl;
     variable l_eventListenerInterface : jl;
     variable l_gameInitializedListenerInterface : jl;
@@ -83,7 +83,7 @@ begin
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_gameInitializedListenerInterface := (l_eventListenerInterface);
-    jdisc := \jm_onGameInitialized_1__hO\(l_gameInitializedListenerInterface, l_eventObject);
+    jdisc := \jm_onGameInitialized_1__hO__xGameInitializedEvent\(l_gameInitializedListenerInterface, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;

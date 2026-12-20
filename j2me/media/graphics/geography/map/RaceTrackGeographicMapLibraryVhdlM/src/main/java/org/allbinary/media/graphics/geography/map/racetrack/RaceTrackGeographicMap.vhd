@@ -48,7 +48,7 @@ begin
     l_geographicMapCellPositionBaseFactory := p_geographicMapCellPositionBaseFactory;
     l_geographicMapCellTypeFactory := p_geographicMapCellTypeFactory;
     l_customMapGeneratorBaseFactory := p_customMapGeneratorBaseFactory;
-    jdisc := \BaseRaceTrackGeographicMap__init_7\(this, l_raceTrackInfo, l_raceTrackData, \jm_getInstance_2__hOO\(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), \jm_getInstance_5__hOOOOO\(\BasicGeographicMapFactory__new_0\, l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
+    jdisc := \BaseRaceTrackGeographicMap__init_7\(this, l_raceTrackInfo, l_raceTrackData, \jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData\(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), \jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory\(\BasicGeographicMapFactory__new_0\, l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -76,7 +76,7 @@ begin
     return \RaceTrackGeographicMap__uget_customMapGenerator\(this);
     return 0;
 end function;
-impure function \RaceTrackGeographicMap__m_isValid_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_customMapArray : jl;
     variable l_stringBuffer : jl;

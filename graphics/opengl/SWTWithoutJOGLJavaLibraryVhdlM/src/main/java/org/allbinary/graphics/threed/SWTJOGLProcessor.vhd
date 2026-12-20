@@ -79,7 +79,7 @@ begin
     return \SWTJOGLProcessor__sget_instance\;
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_init_2__pOO\(this : jl; p_display : jl; p_comp : jl) return jl is
+impure function \SWTJOGLProcessor__m_init_2__pOO__xAny_Any\(this : jl; p_display : jl; p_comp : jl) return jl is
     variable l_display : jl;
     variable l_comp : jl;
 begin
@@ -92,7 +92,7 @@ begin
     return jgetf_isCreated(\SWTJOGLProcessor__uget_glHolder\(this));
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_setRenderer_1__pO\(this : jl; p_renderer : jl) return jl is
+impure function \SWTJOGLProcessor__m_setRenderer_1__pO__xAny\(this : jl; p_renderer : jl) return jl is
     variable l_renderer : jl;
 begin
     l_renderer := p_renderer;
@@ -111,7 +111,7 @@ impure function \SWTJOGLProcessor__m_onSurfaceCreated_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO\(this : jl; p_event : jl) return jl is
+impure function \SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny\(this : jl; p_event : jl) return jl is
     variable l_event : jl;
 begin
     l_event := p_event;
@@ -133,7 +133,7 @@ impure function \SWTJOGLProcessor__m_addListener_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_addListeners_1__pO\(this : jl; p_midlet : jl) return jl is
+impure function \SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet\(this : jl; p_midlet : jl) return jl is
     variable l_midlet : jl;
 begin
     l_midlet := p_midlet;
@@ -157,13 +157,13 @@ begin
     l_ratio := p_ratio;
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_setRatioProcessor_1__pO\(this : jl; p_ratioProcessor : jl) return jl is
+impure function \SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor\(this : jl; p_ratioProcessor : jl) return jl is
     variable l_ratioProcessor : jl;
 begin
     l_ratioProcessor := p_ratioProcessor;
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_charWidth_2__pOC\(this : jl; p_font : jl; p_ch : jl) return jl is
+impure function \SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char\(this : jl; p_font : jl; p_ch : jl) return jl is
     variable l_font : jl;
     variable l_ch : jl;
     variable jdisc : jl;
@@ -176,7 +176,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_charsWidth_4__pOAII\(this : jl; p_font : jl; p_ch : jl; p_offset : jl; p_length : jl) return jl is
+impure function \SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int\(this : jl; p_font : jl; p_ch : jl; p_offset : jl; p_length : jl) return jl is
     variable l_font : jl;
     variable l_ch : jl;
     variable l_offset : jl;
@@ -193,7 +193,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_stringWidth_2__pOS\(this : jl; p_font : jl; p_str : jl) return jl is
+impure function \SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String\(this : jl; p_font : jl; p_str : jl) return jl is
     variable l_font : jl;
     variable l_str : jl;
     variable jdisc : jl;
@@ -206,7 +206,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \SWTJOGLProcessor__m_substringWidth_4__pOSII\(this : jl; p_font : jl; p_str : jl; p_offset : jl; p_len : jl) return jl is
+impure function \SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int\(this : jl; p_font : jl; p_str : jl; p_offset : jl; p_len : jl) return jl is
     variable l_font : jl;
     variable l_str : jl;
     variable l_offset : jl;
@@ -250,7 +250,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SWTJOGLProcessor_1__m_run_1__pO\(this : jl; p_renderer : jl) return jl is
+impure function \SWTJOGLProcessor_1__m_run_1__pO__xAny\(this : jl; p_renderer : jl) return jl is
     variable l_renderer : jl;
 begin
     l_renderer := p_renderer;

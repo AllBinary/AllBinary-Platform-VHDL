@@ -35,7 +35,7 @@ impure function \AbFileLocalInputStream__init_1\(this : jl; p_file : jl) return 
     variable jdisc : jl;
 begin
     l_file := p_file;
-    jdisc := \AbFileInputStream__init_1\(this, jm_getPath_0(\AbFileNativeUtil__s_get_1__hO\(l_file)));
+    jdisc := \AbFileInputStream__init_1\(this, jm_getPath_0(\AbFileNativeUtil__s_get_1__hO__xAbFile\(l_file)));
     if (jexc /= 0) then
         return 0;
     end if;

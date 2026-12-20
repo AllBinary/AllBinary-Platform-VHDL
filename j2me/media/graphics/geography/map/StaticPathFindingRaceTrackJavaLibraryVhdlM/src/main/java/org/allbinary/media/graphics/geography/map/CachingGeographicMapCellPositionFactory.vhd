@@ -89,7 +89,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hSO\(l_hashtable, l_cellPositionKey, l_cellPositionCanBeNull);
+        jdisc := \jm_put_2__hSO__xString_Any\(l_hashtable, l_cellPositionKey, l_cellPositionCanBeNull);
         if (jexc /= 0) then
             return 0;
         end if;

@@ -84,12 +84,12 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJTreeJPanel__m_add_1__pO\(this : jl; p_treeNode : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode\(this : jl; p_treeNode : jl) return jl is
     variable l_treeNode : jl;
     variable jdisc : jl;
 begin
     l_treeNode := p_treeNode;
-    jdisc := \jm_add_1__hO\(\WorkAreaJTreeJPanel__uget_rootTreeNode\(this), l_treeNode);
+    jdisc := \jm_add_1__hO__xMutableTreeNode\(\WorkAreaJTreeJPanel__uget_rootTreeNode\(this), l_treeNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,7 +102,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\WorkAreaJTreeJPanel__uget_workAreaJTree\(this), \WorkAreaJTreeJPanel_1__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\WorkAreaJTreeJPanel__uget_workAreaJTree\(this), \WorkAreaJTreeJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -116,7 +116,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_getNode_1__pA\(this : jl; p_treePathArray : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA\(this : jl; p_treePathArray : jl) return jl is
     variable l_treePathArray : jl;
     variable l_basicArrayList : jl;
     variable l_index : jl;
@@ -133,7 +133,7 @@ begin
         jfirst_N73773 := true;
         loop
             if (not jfirst_N73773) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N73773 := false;
             if (not (l_index < jr_alen(l_treePathArray))) then
@@ -151,7 +151,7 @@ begin
     return l_basicArrayList;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_getNode_1__pO\(this : jl; p_treePath : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath\(this : jl; p_treePath : jl) return jl is
     variable l_treePath : jl;
     variable l_obj : jl;
     variable l_node : jl;
@@ -192,7 +192,7 @@ begin
     jfirst_N74321 := true;
     loop
         if (not jfirst_N74321) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N74321 := false;
         if (not (l_index < l_size)) then
@@ -202,7 +202,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \MyGraphicItemEventService__s_fire_1__hO\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_2\(\MyGraphicItemEventService__sget_DESELECT\, l_node)));
+        jdisc := \MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_2\(\MyGraphicItemEventService__sget_DESELECT\, l_node)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -216,62 +216,62 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO\(this : jl; p_node : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable jdisc : jl;
 begin
     l_node := p_node;
-    jdisc := \jm_add_1__hO\(\WorkAreaJTreeJPanel__uget_highlightedBasicArrayList\(this), l_node);
+    jdisc := \jm_add_1__hO__xDefaultMutableTreeNode\(\WorkAreaJTreeJPanel__uget_highlightedBasicArrayList\(this), l_node);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MyGraphicItemEventService__s_fire_1__hO\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_2\(\MyGraphicItemEventService__sget_SELECT\, l_node)));
+    jdisc := \MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_2\(\MyGraphicItemEventService__sget_SELECT\, l_node)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO\(this : jl; p_node : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable jdisc : jl;
 begin
     l_node := p_node;
-    jdisc := \MyGraphicItemEventService__s_fire_1__hO\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_2\(\MyGraphicItemEventService__sget_DELETE\, l_node)));
+    jdisc := \MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_2\(\MyGraphicItemEventService__sget_DELETE\, l_node)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_removeCanvas_1__pO\(this : jl; p_node : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable jdisc : jl;
 begin
     l_node := p_node;
-    jdisc := \MyCanvasEventService__s_fire_1__hO\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_DELETE\, l_node)));
+    jdisc := \MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_DELETE\, l_node)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_remove_1__pO\(this : jl; p_treePath : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath\(this : jl; p_treePath : jl) return jl is
     variable l_treePath : jl;
     variable l_node : jl;
     variable jdisc : jl;
     variable l_parent : jl;
 begin
     l_treePath := p_treePath;
-    l_node := \jm_getNode_1__hO\(this, l_treePath);
+    l_node := \jm_getNode_1__hO__xTreePath\(this, l_treePath);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_node /= 0) then
         if jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel) then
-            jdisc := \jm_removeCanvas_1__hO\(this, l_node);
+            jdisc := \jm_removeCanvas_1__hO__xDefaultMutableTreeNode\(this, l_node);
             if (jexc /= 0) then
                 return 0;
             end if;
         else
-            jdisc := \jm_removeGraphicItem_1__hO\(this, l_node);
+            jdisc := \jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode\(this, l_node);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -281,7 +281,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_remove_1__hO\(l_parent, l_node);
+    jdisc := \jm_remove_1__hO__xDefaultMutableTreeNode\(l_parent, l_node);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -295,7 +295,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_copy_1__hO\(this, l_treePath);
+    jdisc := \jm_copy_1__hO__xTreePath\(this, l_treePath);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -313,24 +313,24 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_copy_1__pO\(this : jl; p_treePath : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath\(this : jl; p_treePath : jl) return jl is
     variable l_treePath : jl;
     variable l_node : jl;
     variable jdisc : jl;
 begin
     l_treePath := p_treePath;
-    l_node := \jm_getNode_1__hO\(this, l_treePath);
+    l_node := \jm_getNode_1__hO__xTreePath\(this, l_treePath);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_node /= 0) then
         if jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel) then
-            jdisc := \MyCanvasEventService__s_fire_1__hO\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_DUPLICATE\, l_node)));
+            jdisc := \MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_DUPLICATE\, l_node)));
             if (jexc /= 0) then
                 return 0;
             end if;
         else
-            jdisc := \MyGraphicItemEventService__s_fire_1__hO\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_2\(\MyGraphicItemEventService__sget_DUPLICATE\, l_node)));
+            jdisc := \MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_2\(\MyGraphicItemEventService__sget_DUPLICATE\, l_node)));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -338,7 +338,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_rotate_2__pOD\(this : jl; p_treePath : jl; p_angle : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double\(this : jl; p_treePath : jl; p_angle : jl) return jl is
     variable l_treePath : jl;
     variable l_angle : jl;
     variable l_node : jl;
@@ -346,18 +346,18 @@ impure function \WorkAreaJTreeJPanel__m_rotate_2__pOD\(this : jl; p_treePath : j
 begin
     l_treePath := p_treePath;
     l_angle := p_angle;
-    l_node := \jm_getNode_1__hO\(this, l_treePath);
+    l_node := \jm_getNode_1__hO__xTreePath\(this, l_treePath);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_node /= 0) then
         if jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel) then
-            jdisc := \MyCanvasEventService__s_fire_1__hO\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_3\(\MyCanvasEventService__sget_ROTATE\, l_angle, l_node)));
+            jdisc := \MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_3\(\MyCanvasEventService__sget_ROTATE\, l_angle, l_node)));
             if (jexc /= 0) then
                 return 0;
             end if;
         else
-            jdisc := \MyGraphicItemEventService__s_fire_1__hO\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_3\(\MyGraphicItemEventService__sget_ROTATE\, l_angle, l_node)));
+            jdisc := \MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent\(\MyGraphicItemEvent__new_1\(\MyGraphicItemEventSource__new_3\(\MyGraphicItemEventService__sget_ROTATE\, l_angle, l_node)));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -383,12 +383,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_expand_1__pO\(this : jl; p_treePath : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath\(this : jl; p_treePath : jl) return jl is
     variable l_treePath : jl;
     variable jdisc : jl;
 begin
     l_treePath := p_treePath;
-    jdisc := \jm_expandPath_1__hO\(\WorkAreaJTreeJPanel__uget_workAreaJTree\(this), l_treePath);
+    jdisc := \jm_expandPath_1__hO__xTreePath\(\WorkAreaJTreeJPanel__uget_workAreaJTree\(this), l_treePath);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -421,7 +421,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addPopupMenuListener_1__hO\(\WorkAreaJTreeJPanel__uget_itemJPopupMenu\(this), \WorkAreaJTreeJPanel_2__new_1\(this));
+    jdisc := \jm_addPopupMenuListener_1__hO__xPopupMenuListener\(\WorkAreaJTreeJPanel__uget_itemJPopupMenu\(this), \WorkAreaJTreeJPanel_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -429,7 +429,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\WorkAreaJTreeJPanel__uget_deleteJMenuItem\(this), \WorkAreaJTreeJPanel_3__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\WorkAreaJTreeJPanel__uget_deleteJMenuItem\(this), \WorkAreaJTreeJPanel_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -441,7 +441,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\WorkAreaJTreeJPanel__uget_copyJMenuItem\(this), \WorkAreaJTreeJPanel_4__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\WorkAreaJTreeJPanel__uget_copyJMenuItem\(this), \WorkAreaJTreeJPanel_4__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -453,7 +453,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\WorkAreaJTreeJPanel__uget_rotateJMenuItem\(this), \WorkAreaJTreeJPanel_5__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\WorkAreaJTreeJPanel__uget_rotateJMenuItem\(this), \WorkAreaJTreeJPanel_5__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -461,15 +461,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \WorkAreaJTreeJPanel__u_setLayout_1__hO\(this, \GridLayout__new_2\(1, 1));
+    jdisc := \WorkAreaJTreeJPanel__u_setLayout_1__hO__xGridLayout\(this, \GridLayout__new_2\(1, 1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel\(this), \WorkAreaJTreeJPanel_6__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel\(this), \WorkAreaJTreeJPanel_6__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel\(this), \GridLayout__new_2\(1, 0));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel\(this), \GridLayout__new_2\(1, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -483,7 +483,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_treePath : jl;
     variable jdisc : jl;
@@ -495,7 +495,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_rotate_2__hOI\(this, l_treePath, 45);
+        jdisc := \jm_rotate_2__hOI__xTreePath_int\(this, l_treePath, 45);
         if (jexc /= 0) then
             exit;
         end if;
@@ -526,7 +526,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_selectedTreePathArray : jl;
     variable l_list : jl;
@@ -543,17 +543,17 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_list := \jm_getNode_1__hA\(this, l_selectedTreePathArray);
+        l_list := \jm_getNode_1__hA__xTreePathA\(this, l_selectedTreePathArray);
         if (jexc /= 0) then
             exit;
         end if;
         if (jm_size_0(l_list) > 0) then
-            if (((jr_band(jm_getModifiers_0(l_evt), jgetf_BUTTON3_MASK(l_evt)))) = jgetf_BUTTON3_MASK(l_evt)) then
+            if ((jr_band(jm_getModifiers_0(l_evt), jgetf_BUTTON3_MASK(l_evt))) = jgetf_BUTTON3_MASK(l_evt)) then
                 l_index := 0;
                 jfirst_N78221 := true;
                 loop
                     if (not jfirst_N78221) then
-                        l_index := ji((l_index + 1));
+                        l_index := ji(l_index + 1);
                     end if;
                     jfirst_N78221 := false;
                     if (not (l_index < jr_alen(l_selectedTreePathArray))) then
@@ -579,7 +579,7 @@ begin
                     exit;
                 end if;
             end if;
-            if (((jr_band(jm_getModifiers_0(l_evt), jgetf_BUTTON1_MASK(l_evt)))) = jgetf_BUTTON1_MASK(l_evt)) then
+            if ((jr_band(jm_getModifiers_0(l_evt), jgetf_BUTTON1_MASK(l_evt))) = jgetf_BUTTON1_MASK(l_evt)) then
                 jdisc := jm_deselectAll_0(this);
                 if (jexc /= 0) then
                     exit;
@@ -588,7 +588,7 @@ begin
                 jfirst_N78625 := true;
                 loop
                     if (not jfirst_N78625) then
-                        l_index := ji((l_index + 1));
+                        l_index := ji(l_index + 1);
                     end if;
                     jfirst_N78625 := false;
                     if (not (l_index < jr_alen(l_selectedTreePathArray))) then
@@ -599,12 +599,12 @@ begin
                         exit;
                     end if;
                     if jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel) then
-                        jdisc := \MyCanvasEventService__s_fire_1__hO\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_SELECT\, l_defaultMutableTreeNode)));
+                        jdisc := \MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent\(\MyCanvasEvent__new_1\(\MyCanvasEventSource__new_2\(\MyCanvasEventService__sget_SELECT\, l_defaultMutableTreeNode)));
                         if (jexc /= 0) then
                             exit;
                         end if;
                     else
-                        jdisc := \jm_selectGraphicItem_1__hO\(this, l_defaultMutableTreeNode);
+                        jdisc := \jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode\(this, l_defaultMutableTreeNode);
                         if (jexc /= 0) then
                             exit;
                         end if;
@@ -630,19 +630,19 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -668,7 +668,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_selectedTreePathArray : jl;
     variable l_index : jl;
@@ -687,7 +687,7 @@ begin
         jfirst_N79462 := true;
         loop
             if (not jfirst_N79462) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N79462 := false;
             if (not (l_index < jr_alen(l_selectedTreePathArray))) then
@@ -697,7 +697,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_remove_1__hO\(this, l_treePath);
+            jdisc := \jm_remove_1__hO__xTreePath\(this, l_treePath);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -732,7 +732,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
@@ -765,12 +765,12 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJTreeJPanel_1__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -803,29 +803,29 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -858,12 +858,12 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJTreeJPanel_3__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -896,12 +896,12 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJTreeJPanel_4__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -934,12 +934,12 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJTreeJPanel_5__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -972,12 +972,12 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJTreeJPanel_6__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

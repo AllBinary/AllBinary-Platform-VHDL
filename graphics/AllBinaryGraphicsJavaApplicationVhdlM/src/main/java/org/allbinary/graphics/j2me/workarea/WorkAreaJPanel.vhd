@@ -78,7 +78,7 @@ begin
             exit;
         end if;
         jdisc := \WorkAreaJPanel__uset_name\(this, l_name);
-        jdisc := \jm_initMyComponents_1__hO\(this, l_dimension);
+        jdisc := \jm_initMyComponents_1__hO__xDimension\(this, l_dimension);
         if (jexc /= 0) then
             exit;
         end if;
@@ -90,7 +90,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\WorkAreaJPanel__uget_canvasJPanelList\(this), l_canvasJPanel);
+        jdisc := \jm_add_1__hO__xCanvasJPanel\(\WorkAreaJPanel__uget_canvasJPanelList\(this), l_canvasJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -99,7 +99,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), l_canvasJPanel);
+        jdisc := \jm_add_1__hO__xComponent\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), l_canvasJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -137,7 +137,7 @@ impure function \WorkAreaJPanel__init_2\(this : jl; p_workAreaDom : jl; p_dimens
     variable l_canvasNodeList : jl;
     variable l_numberOfFrames : jl;
     variable l_index : jl;
-    variable jfirst_N75398 : boolean;
+    variable jfirst_N75513 : boolean;
     variable l_node : jl;
     variable l_canvasJPanel : jl;
     variable l_e : jl;
@@ -158,7 +158,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_initMyComponents_1__hO\(this, l_dimension);
+        jdisc := \jm_initMyComponents_1__hO__xDimension\(this, l_dimension);
         if (jexc /= 0) then
             exit;
         end if;
@@ -171,12 +171,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N75398 := true;
+        jfirst_N75513 := true;
         loop
-            if (not jfirst_N75398) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N75513) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N75398 := false;
+            jfirst_N75513 := false;
             if (not (l_index < l_numberOfFrames)) then
                 exit;
             end if;
@@ -188,7 +188,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(\WorkAreaJPanel__uget_canvasJPanelList\(this), l_canvasJPanel);
+            jdisc := \jm_add_1__hO__xCanvasJPanel\(\WorkAreaJPanel__uget_canvasJPanelList\(this), l_canvasJPanel);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -197,7 +197,7 @@ begin
             exit;
         end if;
         jdisc := \WorkAreaJPanel__uset_selectedFrame\(this, 0);
-        jdisc := \jm_add_1__hO\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), jm_getCurrentFrame_0(this));
+        jdisc := \jm_add_1__hO__xComponent\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), jm_getCurrentFrame_0(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -238,7 +238,7 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJPanel__m_initMyComponents_1__pO\(this : jl; p_dimension : jl) return jl is
+impure function \WorkAreaJPanel__m_initMyComponents_1__pO__xDimension\(this : jl; p_dimension : jl) return jl is
     variable l_dimension : jl;
     variable jdisc : jl;
     variable l_gridBagLayout : jl;
@@ -254,15 +254,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSize_1__hO\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), l_dimension);
+    jdisc := \jm_setSize_1__hO__xDimension\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), l_dimension);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), \GridLayout__new_2\(1, 1));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), \GridLayout__new_2\(1, 1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSize_1__hO\(this, l_dimension);
+    jdisc := \jm_setSize_1__hO__xDimension\(this, l_dimension);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -278,7 +278,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\WorkAreaJPanel__uget_innerJPanel\(this), l_gridBagLayout);
+    jdisc := \jm_setLayout_1__hO__xGridBagLayout\(\WorkAreaJPanel__uget_innerJPanel\(this), l_gridBagLayout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -292,11 +292,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setConstraints_2__hOO\(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints);
+    jdisc := \jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints\(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\WorkAreaJPanel__uget_innerJPanel\(this), l_toolJPanel);
+    jdisc := \jm_add_1__hO__xToolJPanel\(\WorkAreaJPanel__uget_innerJPanel\(this), l_toolJPanel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -340,7 +340,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MyCanvasEventService__s_addListener_1__hO\(this);
+    jdisc := \MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener\(this);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -350,7 +350,7 @@ impure function \WorkAreaJPanel__m_getCanvasHashMap_0\(this : jl) return jl is
     variable l_canvasJPanelHashMap : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N77447 : boolean;
+    variable jfirst_N77562 : boolean;
     variable l_canvasJPanel : jl;
     variable jdisc : jl;
 begin
@@ -363,12 +363,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N77447 := true;
+    jfirst_N77562 := true;
     loop
-        if (not jfirst_N77447) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N77562) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N77447 := false;
+        jfirst_N77562 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -429,7 +429,7 @@ end function;
 impure function \WorkAreaJPanel__m_enableCanvas_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_add_1__hO\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), jm_getCurrentFrame_0(this));
+    jdisc := \jm_add_1__hO__xComponent\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), jm_getCurrentFrame_0(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -470,7 +470,7 @@ impure function \WorkAreaJPanel__m_changeZoom_1__pI\(this : jl; p_factor : jl) r
     variable l_factor : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N78385 : boolean;
+    variable jfirst_N78500 : boolean;
     variable l_canvasJPanel : jl;
     variable jdisc : jl;
 begin
@@ -480,12 +480,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N78385 := true;
+    jfirst_N78500 := true;
     loop
-        if (not jfirst_N78385) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N78500) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N78385 := false;
+        jfirst_N78500 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -508,13 +508,13 @@ begin
     return \jm_get_1__hI\(\WorkAreaJPanel__uget_canvasJPanelList\(this), \WorkAreaJPanel__uget_selectedFrame\(this));
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_initDuplicate_1__pO\(this : jl; p_newCanvasJPanel : jl) return jl is
+impure function \WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel\(this : jl; p_newCanvasJPanel : jl) return jl is
     variable l_newCanvasJPanel : jl;
     variable jdisc : jl;
 begin
     l_newCanvasJPanel := p_newCanvasJPanel;
     if (l_newCanvasJPanel /= 0) then
-        jdisc := \jm_add_1__hO\(\WorkAreaJPanel__uget_canvasJPanelList\(this), l_newCanvasJPanel);
+        jdisc := \jm_add_1__hO__xCanvasJPanel\(\WorkAreaJPanel__uget_canvasJPanelList\(this), l_newCanvasJPanel);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -525,7 +525,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_duplicate_1__pO\(this : jl; p_treeNode : jl) return jl is
+impure function \WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode\(this : jl; p_treeNode : jl) return jl is
     variable l_treeNode : jl;
     variable l_canvasJPanelHashMap : jl;
     variable l_frameInteger : jl;
@@ -537,8 +537,8 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_containsKey_1__hO\(l_canvasJPanelHashMap, l_treeNode)) then
-        l_frameInteger := \jm_get_1__hO\(l_canvasJPanelHashMap, l_treeNode);
+    if jt(\jm_containsKey_1__hO__xMutableTreeNode\(l_canvasJPanelHashMap, l_treeNode)) then
+        l_frameInteger := \jm_get_1__hO__xMutableTreeNode\(l_canvasJPanelHashMap, l_treeNode);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -558,7 +558,7 @@ impure function \WorkAreaJPanel__m_autoRotate_2__pII\(this : jl; p_increments : 
     variable l_totalAngle : jl;
     variable l_incrementAngle : jl;
     variable l_index : jl;
-    variable jfirst_N79237 : boolean;
+    variable jfirst_N79352 : boolean;
     variable l_canvasJPanel : jl;
     variable l_newCanvasJPanel : jl;
     variable jdisc : jl;
@@ -567,12 +567,12 @@ begin
     l_totalAngle := p_totalAngle;
     l_incrementAngle := (jidiv(l_totalAngle, l_increments));
     l_index := 1;
-    jfirst_N79237 := true;
+    jfirst_N79352 := true;
     loop
-        if (not jfirst_N79237) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79352) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79237 := false;
+        jfirst_N79352 := false;
         if (not (l_index < l_increments)) then
             exit;
         end if;
@@ -588,7 +588,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_initDuplicate_1__hO\(this, l_newCanvasJPanel);
+        jdisc := \jm_initDuplicate_1__hO__xCanvasJPanel\(this, l_newCanvasJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -616,7 +616,7 @@ impure function \WorkAreaJPanel__m_autoExplode_2__pII\(this : jl; p_numberOfFram
     variable l_numberOfFrames : jl;
     variable l_explodeType : jl;
     variable l_index : jl;
-    variable jfirst_N79638 : boolean;
+    variable jfirst_N79753 : boolean;
     variable l_canvasJPanel : jl;
     variable l_newCanvasJPanel : jl;
     variable jdisc : jl;
@@ -624,12 +624,12 @@ begin
     l_numberOfFrames := p_numberOfFrames;
     l_explodeType := p_explodeType;
     l_index := 1;
-    jfirst_N79638 := true;
+    jfirst_N79753 := true;
     loop
-        if (not jfirst_N79638) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79753) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79638 := false;
+        jfirst_N79753 := false;
         if (not (l_index < l_numberOfFrames)) then
             exit;
         end if;
@@ -645,7 +645,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_initDuplicate_1__hO\(this, l_newCanvasJPanel);
+        jdisc := \jm_initDuplicate_1__hO__xCanvasJPanel\(this, l_newCanvasJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -672,7 +672,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_initDuplicate_1__hO\(this, l_newCanvasJPanel);
+    jdisc := \jm_initDuplicate_1__hO__xCanvasJPanel\(this, l_newCanvasJPanel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -694,7 +694,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_add_1__hO\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), l_canvasJPanel);
+            jdisc := \jm_add_1__hO__xCanvasJPanel\(\WorkAreaJPanel__uget_canvasHolderJPanel\(this), l_canvasJPanel);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -715,7 +715,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_select_1__pO\(this : jl; p_treeNode : jl) return jl is
+impure function \WorkAreaJPanel__m_select_1__pO__xMutableTreeNode\(this : jl; p_treeNode : jl) return jl is
     variable l_treeNode : jl;
     variable l_canvasJPanelHashMap : jl;
     variable l_frameInteger : jl;
@@ -726,7 +726,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_frameInteger := \jm_get_1__hO\(l_canvasJPanelHashMap, l_treeNode);
+    l_frameInteger := \jm_get_1__hO__xMutableTreeNode\(l_canvasJPanelHashMap, l_treeNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -753,7 +753,7 @@ impure function \WorkAreaJPanel__m_toDocument_0\(this : jl) return jl is
     variable l_framesNode : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N81123 : boolean;
+    variable jfirst_N81238 : boolean;
     variable l_canvasJPanel : jl;
 begin
     jdisc := \WorkAreaJPanel__sset_document\(jm_createDocument_0(\DomHelper__s_getInstance_0\));
@@ -772,7 +772,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_nameNode, l_nameTextNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_nameNode, l_nameTextNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -785,12 +785,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N81123 := true;
+    jfirst_N81238 := true;
     loop
-        if (not jfirst_N81123) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N81238) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N81123 := false;
+        jfirst_N81238 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -806,15 +806,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_workAreaNode, l_nameNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_workAreaNode, l_nameNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_workAreaNode, l_framesNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_workAreaNode, l_framesNode);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(\WorkAreaJPanel__sget_document\, l_workAreaNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(\WorkAreaJPanel__sget_document\, l_workAreaNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -828,11 +828,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \WorkAreaJPanel__u_setLayout_1__hO\(this, \GridLayout__new_2\(1, 1));
+    jdisc := \WorkAreaJPanel__u_setLayout_1__hO__xGridLayout\(this, \GridLayout__new_2\(1, 1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addKeyListener_1__hO\(\WorkAreaJPanel__uget_innerJPanel\(this), \WorkAreaJPanel_1__new_1\(this));
+    jdisc := \jm_addKeyListener_1__hO__xKeyAdapter\(\WorkAreaJPanel__uget_innerJPanel\(this), \WorkAreaJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -842,7 +842,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -853,7 +853,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -864,7 +864,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -875,30 +875,30 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_keyPressed_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
     variable jdisc : jl;
 begin
     l_keyEvent := p_keyEvent;
-    jdisc := \jm_keyPressed_1__hO\(jm_getCurrentFrame_0(this), l_keyEvent);
+    jdisc := \jm_keyPressed_1__hO__xAwtKeyEvent\(jm_getCurrentFrame_0(this), l_keyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_keyReleased_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_keyTyped_1__pO\(this : jl; p_keyEvent : jl) return jl is
+impure function \WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent\(this : jl; p_keyEvent : jl) return jl is
     variable l_keyEvent : jl;
 begin
     l_keyEvent := p_keyEvent;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_delete_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_canvasJPanelHashMap : jl;
     variable jdisc : jl;
@@ -929,7 +929,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_duplicate_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -940,7 +940,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_select_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -955,7 +955,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_rotate_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable l_canvasJPanelHashMap : jl;
     variable l_treeNode : jl;
@@ -996,7 +996,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_explode_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1007,7 +1007,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_autoExplode_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1032,7 +1032,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel__m_center_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -1046,7 +1046,7 @@ end function;
 impure function \WorkAreaJPanel__m_run_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N83661 : boolean;
+    variable jfirst_N83776 : boolean;
     variable jdisc : jl;
     variable l_e : jl;
 begin
@@ -1058,12 +1058,12 @@ begin
                     exit;
                 end if;
                 l_index := 0;
-                jfirst_N83661 := true;
+                jfirst_N83776 := true;
                 loop
-                    if (not jfirst_N83661) then
-                        l_index := ji((l_index + 1));
+                    if (not jfirst_N83776) then
+                        l_index := ji(l_index + 1);
                     end if;
-                    jfirst_N83661 := false;
+                    jfirst_N83776 := false;
                     if (not (l_index < l_size)) then
                         exit;
                     end if;
@@ -1134,34 +1134,34 @@ begin
     end if;
     return this;
 end function;
-impure function \WorkAreaJPanel_1__m_keyTyped_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel_1__m_keyPressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \WorkAreaJPanel_1__m_keyReleased_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU\(this, l_evt);
+    jdisc := \WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

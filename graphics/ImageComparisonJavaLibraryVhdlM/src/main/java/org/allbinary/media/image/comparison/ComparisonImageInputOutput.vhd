@@ -73,7 +73,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ComparisonImageInputOutput__m_save_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \ComparisonImageInputOutput__m_save_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable l_commonStrings : jl;
     variable l_imageComparisonResultFrameCacheable : jl;
@@ -86,7 +86,7 @@ begin
         return 0;
     end if;
     if (l_frame > 0) then
-        l_imageComparisonResultFrameCacheable := \jm_get_1__hO\((\ImageComparisonResultCacheSingleton__s_getInstance_0\), l_frame);
+        l_imageComparisonResultFrameCacheable := \jm_get_1__hO__xLong\((\ImageComparisonResultCacheSingleton__s_getInstance_0\), l_frame);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -113,7 +113,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ComparisonImageInputOutput__m_save_2__pOO\(this : jl; p_imageComparisonResult : jl; p_frame : jl) return jl is
+impure function \ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long\(this : jl; p_imageComparisonResult : jl; p_frame : jl) return jl is
     variable l_imageComparisonResult : jl;
     variable l_frame : jl;
     variable l_commonStrings : jl;
@@ -189,7 +189,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_bufferedImageCacheables := \ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO\(l_imageComparisonResult);
+    l_bufferedImageCacheables := \ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult\(l_imageComparisonResult);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CollidableWaypointBehavior__m_isCollision_2__pOO\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
+impure function \CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collisionLayer : jl;
 begin
@@ -63,7 +63,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CollidableWaypointBehavior__m_collide_2__pOO\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
+impure function \CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collisionLayer : jl;
 begin
@@ -71,7 +71,7 @@ begin
     l_collisionLayer := p_collisionLayer;
     return 0;
 end function;
-impure function \CollidableWaypointBehavior__m_isCollisionInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterface : jl) return jl is
+impure function \CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterface : jl;
 begin
@@ -80,7 +80,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CollidableWaypointBehavior__m_collideInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterface : jl) return jl is
+impure function \CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterface : jl;
 begin

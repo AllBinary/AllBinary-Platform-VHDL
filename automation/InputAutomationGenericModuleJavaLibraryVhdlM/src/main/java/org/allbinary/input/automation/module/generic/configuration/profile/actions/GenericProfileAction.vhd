@@ -54,7 +54,7 @@ begin
         return 0;
     end if;
     if (l_actionNameNode /= 0) then
-        jdisc := \GenericProfileAction__uset_name\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_actionNameNode));
+        jdisc := \GenericProfileAction__uset_name\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_actionNameNode));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -64,7 +64,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_setGenericProfileActionScript_1__hO\(this, \GenericProfileActionScript__new_2\(\GenericProfileAction__uget_genericProfileActionJPanel\(this), l_node));
+    jdisc := \jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript\(this, \GenericProfileActionScript__new_2\(\GenericProfileAction__uget_genericProfileActionJPanel\(this), l_node));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -93,7 +93,7 @@ begin
     end if;
     jdisc := \GenericProfileAction__initFields\(this);
     jdisc := \GenericProfileAction__uset_name\(this, l_name);
-    jdisc := \jm_setGenericProfileActionScript_1__hO\(this, \GenericProfileActionScript__new_1\(\GenericProfileAction__uget_genericProfileActionJPanel\(this)));
+    jdisc := \jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript\(this, \GenericProfileActionScript__new_1\(\GenericProfileAction__uget_genericProfileActionJPanel\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -143,7 +143,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \GenericProfileAction__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \GenericProfileAction__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable jdisc : jl;
@@ -153,7 +153,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(\GenericProfileAction__u_getGenericProfileActionScript_0\(this), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(\GenericProfileAction__u_getGenericProfileActionScript_0\(this), l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -165,7 +165,7 @@ begin
     return \GenericProfileAction__uget_genericProfileActionScript\(this);
     return 0;
 end function;
-impure function \GenericProfileAction__m_setGenericProfileActionScript_1__pO\(this : jl; p_genericProfileActionScript : jl) return jl is
+impure function \GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript\(this : jl; p_genericProfileActionScript : jl) return jl is
     variable l_genericProfileActionScript : jl;
     variable jdisc : jl;
 begin

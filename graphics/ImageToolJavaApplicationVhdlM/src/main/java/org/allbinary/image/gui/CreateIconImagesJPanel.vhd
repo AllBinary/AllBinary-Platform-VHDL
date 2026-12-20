@@ -63,7 +63,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(l_numberStringArray, 0, jr_strOfLong(((-1))));
+    jdisc := jr_aset(l_numberStringArray, 0, jr_strOfLong((-1)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -71,7 +71,7 @@ begin
     jfirst_N72981 := true;
     loop
         if (not jfirst_N72981) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N72981 := false;
         if (not (l_index < 100)) then
@@ -128,7 +128,7 @@ begin
     return \CreateIconImagesJPanel__uget_imageProcessorInput\(this);
     return 0;
 end function;
-impure function \CreateIconImagesJPanel__m_setImageProcessorInput_1__pO\(this : jl; p_imageProcessorInput : jl) return jl is
+impure function \CreateIconImagesJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput\(this : jl; p_imageProcessorInput : jl) return jl is
     variable l_imageProcessorInput : jl;
     variable jdisc : jl;
 begin
@@ -148,7 +148,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\CreateIconImagesJPanel__uget_aboveJButton\(this), \CreateIconImagesJPanel_2__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\CreateIconImagesJPanel__uget_aboveJButton\(this), \CreateIconImagesJPanel_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,21 +156,21 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addGap_3__hIII\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_layout), \CreateIconImagesJPanel__uget_aboveJButton\(this)), 0, 335, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addGap_3__hIII\(\jm_addComponent_1__hO__xJButton\(jm_createSequentialGroup_0(l_layout), \CreateIconImagesJPanel__uget_aboveJButton\(this)), 0, 335, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addComponent_1__hO\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), \CreateIconImagesJPanel__uget_aboveJButton\(this)), 286, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addComponent_1__hO__xJButton\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), \CreateIconImagesJPanel__uget_aboveJButton\(this)), 286, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -283,7 +283,7 @@ begin
         jfirst_N73960 := true;
         loop
             if (not jfirst_N73960) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N73960 := false;
             if (not (l_index2 < l_size)) then
@@ -309,7 +309,7 @@ begin
             jfirst_N74241 := true;
             loop
                 if (not jfirst_N74241) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N74241 := false;
                 if (not (l_index < jr_alen(l_generatedBufferedImageArray))) then
@@ -413,12 +413,12 @@ begin
     end if;
     return this;
 end function;
-impure function \CreateIconImagesJPanel_2__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \CreateIconImagesJPanel_2__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

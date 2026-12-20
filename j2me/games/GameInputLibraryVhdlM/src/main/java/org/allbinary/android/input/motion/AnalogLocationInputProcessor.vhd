@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AnalogLocationInputProcessor__m_process_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_analogLocationInput : jl) return jl is
+impure function \AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput\(this : jl; p_allbinaryLayerManager : jl; p_analogLocationInput : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_analogLocationInput : jl;
 begin

@@ -90,14 +90,14 @@ begin
     jdisc := \CollidableBaseBehavior__uset_collidable\(this, l_collidable);
     return 0;
 end function;
-impure function \CollidableBaseBehavior__m_isCollidable_1__pO\(this : jl; p_ownerLayer : jl) return jl is
+impure function \CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer\(this : jl; p_ownerLayer : jl) return jl is
     variable l_ownerLayer : jl;
 begin
     l_ownerLayer := p_ownerLayer;
     return \CollidableBaseBehavior__uget_collidable\(this);
     return 0;
 end function;
-impure function \CollidableBaseBehavior__m_collide_2__pOO\(this : jl; p_ownerLayer : jl; p_allbinaryCollidableLayer : jl) return jl is
+impure function \CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_allbinaryCollidableLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_allbinaryCollidableLayer : jl;
     variable jdisc : jl;
@@ -110,25 +110,25 @@ begin
     end if;
     return 0;
 end function;
-impure function \CollidableBaseBehavior__m_isCollision_2__pOO\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
+impure function \CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collisionLayer : jl;
 begin
     l_ownerLayer := p_ownerLayer;
     l_collisionLayer := p_collisionLayer;
-    return \jm_isCollision_2__hOO\(\CollidableBaseBehavior__uget_layerCollisionUtil\(this), l_ownerLayer, l_collisionLayer);
+    return \jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(\CollidableBaseBehavior__uget_layerCollisionUtil\(this), l_ownerLayer, l_collisionLayer);
     return 0;
 end function;
-impure function \CollidableBaseBehavior__m_isCollisionInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
 begin
     l_ownerLayer := p_ownerLayer;
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
-    return \jm_isCollision_2__hOO\(\CollidableBaseBehavior__uget_layerCollisionUtil\(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    return \jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer\(\CollidableBaseBehavior__uget_layerCollisionUtil\(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
     return 0;
 end function;
-impure function \CollidableBaseBehavior__m_collideInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable jdisc : jl;
@@ -141,7 +141,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CollidableBaseBehavior__m_paint_2__pOO\(this : jl; p_ownerLayer : jl; p_graphics : jl) return jl is
+impure function \CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics\(this : jl; p_ownerLayer : jl; p_graphics : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_graphics : jl;
 begin
@@ -149,7 +149,7 @@ begin
     l_graphics := p_graphics;
     return 0;
 end function;
-impure function \CollidableBaseBehavior__m_getCollisionTypeWith_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;

@@ -83,7 +83,7 @@ begin
     jdisc := \MyFontProcessor__clinit\;
     l_font := p_font;
     l_size := p_size;
-    return ji((\MyFontProcessor__s_defaultCharWidth_1__hO\(l_font) * l_size));
+    return ji((\MyFontProcessor__s_defaultCharWidth_1__hO__xFont\(l_font) * l_size));
     return 0;
 end function;
 impure function \MyFontProcessor__s_getInstance_0\ return jl is
@@ -93,7 +93,7 @@ begin
     return \MyFontProcessor__sget_instance\;
     return 0;
 end function;
-impure function \MyFontProcessor__m_process_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MyFontProcessor__m_process_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

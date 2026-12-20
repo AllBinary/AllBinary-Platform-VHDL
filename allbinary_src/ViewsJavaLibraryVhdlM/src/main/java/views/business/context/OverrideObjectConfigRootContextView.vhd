@@ -127,7 +127,7 @@ begin
             exit;
         end if;
         if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_VIEW(\LogConfigTypeFactory__s_getInstance_0\))) then
-            jdisc := \jm_putF_3__hSOS\(\OverrideObjectConfigRootContextView__uget_logUtil\(this), jr_concat(jr_str("Retrieved OverrideObjectConfig: "), \XmlDocumentHelper__s_toString_1__hO\(l_overrideObjectConfigDocument)), this, jr_str("view()"));
+            jdisc := \jm_putF_3__hSOS\(\OverrideObjectConfigRootContextView__uget_logUtil\(this), jr_concat(jr_str("Retrieved OverrideObjectConfig: "), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_overrideObjectConfigDocument)), this, jr_str("view()"));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -149,7 +149,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setObjectConfigInterface_1__hO\(jm_getTransformInfoInterface_0(l_componentInterface), l_transformInfoObjectConfigInterface);
+        jdisc := \jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface\(jm_getTransformInfoInterface_0(l_componentInterface), l_transformInfoObjectConfigInterface);
         if (jexc /= 0) then
             exit;
         end if;

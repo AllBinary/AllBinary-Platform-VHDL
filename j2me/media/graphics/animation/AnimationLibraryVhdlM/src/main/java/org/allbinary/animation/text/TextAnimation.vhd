@@ -90,13 +90,12 @@ begin
     end if;
     return this;
 end function;
-impure function \TextAnimation__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \TextAnimation__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
     variable l_adjustedFontHeight : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N76857 : jl;
 begin
     l_graphics := p_graphics;
     l_font := jm_getFont_0(l_graphics);
@@ -107,14 +106,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_adjustedFontHeight := jr_d2i(jd((0.0 - jf((jd((jf(jl2d(\TextAnimation__uget_fontHeight\(this))) * jf(jd(2.00)))))))));
-    jtmp2 := this;
+    l_adjustedFontHeight := jr_d2i(jd(0.0 - jf((jd((jf(jl2d(\TextAnimation__uget_fontHeight\(this))) * jf(jd(2.00))))))));
     if jt(jm_isJOGL_0(\SWTJOGLProcessor__s_getInstance_0\)) then
-        jtmp1 := l_adjustedFontHeight;
+        jtmp_N76857 := l_adjustedFontHeight;
     else
-        jtmp1 := 0;
+        jtmp_N76857 := 0;
     end if;
-    jdisc := \TextAnimation__uset_offsetY\(jtmp2, jtmp1);
+    jdisc := \TextAnimation__uset_offsetY\(this, jtmp_N76857);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -136,7 +134,7 @@ impure function \TextAnimation__m_nextFrame_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \TextAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \TextAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -145,17 +143,17 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_process_1__hO\(\TextAnimation__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\TextAnimation__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXYNoUpdate_3__hOII\(this, l_graphics, l_x, l_y);
+    jdisc := \jm_paintXYNoUpdate_3__hOII__xGraphics_int_int\(this, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \TextAnimation__m_paintXYNoUpdate_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -176,7 +174,7 @@ begin
     jfirst_N77363 := true;
     loop
         if (not jfirst_N77363) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N77363 := false;
         if (not (l_index < l_size)) then
@@ -192,7 +190,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TextAnimation__m_setTextWithOnMeasure_2__pSO\(this : jl; p_text : jl; p_textChangeListener : jl) return jl is
+impure function \TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener\(this : jl; p_text : jl; p_textChangeListener : jl) return jl is
     variable l_text : jl;
     variable l_textChangeListener : jl;
     variable jdisc : jl;
@@ -246,7 +244,7 @@ begin
             if (l_index < 0) then
                 exit;
             end if;
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end loop;
         if (jexc /= 0) then
             return 0;
@@ -265,7 +263,7 @@ begin
         jfirst_N78436 := true;
         loop
             if (not jfirst_N78436) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N78436 := false;
             if (not (l_index < l_size)) then

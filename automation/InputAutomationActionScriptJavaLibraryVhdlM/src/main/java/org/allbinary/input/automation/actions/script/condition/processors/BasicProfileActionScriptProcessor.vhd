@@ -80,13 +80,13 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicProfileActionScriptProcessor__m_actionPerformed_1__pO\(this : jl; p_actionEvent : jl) return jl is
+impure function \BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_actionEvent : jl) return jl is
     variable l_actionEvent : jl;
     variable jdisc : jl;
     variable l_profileActionScriptConditionInterface : jl;
 begin
     l_actionEvent := p_actionEvent;
-    jdisc := \ProfileActionScriptItem__m_actionPerformed_1__hO\(this, l_actionEvent);
+    jdisc := \ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent\(this, l_actionEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -96,7 +96,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_removeProcessor_1__hO\(l_profileActionScriptConditionInterface, this);
+            jdisc := \jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface\(l_profileActionScriptConditionInterface, this);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -108,7 +108,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicProfileActionScriptProcessor__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
 begin

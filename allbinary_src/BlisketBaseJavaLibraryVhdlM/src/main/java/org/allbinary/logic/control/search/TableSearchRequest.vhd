@@ -74,7 +74,7 @@ begin
     jdisc := \TableSearchRequest__uset_keywords\(this, l_value);
     return 0;
 end function;
-impure function \TableSearchRequest__m_setParams_1__pO\(this : jl; p_searchParams : jl) return jl is
+impure function \TableSearchRequest__m_setParams_1__pO__xSearchParams\(this : jl; p_searchParams : jl) return jl is
     variable l_searchParams : jl;
     variable jdisc : jl;
 begin
@@ -136,7 +136,7 @@ begin
     return \TableSearchRequest__uget_contentType\(this);
     return 0;
 end function;
-impure function \TableSearchRequest__m_getFileBaseNameNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

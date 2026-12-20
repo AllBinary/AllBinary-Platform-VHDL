@@ -98,7 +98,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_insert_1__hO\(\UniqueIdGenerator__uget_idGeneratorEntity\(this), l_vector);
+        jdisc := \jm_insert_1__hO__xBasicArrayList\(\UniqueIdGenerator__uget_idGeneratorEntity\(this), l_vector);
         if (jexc /= 0) then
             exit;
         end if;
@@ -149,7 +149,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_2__hSO\(\UniqueIdGenerator__uget_idGeneratorEntity\(this), \UniqueIdGenerator__uget_name\(this), l_newValue);
+        jdisc := \jm_update_2__hSO__xString_Long\(\UniqueIdGenerator__uget_idGeneratorEntity\(this), \UniqueIdGenerator__uget_name\(this), l_newValue);
         if (jexc /= 0) then
             exit;
         end if;

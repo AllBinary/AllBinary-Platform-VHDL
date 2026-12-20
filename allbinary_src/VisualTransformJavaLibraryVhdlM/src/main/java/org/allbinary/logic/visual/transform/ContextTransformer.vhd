@@ -42,7 +42,7 @@ begin
         return 0;
     end if;
     jdisc := \ContextTransformer__initFields\(this);
-    jdisc := \jm_setURIResolver_1__hO\(this, \ContextUriResolver__new_1\(jm_getURIResolver_0(this)));
+    jdisc := \jm_setURIResolver_1__hO__xURIResolver\(this, \ContextUriResolver__new_1\(jm_getURIResolver_0(this)));
     if (jexc /= 0) then
         return 0;
     end if;

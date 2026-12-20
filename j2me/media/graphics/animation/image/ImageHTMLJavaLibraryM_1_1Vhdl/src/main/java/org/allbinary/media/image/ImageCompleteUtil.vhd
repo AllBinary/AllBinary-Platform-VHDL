@@ -83,7 +83,7 @@ begin
     return \ImageCompleteUtil__sget_instance\;
     return 0;
 end function;
-impure function \ImageCompleteUtil__m_waitForImage_2__pOS\(this : jl; p_image : jl; p_name : jl) return jl is
+impure function \ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String\(this : jl; p_image : jl; p_name : jl) return jl is
     variable l_image : jl;
     variable l_name : jl;
 begin
@@ -91,7 +91,7 @@ begin
     l_name := p_name;
     return 0;
 end function;
-impure function \ImageCompleteUtil__m_isReady_3__pOSO\(this : jl; p_image : jl; p_name : jl; p_timeDelayHelper : jl) return jl is
+impure function \ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper\(this : jl; p_image : jl; p_name : jl; p_timeDelayHelper : jl) return jl is
     variable l_image : jl;
     variable l_name : jl;
     variable l_timeDelayHelper : jl;

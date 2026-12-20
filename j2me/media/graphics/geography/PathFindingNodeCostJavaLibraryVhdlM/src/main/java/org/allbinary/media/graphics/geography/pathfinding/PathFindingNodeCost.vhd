@@ -97,7 +97,7 @@ begin
     return \PathFindingNodeCost__uget_pathFindingNodeCostInfoP\(this);
     return 0;
 end function;
-impure function \PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO\(this : jl; p_pathFindingNodeCostInfo : jl) return jl is
+impure function \PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo\(this : jl; p_pathFindingNodeCostInfo : jl) return jl is
     variable l_pathFindingNodeCostInfo : jl;
     variable jdisc : jl;
 begin
@@ -105,7 +105,7 @@ begin
     jdisc := \PathFindingNodeCost__uset_pathFindingNodeCostInfoP\(this, l_pathFindingNodeCostInfo);
     return 0;
 end function;
-impure function \PathFindingNodeCost__m_compareTo_1__pO\(this : jl; p_pathFindingNodeCost : jl) return jl is
+impure function \PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost\(this : jl; p_pathFindingNodeCost : jl) return jl is
     variable l_pathFindingNodeCost : jl;
 begin
     l_pathFindingNodeCost := p_pathFindingNodeCost;

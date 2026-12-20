@@ -149,12 +149,12 @@ begin
 end function;
 impure function \AndroidSystemProperties__m_getNetworkType_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \AndroidSystemProperties__m_getPhoneType_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \AndroidSystemProperties__m_getBoard_0\(this : jl) return jl is

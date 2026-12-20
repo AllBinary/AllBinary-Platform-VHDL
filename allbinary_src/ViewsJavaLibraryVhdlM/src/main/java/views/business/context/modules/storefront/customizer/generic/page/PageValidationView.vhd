@@ -74,7 +74,7 @@ impure function \PageValidationView__m_isValid_0\(this : jl) return jl is
     variable l_allViewsToBeModifiedVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75764 : boolean;
+    variable jfirst_N77062 : boolean;
     variable l_transformInfoInterface : jl;
     variable l_viewNameOfViewToBeModified : jl;
     variable l_stringBuffer : jl;
@@ -118,12 +118,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N75764 := true;
+        jfirst_N77062 := true;
         loop
-            if (not jfirst_N75764) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N77062) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N75764 := false;
+            jfirst_N77062 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -218,11 +218,11 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hU\(l_document, \jm_toXmlNode_1__hO\(l_pageValidation, l_document));
+                jdisc := \jm_appendChild_1__hU\(l_document, \jm_toXmlNode_1__hO__xDocument\(l_pageValidation, l_document));
                 if (jexc /= 0) then
                     exit;
                 end if;
-                l_documentString := \XmlDocumentHelper__s_toString_1__hO\(l_document);
+                l_documentString := \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -256,7 +256,7 @@ begin
                         exit;
                     end if;
                 end if;
-                jdisc := \jm_write_2__hOS\(\CustomizerUtil__s_getInstance_0\, l_specifiedTransformInfoInterface, l_documentString);
+                jdisc := \jm_write_2__hOS__xTransformInfoInterface_String\(\CustomizerUtil__s_getInstance_0\, l_specifiedTransformInfoInterface, l_documentString);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -292,7 +292,7 @@ impure function \PageValidationView__m_validationInfo_0\(this : jl) return jl is
     variable l_allViewsToBeModifiedVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N78122 : boolean;
+    variable jfirst_N79420 : boolean;
     variable l_transformInfoInterface : jl;
     variable l_viewNameOfViewToBeModified : jl;
     variable l_specifiedTransformInfoInterface : jl;
@@ -328,12 +328,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N78122 := true;
+        jfirst_N79420 := true;
         loop
-            if (not jfirst_N78122) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N79420) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N78122 := false;
+            jfirst_N79420 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -414,7 +414,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PageValidationView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \PageValidationView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

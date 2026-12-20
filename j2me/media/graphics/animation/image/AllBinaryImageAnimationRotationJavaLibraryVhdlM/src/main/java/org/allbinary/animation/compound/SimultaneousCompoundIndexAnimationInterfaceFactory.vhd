@@ -77,7 +77,7 @@ begin
     jfirst_N67747 := true;
     loop
         if (not jfirst_N67747) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67747 := false;
         if (not (l_index < l_size)) then
@@ -91,10 +91,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getOrCreate_1__hA\(this, l_animationInterfaceArray);
+    return \jm_getOrCreate_1__hA__xIndexedAnimationA\(this, l_animationInterfaceArray);
     return 0;
 end function;
-impure function \SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA\(this : jl; p_animationInterfaceArray : jl) return jl is
+impure function \SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA\(this : jl; p_animationInterfaceArray : jl) return jl is
     variable l_animationInterfaceArray : jl;
 begin
     l_animationInterfaceArray := p_animationInterfaceArray;
@@ -106,7 +106,7 @@ begin
     return \SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray\(this);
     return 0;
 end function;
-impure function \SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

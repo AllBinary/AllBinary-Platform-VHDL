@@ -77,7 +77,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AnalogControllerHelper__m_right_2__pOI\(this : jl; p_collidableDestroyableDamageableLayer : jl; p_xAnalogValue : jl) return jl is
+impure function \AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int\(this : jl; p_collidableDestroyableDamageableLayer : jl; p_xAnalogValue : jl) return jl is
     variable l_collidableDestroyableDamageableLayer : jl;
     variable l_xAnalogValue : jl;
     variable jdisc : jl;
@@ -93,7 +93,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AnalogControllerHelper__m_left_2__pOI\(this : jl; p_collidableDestroyableDamageableLayer : jl; p_xAnalogValue : jl) return jl is
+impure function \AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int\(this : jl; p_collidableDestroyableDamageableLayer : jl; p_xAnalogValue : jl) return jl is
     variable l_collidableDestroyableDamageableLayer : jl;
     variable l_xAnalogValue : jl;
     variable jdisc : jl;
@@ -109,7 +109,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AnalogControllerHelper__m_up_2__pOI\(this : jl; p_collidableDestroyableDamageableLayer : jl; p_xAnalogValue : jl) return jl is
+impure function \AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int\(this : jl; p_collidableDestroyableDamageableLayer : jl; p_xAnalogValue : jl) return jl is
     variable l_collidableDestroyableDamageableLayer : jl;
     variable l_xAnalogValue : jl;
     variable jdisc : jl;
@@ -125,7 +125,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AnalogControllerHelper__m_down_2__pOI\(this : jl; p_collidableDestroyableDamageableLayer : jl; p_xAnalogValue : jl) return jl is
+impure function \AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int\(this : jl; p_collidableDestroyableDamageableLayer : jl; p_xAnalogValue : jl) return jl is
     variable l_collidableDestroyableDamageableLayer : jl;
     variable l_xAnalogValue : jl;
     variable jdisc : jl;

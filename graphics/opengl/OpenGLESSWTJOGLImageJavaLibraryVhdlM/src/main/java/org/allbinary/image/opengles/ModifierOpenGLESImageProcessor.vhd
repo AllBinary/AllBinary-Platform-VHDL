@@ -73,7 +73,7 @@ begin
     return \ModifierOpenGLESImageProcessor__sget_instanceC\;
     return 0;
 end function;
-impure function \ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD\(this : jl; p_gl : jl; p_red : jl; p_green : jl; p_blue : jl; p_alpha : jl) return jl is
+impure function \ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float\(this : jl; p_gl : jl; p_red : jl; p_green : jl; p_blue : jl; p_alpha : jl) return jl is
     variable l_gl : jl;
     variable l_red : jl;
     variable l_green : jl;

@@ -192,7 +192,7 @@ impure function \LoggingInitInfo__s_getTypeList_0\ return jl is
     variable l_allLogTypeVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N67701 : boolean;
+    variable jfirst_N67803 : boolean;
     variable l_logConfigInfo : jl;
     variable l_logTypeVector : jl;
 begin
@@ -210,12 +210,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N67701 := true;
+    jfirst_N67803 := true;
     loop
-        if (not jfirst_N67701) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N67803) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N67701 := false;
+        jfirst_N67803 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -228,7 +228,7 @@ begin
             exit;
         end if;
         if jt(jm_isEnabled_0(l_logConfigInfo)) then
-            jdisc := \jm_addAllList_1__hO\(l_allLogTypeVector, l_logTypeVector);
+            jdisc := \jm_addAllList_1__hO__xBasicArrayList\(l_allLogTypeVector, l_logTypeVector);
             if (jexc /= 0) then
                 exit;
             end if;

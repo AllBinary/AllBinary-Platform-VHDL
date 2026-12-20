@@ -58,7 +58,7 @@ begin
     l_password := p_password;
     return 0;
 end function;
-impure function \XmlRpcClient__m_execute_2__pSO\(this : jl; p_method : jl; p_params : jl) return jl is
+impure function \XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList\(this : jl; p_method : jl; p_params : jl) return jl is
     variable l_method : jl;
     variable l_params : jl;
 begin
@@ -67,7 +67,7 @@ begin
     return jgetf_NULL_OBJECT(\NullUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \XmlRpcClient__m_executeWithCrypt_3__pSOO\(this : jl; p_method : jl; p_params : jl; p_cryptInterface : jl) return jl is
+impure function \XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface\(this : jl; p_method : jl; p_params : jl; p_cryptInterface : jl) return jl is
     variable l_method : jl;
     variable l_params : jl;
     variable l_cryptInterface : jl;

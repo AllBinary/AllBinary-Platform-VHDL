@@ -16,7 +16,7 @@ end function;
 impure function \TempExplosionWeaponLayer__initFields\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \TempExplosionWeaponLayer__uset_weaponProperties\(this, \WeaponProperties__new_5\(((-1)), ((-1)), 0, 1000, jr_i16(0)));
+    jdisc := \TempExplosionWeaponLayer__uset_weaponProperties\(this, \WeaponProperties__new_5\((-1), (-1), 0, 1000, jr_i16(0)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -41,7 +41,7 @@ begin
     l_rectangle := p_rectangle;
     l_viewPosition := p_viewPosition;
     l_timeDelay := p_timeDelay;
-    jdisc := \SimpleWeaponLayer__init_8\(this, l_name, \RemoteInfo__sget_REMOTE_INFO\, ((-1)), l_movement, l_animationInterface, \SimpleWeaponLayer__s_createDestroyed_0\, l_rectangle, l_viewPosition);
+    jdisc := \SimpleWeaponLayer__init_8\(this, l_name, \RemoteInfo__sget_REMOTE_INFO\, (-1), l_movement, l_animationInterface, \SimpleWeaponLayer__s_createDestroyed_0\, l_rectangle, l_viewPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TempExplosionWeaponLayer__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -76,7 +76,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \SimpleWeaponLayer__m_processTick_1__hO\(this, l_allBinaryLayerManager);
+    jdisc := \SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;

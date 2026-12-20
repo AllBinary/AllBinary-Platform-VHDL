@@ -54,17 +54,17 @@ begin
     end if;
     return this;
 end function;
-impure function \ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO\(this : jl; p_file : jl) return jl is
+impure function \ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
 begin
     l_file := p_file;
     if (jm_size_0(jm_getFilterStringBasicArrayList_0(this)) = 0) then
         return 1;
     end if;
-    return \BooleanFileVisitor__m_visit_1__hO\(this, l_file);
+    return \BooleanFileVisitor__m_visit_1__hO__xAbFile\(this, l_file);
     return 0;
 end function;
-impure function \ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS\(this : jl; p_file : jl; p_fileNameString : jl) return jl is
+impure function \ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String\(this : jl; p_file : jl; p_fileNameString : jl) return jl is
     variable l_file : jl;
     variable l_fileNameString : jl;
     variable l_fileNameAndExtension : jl;

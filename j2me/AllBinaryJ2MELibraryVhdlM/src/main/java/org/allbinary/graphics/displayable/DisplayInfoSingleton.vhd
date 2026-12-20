@@ -198,7 +198,7 @@ begin
     jfirst_N78942 := true;
     loop
         if (not jfirst_N78942) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N78942 := false;
         if (not (l_index < l_size)) then
@@ -470,7 +470,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hOOS\(\DisplayInfoSingleton__uget_logUtil\(this), \jm_toStringAppend_1__hO\(this, l_stringMaker), this, \DisplayInfoSingleton__uget_FIRE_METHOD_NAME\(this));
+    jdisc := \jm_putF_3__hOOS\(\DisplayInfoSingleton__uget_logUtil\(this), \jm_toStringAppend_1__hO__xStringMaker\(this, l_stringMaker), this, \DisplayInfoSingleton__uget_FIRE_METHOD_NAME\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -551,7 +551,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DisplayInfoSingleton__m_update_2__pOS\(this : jl; p_displayable : jl; p_reason : jl) return jl is
+impure function \DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String\(this : jl; p_displayable : jl; p_reason : jl) return jl is
     variable l_displayable : jl;
     variable l_reason : jl;
     variable l_aLastWidth : jl;
@@ -730,14 +730,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_toStringAppend_1__hO\(this, l_stringBuffer);
+    return \jm_toStringAppend_1__hO__xStringMaker\(this, l_stringBuffer);
     return 0;
 end function;
-impure function \DisplayInfoSingleton__m_toStringAppend_1__pO\(this : jl; p_stringBuffer : jl) return jl is
+impure function \DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker\(this : jl; p_stringBuffer : jl) return jl is
     variable l_stringBuffer : jl;
     variable jdisc : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N88225 : jl;
+    variable jtmp_N88235 : jl;
 begin
     l_stringBuffer := p_stringBuffer;
     jdisc := \jm_append_1__hS\(l_stringBuffer, \DisplayInfoSingleton__uget_DISPLAY_INFO\(this));
@@ -840,13 +840,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jtmp2 := l_stringBuffer;
+    jtmp_N88225 := l_stringBuffer;
     if jt(jm_isPortrait_0(this)) then
-        jtmp1 := \DisplayInfoSingleton__uget_PORTRAIT\(this);
+        jtmp_N88235 := \DisplayInfoSingleton__uget_PORTRAIT\(this);
     else
-        jtmp1 := \DisplayInfoSingleton__uget_LANDSCAPE\(this);
+        jtmp_N88235 := \DisplayInfoSingleton__uget_LANDSCAPE\(this);
     end if;
-    jdisc := jm_append_1(jtmp2, jr_strOf(jtmp1));
+    jdisc := jm_append_1(jtmp_N88225, jr_strOf(jtmp_N88235));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -928,7 +928,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \DisplayInfoSingleton__m_setScalableListener_1__pO\(this : jl; p_scalableListener : jl) return jl is
+impure function \DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable\(this : jl; p_scalableListener : jl) return jl is
     variable l_scalableListener : jl;
     variable jdisc : jl;
 begin

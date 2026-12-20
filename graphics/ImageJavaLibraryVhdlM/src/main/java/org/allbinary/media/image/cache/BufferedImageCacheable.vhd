@@ -42,7 +42,7 @@ begin
     end if;
     jdisc := \BufferedImageCacheable__initFields\(this);
     jdisc := \BufferedImageCacheable__uset_key\(this, l_key);
-    jdisc := \jm_setBufferedImage_1__hO\(this, \BufferedImage__new_3\(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key)));
+    jdisc := \jm_setBufferedImage_1__hO__xBufferedImage\(this, \BufferedImage__new_3\(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -70,7 +70,7 @@ begin
     return \BufferedImageCacheable__uget_bufferedImage\(this);
     return 0;
 end function;
-impure function \BufferedImageCacheable__m_setBufferedImage_1__pO\(this : jl; p_bufferedImage : jl) return jl is
+impure function \BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage\(this : jl; p_bufferedImage : jl) return jl is
     variable l_bufferedImage : jl;
     variable jdisc : jl;
 begin

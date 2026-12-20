@@ -72,7 +72,7 @@ begin
     return \ImageModifierUtil__new_0\;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setColor_4__pOOIO\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
+impure function \ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
     variable l_unusedOriginalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -84,7 +84,7 @@ begin
     l_basicColor := p_basicColor;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_changeColor_4__pOOIO\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
+impure function \ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor\(this : jl; p_unusedOriginalImage : jl; p_image : jl; p_imageIndex : jl; p_basicColor : jl) return jl is
     variable l_unusedOriginalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -96,7 +96,7 @@ begin
     l_basicColor := p_basicColor;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setAlpha_4__pOOII\(this : jl; p_originalImage : jl; p_image : jl; p_imageIndex : jl; p_alpha : jl) return jl is
+impure function \ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int\(this : jl; p_originalImage : jl; p_image : jl; p_imageIndex : jl; p_alpha : jl) return jl is
     variable l_originalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -111,13 +111,13 @@ begin
     l_alpha := p_alpha;
     l_alphaF := jd2f(jl2d(l_alpha));
     l_alphaFloat := jd2f(jd((jf(l_alphaF) / jf(jd(255.0)))));
-    jdisc := \jm_setAlphaF_4__hOOID\(this, l_originalImage, l_image, l_imageIndex, l_alphaFloat);
+    jdisc := \jm_setAlphaF_4__hOOID__xImage_Image_int_float\(this, l_originalImage, l_image, l_imageIndex, l_alphaFloat);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setAlphaF_4__pOOID\(this : jl; p_originalImage : jl; p_image : jl; p_imageIndex : jl; p_alpha : jl) return jl is
+impure function \ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float\(this : jl; p_originalImage : jl; p_image : jl; p_imageIndex : jl; p_alpha : jl) return jl is
     variable l_originalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -133,14 +133,14 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setAlpha2_4__hOOID\(this, l_originalImage, l_image, l_imageIndex, l_alpha);
+        jdisc := \jm_setAlpha2_4__hOOID__xImage_Image_int_float\(this, l_originalImage, l_image, l_imageIndex, l_alpha);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setAlpha2_4__pOOID\(this : jl; p_originalImage : jl; p_image : jl; p_imageIndex : jl; p_alpha : jl) return jl is
+impure function \ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float\(this : jl; p_originalImage : jl; p_image : jl; p_imageIndex : jl; p_alpha : jl) return jl is
     variable l_originalImage : jl;
     variable l_image : jl;
     variable l_imageIndex : jl;
@@ -176,13 +176,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawImage_3__hOII\(l_canvas, l_originalPlaynImage, 0, 0);
+    jdisc := \jm_drawImage_3__hOII__xImage_int_int\(l_canvas, l_originalPlaynImage, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_setAlpha3_2__pOD\(this : jl; p_image : jl; p_alpha : jl) return jl is
+impure function \ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float\(this : jl; p_image : jl; p_alpha : jl) return jl is
     variable l_image : jl;
     variable l_alpha : jl;
     variable l_alphaF : jl;
@@ -211,13 +211,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_getImageArray_1__pA\(this : jl; p_originalImageArray : jl) return jl is
+impure function \ImageModifierUtil__m_getImageArray_1__pA__xImageA\(this : jl; p_originalImageArray : jl) return jl is
     variable l_originalImageArray : jl;
     variable l_size : jl;
     variable jdisc : jl;
     variable l_imageArray : jl;
     variable l_index : jl;
-    variable jfirst_N79743 : boolean;
+    variable jfirst_N79848 : boolean;
 begin
     l_originalImageArray := p_originalImageArray;
     l_size := jr_alen(l_originalImageArray);
@@ -230,12 +230,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N79743 := true;
+    jfirst_N79848 := true;
     loop
-        if (not jfirst_N79743) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79848) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79743 := false;
+        jfirst_N79848 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -254,7 +254,7 @@ begin
     return l_imageArray;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_handleImage_3__pAIO\(this : jl; p_imageArray : jl; p_index : jl; p_image : jl) return jl is
+impure function \ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image\(this : jl; p_imageArray : jl; p_index : jl; p_image : jl) return jl is
     variable l_imageArray : jl;
     variable l_index : jl;
     variable l_image : jl;
@@ -271,7 +271,7 @@ begin
     end if;
     if (l_image3 /= 0) then
         if ((jt(jm_isReady_0(l_image3)) or (jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0)) or (jm_getName_0(l_image) = jgetf_FROM_DATA(\ImageModifierUtil__uget_resourceCallbackStrings\(this)))) then
-            jdisc := \jm_copy_4__hAIOO\(this, l_imageArray, l_index, l_image, l_image3);
+            jdisc := \jm_copy_4__hAIOO__xImageA_int_Image_Image\(this, l_imageArray, l_index, l_image, l_image3);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -280,7 +280,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_addCallback_1__hO\(l_image3, l_callback);
+            jdisc := \jm_addCallback_1__hO__xCallback\(l_image3, l_callback);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -293,7 +293,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil__m_copy_4__pAIOO\(this : jl; p_imageArray : jl; p_index : jl; p_image : jl; p_image3 : jl) return jl is
+impure function \ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image\(this : jl; p_imageArray : jl; p_index : jl; p_image : jl; p_image3 : jl) return jl is
     variable l_imageArray : jl;
     variable l_index : jl;
     variable l_image : jl;
@@ -316,7 +316,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_drawImage_4__hOIII\(l_graphics, l_image, 0, 0, \Anchor__sget_TOP_LEFT\);
+        jdisc := \jm_drawImage_4__hOIII__xImage_int_int_int\(l_graphics, l_image, 0, 0, \Anchor__sget_TOP_LEFT\);
         if (jexc /= 0) then
             exit;
         end if;
@@ -342,17 +342,17 @@ end function;
 impure function \ImageModifierUtil__m_reset_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N81621 : boolean;
+    variable jfirst_N81726 : boolean;
     variable jdisc : jl;
 begin
     l_size := jr_alen(\ImageModifierUtil__uget_alphaArray\(this));
     l_index := 0;
-    jfirst_N81621 := true;
+    jfirst_N81726 := true;
     loop
-        if (not jfirst_N81621) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N81726) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N81621 := false;
+        jfirst_N81726 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -397,7 +397,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageModifierUtil_1__m_onSuccess_1__pO\(this : jl; p_resource : jl) return jl is
+impure function \ImageModifierUtil_1__m_onSuccess_1__pO__xAny\(this : jl; p_resource : jl) return jl is
     variable l_resource : jl;
     variable l_logUtil : jl;
     variable jdisc : jl;
@@ -411,13 +411,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ImageModifierUtil_1__u_copy_4__hAIOO\(this, \ImageModifierUtil_1__uget_c_imageArray\(this), \ImageModifierUtil_1__uget_c_index\(this), \ImageModifierUtil_1__uget_c_image\(this), \ImageModifierUtil_1__uget_c_image3\(this));
+    jdisc := \ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_Image\(this, \ImageModifierUtil_1__uget_c_imageArray\(this), \ImageModifierUtil_1__uget_c_index\(this), \ImageModifierUtil_1__uget_c_image\(this), \ImageModifierUtil_1__uget_c_image3\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ImageModifierUtil_1__m_onFailure_1__pO\(this : jl; p_e : jl) return jl is
+impure function \ImageModifierUtil_1__m_onFailure_1__pO__xThrowable\(this : jl; p_e : jl) return jl is
     variable l_e : jl;
     variable l_logUtil : jl;
     variable jdisc : jl;

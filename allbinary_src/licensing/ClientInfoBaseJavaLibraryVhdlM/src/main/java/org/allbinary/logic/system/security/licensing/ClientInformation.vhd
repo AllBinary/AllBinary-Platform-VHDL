@@ -191,7 +191,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_hardwareInterface := \jm_getInstance_1__hO\(\SystemHardwareFactory__s_getInstance_0\, l_genericOperatingSystem);
+    l_hardwareInterface := \jm_getInstance_1__hO__xGenericOperatingSystem\(\SystemHardwareFactory__s_getInstance_0\, l_genericOperatingSystem);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -217,15 +217,15 @@ begin
     end if;
     return 0;
 end function;
-impure function \ClientInformation__m_isLargerOrDifferentServerList_1__pO\(this : jl; p_list : jl) return jl is
+impure function \ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_currentSize : jl;
     variable l_index : jl;
-    variable jfirst_N89900 : boolean;
+    variable jfirst_N89949 : boolean;
     variable l_newServerName : jl;
     variable l_index2 : jl;
-    variable jfirst_N89982 : boolean;
+    variable jfirst_N90031 : boolean;
     variable l_nextOldServerName : jl;
 begin
     l_list := p_list;
@@ -241,12 +241,12 @@ begin
         return 1;
     end if;
     l_index := l_size;
-    jfirst_N89900 := true;
+    jfirst_N89949 := true;
     loop
-        if (not jfirst_N89900) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N89949) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N89900 := false;
+        jfirst_N89949 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -255,12 +255,12 @@ begin
             exit;
         end if;
         l_index2 := l_currentSize;
-        jfirst_N89982 := true;
+        jfirst_N90031 := true;
         loop
-            if (not jfirst_N89982) then
-                l_index2 := ji((l_index2 - 1));
+            if (not jfirst_N90031) then
+                l_index2 := ji(l_index2 - 1);
             end if;
-            jfirst_N89982 := false;
+            jfirst_N90031 := false;
             if (not (l_index2 >= 0)) then
                 exit;
             end if;
@@ -295,7 +295,7 @@ begin
     return \ClientInformation__uget_hardSale\(this);
     return 0;
 end function;
-impure function \ClientInformation__m_setOperatingSystemInterface_1__pO\(this : jl; p_operatingSystemInterface : jl) return jl is
+impure function \ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem\(this : jl; p_operatingSystemInterface : jl) return jl is
     variable l_operatingSystemInterface : jl;
     variable jdisc : jl;
 begin
@@ -311,7 +311,7 @@ begin
     jdisc := \ClientInformation__uset_licenseId\(this, l_licenseId);
     return 0;
 end function;
-impure function \ClientInformation__m_setLicenseServers_1__pO\(this : jl; p_licenseServers : jl) return jl is
+impure function \ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList\(this : jl; p_licenseServers : jl) return jl is
     variable l_licenseServers : jl;
     variable jdisc : jl;
 begin

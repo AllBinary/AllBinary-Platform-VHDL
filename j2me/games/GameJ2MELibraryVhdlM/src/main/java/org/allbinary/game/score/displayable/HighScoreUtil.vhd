@@ -104,7 +104,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HighScoreUtil__m_setHighScoresArray_1__pA\(this : jl; p_highScoresArray : jl) return jl is
+impure function \HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA\(this : jl; p_highScoresArray : jl) return jl is
     variable l_highScoresArray : jl;
     variable jdisc : jl;
 begin
@@ -138,7 +138,7 @@ impure function \HighScoreUtil__m_saveHighScore_0\(this : jl) return jl is
     variable l_highScores : jl;
     variable l_highScoresAsString : jl;
     variable l_index : jl;
-    variable jfirst_N80081 : boolean;
+    variable jfirst_N80167 : boolean;
 begin
     jdisc := \jm_putF_3__hSOS\(\HighScoreUtil__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_START(\HighScoreUtil__uget_commonStrings\(this))), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, \HighScoreUtil__uget_highScore\(this)))), this, jr_str("saveHighScore"));
     if (jexc /= 0) then
@@ -159,12 +159,12 @@ begin
     l_highScores := 0;
     l_highScoresAsString := 0;
     l_index := 0;
-    jfirst_N80081 := true;
+    jfirst_N80167 := true;
     loop
-        if (not jfirst_N80081) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N80167) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N80081 := false;
+        jfirst_N80167 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -194,7 +194,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoreUtil__m_submit_1__pO\(this : jl; p_myCanvas : jl) return jl is
+impure function \HighScoreUtil__m_submit_1__pO__xMyCanvas\(this : jl; p_myCanvas : jl) return jl is
     variable l_myCanvas : jl;
     variable l_commandListener : jl;
     variable jdisc : jl;

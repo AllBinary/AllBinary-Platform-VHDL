@@ -86,7 +86,7 @@ impure function \FinalPositionRaceTrackFactory__s_getInstance_0\ return jl is
     variable jdisc : jl;
 begin
     jdisc := \FinalPositionRaceTrackFactory__clinit\;
-    return ji((\FinalPositionRaceTrackFactory__sset_index\(ji((\FinalPositionRaceTrackFactory__sget_index\ + 1))) - 1));
+    return ji(\FinalPositionRaceTrackFactory__sset_index\(ji(\FinalPositionRaceTrackFactory__sget_index\ + 1)) - 1);
     return 0;
 end function;
 impure function \FinalPositionRaceTrackFactory__s_reset_0\ return jl is

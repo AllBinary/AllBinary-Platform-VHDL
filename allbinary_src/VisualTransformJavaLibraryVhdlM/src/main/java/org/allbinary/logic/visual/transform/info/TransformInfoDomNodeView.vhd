@@ -130,7 +130,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoDomNodeView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_transformInfoData : jl;
     variable l_subViewNode : jl;
@@ -160,7 +160,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setNamedItem_1__hO\(l_componentNodeAttributes, l_viewNameAttr);
+    jdisc := \jm_setNamedItem_1__hO__xAttr\(l_componentNodeAttributes, l_viewNameAttr);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -173,7 +173,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setNamedItem_1__hO\(l_componentNodeAttributes, l_mappedNameAttr);
+        jdisc := \jm_setNamedItem_1__hO__xAttr\(l_componentNodeAttributes, l_mappedNameAttr);
         if (jexc /= 0) then
             return 0;
         end if;

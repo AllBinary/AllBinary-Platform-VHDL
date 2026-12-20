@@ -85,22 +85,22 @@ begin
     end if;
     return this;
 end function;
-impure function \AffiliateUser__m_validateSession_1__pO\(this : jl; p_weblisketSession : jl) return jl is
+impure function \AffiliateUser__m_validateSession_1__pO__xWeblisketSessionInterface\(this : jl; p_weblisketSession : jl) return jl is
     variable l_weblisketSession : jl;
     variable jdisc : jl;
 begin
     l_weblisketSession := p_weblisketSession;
-    jdisc := \User__m_validateSession_1__hO\(this, l_weblisketSession);
+    jdisc := \User__m_validateSession_1__hO__xWeblisketSessionInterface\(this, l_weblisketSession);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_updateSession_1__hO\(this, l_weblisketSession);
+    jdisc := \jm_updateSession_1__hO__xWeblisketSessionInterface\(this, l_weblisketSession);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AffiliateUser__m_updateSession_1__pO\(this : jl; p_weblisketSession : jl) return jl is
+impure function \AffiliateUser__m_updateSession_1__pO__xWeblisketSessionInterface\(this : jl; p_weblisketSession : jl) return jl is
     variable l_weblisketSession : jl;
     variable jdisc : jl;
 begin

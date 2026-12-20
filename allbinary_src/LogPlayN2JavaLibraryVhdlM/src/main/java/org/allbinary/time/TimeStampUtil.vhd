@@ -86,7 +86,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_format_1__hO\(l_simpleDataFormat, l_date);
+    return \jm_format_1__hO__xDate\(l_simpleDataFormat, l_date);
     return 0;
 end function;
 

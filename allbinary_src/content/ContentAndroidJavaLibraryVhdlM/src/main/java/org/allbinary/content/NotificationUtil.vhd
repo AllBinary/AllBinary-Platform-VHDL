@@ -97,7 +97,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NotificationUtil__m_notify_3__pOSS\(this : jl; p_command : jl; p_resource : jl; p_message : jl) return jl is
+impure function \NotificationUtil__m_notify_3__pOSS__xCommand_String_String\(this : jl; p_command : jl; p_resource : jl; p_message : jl) return jl is
     variable l_command : jl;
     variable l_resource : jl;
     variable l_message : jl;
@@ -106,9 +106,9 @@ impure function \NotificationUtil__m_notify_3__pOSS\(this : jl; p_command : jl; 
     variable l_integer : jl;
     variable l_FLAG_IMMUTABLE : jl;
     variable l_SDK_VERSION : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
-    variable jtmp3 : jl;
+    variable jtmp_N72761 : jl;
+    variable jtmp_N72773 : jl;
+    variable jtmp_N72781 : jl;
     variable l_pendingIntent : jl;
     variable l_commonStrings : jl;
     variable jdisc : jl;
@@ -120,7 +120,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_intent := \jm_getIntent_1__hO\(\CommandUriAction__s_getInstance_0\, l_command);
+    l_intent := \jm_getIntent_1__hO__xCommand\(\CommandUriAction__s_getInstance_0\, l_command);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -133,14 +133,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jtmp2 := l_context;
-    jtmp3 := l_intent;
+    jtmp_N72761 := l_context;
+    jtmp_N72773 := l_intent;
     if (l_SDK_VERSION > 22) then
-        jtmp1 := l_FLAG_IMMUTABLE;
+        jtmp_N72781 := l_FLAG_IMMUTABLE;
     else
-        jtmp1 := 0;
+        jtmp_N72781 := 0;
     end if;
-    l_pendingIntent := \PendingIntent__s_getActivity_4__hOIOI\(jtmp2, 0, jtmp3, jtmp1);
+    l_pendingIntent := \PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int\(jtmp_N72761, 0, jtmp_N72773, jtmp_N72781);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -155,7 +155,7 @@ begin
         end if;
         return 0;
     end if;
-    jdisc := \jm_build_5__hOOSOO\(\NotificationUtil__uget_notificationBuilder\(this), l_context, l_command, l_message, l_integer, l_pendingIntent);
+    jdisc := \jm_build_5__hOOSOO__xContext_Command_String_Integer_PendingIntent\(\NotificationUtil__uget_notificationBuilder\(this), l_context, l_command, l_message, l_integer, l_pendingIntent);
     if (jexc /= 0) then
         return 0;
     end if;

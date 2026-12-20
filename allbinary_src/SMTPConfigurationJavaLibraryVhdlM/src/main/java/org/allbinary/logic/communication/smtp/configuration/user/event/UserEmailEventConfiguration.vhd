@@ -82,11 +82,11 @@ begin
         return 0;
     end if;
     jdisc := \UserEmailEventConfiguration__initFields\(this);
-    jdisc := \jm_setName_1__hO\(this, \jm_get_1__hS\(l_hashMap, \UserEmailEventConfigurationData__sget_NAME\));
+    jdisc := \jm_setName_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, \UserEmailEventConfigurationData__sget_NAME\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setEventListenerClassPath_1__hO\(this, \jm_get_1__hS\(l_hashMap, \UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH\));
+    jdisc := \jm_setEventListenerClassPath_1__hO__xString\(this, \jm_get_1__hS\(l_hashMap, \UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH\));
     if (jexc /= 0) then
         return 0;
     end if;

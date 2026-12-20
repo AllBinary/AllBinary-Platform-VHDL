@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PathGenerator__m_init_2__pOI\(this : jl; p_geographicMapInterface : jl; p_totalPaths : jl) return jl is
+impure function \PathGenerator__m_init_2__pOI__xAny_int\(this : jl; p_geographicMapInterface : jl; p_totalPaths : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_totalPaths : jl;
 begin
@@ -82,7 +82,7 @@ begin
     l_totalPaths := p_totalPaths;
     return 0;
 end function;
-impure function \PathGenerator__m_getInstanceNoCache_3__pOOI\(this : jl; p_geographicMapInterface : jl; p_pathFindingInfo : jl; p_totalPaths : jl) return jl is
+impure function \PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int\(this : jl; p_geographicMapInterface : jl; p_pathFindingInfo : jl; p_totalPaths : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_pathFindingInfo : jl;
     variable l_totalPaths : jl;
@@ -91,14 +91,14 @@ begin
     l_geographicMapInterface := p_geographicMapInterface;
     l_pathFindingInfo := p_pathFindingInfo;
     l_totalPaths := p_totalPaths;
-    l_geographicMapCellPositionBasicArrayList := \jm_create_3__hOOI\(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
+    l_geographicMapCellPositionBasicArrayList := \jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int\(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_geographicMapCellPositionBasicArrayList;
     return 0;
 end function;
-impure function \PathGenerator__m_createList_4__pOOOI\(this : jl; p_geographicMapInterface : jl; p_geographicMapCellHistory : jl; p_pathFindingInfo : jl; p_totalPaths : jl) return jl is
+impure function \PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int\(this : jl; p_geographicMapInterface : jl; p_geographicMapCellHistory : jl; p_pathFindingInfo : jl; p_totalPaths : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_geographicMapCellHistory : jl;
     variable l_pathFindingInfo : jl;
@@ -115,7 +115,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathGenerator__m_create_3__pOOI\(this : jl; p_geographicMapInterface : jl; p_pathFindingInfo : jl; p_totalPaths : jl) return jl is
+impure function \PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int\(this : jl; p_geographicMapInterface : jl; p_pathFindingInfo : jl; p_totalPaths : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_pathFindingInfo : jl;
     variable l_totalPaths : jl;
@@ -139,14 +139,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_geographicMapCellPositionBasicArrayList := \jm_searchTotalPath_3__hOOI\(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
+    l_geographicMapCellPositionBasicArrayList := \jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int\(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_geographicMapCellPositionBasicArrayList;
     return 0;
 end function;
-impure function \PathGenerator__m_createN_4__pOOIO\(this : jl; p_geographicMapInterface : jl; p_pathFindingInfo : jl; p_totalPaths : jl; p_multipassState : jl) return jl is
+impure function \PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState\(this : jl; p_geographicMapInterface : jl; p_pathFindingInfo : jl; p_totalPaths : jl; p_multipassState : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_pathFindingInfo : jl;
     variable l_totalPaths : jl;
@@ -172,14 +172,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_geographicMapCellPositionBasicArrayList := \jm_searchTotalPathN_4__hOOIO\(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
+    l_geographicMapCellPositionBasicArrayList := \jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState\(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_geographicMapCellPositionBasicArrayList;
     return 0;
 end function;
-impure function \PathGenerator__m_isValid_2__pOO\(this : jl; p_pathList : jl; p_geographicMapCellHistory : jl) return jl is
+impure function \PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory\(this : jl; p_pathList : jl; p_geographicMapCellHistory : jl) return jl is
     variable l_pathList : jl;
     variable l_geographicMapCellHistory : jl;
     variable jdisc : jl;

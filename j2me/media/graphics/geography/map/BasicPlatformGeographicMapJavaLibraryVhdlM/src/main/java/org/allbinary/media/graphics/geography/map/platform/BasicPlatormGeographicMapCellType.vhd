@@ -84,7 +84,7 @@ begin
     jfirst_N67208 := true;
     loop
         if (not jfirst_N67208) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67208 := false;
         if (not (l_index < l_size)) then
@@ -125,7 +125,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicPlatormGeographicMapCellType__m_isType_1__pO\(this : jl; p_type : jl) return jl is
+impure function \BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType\(this : jl; p_type : jl) return jl is
     variable l_type : jl;
 begin
     l_type := p_type;
@@ -144,7 +144,7 @@ begin
     jfirst_N67657 := true;
     loop
         if (not jfirst_N67657) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67657 := false;
         if (not (l_index < l_size)) then

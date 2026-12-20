@@ -75,12 +75,12 @@ begin
     return \GameMidletStateFactory__uget_currentGameState\(this);
     return 0;
 end function;
-impure function \GameMidletStateFactory__m_setCurrentGameState_1__pO\(this : jl; p_currentGameState : jl) return jl is
+impure function \GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState\(this : jl; p_currentGameState : jl) return jl is
     variable l_currentGameState : jl;
     variable jdisc : jl;
 begin
     l_currentGameState := p_currentGameState;
-    jdisc := \jm_putF_3__hSOS\(\GameMidletStateFactory__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_CURRENT(\CommonLabels__s_getInstance_0\)), jr_str(" GameState: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_currentGameState))), this, jr_str("setCurrentGameState"));
+    jdisc := \jm_putF_3__hSOS\(\GameMidletStateFactory__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_CURRENT(\CommonLabels__s_getInstance_0\)), jr_str(" GameState: ")), \jm_toString_1__hO__xGameState\(\StringUtil__s_getInstance_0\, l_currentGameState))), this, jr_str("setCurrentGameState"));
     if (jexc /= 0) then
         return 0;
     end if;

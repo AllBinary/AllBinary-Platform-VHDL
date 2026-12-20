@@ -120,7 +120,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addThemes_1__hO\(this, l_node);
+    jdisc := \jm_addThemes_1__hO__xNode\(this, l_node);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -161,7 +161,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addThemes_1__hO\(this, l_node);
+    jdisc := \jm_addThemes_1__hO__xNode\(this, l_node);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -184,12 +184,12 @@ begin
     return \StoreThemeCategory__uget_transformInfoInterface\(this);
     return 0;
 end function;
-impure function \StoreThemeCategory__m_addThemes_1__pO\(this : jl; p_node : jl) return jl is
+impure function \StoreThemeCategory__m_addThemes_1__pO__xNode\(this : jl; p_node : jl) return jl is
     variable l_node : jl;
     variable l_themesNode : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N71278 : boolean;
+    variable jfirst_N72576 : boolean;
     variable l_themeNode : jl;
     variable jdisc : jl;
 begin
@@ -203,12 +203,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71278 := true;
+    jfirst_N72576 := true;
     loop
-        if (not jfirst_N71278) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72576) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71278 := false;
+        jfirst_N72576 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -217,7 +217,7 @@ begin
             exit;
         end if;
         if (\jm_compareTo_1__hS\(jm_getNodeName_0(l_themeNode), jgetf_NAME(\ThemeData__s_getInstance_0\)) = 0) then
-            jdisc := \jm_add_1__hO\(\StoreThemeCategory__uget_themeVector\(this), \ThemeValidation__new_2\(this, l_themeNode));
+            jdisc := \jm_add_1__hO__xThemeValidation\(\StoreThemeCategory__uget_themeVector\(this), \ThemeValidation__new_2\(this, l_themeNode));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -228,12 +228,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \StoreThemeCategory__m_addTheme_1__pO\(this : jl; p_themeValidation : jl) return jl is
+impure function \StoreThemeCategory__m_addTheme_1__pO__xThemeValidation\(this : jl; p_themeValidation : jl) return jl is
     variable l_themeValidation : jl;
     variable jdisc : jl;
 begin
     l_themeValidation := p_themeValidation;
-    jdisc := \jm_add_1__hO\(\StoreThemeCategory__uget_themeVector\(this), l_themeValidation);
+    jdisc := \jm_add_1__hO__xThemeValidation\(\StoreThemeCategory__uget_themeVector\(this), l_themeValidation);
     if (jexc /= 0) then
         return 0;
     end if;

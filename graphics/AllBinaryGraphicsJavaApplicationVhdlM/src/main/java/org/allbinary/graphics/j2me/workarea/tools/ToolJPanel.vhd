@@ -132,11 +132,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, \GridLayout__new_2\(17, 1));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(this, \GridLayout__new_2\(17, 1));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_lineJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_lineJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -144,7 +144,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_lineJButton\(this), \ToolJPanel_1__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_lineJButton\(this), \ToolJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -152,7 +152,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_rectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_rectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -160,7 +160,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_rectJButton\(this), \ToolJPanel_2__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_rectJButton\(this), \ToolJPanel_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -168,7 +168,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_arcJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_arcJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -176,7 +176,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_arcJButton\(this), \ToolJPanel_3__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_arcJButton\(this), \ToolJPanel_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -184,7 +184,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_stringJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_stringJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -192,7 +192,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_stringJButton\(this), \ToolJPanel_4__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_stringJButton\(this), \ToolJPanel_4__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -200,7 +200,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_charJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_charJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -208,7 +208,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_charJButton\(this), \ToolJPanel_5__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_charJButton\(this), \ToolJPanel_5__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -216,7 +216,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_roundRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_roundRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -224,7 +224,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_roundRectJButton\(this), \ToolJPanel_6__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_roundRectJButton\(this), \ToolJPanel_6__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -232,7 +232,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_imageJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_imageJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -240,7 +240,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_imageJButton\(this), \ToolJPanel_7__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_imageJButton\(this), \ToolJPanel_7__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -248,7 +248,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_fillArcJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_fillArcJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -256,7 +256,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_fillArcJButton\(this), \ToolJPanel_8__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_fillArcJButton\(this), \ToolJPanel_8__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -264,7 +264,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_fillRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_fillRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -272,7 +272,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_fillRectJButton\(this), \ToolJPanel_9__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_fillRectJButton\(this), \ToolJPanel_9__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -280,7 +280,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_fillRoundRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_fillRoundRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -288,7 +288,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_fillRoundRectJButton\(this), \ToolJPanel_10__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_fillRoundRectJButton\(this), \ToolJPanel_10__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -296,7 +296,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_dottedLineJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_dottedLineJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -304,7 +304,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_dottedLineJButton\(this), \ToolJPanel_11__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_dottedLineJButton\(this), \ToolJPanel_11__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -312,7 +312,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_dottedRectButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_dottedRectButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -320,7 +320,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_dottedRectButton\(this), \ToolJPanel_12__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_dottedRectButton\(this), \ToolJPanel_12__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -328,7 +328,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_dottedArcJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_dottedArcJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -336,7 +336,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_dottedArcJButton\(this), \ToolJPanel_13__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_dottedArcJButton\(this), \ToolJPanel_13__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -344,7 +344,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_dottedFillRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_dottedFillRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -352,7 +352,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_dottedFillRectJButton\(this), \ToolJPanel_14__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_dottedFillRectJButton\(this), \ToolJPanel_14__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -360,7 +360,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_dottedFillArcJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_dottedFillArcJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -368,7 +368,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_dottedFillArcJButton\(this), \ToolJPanel_15__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_dottedFillArcJButton\(this), \ToolJPanel_15__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -376,7 +376,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(\ToolJPanel__uget_dottedFillRountRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
+    jdisc := \jm_setFont_1__hO__xFont\(\ToolJPanel__uget_dottedFillRountRectJButton\(this), \Font__new_3\(jr_str("Dialog"), 0, 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -384,7 +384,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addMouseListener_1__hO\(\ToolJPanel__uget_dottedFillRountRectJButton\(this), \ToolJPanel_16__new_1\(this));
+    jdisc := \jm_addMouseListener_1__hO__xMouseAdapter\(\ToolJPanel__uget_dottedFillRountRectJButton\(this), \ToolJPanel_16__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -392,7 +392,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\ToolJPanel__uget_colorJPanel\(this), \GridLayout__new_2\(1, 1));
+    jdisc := \jm_setLayout_1__hO__xGridLayout\(\ToolJPanel__uget_colorJPanel\(this), \GridLayout__new_2\(1, 1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -406,7 +406,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -417,7 +417,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -428,7 +428,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -439,7 +439,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_dottedArcJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_dottedArcJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -450,7 +450,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_dottedRectButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_dottedRectButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -461,7 +461,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_dottedLineJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_dottedLineJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -472,7 +472,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -483,7 +483,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_fillRectJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_fillRectJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -494,7 +494,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_fillArcJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_fillArcJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -505,7 +505,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_imageJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_imageJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -516,7 +516,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_roundRectJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_roundRectJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -527,7 +527,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_charJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_charJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -538,7 +538,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_stringJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_stringJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -549,7 +549,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_arcJButtonMousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_arcJButtonMousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -560,7 +560,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_rectJButtonMouseClicked_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_rectJButtonMouseClicked_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -571,7 +571,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ToolJPanel__m_lineJButtonMouseClicked_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel__m_lineJButtonMouseClicked_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -609,12 +609,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_1__m_mouseClicked_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_1__m_mouseClicked_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_1__u_lineJButtonMouseClicked_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_1__u_lineJButtonMouseClicked_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -647,12 +647,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_2__m_mouseClicked_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_2__m_mouseClicked_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_2__u_rectJButtonMouseClicked_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_2__u_rectJButtonMouseClicked_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -685,12 +685,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_3__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_3__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_3__u_arcJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_3__u_arcJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -723,12 +723,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_4__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_4__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_4__u_stringJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_4__u_stringJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -761,12 +761,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_5__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_5__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_5__u_charJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_5__u_charJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -799,12 +799,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_6__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_6__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_6__u_roundRectJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_6__u_roundRectJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -837,12 +837,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_7__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_7__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_7__u_imageJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_7__u_imageJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -875,12 +875,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_8__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_8__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_8__u_fillArcJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_8__u_fillArcJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -913,12 +913,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_9__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_9__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_9__u_fillRectJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_9__u_fillRectJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -951,12 +951,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_10__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_10__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_10__u_fillRoundRectJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_10__u_fillRoundRectJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -989,12 +989,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_11__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_11__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_11__u_dottedLineJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_11__u_dottedLineJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1027,12 +1027,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_12__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_12__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_12__u_dottedRectButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_12__u_dottedRectButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1065,12 +1065,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_13__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_13__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_13__u_dottedArcJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_13__u_dottedArcJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1103,12 +1103,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_14__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_14__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_14__u_dottedFillRectJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_14__u_dottedFillRectJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1141,12 +1141,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_15__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_15__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_15__u_dottedFillArcJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_15__u_dottedFillArcJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -1179,12 +1179,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ToolJPanel_16__m_mousePressed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \ToolJPanel_16__m_mousePressed_1__pO__xMouseEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \ToolJPanel_16__u_dottedFillRountRectJButtonMousePressed_1__hU\(this, l_evt);
+    jdisc := \ToolJPanel_16__u_dottedFillRountRectJButtonMousePressed_1__hU__xMouseEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

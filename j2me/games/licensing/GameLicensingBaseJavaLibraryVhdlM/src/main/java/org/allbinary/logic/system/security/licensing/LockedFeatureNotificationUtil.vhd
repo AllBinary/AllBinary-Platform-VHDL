@@ -92,7 +92,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LockedFeatureNotificationUtil__m_fireWithColor_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -101,7 +101,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(\LockedFeatureNotificationUtil__uget_gameNotificationEvent\(this), l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(\LockedFeatureNotificationUtil__uget_gameNotificationEvent\(this), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;

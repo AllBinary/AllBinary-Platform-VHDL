@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_geographicMapCellPosition : jl;
@@ -74,7 +74,7 @@ begin
         if (not (l_index >= 0)) then
             exit;
         end if;
-        l_cellType := \jm_getCellTypeAt_1__hO\(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
+        l_cellType := \jm_getCellTypeAt_1__hO__xGeographicMapCellPosition\(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
         if (jexc /= 0) then
             exit;
         end if;

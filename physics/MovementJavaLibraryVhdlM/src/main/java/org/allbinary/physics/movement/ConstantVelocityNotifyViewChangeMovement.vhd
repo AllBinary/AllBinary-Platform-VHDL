@@ -63,7 +63,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII\(this : jl; p_speedBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int\(this : jl; p_speedBasicDecimal : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_speedBasicDecimal : jl;
     variable l_angle : jl;
     variable l_otherAngle : jl;
@@ -84,7 +84,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII\(this : jl; p_layer : jl; p_radius : jl; p_angle : jl; p_otherAngle : jl) return jl is
+impure function \ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int\(this : jl; p_layer : jl; p_radius : jl; p_angle : jl; p_otherAngle : jl) return jl is
     variable l_layer : jl;
     variable l_radius : jl;
     variable l_angle : jl;
@@ -121,7 +121,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ConstantVelocityNotifyViewChangeMovement__m_process_1__pO\(this : jl; p_layer : jl) return jl is
+impure function \ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer\(this : jl; p_layer : jl) return jl is
     variable l_layer : jl;
     variable l_x : jl;
     variable l_y : jl;

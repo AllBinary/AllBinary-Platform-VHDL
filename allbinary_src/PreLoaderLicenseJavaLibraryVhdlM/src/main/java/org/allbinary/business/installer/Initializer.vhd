@@ -136,7 +136,7 @@ begin
     jfirst_N72888 := true;
     loop
         if (not jfirst_N72888) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N72888 := false;
         if (not (l_index < l_size)) then
@@ -150,7 +150,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_put_2__hOO\(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
+        jdisc := \jm_put_2__hOO__xString_String\(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -182,7 +182,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_getFormData_1__hO\(this, l_hashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -210,7 +210,7 @@ begin
         return 0;
     end if;
     jdisc := \Initializer__initFields\(this);
-    jdisc := \jm_getFormData_1__hO\(this, l_initHashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_initHashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -228,7 +228,7 @@ begin
     end if;
     return this;
 end function;
-impure function \Initializer__m_getFormData_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \Initializer__m_getFormData_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable l_initializerData : jl;
     variable jdisc : jl;

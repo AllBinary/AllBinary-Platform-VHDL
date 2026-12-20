@@ -86,7 +86,7 @@ begin
         return 0;
     end if;
     jdisc := \CategoryProperties__initFields\(this);
-    jdisc := \CategoryProperties__uset_category\(this, \CategoryUtil__s_getNameFromNode_1__hO\(l_node));
+    jdisc := \CategoryProperties__uset_category\(this, \CategoryUtil__s_getNameFromNode_1__hO__xNode\(l_node));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -152,7 +152,7 @@ begin
     return \CategoryProperties__uget_category\(this);
     return 0;
 end function;
-impure function \CategoryProperties__m_getPath_1__pO\(this : jl; p_categoryHierarchyInterface : jl) return jl is
+impure function \CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface\(this : jl; p_categoryHierarchyInterface : jl) return jl is
     variable l_categoryHierarchyInterface : jl;
     variable l_abPathData : jl;
     variable l_pathStringBuffer : jl;
@@ -162,7 +162,7 @@ impure function \CategoryProperties__m_getPath_1__pO\(this : jl; p_categoryHiera
     variable jdisc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72457 : boolean;
+    variable jfirst_N73755 : boolean;
 begin
     l_categoryHierarchyInterface := p_categoryHierarchyInterface;
     l_abPathData := \AbPathData__s_getInstance_0\;
@@ -209,7 +209,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_depthIndex := ji((l_depthIndex + 1));
+            l_depthIndex := ji(l_depthIndex + 1);
             if (l_depthIndex > \CategoryProperties__sget_MAXDEPTH\) then
                 jdisc := jthrow(\Exception__new_1\(jr_str("Probably Major Error")));
                 if (jexc /= 0) then
@@ -234,12 +234,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N72457 := true;
+    jfirst_N73755 := true;
     loop
-        if (not jfirst_N72457) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73755) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72457 := false;
+        jfirst_N73755 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -331,7 +331,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CategoryProperties__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CategoryProperties__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

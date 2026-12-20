@@ -68,7 +68,7 @@ begin
     return \LayerManagerEvent__uget_layerInterface\(this);
     return 0;
 end function;
-impure function \LayerManagerEvent__m_setLayerInterface_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
 begin

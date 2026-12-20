@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \StaticPathGenerator__m_init_2__pOI\(this : jl; p_geographicMapInterface : jl; p_totalPaths : jl) return jl is
+impure function \StaticPathGenerator__m_init_2__pOI__xAny_int\(this : jl; p_geographicMapInterface : jl; p_totalPaths : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_totalPaths : jl;
 begin
@@ -74,7 +74,7 @@ begin
     l_totalPaths := p_totalPaths;
     return 0;
 end function;
-impure function \StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO\(this : jl; p_geographicMapCellPositionFactory : jl; p_pathList : jl) return jl is
+impure function \StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList\(this : jl; p_geographicMapCellPositionFactory : jl; p_pathList : jl) return jl is
     variable l_geographicMapCellPositionFactory : jl;
     variable l_pathList : jl;
     variable l_list : jl;
@@ -101,7 +101,7 @@ begin
     jfirst_N71604 := true;
     loop
         if (not jfirst_N71604) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71604 := false;
         if (not (l_index < l_size)) then
@@ -115,7 +115,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(l_list, l_geographicMapCellPosition);
+        jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(l_list, l_geographicMapCellPosition);
         if (jexc /= 0) then
             exit;
         end if;
@@ -126,7 +126,7 @@ begin
     return l_list;
     return 0;
 end function;
-impure function \StaticPathGenerator__m_createList_4__pOOOI\(this : jl; p_geographicMapInterface : jl; p_geographicMapCellHistory : jl; p_pathFindingInfo : jl; p_totalPaths : jl) return jl is
+impure function \StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int\(this : jl; p_geographicMapInterface : jl; p_geographicMapCellHistory : jl; p_pathFindingInfo : jl; p_totalPaths : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_geographicMapCellHistory : jl;
     variable l_pathFindingInfo : jl;
@@ -163,7 +163,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_list := \jm_getOrCreate_1__hO\(l_pathCacheFactory, l_mapIdInteger);
+        l_list := \jm_getOrCreate_1__hO__xInteger\(l_pathCacheFactory, l_mapIdInteger);
         if (jexc /= 0) then
             exit;
         end if;
@@ -197,17 +197,17 @@ begin
             jfirst_N72558 := true;
             loop
                 if (not jfirst_N72558) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N72558 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
-                l_pathList := \jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO\(this, l_geographicMapCellPositionFactory, \jm_get_1__hI\(l_basicList, l_index));
+                l_pathList := \jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList\(this, l_geographicMapCellPositionFactory, \jm_get_1__hI\(l_basicList, l_index));
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_add_1__hO\(l_list, l_pathList);
+                jdisc := \jm_add_1__hO__xBasicArrayList\(l_list, l_pathList);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -215,7 +215,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_2__hOO\(l_pathCacheFactory, l_mapIdInteger, l_list);
+            jdisc := \jm_add_2__hOO__xInteger_BasicArrayList\(l_pathCacheFactory, l_mapIdInteger, l_list);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -224,7 +224,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\StaticPathGenerator__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Using Cached Path(s): ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_list))), this, jgetf_GET_INSTANCE(l_commonStrings));
+        jdisc := \jm_putF_3__hSOS\(\StaticPathGenerator__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Using Cached Path(s): ")), \jm_toString_1__hO__xBasicArrayList\(\StringUtil__s_getInstance_0\, l_list))), this, jgetf_GET_INSTANCE(l_commonStrings));
         if (jexc /= 0) then
             exit;
         end if;

@@ -159,7 +159,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BuildingInfoHudPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable l_totalLength : jl;
@@ -174,7 +174,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setX_1__hU\(\BuildingInfoHudPaintable__uget_maxHealthHud\(this), ji((\BuildingInfoHudPaintable__uget_textX\(this) + \MyFontProcessor__s_defaultStringWidth_2__hOI\(l_font, l_totalLength))));
+    jdisc := \jm_setX_1__hU\(\BuildingInfoHudPaintable__uget_maxHealthHud\(this), ji((\BuildingInfoHudPaintable__uget_textX\(this) + \MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int\(l_font, l_totalLength))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -184,59 +184,59 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingInfoHudPaintable__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_basicColor := p_basicColor;
-    jdisc := \SelectionHudPaintable__m_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(\BuildingInfoHudPaintable__uget_productivityHud\(this), l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(\BuildingInfoHudPaintable__uget_productivityHud\(this), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(\BuildingInfoHudPaintable__uget_efficiencyHud\(this), l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(\BuildingInfoHudPaintable__uget_efficiencyHud\(this), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(\BuildingInfoHudPaintable__uget_healthHud\(this), l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(\BuildingInfoHudPaintable__uget_healthHud\(this), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(\BuildingInfoHudPaintable__uget_maxHealthHud\(this), l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(\BuildingInfoHudPaintable__uget_maxHealthHud\(this), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \BuildingInfoHudPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BuildingInfoHudPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \SelectionHudPaintable__m_paint_1__hO\(this, l_graphics);
+    jdisc := \SelectionHudPaintable__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_process_1__hO\(\BuildingInfoHudPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\BuildingInfoHudPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\BuildingInfoHudPaintable__uget_productivityHud\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\BuildingInfoHudPaintable__uget_productivityHud\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\BuildingInfoHudPaintable__uget_efficiencyHud\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\BuildingInfoHudPaintable__uget_efficiencyHud\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\BuildingInfoHudPaintable__uget_healthHud\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\BuildingInfoHudPaintable__uget_healthHud\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(\BuildingInfoHudPaintable__uget_maxHealthHud\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\BuildingInfoHudPaintable__uget_maxHealthHud\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -282,7 +282,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingInfoHudPaintable__m_setRtsLayer_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
@@ -290,7 +290,7 @@ begin
     jdisc := \BuildingInfoHudPaintable__uset_rtsLayer\(this, l_rtsLayer);
     return 0;
 end function;
--- jclass BuildingNumberHud extends SelectionHudPaintable
+-- jclass BuildingNumberHud extends NumberStringHud
 -- jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 -- jouter BuildingNumberHud BuildingInfoHudPaintable
 variable \BuildingNumberHud__sinit\ : jl := 0;
@@ -301,14 +301,14 @@ begin
         return 0;
     end if;
     \BuildingNumberHud__sinit\ := 1;
-    jdisc := \SelectionHudPaintable__clinit\;
+    jdisc := \NumberStringHud__clinit\;
     return 0;
 end function;
 impure function \BuildingNumberHud__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \BuildingInfoHudPaintable__init_9\(this : jl; p_label : jl; p_maximum : jl; p_basicHudFactory : jl; p_basicColor : jl; p_baseTextX : jl; p_baseY : jl; p_row : jl; p_prefixLength : jl; p_positionBeforeMeasurement : jl) return jl is
+impure function \BuildingNumberHud__init_9\(this : jl; p_label : jl; p_maximum : jl; p_basicHudFactory : jl; p_basicColor : jl; p_baseTextX : jl; p_baseY : jl; p_row : jl; p_prefixLength : jl; p_positionBeforeMeasurement : jl) return jl is
     variable l_label : jl;
     variable l_maximum : jl;
     variable l_basicHudFactory : jl;
@@ -329,38 +329,38 @@ begin
     l_row := p_row;
     l_prefixLength := p_prefixLength;
     l_positionBeforeMeasurement := p_positionBeforeMeasurement;
-    jdisc := \SelectionHudPaintable__init_6\(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor);
+    jdisc := \NumberStringHud__init_6\(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BuildingInfoHudPaintable__initFields\(this);
-    jdisc := \BuildingInfoHudPaintable__uset_baseTextX\(this, l_baseTextX);
-    jdisc := \BuildingInfoHudPaintable__uset_baseY\(this, l_baseY);
-    jdisc := \BuildingInfoHudPaintable__uset_row\(this, l_row);
-    jdisc := \BuildingInfoHudPaintable__uset_prefixLength\(this, l_prefixLength);
-    jdisc := \BuildingInfoHudPaintable__uset_positionBeforeMeasurement\(this, l_positionBeforeMeasurement);
+    jdisc := \BuildingNumberHud__initFields\(this);
+    jdisc := \BuildingNumberHud__uset_baseTextX\(this, l_baseTextX);
+    jdisc := \BuildingNumberHud__uset_baseY\(this, l_baseY);
+    jdisc := \BuildingNumberHud__uset_row\(this, l_row);
+    jdisc := \BuildingNumberHud__uset_prefixLength\(this, l_prefixLength);
+    jdisc := \BuildingNumberHud__uset_positionBeforeMeasurement\(this, l_positionBeforeMeasurement);
     return 0;
 end function;
-impure function \BuildingInfoHudPaintable__new_9\(p_label : jl; p_maximum : jl; p_basicHudFactory : jl; p_basicColor : jl; p_baseTextX : jl; p_baseY : jl; p_row : jl; p_prefixLength : jl; p_positionBeforeMeasurement : jl) return jl is
+impure function \BuildingNumberHud__new_9\(p_label : jl; p_maximum : jl; p_basicHudFactory : jl; p_basicColor : jl; p_baseTextX : jl; p_baseY : jl; p_row : jl; p_prefixLength : jl; p_positionBeforeMeasurement : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \BuildingInfoHudPaintable__clinit\;
-    this := jnew(jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable);
-    jdisc := \BuildingInfoHudPaintable__init_9\(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement);
+    jdisc := \BuildingNumberHud__clinit\;
+    this := jnew(jcid_BuildingNumberHud, jsize_BuildingNumberHud);
+    jdisc := \BuildingNumberHud__init_9\(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \BuildingInfoHudPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_font : jl;
 begin
     l_graphics := p_graphics;
-    if jt(jnot(\BuildingInfoHudPaintable__uget_positionBeforeMeasurement\(this))) then
-        jdisc := \SelectionHudPaintable__m_updateMeasurement_1__hO\(this, l_graphics);
+    if jt(jnot(\BuildingNumberHud__uget_positionBeforeMeasurement\(this))) then
+        jdisc := \NumberStringHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -369,16 +369,16 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BuildingInfoHudPaintable__uset_updateMaxWidth\(this, ji((\BuildingInfoHudPaintable__uget_baseTextX\(this) + ji((\BuildingInfoHudPaintable__uget_prefixLength\(this) * jm_getHeight_0(l_font))))));
+    jdisc := \BuildingNumberHud__uset_updateMaxWidth\(this, ji((\BuildingNumberHud__uget_baseTextX\(this) + ji((\BuildingNumberHud__uget_prefixLength\(this) * jm_getHeight_0(l_font))))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BuildingInfoHudPaintable__uset_updateMaxHeight\(this, ji((\BuildingInfoHudPaintable__uget_baseY\(this) + ji((\BuildingInfoHudPaintable__uget_row\(this) * jm_getHeight_0(l_font))))));
+    jdisc := \BuildingNumberHud__uset_updateMaxHeight\(this, ji((\BuildingNumberHud__uget_baseY\(this) + ji((\BuildingNumberHud__uget_row\(this) * jm_getHeight_0(l_font))))));
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\BuildingInfoHudPaintable__uget_positionBeforeMeasurement\(this)) then
-        jdisc := \SelectionHudPaintable__m_updateMeasurement_1__hO\(this, l_graphics);
+    if jt(\BuildingNumberHud__uget_positionBeforeMeasurement\(this)) then
+        jdisc := \NumberStringHud__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;

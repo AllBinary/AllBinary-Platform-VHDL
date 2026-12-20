@@ -102,7 +102,7 @@ begin
     jfirst_N70017 := true;
     loop
         if (not jfirst_N70017) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70017 := false;
         if (not (l_index < l_size)) then
@@ -140,7 +140,7 @@ begin
     jfirst_N70423 := true;
     loop
         if (not jfirst_N70423) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70423 := false;
         if (not (l_index < jr_alen(l_readerFileTypes))) then
@@ -162,7 +162,7 @@ begin
     jfirst_N70611 := true;
     loop
         if (not jfirst_N70611) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70611 := false;
         if (not (l_index < jr_alen(l_writerFileTypes))) then
@@ -277,7 +277,7 @@ begin
     return \jm_isMedia_3__hSSO\(this, l_mediaFileType, l_aMediaType, \UploadMediaSingleton__uget_writerFileTypesHashMap\(this));
     return 0;
 end function;
-impure function \UploadMediaSingleton__m_isMedia_3__pSSO\(this : jl; p_mediaFileType : jl; p_aMediaType : jl; p_hashMap : jl) return jl is
+impure function \UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap\(this : jl; p_mediaFileType : jl; p_aMediaType : jl; p_hashMap : jl) return jl is
     variable l_mediaFileType : jl;
     variable l_aMediaType : jl;
     variable l_hashMap : jl;

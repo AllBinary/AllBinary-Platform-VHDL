@@ -73,14 +73,14 @@ begin
     return \PreResourceImageUtil__sget_instance\;
     return 0;
 end function;
-impure function \PreResourceImageUtil__m_encapsulate_1__pO\(this : jl; p_image : jl) return jl is
+impure function \PreResourceImageUtil__m_encapsulate_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
 begin
     l_image := p_image;
     return l_image;
     return 0;
 end function;
-impure function \PreResourceImageUtil__m_updateGL_2__pOO\(this : jl; p_gl : jl; p_image : jl) return jl is
+impure function \PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image\(this : jl; p_gl : jl; p_image : jl) return jl is
     variable l_gl : jl;
     variable l_image : jl;
 begin
@@ -88,7 +88,7 @@ begin
     l_image := p_image;
     return 0;
 end function;
-impure function \PreResourceImageUtil__m_update_2__pOO\(this : jl; p_graphics : jl; p_image : jl) return jl is
+impure function \PreResourceImageUtil__m_update_2__pOO__xGraphics_Image\(this : jl; p_graphics : jl; p_image : jl) return jl is
     variable l_graphics : jl;
     variable l_image : jl;
 begin

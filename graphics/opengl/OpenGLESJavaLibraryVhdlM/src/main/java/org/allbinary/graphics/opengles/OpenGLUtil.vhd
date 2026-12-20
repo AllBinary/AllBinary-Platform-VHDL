@@ -109,7 +109,7 @@ begin
     return \OpenGLUtil__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLUtil__m_onSurfaceCreated_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -138,7 +138,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLUtil__m_onSurfaceCreated_2__pOO\(this : jl; p_gl : jl; p_loadTextures : jl) return jl is
+impure function \OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures\(this : jl; p_gl : jl; p_loadTextures : jl) return jl is
     variable l_gl : jl;
     variable l_loadTextures : jl;
     variable jdisc : jl;
@@ -147,11 +147,11 @@ begin
     l_gl := p_gl;
     l_loadTextures := p_loadTextures;
     loop
-        jdisc := \jm_load_1__hO\(l_loadTextures, l_gl);
+        jdisc := \jm_load_1__hO__xGL10\(l_loadTextures, l_gl);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_logError_1__hO\(\OpenGLLogUtil__s_getInstance_0\, l_gl);
+        jdisc := \jm_logError_1__hO__xGL10\(\OpenGLLogUtil__s_getInstance_0\, l_gl);
         if (jexc /= 0) then
             exit;
         end if;
@@ -170,7 +170,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLUtil__m_onSurfaceChanged_2__pOO\(this : jl; p_gl : jl; p_graphics : jl) return jl is
+impure function \OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics\(this : jl; p_gl : jl; p_graphics : jl) return jl is
     variable l_gl : jl;
     variable l_graphics : jl;
     variable jdisc : jl;
@@ -193,11 +193,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_update_1__hO\(l_progressCanvas, l_graphics);
+    jdisc := \jm_update_1__hO__xOpenGLESGraphics\(l_progressCanvas, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_update_1__hO\((\OpenGLImageCacheFactory__s_getInstance_0\), l_gl);
+    jdisc := \jm_update_1__hO__xGL10\((\OpenGLImageCacheFactory__s_getInstance_0\), l_gl);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -205,24 +205,24 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_set_1__hO\(this, l_gl);
+    jdisc := \jm_set_1__hO__xGL10\(this, l_gl);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \OpenGLUtil__m_addImage_1__pO\(this : jl; p_image : jl) return jl is
+impure function \OpenGLUtil__m_addImage_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable l_encapsulateImage : jl;
     variable jdisc : jl;
 begin
     l_image := p_image;
-    l_encapsulateImage := \jm_encapsulate_1__hO\(\OpenGLUtil__uget_preResourceImageUtil\(this), l_image);
+    l_encapsulateImage := \jm_encapsulate_1__hO__xImage\(\OpenGLUtil__uget_preResourceImageUtil\(this), l_image);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_encapsulateImage /= l_image) then
-        jdisc := \jm_add_1__hO\(\OpenGLUtil__uget_list\(this), l_encapsulateImage);
+        jdisc := \jm_add_1__hO__xImage\(\OpenGLUtil__uget_list\(this), l_encapsulateImage);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -240,13 +240,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLUtil__m_addRunnable_1__pO\(this : jl; p_runnable : jl) return jl is
+impure function \OpenGLUtil__m_addRunnable_1__pO__xRunnable\(this : jl; p_runnable : jl) return jl is
     variable l_runnable : jl;
     variable jdisc : jl;
 begin
     l_runnable := p_runnable;
-    if jt(jnot(\jm_contains_1__hO\(\OpenGLUtil__uget_runnableList\(this), l_runnable))) then
-        jdisc := \jm_add_1__hO\(\OpenGLUtil__uget_runnableList\(this), l_runnable);
+    if jt(jnot(\jm_contains_1__hO__xRunnable\(\OpenGLUtil__uget_runnableList\(this), l_runnable))) then
+        jdisc := \jm_add_1__hO__xRunnable\(\OpenGLUtil__uget_runnableList\(this), l_runnable);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -261,7 +261,7 @@ impure function \OpenGLUtil__m_processRunnables_0\(this : jl) return jl is
     variable l_runnable : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N88818 : boolean;
+    variable jfirst_N88931 : boolean;
     variable jdisc : jl;
 begin
     l_runnable := 0;
@@ -270,12 +270,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N88818 := true;
+    jfirst_N88931 := true;
     loop
-        if (not jfirst_N88818) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N88931) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N88818 := false;
+        jfirst_N88931 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -297,12 +297,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \OpenGLUtil__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \OpenGLUtil__m_set_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_size : jl;
     variable l_image : jl;
     variable l_index2 : jl;
-    variable jfirst_N89117 : boolean;
+    variable jfirst_N89230 : boolean;
     variable jdisc : jl;
 begin
     l_gl := p_gl;
@@ -312,12 +312,12 @@ begin
     end if;
     l_image := 0;
     l_index2 := 0;
-    jfirst_N89117 := true;
+    jfirst_N89230 := true;
     loop
-        if (not jfirst_N89117) then
-            l_index2 := ji((l_index2 + 1));
+        if (not jfirst_N89230) then
+            l_index2 := ji(l_index2 + 1);
         end if;
-        jfirst_N89117 := false;
+        jfirst_N89230 := false;
         if (not (l_index2 < l_size)) then
             exit;
         end if;
@@ -325,7 +325,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_set_1__hO\(l_image, l_gl);
+        jdisc := \jm_set_1__hO__xGL10\(l_image, l_gl);
         if (jexc /= 0) then
             exit;
         end if;

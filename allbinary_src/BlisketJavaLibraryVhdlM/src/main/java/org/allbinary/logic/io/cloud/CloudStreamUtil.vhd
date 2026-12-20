@@ -79,14 +79,14 @@ begin
     return \CloudStreamUtil__sget_instance\;
     return 0;
 end function;
-impure function \CloudStreamUtil__m_getFile_1__pO\(this : jl; p_file : jl) return jl is
+impure function \CloudStreamUtil__m_getFile_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable l_inputStream : jl;
     variable l_available : jl;
     variable jdisc : jl;
 begin
     l_file := p_file;
-    l_inputStream := \AbFileInputStream__s_createFromAbFile_1__hO\(l_file);
+    l_inputStream := \AbFileInputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -105,7 +105,7 @@ begin
     return l_inputStream;
     return 0;
 end function;
-impure function \CloudStreamUtil__m_getFileAnyWhere_1__pO\(this : jl; p_file : jl) return jl is
+impure function \CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable l_inputStream : jl;
     variable l_available : jl;
@@ -128,7 +128,7 @@ begin
             end if;
         end if;
     else
-        l_inputStream := \AbFileInputStream__s_createFromAbFile_1__hO\(l_file);
+        l_inputStream := \AbFileInputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -148,7 +148,7 @@ begin
     return l_inputStream;
     return 0;
 end function;
-impure function \CloudStreamUtil__m_getFileLocal_1__pO\(this : jl; p_file : jl) return jl is
+impure function \CloudStreamUtil__m_getFileLocal_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
     variable l_inputStream : jl;
     variable l_available : jl;

@@ -93,7 +93,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PressStartMenuPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -107,7 +107,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PressStartMenuPaintable__uset_line\(this, ji(((ji((4 * \MyFontProcessor__s_defaultCharWidth_1__hO\(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))));
+    jdisc := \PressStartMenuPaintable__uset_line\(this, ji(((ji((4 * \MyFontProcessor__s_defaultCharWidth_1__hO__xFont\(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -117,7 +117,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PressStartMenuPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PressStartMenuPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -136,7 +136,7 @@ begin
         end if;
     end if;
     if jt(jm_isFlash_0(this)) then
-        jdisc := \jm_process_1__hO\(\PressStartMenuPaintable__uget_myFontProcessor\(this), l_graphics);
+        jdisc := \jm_process_1__hO__xGraphics\(\PressStartMenuPaintable__uget_myFontProcessor\(this), l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;

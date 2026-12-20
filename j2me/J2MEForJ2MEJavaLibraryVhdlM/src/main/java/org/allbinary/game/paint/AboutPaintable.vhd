@@ -99,7 +99,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AboutPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AboutPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -127,7 +127,7 @@ begin
     jfirst_N70383 := true;
     loop
         if (not jfirst_N70383) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70383 := false;
         if (not (l_index < l_infoSize)) then
@@ -146,7 +146,7 @@ begin
     jfirst_N70593 := true;
     loop
         if (not jfirst_N70593) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70593 := false;
         if (not (l_index < l_size)) then
@@ -171,7 +171,7 @@ begin
     return \AboutPaintable__uget_paintableArray\(this);
     return 0;
 end function;
-impure function \AboutPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AboutPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_halfWidth : jl;
@@ -182,7 +182,7 @@ impure function \AboutPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) retu
     variable jfirst_N71377 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\AboutPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\AboutPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -199,7 +199,7 @@ begin
     jfirst_N71124 := true;
     loop
         if (not jfirst_N71124) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71124 := false;
         if (not (l_index < l_infoSize)) then
@@ -218,7 +218,7 @@ begin
     jfirst_N71377 := true;
     loop
         if (not jfirst_N71377) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71377 := false;
         if (not (l_index < l_size)) then

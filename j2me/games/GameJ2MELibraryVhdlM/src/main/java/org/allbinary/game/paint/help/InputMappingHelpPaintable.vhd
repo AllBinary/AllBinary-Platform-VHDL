@@ -159,7 +159,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputMappingHelpPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable l_updateMyFontProperties : jl;
@@ -229,7 +229,7 @@ begin
     jfirst_N73813 := true;
     loop
         if (not jfirst_N73813) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N73813 := false;
         if (not (l_index < l_size)) then
@@ -239,7 +239,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_keyMappings := \jm_get_1__hO\(this, l_list);
+        l_keyMappings := \jm_get_1__hO__xBasicArrayList\(this, l_list);
         if (jexc /= 0) then
             exit;
         end if;
@@ -287,7 +287,7 @@ begin
         jfirst_N74608 := true;
         loop
             if (not jfirst_N74608) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N74608 := false;
             if (not (l_index2 < l_size2)) then
@@ -340,13 +340,13 @@ begin
         return 0;
     end if;
     jdisc := \InputMappingHelpPaintable__uset_updateMyFontProperties\(this, l_updateMyFontProperties);
-    jdisc := \HelpPaintable__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \HelpPaintable__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputMappingHelpPaintable__m_update_2__pOO\(this : jl; p_selectedGameKey : jl; p_selectedInput : jl) return jl is
+impure function \InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input\(this : jl; p_selectedGameKey : jl; p_selectedInput : jl) return jl is
     variable l_selectedGameKey : jl;
     variable l_selectedInput : jl;
     variable l_stringMaker : jl;
@@ -373,7 +373,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_putF_3__hSOS\(\InputMappingHelpPaintable__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, jgetf_START_LABEL(\CommonLabels__s_getInstance_0\)), jr_str("selected GameKey: ")), \jm_toString_1__hO\(\InputMappingHelpPaintable__uget_stringUtil\(this), l_selectedGameKey)), jr_str(" Input: ")), \jm_toString_1__hO\(\InputMappingHelpPaintable__uget_stringUtil\(this), l_selectedInput))), this, jgetf_UPDATE(\InputMappingHelpPaintable__uget_commonStrings\(this)));
+    jdisc := \jm_putF_3__hSOS\(\InputMappingHelpPaintable__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, jgetf_START_LABEL(\CommonLabels__s_getInstance_0\)), jr_str("selected GameKey: ")), \jm_toString_1__hO__xGameKey\(\InputMappingHelpPaintable__uget_stringUtil\(this), l_selectedGameKey)), jr_str(" Input: ")), \jm_toString_1__hO__xInput\(\InputMappingHelpPaintable__uget_stringUtil\(this), l_selectedInput))), this, jgetf_UPDATE(\InputMappingHelpPaintable__uget_commonStrings\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -405,7 +405,7 @@ begin
     jfirst_N76295 := true;
     loop
         if (not jfirst_N76295) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N76295 := false;
         if (not (l_index < l_size)) then
@@ -419,7 +419,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_list := \jm_getMappedInput_1__hO\(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
+        l_list := \jm_getMappedInput_1__hO__xGameKey\(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
         if (jexc /= 0) then
             exit;
         end if;
@@ -435,7 +435,7 @@ begin
         jfirst_N76523 := true;
         loop
             if (not jfirst_N76523) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N76523 := false;
             if (not (l_index2 < l_size2)) then
@@ -454,7 +454,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_putF_3__hSOS\(\InputMappingHelpPaintable__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, jr_str("Found: selected GameKey: ")), \jm_toString_1__hO\(\InputMappingHelpPaintable__uget_stringUtil\(this), l_selectedGameKey))), this, jgetf_UPDATE(\InputMappingHelpPaintable__uget_commonStrings\(this)));
+            jdisc := \jm_putF_3__hSOS\(\InputMappingHelpPaintable__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, jr_str("Found: selected GameKey: ")), \jm_toString_1__hO__xGameKey\(\InputMappingHelpPaintable__uget_stringUtil\(this), l_selectedGameKey))), this, jgetf_UPDATE(\InputMappingHelpPaintable__uget_commonStrings\(this)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -462,7 +462,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_indexOfSelectedInput := \jm_indexOf_1__hO\(l_list, l_selectedInput);
+            l_indexOfSelectedInput := \jm_indexOf_1__hO__xInput\(l_list, l_selectedInput);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -471,7 +471,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_putF_3__hSOS\(\InputMappingHelpPaintable__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, jr_str("Found: selected Input: ")), \jm_toString_1__hO\(\InputMappingHelpPaintable__uget_stringUtil\(this), l_selectedInput))), this, jgetf_UPDATE(\InputMappingHelpPaintable__uget_commonStrings\(this)));
+                jdisc := \jm_putF_3__hSOS\(\InputMappingHelpPaintable__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, jr_str("Found: selected Input: ")), \jm_toString_1__hO__xInput\(\InputMappingHelpPaintable__uget_stringUtil\(this), l_selectedInput))), this, jgetf_UPDATE(\InputMappingHelpPaintable__uget_commonStrings\(this)));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -501,14 +501,14 @@ begin
     jdisc := \InputMappingHelpPaintable__uset_keyMappingArray\(this, l_keyMappingArray);
     jdisc := \InputMappingHelpPaintable__uset_actionBasicColor\(this, l_actionBasicColor);
     jdisc := \InputMappingHelpPaintable__uset_inputBasicColorArray\(this, l_inputBasicColorArray);
-    jdisc := \HelpPaintable__m_setInputInfoP_1__hA\(this, l_keyInfo);
+    jdisc := \HelpPaintable__m_setInputInfoP_1__hA__xStringA\(this, l_keyInfo);
     if (jexc /= 0) then
         return 0;
     end if;
     jdisc := \InputMappingHelpPaintable__uset_myFontProcessor\(this, \InputMappingHelpPaintable__uget_updateMyFontProcessor\(this));
     return 0;
 end function;
-impure function \InputMappingHelpPaintable__m_get_1__pO\(this : jl; p_keyList : jl) return jl is
+impure function \InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList\(this : jl; p_keyList : jl) return jl is
     variable l_keyList : jl;
     variable l_stringBuffer : jl;
     variable l_key : jl;
@@ -531,7 +531,7 @@ begin
     jfirst_N77712 := true;
     loop
         if (not jfirst_N77712) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N77712 := false;
         if (not (l_index < l_size)) then
@@ -572,7 +572,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \InputMappingHelpPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \InputMappingHelpPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_halfWidth : jl;
@@ -592,7 +592,7 @@ impure function \InputMappingHelpPaintable__m_paint_1__pO\(this : jl; p_graphics
     variable jfirst_N79208 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\InputMappingHelpPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\InputMappingHelpPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -622,7 +622,7 @@ begin
     jfirst_N78746 := true;
     loop
         if (not jfirst_N78746) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N78746 := false;
         if (not (l_index < l_size)) then
@@ -662,7 +662,7 @@ begin
         jfirst_N79208 := true;
         loop
             if (not jfirst_N79208) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N79208 := false;
             if (not (l_index2 < l_size2)) then

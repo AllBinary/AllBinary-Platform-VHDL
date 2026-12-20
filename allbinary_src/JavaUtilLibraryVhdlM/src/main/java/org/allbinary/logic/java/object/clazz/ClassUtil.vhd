@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ClassUtil__s_viewAll_2__pOS\(p_anyType : jl; p_lineBreak : jl) return jl is
+impure function \ClassUtil__s_viewAll_2__pOS__xAny_String\(p_anyType : jl; p_lineBreak : jl) return jl is
     variable jdisc : jl;
     variable l_anyType : jl;
     variable l_lineBreak : jl;
@@ -67,7 +67,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ClassUtil__s_viewAll_2__pOS\(p_myClass : jl; p_lineBreak : jl) return jl is
+impure function \ClassUtil__s_viewAll_2__pOS__xClass_String\(p_myClass : jl; p_lineBreak : jl) return jl is
     variable jdisc : jl;
     variable l_myClass : jl;
     variable l_lineBreak : jl;
@@ -132,7 +132,7 @@ begin
         jfirst_N67262 := true;
         loop
             if (not jfirst_N67262) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N67262 := false;
             if (not (l_index < jr_alen(l_classes))) then
@@ -154,7 +154,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_append_1__hU\(l_stringBuffer, \InterfaceUtil__s_viewAll_2__hOS\(l_myClass, l_lineBreak));
+        jdisc := \jm_append_1__hU\(l_stringBuffer, \InterfaceUtil__s_viewAll_2__hOS__xClass_String\(l_myClass, l_lineBreak));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -162,7 +162,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_append_1__hU\(l_stringBuffer, \ConstructorUtil__s_viewAll_2__hOS\(l_myClass, l_lineBreak));
+        jdisc := \jm_append_1__hU\(l_stringBuffer, \ConstructorUtil__s_viewAll_2__hOS__xClass_String\(l_myClass, l_lineBreak));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -170,7 +170,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_append_1__hU\(l_stringBuffer, \MethodUtil__s_viewAll_2__hOS\(l_myClass, l_lineBreak));
+        jdisc := \jm_append_1__hU\(l_stringBuffer, \MethodUtil__s_viewAll_2__hOS__xClass_String\(l_myClass, l_lineBreak));
         if (jexc /= 0) then
             return 0;
         end if;

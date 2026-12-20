@@ -98,7 +98,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputMapping__m_remove_2__pOO\(this : jl; p_input : jl; p_mappedToInput : jl) return jl is
+impure function \InputMapping__m_remove_2__pOO__xInput_Input\(this : jl; p_input : jl; p_mappedToInput : jl) return jl is
     variable l_input : jl;
     variable l_mappedToInput : jl;
     variable l_stringBuffer : jl;
@@ -120,7 +120,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(l_stringUtil, l_input));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xInput\(l_stringUtil, l_input));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -128,7 +128,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(l_stringUtil, l_mappedToInput));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xInput\(l_stringUtil, l_mappedToInput));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -136,16 +136,16 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_list := \jm_getMappedInput_1__hO\(this, l_input);
+    l_list := \jm_getMappedInput_1__hO__xInput\(this, l_input);
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_contains_1__hO\(l_list, l_mappedToInput)) then
-        jdisc := \jm_remove_1__hO\(l_list, l_mappedToInput);
+    if jt(\jm_contains_1__hO__xInput\(l_list, l_mappedToInput)) then
+        jdisc := \jm_remove_1__hO__xInput\(l_list, l_mappedToInput);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_remove_1__hO\(\InputMapping__uget_mappedList\(this), l_mappedToInput);
+        jdisc := \jm_remove_1__hO__xInput\(\InputMapping__uget_mappedList\(this), l_mappedToInput);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -157,7 +157,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(l_stringUtil, l_input));
+        jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xInput\(l_stringUtil, l_input));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -165,7 +165,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(l_stringUtil, l_mappedToInput));
+        jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xInput\(l_stringUtil, l_mappedToInput));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -182,7 +182,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(l_stringUtil, l_input));
+        jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xInput\(l_stringUtil, l_input));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -190,7 +190,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO\(l_stringUtil, l_mappedToInput));
+        jdisc := \jm_append_1__hS\(l_stringBuffer, \jm_toString_1__hO__xInput\(l_stringUtil, l_mappedToInput));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -201,7 +201,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputMapping__m_addMapping_1__pO\(this : jl; p_inputToGameKeyMapping : jl) return jl is
+impure function \InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping\(this : jl; p_inputToGameKeyMapping : jl) return jl is
     variable l_inputToGameKeyMapping : jl;
     variable jdisc : jl;
 begin
@@ -212,7 +212,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputMapping__m_add_2__pOO\(this : jl; p_input : jl; p_mappedToInput : jl) return jl is
+impure function \InputMapping__m_add_2__pOO__xInput_Input\(this : jl; p_input : jl; p_mappedToInput : jl) return jl is
     variable l_input : jl;
     variable l_mappedToInput : jl;
     variable l_list : jl;
@@ -220,37 +220,37 @@ impure function \InputMapping__m_add_2__pOO\(this : jl; p_input : jl; p_mappedTo
 begin
     l_input := p_input;
     l_mappedToInput := p_mappedToInput;
-    l_list := \jm_getMappedInput_1__hO\(this, l_input);
+    l_list := \jm_getMappedInput_1__hO__xInput\(this, l_input);
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(jnot(\jm_contains_1__hO\(l_list, l_mappedToInput))) then
-        jdisc := \jm_add_1__hO\(l_list, l_mappedToInput);
+    if jt(jnot(\jm_contains_1__hO__xInput\(l_list, l_mappedToInput))) then
+        jdisc := \jm_add_1__hO__xInput\(l_list, l_mappedToInput);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\InputMapping__uget_mappedList\(this), l_mappedToInput);
+        jdisc := \jm_add_1__hO__xInput\(\InputMapping__uget_mappedList\(this), l_mappedToInput);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \InputMapping__m_isMapped_1__pO\(this : jl; p_input : jl) return jl is
+impure function \InputMapping__m_isMapped_1__pO__xInput\(this : jl; p_input : jl) return jl is
     variable l_input : jl;
 begin
     l_input := p_input;
-    return \jm_contains_1__hO\(\InputMapping__uget_mappedList\(this), l_input);
+    return \jm_contains_1__hO__xInput\(\InputMapping__uget_mappedList\(this), l_input);
     return 0;
 end function;
-impure function \InputMapping__m_getMappedInput_1__pO\(this : jl; p_id : jl) return jl is
+impure function \InputMapping__m_getMappedInput_1__pO__xInput\(this : jl; p_id : jl) return jl is
     variable l_id : jl;
     variable l_mappingInputCanBeNullList : jl;
     variable l_list : jl;
     variable jdisc : jl;
 begin
     l_id := p_id;
-    l_mappingInputCanBeNullList := \jm_get_1__hO\(\InputMapping__uget_hashtable\(this), l_id);
+    l_mappingInputCanBeNullList := \jm_get_1__hO__xInput\(\InputMapping__uget_hashtable\(this), l_id);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -259,7 +259,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hOO\(\InputMapping__uget_hashtable\(this), l_id, l_list);
+        jdisc := \jm_put_2__hOO__xInput_BasicArrayList\(\InputMapping__uget_hashtable\(this), l_id, l_list);
         if (jexc /= 0) then
             return 0;
         end if;

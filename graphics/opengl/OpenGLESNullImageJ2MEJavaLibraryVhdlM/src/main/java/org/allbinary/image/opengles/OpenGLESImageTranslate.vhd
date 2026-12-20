@@ -73,7 +73,7 @@ begin
     return \OpenGLESImageTranslate__sget_instance\;
     return 0;
 end function;
-impure function \OpenGLESImageTranslate__m_translate_4__pOODD\(this : jl; p_gl : jl; p_openGLESImage : jl; p_x : jl; p_y : jl) return jl is
+impure function \OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float\(this : jl; p_gl : jl; p_openGLESImage : jl; p_x : jl; p_y : jl) return jl is
     variable l_gl : jl;
     variable l_openGLESImage : jl;
     variable l_x : jl;
@@ -85,7 +85,7 @@ begin
     l_y := p_y;
     return 0;
 end function;
-impure function \OpenGLESImageTranslate__m_translate2_2__pOO\(this : jl; p_gl : jl; p_openGLESImage : jl) return jl is
+impure function \OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage\(this : jl; p_gl : jl; p_openGLESImage : jl) return jl is
     variable l_gl : jl;
     variable l_openGLESImage : jl;
 begin

@@ -87,7 +87,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CanvasDrawLineString__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -107,7 +107,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CanvasDrawLineString__m_paint_3__pOSI\(this : jl; p_graphics : jl; p_string : jl; p_line : jl) return jl is
+impure function \CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int\(this : jl; p_graphics : jl; p_string : jl; p_line : jl) return jl is
     variable l_graphics : jl;
     variable l_string : jl;
     variable l_line : jl;
@@ -116,11 +116,11 @@ begin
     l_graphics := p_graphics;
     l_string := p_string;
     l_line := p_line;
-    jdisc := \jm_process_1__hO\(\CanvasDrawLineString__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\CanvasDrawLineString__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawCenterString_6__hOSIIII\(\CanvasDrawLineString__uget_drawStringUtil\(this), l_graphics, l_string, 0, jm_length_0(l_string), \CanvasDrawLineString__uget_x\(this), ji((\CanvasDrawLineString__uget_y\(this) + (ji((l_line * \CanvasDrawLineString__uget_fontHeight\(this)))))));
+    jdisc := \jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int\(\CanvasDrawLineString__uget_drawStringUtil\(this), l_graphics, l_string, 0, jm_length_0(l_string), \CanvasDrawLineString__uget_x\(this), ji((\CanvasDrawLineString__uget_y\(this) + (ji((l_line * \CanvasDrawLineString__uget_fontHeight\(this)))))));
     if (jexc /= 0) then
         return 0;
     end if;

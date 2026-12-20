@@ -38,7 +38,7 @@ begin
         return 0;
     end if;
     jdisc := \TransformInfoTableTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \TransformInfoHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xTransformInfoHelperFactory\(this, \TransformInfoHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -60,19 +60,19 @@ begin
     end if;
     return this;
 end function;
-impure function \CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
+impure function \CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collisionLayer : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collisionLayer : jl;
 begin
     l_ownerLayer := p_ownerLayer;
     l_collisionLayer := p_collisionLayer;
     if (jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) /= jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) then
-        return \CollidableBaseBehavior__m_isCollision_2__hOO\(this, l_ownerLayer, l_collisionLayer);
+        return \CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this, l_ownerLayer, l_collisionLayer);
     end if;
     return 0;
     return 0;
 end function;
-impure function \CollidableDestroyableDamageableBehavior__m_collide_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable l_ownerCollidableDestroyableDamageableLayer : jl;
@@ -89,7 +89,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable jdisc : jl;
@@ -103,7 +103,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
+impure function \CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface\(this : jl; p_ownerLayer : jl; p_collidableInterfaceCompositeInterface : jl) return jl is
     variable l_ownerLayer : jl;
     variable l_collidableInterfaceCompositeInterface : jl;
     variable jdisc : jl;

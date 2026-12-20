@@ -73,7 +73,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -105,14 +105,14 @@ begin
     jdisc := jsetf_delay(\AllBinaryVisualDebugVibration__uget_timeDelayHelper\(this), l_duration);
     return 0;
 end function;
-impure function \AllBinaryVisualDebugVibration__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
     if jt(jm_isTimeTNT_0(\AllBinaryVisualDebugVibration__uget_timeDelayHelper\(this))) then
         jdisc := jsetf_delay(\AllBinaryVisualDebugVibration__uget_timeDelayHelper\(this), \Integer__sget_MAX_VALUE\);
-        jdisc := \jm_process_1__hO\(\AllBinaryVisualDebugVibration__uget_myFontProcessor\(this), l_graphics);
+        jdisc := \jm_process_1__hO__xGraphics\(\AllBinaryVisualDebugVibration__uget_myFontProcessor\(this), l_graphics);
         if (jexc /= 0) then
             return 0;
         end if;

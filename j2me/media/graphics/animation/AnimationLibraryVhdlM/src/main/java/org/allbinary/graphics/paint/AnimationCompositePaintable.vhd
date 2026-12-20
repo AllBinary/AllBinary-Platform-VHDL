@@ -56,23 +56,23 @@ begin
     end if;
     return this;
 end function;
-impure function \AnimationCompositePaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AnimationCompositePaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paintXY_3__hOII\(\AnimationCompositePaintable__uget_animationInterface\(this), l_graphics, 0, 0);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\AnimationCompositePaintable__uget_animationInterface\(this), l_graphics, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AnimationCompositePaintable__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paintThreedXYZ_4__hOIII\(\AnimationCompositePaintable__uget_animationInterface\(this), l_graphics, 0, 0, 0);
+    jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(\AnimationCompositePaintable__uget_animationInterface\(this), l_graphics, 0, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;

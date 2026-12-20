@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NewWorkFlowFactory__m_getInstance_3__pOOO\(this : jl; p_abeClientInformation : jl; p_hashMap : jl; p_pageContext : jl) return jl is
+impure function \NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext\(this : jl; p_abeClientInformation : jl; p_hashMap : jl; p_pageContext : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_hashMap : jl;
     variable l_pageContext : jl;
@@ -112,7 +112,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(l_classes, 1, \jm_getClass_2__hOS\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")));
+        jdisc := jr_aset(l_classes, 1, \jm_getClass_2__hOS__xAbeClientInformationInterface_String\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")));
         if (jexc /= 0) then
             exit;
         end if;
@@ -124,7 +124,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_anyType := \jm_getInstance_4__hOSAA\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, l_className, l_classes, l_params);
+        l_anyType := \jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, l_className, l_classes, l_params);
         if (jexc /= 0) then
             exit;
         end if;
@@ -171,7 +171,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NewWorkFlowFactory__m_getInstance_2__pOS\(this : jl; p_abeClientInformation : jl; p_className : jl) return jl is
+impure function \NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String\(this : jl; p_abeClientInformation : jl; p_className : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_className : jl;
     variable l_stringUtil : jl;

@@ -86,7 +86,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(l_paintableInterface, l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(l_paintableInterface, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

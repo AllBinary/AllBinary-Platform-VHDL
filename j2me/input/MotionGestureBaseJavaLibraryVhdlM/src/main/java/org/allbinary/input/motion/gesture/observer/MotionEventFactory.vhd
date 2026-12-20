@@ -86,7 +86,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_input := \jm_getInstanceById_1__hI\(l_inputFactory, ji((\MotionEventFactory__sset_index\(ji((\MotionEventFactory__sget_index\ + 1))) - 1)));
+    l_input := \jm_getInstanceById_1__hI\(l_inputFactory, ji(\MotionEventFactory__sset_index\(ji(\MotionEventFactory__sget_index\ + 1)) - 1));
     if (jexc /= 0) then
         return 0;
     end if;

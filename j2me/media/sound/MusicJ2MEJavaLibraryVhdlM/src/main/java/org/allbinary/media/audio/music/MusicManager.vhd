@@ -126,7 +126,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_nextSong_3__hOII\(this, l_randomSongSound, 0, 0);
+        jdisc := \jm_nextSong_3__hOII__xSound_int_int\(this, l_randomSongSound, 0, 0);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -137,7 +137,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MusicManager__m_nextSong_3__pOII\(this : jl; p_nextSongSound : jl; p_leftVolume : jl; p_rightVolume : jl) return jl is
+impure function \MusicManager__m_nextSong_3__pOII__xSound_int_int\(this : jl; p_nextSongSound : jl; p_leftVolume : jl; p_rightVolume : jl) return jl is
     variable l_nextSongSound : jl;
     variable l_leftVolume : jl;
     variable l_rightVolume : jl;
@@ -181,7 +181,7 @@ begin
         if (jm_size_0(\MusicManager__uget_songList\(this)) = 0) then
             return 0;
         end if;
-        if ((jt(\jm_isTime_1__hL\(\MusicManager__uget_timeDelayHelper\(this), jgetf_startTime(\MusicManager__uget_gameTickTimeDelayHelper\(this)))) and jt(jnot(\MusicManager__uget_noDuration\(this)))) or jt(\MusicManager__uget_reset\(this))) then
+        if (((jt(\jm_isTime_1__hL\(\MusicManager__uget_timeDelayHelper\(this), jgetf_startTime(\MusicManager__uget_gameTickTimeDelayHelper\(this)))) and jt(jnot(\MusicManager__uget_noDuration\(this))))) or jt(\MusicManager__uget_reset\(this))) then
             jdisc := \MusicManager__uset_reset\(this, 0);
             jdisc := \MusicManager__uset_noDuration\(this, 0);
             l_endingCurrentSongSound := \MusicManager__uget_currentSongSound\(this);
@@ -210,7 +210,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_addPlayerListener_1__hO\(jm_getPlayerP_0(\MusicManager__uget_currentSongSound\(this)), \MusicManager__uget_playerListener\(this));
+                jdisc := \jm_addPlayerListener_1__hO__xPlayerListener\(jm_getPlayerP_0(\MusicManager__uget_currentSongSound\(this)), \MusicManager__uget_playerListener\(this));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -230,7 +230,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_waitForStateChange_2__hOO\(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
+                    jdisc := \jm_waitForStateChange_2__hOO__xSound_Sound\(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -244,7 +244,7 @@ begin
                         if (jexc /= 0) then
                             exit;
                         end if;
-                        jdisc := \jm_waitForStateChange_2__hOO\(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
+                        jdisc := \jm_waitForStateChange_2__hOO__xSound_Sound\(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
                         if (jexc /= 0) then
                             exit;
                         end if;
@@ -305,7 +305,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MusicManager__m_waitForStateChange_2__pOO\(this : jl; p_endingCurrentSongSound : jl; p_startingCurrentSongSound : jl) return jl is
+impure function \MusicManager__m_waitForStateChange_2__pOO__xSound_Sound\(this : jl; p_endingCurrentSongSound : jl; p_startingCurrentSongSound : jl) return jl is
     variable l_endingCurrentSongSound : jl;
     variable l_startingCurrentSongSound : jl;
     variable jdisc : jl;
@@ -358,7 +358,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_END(\MusicManager__uget_commonStrings\(this))), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_currentSongSound))), this, jgetf_END(\MusicManager__uget_commonStrings\(this)));
+        jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_END(\MusicManager__uget_commonStrings\(this))), \jm_toString_1__hO__xSound\(\StringUtil__s_getInstance_0\, l_currentSongSound))), this, jgetf_END(\MusicManager__uget_commonStrings\(this)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -405,32 +405,33 @@ impure function \MusicManagerPlayerListener__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \MusicManager__init_1\(this : jl; p_musicManager : jl) return jl is
-    variable l_musicManager : jl;
+impure function \MusicManagerPlayerListener__init_2\(this : jl; p_jouter : jl; p_musicManager : jl) return jl is
     variable jdisc : jl;
+    variable l_musicManager : jl;
 begin
+    jdisc := \MusicManagerPlayerListener__uset_jouter\(this, p_jouter);
     l_musicManager := p_musicManager;
     jdisc := \Object__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MusicManager__initFields\(this);
-    jdisc := \MusicManager__uset_musicManager\(this, l_musicManager);
+    jdisc := \MusicManagerPlayerListener__initFields\(this);
+    jdisc := \MusicManagerPlayerListener__uset_musicManager\(this, l_musicManager);
     return 0;
 end function;
-impure function \MusicManager__new_1\(p_musicManager : jl) return jl is
+impure function \MusicManagerPlayerListener__new_2\(p_jouter : jl; p_musicManager : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \MusicManager__clinit\;
-    this := jnew(jcid_MusicManager, jsize_MusicManager);
-    jdisc := \MusicManager__init_1\(this, p_musicManager);
+    jdisc := \MusicManagerPlayerListener__clinit\;
+    this := jnew(jcid_MusicManagerPlayerListener, jsize_MusicManagerPlayerListener);
+    jdisc := \MusicManagerPlayerListener__init_2\(this, p_jouter, p_musicManager);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \MusicManager__m_playerUpdate_3__pOSO\(this : jl; p_player : jl; p_event : jl; p_eventData : jl) return jl is
+impure function \MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any\(this : jl; p_player : jl; p_event : jl; p_eventData : jl) return jl is
     variable l_player : jl;
     variable l_event : jl;
     variable l_eventData : jl;
@@ -439,12 +440,12 @@ begin
     l_player := p_player;
     l_event := p_event;
     l_eventData := p_eventData;
-    jdisc := \PreLogUtil__s_put_3__hSOS\(l_event, this, jgetf_PROCESS(jgetf_commonStrings(\MusicManager__uget_musicManager\(this))));
+    jdisc := \PreLogUtil__s_put_3__hSOS\(l_event, this, jgetf_PROCESS(jgetf_commonStrings(\MusicManagerPlayerListener__uget_musicManager\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
     if (((l_event = \PlayerListener__sget_END_OF_MEDIA\) or (l_event = \PlayerListener__sget_STOPPED\)) or (l_event = \PlayerListener__sget_CLOSED\)) then
-        jdisc := jm_reset_0(\MusicManager__uget_musicManager\(this));
+        jdisc := jm_reset_0(\MusicManagerPlayerListener__uget_musicManager\(this));
         if (jexc /= 0) then
             return 0;
         end if;

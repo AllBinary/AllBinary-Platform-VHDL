@@ -104,7 +104,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI\(this : jl; p_gl : jl; p_eglConfig : jl; p_programHandle : jl) return jl is
+impure function \CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int\(this : jl; p_gl : jl; p_eglConfig : jl; p_programHandle : jl) return jl is
     variable l_gl : jl;
     variable l_eglConfig : jl;
     variable l_programHandle : jl;
@@ -114,7 +114,7 @@ begin
     l_programHandle := p_programHandle;
     return 0;
 end function;
-impure function \CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
 begin
     l_gl := p_gl;

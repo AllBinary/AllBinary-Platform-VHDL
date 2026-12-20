@@ -68,7 +68,7 @@ begin
     return \FakeLayerManager__uget_geographicMapInterfaceArray\(this);
     return 0;
 end function;
-impure function \FakeLayerManager__m_setGeographicMapInterface_1__pA\(this : jl; p_geographicMapInterfaceArray : jl) return jl is
+impure function \FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA\(this : jl; p_geographicMapInterfaceArray : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable jdisc : jl;
 begin

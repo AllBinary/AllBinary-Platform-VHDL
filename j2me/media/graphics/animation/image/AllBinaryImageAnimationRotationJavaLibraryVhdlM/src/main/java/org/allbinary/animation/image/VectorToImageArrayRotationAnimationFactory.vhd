@@ -102,7 +102,7 @@ begin
     return \VectorToImageArrayRotationAnimationFactory__uget_angleIncrement\(this);
     return 0;
 end function;
-impure function \VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

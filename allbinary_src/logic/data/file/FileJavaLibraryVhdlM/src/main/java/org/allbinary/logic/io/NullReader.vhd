@@ -68,10 +68,10 @@ begin
 end function;
 impure function \NullReader__m_read_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
-impure function \NullReader__m_read_3__pAII\(this : jl; p_cbuf : jl; p_off : jl; p_len : jl) return jl is
+impure function \NullReader__m_read_3__pAII__xcharA_int_int\(this : jl; p_cbuf : jl; p_off : jl; p_len : jl) return jl is
     variable l_cbuf : jl;
     variable l_off : jl;
     variable l_len : jl;
@@ -79,7 +79,7 @@ begin
     l_cbuf := p_cbuf;
     l_off := p_off;
     l_len := p_len;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \NullReader__m_ready_0\(this : jl) return jl is

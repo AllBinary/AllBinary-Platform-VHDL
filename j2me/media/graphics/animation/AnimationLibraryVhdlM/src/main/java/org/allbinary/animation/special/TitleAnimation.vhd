@@ -137,7 +137,7 @@ begin
         jdisc := \TitleAnimation__uset_lastFrameStartTime\(this, l_currentTime);
     end if;
     if (jm_getFrame_0(jr_aget(\TitleAnimation__uget_animationInterfaceArray\(this), 0)) = 0) then
-        jdisc := jsetf_loopIndex(l_indexedAnimationBehavior, ji((jgetf_loopIndex(l_indexedAnimationBehavior) + 1)));
+        jdisc := jsetf_loopIndex(l_indexedAnimationBehavior, ji(jgetf_loopIndex(l_indexedAnimationBehavior) + 1));
     end if;
     return 0;
 end function;
@@ -148,14 +148,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (((jgetf_loopTotal(l_indexedAnimationBehavior) = ((-1))) or (jgetf_loopIndex(l_indexedAnimationBehavior) < jgetf_loopTotal(l_indexedAnimationBehavior))) or (jm_getFrame_0(this) /= 0)) then
+    if (((jgetf_loopTotal(l_indexedAnimationBehavior) = (-1)) or (jgetf_loopIndex(l_indexedAnimationBehavior) < jgetf_loopTotal(l_indexedAnimationBehavior))) or (jm_getFrame_0(this) /= 0)) then
         return 0;
     else
         return 1;
     end if;
     return 0;
 end function;
-impure function \TitleAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \TitleAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -187,7 +187,7 @@ begin
     jfirst_N71363 := true;
     loop
         if (not jfirst_N71363) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71363 := false;
         if (not (l_index < \TitleAnimation__uget_sizeP\(this))) then
@@ -239,7 +239,7 @@ begin
     jfirst_N71755 := true;
     loop
         if (not jfirst_N71755) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71755 := false;
         if (not (l_index < \TitleAnimation__uget_sizeP\(this))) then
@@ -255,7 +255,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TitleAnimation__m_paintFrameXY_4__pOIII\(this : jl; p_graphics : jl; p_frame : jl; p_x : jl; p_y : jl) return jl is
+impure function \TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_frame : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_frame : jl;
     variable l_x : jl;
@@ -270,13 +270,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(this, l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(this, l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \TitleAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_ax : jl; p_ay : jl) return jl is
+impure function \TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_ax : jl; p_ay : jl) return jl is
     variable l_graphics : jl;
     variable l_ax : jl;
     variable l_ay : jl;
@@ -303,7 +303,7 @@ begin
     jfirst_N72338 := true;
     loop
         if (not jfirst_N72338) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N72338 := false;
         if (not (l_index < \TitleAnimation__uget_sizeP\(this))) then
@@ -323,7 +323,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \jm_paintXY_3__hOII\(jr_aget(\TitleAnimation__uget_animationInterfaceArray\(this), l_index), l_graphics, l_deltaX, l_deltaY);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jr_aget(\TitleAnimation__uget_animationInterfaceArray\(this), l_index), l_graphics, l_deltaX, l_deltaY);
         if (jexc /= 0) then
             exit;
         end if;

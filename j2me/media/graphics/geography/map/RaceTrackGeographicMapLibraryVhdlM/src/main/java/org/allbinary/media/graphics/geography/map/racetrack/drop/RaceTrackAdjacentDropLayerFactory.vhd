@@ -103,12 +103,12 @@ begin
     return \jm_getRandom_1__hO\(\RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil\(this), \RaceTrackAdjacentDropLayerFactory__uget_list\(this));
     return 0;
 end function;
-impure function \RaceTrackAdjacentDropLayerFactory__m_add_1__pO\(this : jl; p_layerInterfaceFactoryInterface : jl) return jl is
+impure function \RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface\(this : jl; p_layerInterfaceFactoryInterface : jl) return jl is
     variable l_layerInterfaceFactoryInterface : jl;
     variable jdisc : jl;
 begin
     l_layerInterfaceFactoryInterface := p_layerInterfaceFactoryInterface;
-    jdisc := \jm_add_1__hO\(\RaceTrackAdjacentDropLayerFactory__uget_list\(this), l_layerInterfaceFactoryInterface);
+    jdisc := \jm_add_1__hO__xLayerInterfaceFactoryInterface\(\RaceTrackAdjacentDropLayerFactory__uget_list\(this), l_layerInterfaceFactoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;

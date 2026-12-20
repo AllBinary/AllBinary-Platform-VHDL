@@ -96,7 +96,7 @@ begin
     l_keyCode := p_keyCode;
     l_deviceId := p_deviceId;
     loop
-        jdisc := \PreLogUtil__s_put_3__hSOU\(jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hU\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_KEY_CODE_LABEL(\FormInputProcessor__uget_inputFactory\(this))), l_keyCode), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), jgetf_DEVICE_ID_LABEL(\FormInputProcessor__uget_inputFactory\(this))), l_deviceId)), this, jgetf_KEY_PRESSED(\FormInputProcessor__uget_gameInputStrings\(this)));
+        jdisc := \PreLogUtil__s_put_3__hSOU\(jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_KEY_CODE_LABEL(\FormInputProcessor__uget_inputFactory\(this))), l_keyCode), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), jgetf_DEVICE_ID_LABEL(\FormInputProcessor__uget_inputFactory\(this))), l_deviceId)), this, jgetf_KEY_PRESSED(\FormInputProcessor__uget_gameInputStrings\(this)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -108,7 +108,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_fireEventForGameKeyEvent_1__hO\(\FormInputProcessor__uget_downKeyEventHandler\(this), l_gameKeyEvent);
+        jdisc := \jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent\(\FormInputProcessor__uget_downKeyEventHandler\(this), l_gameKeyEvent);
         if (jexc /= 0) then
             exit;
         end if;
@@ -127,7 +127,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \FormInputProcessor__m_keyReleasedByDevice_3__pOII\(this : jl; p_canvas : jl; p_keyCode : jl; p_deviceId : jl) return jl is
+impure function \FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int\(this : jl; p_canvas : jl; p_keyCode : jl; p_deviceId : jl) return jl is
     variable l_canvas : jl;
     variable l_keyCode : jl;
     variable l_deviceId : jl;
@@ -146,8 +146,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_isEnter_1__hO\(\FormInputProcessor__uget_platformKeyFactory\(this), l_input)) then
-            jdisc := \PreLogUtil__s_put_3__hSOU\(jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hU\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_KEY_CODE_LABEL(\FormInputProcessor__uget_inputFactory\(this))), l_keyCode), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), jgetf_DEVICE_ID_LABEL(\FormInputProcessor__uget_inputFactory\(this))), l_deviceId)), this, jgetf_KEY_RELEASED(\FormInputProcessor__uget_gameInputStrings\(this)));
+        if jt(\jm_isEnter_1__hO__xInput\(\FormInputProcessor__uget_platformKeyFactory\(this), l_input)) then
+            jdisc := \PreLogUtil__s_put_3__hSOU\(jm_toString_0(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_KEY_CODE_LABEL(\FormInputProcessor__uget_inputFactory\(this))), l_keyCode), jgetf_SPACE(\CommonSeps__s_getInstance_0\)), jgetf_DEVICE_ID_LABEL(\FormInputProcessor__uget_inputFactory\(this))), l_deviceId)), this, jgetf_KEY_RELEASED(\FormInputProcessor__uget_gameInputStrings\(this)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -156,15 +156,15 @@ begin
                 exit;
             end if;
             l_gameKeyEventSourceInterface := l_canvas;
-            l_gameKeyEvent := \jm_getInstanceForInput_2__hOO\(\FormInputProcessor__uget_gameKeyEventFactory\(this), l_gameKeyEventSourceInterface, l_gameKey);
+            l_gameKeyEvent := \jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey\(\FormInputProcessor__uget_gameKeyEventFactory\(this), l_gameKeyEventSourceInterface, l_gameKey);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\FormInputProcessor__uget_upGameKeyEventHandler\(this), l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\FormInputProcessor__uget_upGameKeyEventHandler\(this), l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(\jm_getInstanceForDevice_1__hI\(\FormInputProcessor__uget_upGameKeyEventHandler\(this), l_deviceId), l_gameKeyEvent);
+            jdisc := \jm_fireEvent_1__hO__xGameKeyEvent\(\jm_getInstanceForDevice_1__hI\(\FormInputProcessor__uget_upGameKeyEventHandler\(this), l_deviceId), l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;

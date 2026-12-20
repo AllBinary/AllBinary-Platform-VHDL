@@ -123,7 +123,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RawKeyEventHandler__m_addListeners_1__pO\(this : jl; p_vector : jl) return jl is
+impure function \RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList\(this : jl; p_vector : jl) return jl is
     variable l_vector : jl;
     variable l_eventListenerInterface : jl;
     variable l_size : jl;
@@ -141,7 +141,7 @@ begin
     jfirst_N68223 := true;
     loop
         if (not jfirst_N68223) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68223 := false;
         if (not (l_index < l_size)) then
@@ -151,7 +151,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addListener_1__hO\(this, l_eventListenerInterface);
+        jdisc := \jm_addListener_1__hO__xRawKeyEventListener\(this, l_eventListenerInterface);
         if (jexc /= 0) then
             exit;
         end if;
@@ -161,49 +161,49 @@ begin
     end if;
     return 0;
 end function;
-impure function \RawKeyEventHandler__m_addListenerSingleThreaded_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    if jt(jnot(\jm_contains_1__hO\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface))) then
-        jdisc := \jm_add_1__hO\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
+    if jt(jnot(\jm_contains_1__hO__xRawKeyEventListener\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface))) then
+        jdisc := \jm_add_1__hO__xRawKeyEventListener\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \RawKeyEventHandler__m_addListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    if jt(jnot(\jm_contains_1__hO\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface))) then
-        jdisc := \jm_add_1__hO\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
+    if jt(jnot(\jm_contains_1__hO__xRawKeyEventListener\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface))) then
+        jdisc := \jm_add_1__hO__xRawKeyEventListener\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xRawKeyEventListener\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \RawKeyEventHandler__m_removeListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xRawKeyEventListener\(\RawKeyEventHandler__uget_eventListenerInterfaceList\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -230,7 +230,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_process_4__hIIZO\(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
+            jdisc := \jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener\(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -251,14 +251,14 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \RawKeyEventHandler__m_process_4__pIIZO\(this : jl; p_keyCode : jl; p_deviceId : jl; p_repeated : jl; p_eventListenerInterface : jl) return jl is
+impure function \RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener\(this : jl; p_keyCode : jl; p_deviceId : jl; p_repeated : jl; p_eventListenerInterface : jl) return jl is
     variable l_keyCode : jl;
     variable l_deviceId : jl;
     variable l_repeated : jl;
@@ -333,7 +333,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;

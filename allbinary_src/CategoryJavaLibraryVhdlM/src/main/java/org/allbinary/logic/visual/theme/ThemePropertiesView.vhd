@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ThemePropertiesView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ThemePropertiesView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
 begin

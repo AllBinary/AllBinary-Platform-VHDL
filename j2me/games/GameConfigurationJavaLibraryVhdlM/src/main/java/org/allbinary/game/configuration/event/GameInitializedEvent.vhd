@@ -77,7 +77,7 @@ begin
     return \GameInitializedEvent__uget_level\(this);
     return 0;
 end function;
-impure function \GameInitializedEvent__m_setResourceLoadingLevel_1__pO\(this : jl; p_resourceLoadingLevel : jl) return jl is
+impure function \GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel\(this : jl; p_resourceLoadingLevel : jl) return jl is
     variable l_resourceLoadingLevel : jl;
     variable jdisc : jl;
 begin

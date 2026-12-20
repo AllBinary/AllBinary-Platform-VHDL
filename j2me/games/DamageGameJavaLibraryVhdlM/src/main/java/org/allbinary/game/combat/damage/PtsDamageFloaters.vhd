@@ -76,7 +76,7 @@ impure function \PtsDamageFloaters__init_1\(this : jl; p_layerInterface : jl) re
     variable jdisc : jl;
     variable l_CHAR_ARRAY : jl;
     variable l_index : jl;
-    variable jfirst_N70656 : boolean;
+    variable jfirst_N70671 : boolean;
 begin
     l_layerInterface := p_layerInterface;
     jdisc := \DamageFloaters__init_0\(this);
@@ -94,12 +94,12 @@ begin
         return 0;
     end if;
     l_index := ji((jr_alen(\PtsDamageFloaters__uget_lastDamageString\(this)) - 1));
-    jfirst_N70656 := true;
+    jfirst_N70671 := true;
     loop
-        if (not jfirst_N70656) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N70671) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N70656 := false;
+        jfirst_N70671 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -153,13 +153,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \PtsDamageFloaters__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PtsDamageFloaters__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_viewPosition : jl;
     variable l_x : jl;
     variable l_y : jl;
     variable l_index : jl;
-    variable jfirst_N71316 : boolean;
+    variable jfirst_N71331 : boolean;
     variable l_delta : jl;
     variable jdisc : jl;
 begin
@@ -177,12 +177,12 @@ begin
         return 0;
     end if;
     l_index := ji((jr_alen(\PtsDamageFloaters__uget_lastDamage\(this)) - 1));
-    jfirst_N71316 := true;
+    jfirst_N71331 := true;
     loop
-        if (not jfirst_N71316) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N71331) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N71316 := false;
+        jfirst_N71331 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;

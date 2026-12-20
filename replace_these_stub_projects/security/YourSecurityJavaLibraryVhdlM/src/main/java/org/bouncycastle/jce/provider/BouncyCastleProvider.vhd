@@ -68,7 +68,7 @@ begin
     end if;
     return this;
 end function;
-impure function \BouncyCastleProvider__m_setParameter_2__pSO\(this : jl; p_parameterName : jl; p_parameter : jl) return jl is
+impure function \BouncyCastleProvider__m_setParameter_2__pSO__xString_Any\(this : jl; p_parameterName : jl; p_parameter : jl) return jl is
     variable l_parameterName : jl;
     variable l_parameter : jl;
 begin

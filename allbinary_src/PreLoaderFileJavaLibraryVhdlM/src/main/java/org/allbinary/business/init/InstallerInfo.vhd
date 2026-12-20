@@ -162,7 +162,7 @@ begin
         return 0;
     end if;
     loop
-        l_newFile := \AbFile__s_createAbFileFromAbPath_1__hO\(l_FILEABPATH);
+        l_newFile := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_FILEABPATH);
         if (jexc /= 0) then
             exit;
         end if;
@@ -170,7 +170,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_dataOutputStream := \jm_getInstanceForAbFile_1__hO\(\DataOutputStreamFactory__s_getInstance_0\, l_newFile);
+        l_dataOutputStream := \jm_getInstanceForAbFile_1__hO__xAbFile\(\DataOutputStreamFactory__s_getInstance_0\, l_newFile);
         if (jexc /= 0) then
             exit;
         end if;
@@ -182,11 +182,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedUserName));
+        jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedUserName));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedPassword));
+        jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedPassword));
         if (jexc /= 0) then
             exit;
         end if;
@@ -227,7 +227,7 @@ begin
         return 0;
     end if;
     loop
-        l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_FILEABPATH);
+        l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_FILEABPATH);
         if (jexc /= 0) then
             exit;
         end if;

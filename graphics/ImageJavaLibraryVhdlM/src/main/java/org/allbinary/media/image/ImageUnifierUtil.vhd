@@ -99,7 +99,7 @@ begin
     return jm_getDefaultConfiguration_0(l_gd);
     return 0;
 end function;
-impure function \ImageUnifierUtil__m_getImage_2__pAO\(this : jl; p_bufferedImageArray : jl; p_imageUnifierProperties : jl) return jl is
+impure function \ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties\(this : jl; p_bufferedImageArray : jl; p_imageUnifierProperties : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_imageUnifierProperties : jl;
     variable l_newBufferedImage : jl;
@@ -110,8 +110,8 @@ impure function \ImageUnifierUtil__m_getImage_2__pAO\(this : jl; p_bufferedImage
     variable l_rowIndex : jl;
     variable l_index : jl;
     variable jfirst_N69965 : boolean;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N69988 : jl;
+    variable jtmp_N70020 : jl;
     variable l_x : jl;
     variable l_y : jl;
     variable l_totalColumnsMinusOne : jl;
@@ -140,16 +140,16 @@ begin
     jfirst_N69965 := true;
     loop
         if (not jfirst_N69965) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69965 := false;
         if (not (l_index < jr_alen(l_bufferedImageArray))) then
             exit;
         end if;
-        jtmp2 := jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(l_imageUnifierProperties)));
-        jtmp1 := l_columnIndex;
+        jtmp_N69988 := jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(l_imageUnifierProperties)));
+        jtmp_N70020 := l_columnIndex;
         l_columnIndex := ji(l_columnIndex + 1);
-        l_x := ji((jtmp2 * jtmp1));
+        l_x := ji((jtmp_N69988 * jtmp_N70020));
         if (jexc /= 0) then
             exit;
         end if;
@@ -170,7 +170,7 @@ begin
             exit;
         end if;
         if (l_columnIndex > l_totalColumnsMinusOne) then
-            l_rowIndex := ji((l_rowIndex + 1));
+            l_rowIndex := ji(l_rowIndex + 1);
             l_columnIndex := 0;
         end if;
     end loop;

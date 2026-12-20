@@ -112,12 +112,12 @@ begin
     jdisc := \PathFindingNodeCostInfo__uset_costFromStartP\(this, jladd(\PathFindingNodeCostInfo__uget_costFromStartP\(this), l_cost));
     return 0;
 end function;
-impure function \PathFindingNodeCostInfo__m_compareTo_1__pO\(this : jl; p_pathFindingNodeCostInfo : jl) return jl is
+impure function \PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo\(this : jl; p_pathFindingNodeCostInfo : jl) return jl is
     variable l_pathFindingNodeCostInfo : jl;
 begin
     l_pathFindingNodeCostInfo := p_pathFindingNodeCostInfo;
     if (\PathFindingNodeCostInfo__uget_totalCostP\(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo)) then
-        return ((-1));
+        return (-1);
     elsif (\PathFindingNodeCostInfo__uget_totalCostP\(this) > jgetf_totalCostP(l_pathFindingNodeCostInfo)) then
         return 1;
     end if;

@@ -68,7 +68,7 @@ begin
     return \AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray\(this);
     return 0;
 end function;
-impure function \AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO\(this : jl; p_scaleProperties : jl) return jl is
+impure function \AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties\(this : jl; p_scaleProperties : jl) return jl is
     variable l_scaleProperties : jl;
 begin
     l_scaleProperties := p_scaleProperties;

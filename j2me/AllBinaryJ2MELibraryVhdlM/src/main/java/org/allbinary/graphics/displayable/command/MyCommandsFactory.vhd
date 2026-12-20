@@ -45,7 +45,7 @@ end function;
 impure function \MyCommandsFactory__initFields\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \MyCommandsFactory__uset_NO_COMMAND\(this, \Command__new_4\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\), ((-1)), ((-1))));
+    jdisc := \MyCommandsFactory__uset_NO_COMMAND\(this, \Command__new_4\(jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\), (-1), (-1)));
     if (jexc /= 0) then
         return 0;
     end if;

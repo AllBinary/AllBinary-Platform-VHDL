@@ -64,7 +64,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \jm_setTransformInfoInterface_1__hO\(this, l_transformInfoInterface);
+    jdisc := \jm_setTransformInfoInterface_1__hO__xTransformInfoInterface\(this, l_transformInfoInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -96,7 +96,7 @@ begin
     return \CustomUriTransformView__uget_transformInfoInterface\(this);
     return 0;
 end function;
-impure function \CustomUriTransformView__m_setTransformInfoInterface_1__pO\(this : jl; p_transformInfoInterface : jl) return jl is
+impure function \CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface\(this : jl; p_transformInfoInterface : jl) return jl is
     variable l_transformInfoInterface : jl;
     variable jdisc : jl;
 begin
@@ -109,7 +109,7 @@ begin
     return \CustomUriTransformView__uget_transformDocumentInterface\(this);
     return 0;
 end function;
-impure function \CustomUriTransformView__m_setTransformDocumentInterface_1__pO\(this : jl; p_transformDocumentInterface : jl) return jl is
+impure function \CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface\(this : jl; p_transformDocumentInterface : jl) return jl is
     variable l_transformDocumentInterface : jl;
     variable jdisc : jl;
 begin
@@ -136,7 +136,7 @@ begin
         return 0;
     end if;
     if (l_dataNode /= 0) then
-        jdisc := \jm_appendChild_1__hO\(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
         if (jexc /= 0) then
             return 0;
         end if;

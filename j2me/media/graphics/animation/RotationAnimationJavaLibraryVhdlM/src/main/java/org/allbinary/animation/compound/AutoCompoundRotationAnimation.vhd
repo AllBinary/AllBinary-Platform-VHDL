@@ -132,7 +132,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -143,7 +143,7 @@ begin
     return \PrimitiveIntUtil__s_getArrayInstance_0\;
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -152,13 +152,13 @@ begin
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_paintXY_3__hOII\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\AutoCompoundRotationAnimation__uget_circularIndexUtil\(this))), l_graphics, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\AutoCompoundRotationAnimation__uget_circularIndexUtil\(this))), l_graphics, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -169,7 +169,7 @@ begin
     l_x := p_x;
     l_y := p_y;
     l_z := p_z;
-    jdisc := \jm_paintThreedXYZ_4__hOIII\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\AutoCompoundRotationAnimation__uget_circularIndexUtil\(this))), l_graphics, l_x, l_y, l_z);
+    jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\AutoCompoundRotationAnimation__uget_circularIndexUtil\(this))), l_graphics, l_x, l_y, l_z);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -236,29 +236,29 @@ begin
     end if;
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO\(this : jl; p_direction : jl) return jl is
+impure function \AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection\(this : jl; p_direction : jl) return jl is
     variable l_direction : jl;
     variable jdisc : jl;
 begin
     l_direction := p_direction;
-    jdisc := \jm_setFrameByDirection_1__hO\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\AutoCompoundRotationAnimation__uget_circularIndexUtil\(this))), l_direction);
+    jdisc := \jm_setFrameByDirection_1__hO__xDirection\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\AutoCompoundRotationAnimation__uget_circularIndexUtil\(this))), l_direction);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO\(this : jl; p_angle : jl) return jl is
+impure function \AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle\(this : jl; p_angle : jl) return jl is
     variable l_angle : jl;
     variable jdisc : jl;
 begin
     l_angle := p_angle;
-    jdisc := \jm_setFrameToAngle_1__hO\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\AutoCompoundRotationAnimation__uget_circularIndexUtil\(this))), l_angle);
+    jdisc := \jm_setFrameToAngle_1__hO__xAngle\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), jm_getIndex_0(\AutoCompoundRotationAnimation__uget_circularIndexUtil\(this))), l_angle);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO\(this : jl; p_newAngle : jl) return jl is
+impure function \AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle\(this : jl; p_newAngle : jl) return jl is
     variable l_newAngle : jl;
     variable jdisc : jl;
 begin
@@ -290,7 +290,7 @@ begin
     return \AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this);
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA\(this : jl; p_animationInterfaceArray : jl) return jl is
+impure function \AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA\(this : jl; p_animationInterfaceArray : jl) return jl is
     variable l_animationInterfaceArray : jl;
     variable jdisc : jl;
 begin
@@ -298,7 +298,7 @@ begin
     jdisc := \AutoCompoundRotationAnimation__uset_animationInterfaceArray\(this, l_animationInterfaceArray);
     return 0;
 end function;
-impure function \AutoCompoundRotationAnimation__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \AutoCompoundRotationAnimation__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable l_index : jl;
     variable jfirst_N71643 : boolean;
@@ -313,7 +313,7 @@ begin
         if (not (l_index >= 0)) then
             exit;
         end if;
-        jdisc := \jm_set_1__hO\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), l_index), l_gl);
+        jdisc := \jm_set_1__hO__xGL\(jr_aget(\AutoCompoundRotationAnimation__uget_animationInterfaceArray\(this), l_index), l_gl);
         if (jexc /= 0) then
             exit;
         end if;

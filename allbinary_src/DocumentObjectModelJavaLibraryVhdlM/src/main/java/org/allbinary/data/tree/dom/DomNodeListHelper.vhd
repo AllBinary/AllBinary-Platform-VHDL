@@ -57,7 +57,7 @@ impure function \DomNodeListHelper__s_getVector_1__pO\(p_nodeList : jl) return j
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N67539 : boolean;
+    variable jfirst_N67641 : boolean;
 begin
     jdisc := \DomNodeListHelper__clinit\;
     l_nodeList := p_nodeList;
@@ -70,12 +70,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N67539 := true;
+    jfirst_N67641 := true;
     loop
-        if (not jfirst_N67539) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N67641) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N67539 := false;
+        jfirst_N67641 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

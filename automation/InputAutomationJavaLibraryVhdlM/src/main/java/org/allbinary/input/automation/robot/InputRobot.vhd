@@ -99,7 +99,7 @@ begin
     return l_point;
     return 0;
 end function;
-impure function \InputRobot__m_mouseMoveToTarget_3__pOOO\(this : jl; p_rectangle : jl; p_x : jl; p_y : jl) return jl is
+impure function \InputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer\(this : jl; p_rectangle : jl; p_x : jl; p_y : jl) return jl is
     variable l_rectangle : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -110,7 +110,7 @@ begin
     l_rectangle := p_rectangle;
     l_x := p_x;
     l_y := p_y;
-    l_point := \PointHelper__s_getCenterPoint_1__hO\(l_rectangle);
+    l_point := \PointHelper__s_getCenterPoint_1__hO__xRectangle\(l_rectangle);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_message := jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Moved Mouse To: x: ")), jgetf_x(l_point)), jr_str(" y: ")), jgetf_y(l_point)), jr_str(" in the middle of: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_rectangle)));
+    l_message := jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\jm_appendint_1__hI\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Moved Mouse To: x: ")), jgetf_x(l_point)), jr_str(" y: ")), jgetf_y(l_point)), jr_str(" in the middle of: ")), \jm_toString_1__hO__xRectangle\(\StringUtil__s_getInstance_0\, l_rectangle)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -128,7 +128,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_mouseMove_1__pO\(this : jl; p_point : jl) return jl is
+impure function \InputRobot__m_mouseMove_1__pO__xPoint\(this : jl; p_point : jl) return jl is
     variable l_point : jl;
     variable jdisc : jl;
 begin
@@ -161,30 +161,30 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_mouseMoveToTarget_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \InputRobot__m_mouseMoveToTarget_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
     variable jdisc : jl;
 begin
     l_rectangle := p_rectangle;
-    jdisc := \jm_mouseMoveToTarget_3__hOII\(this, l_rectangle, 0, 0);
+    jdisc := \jm_mouseMoveToTarget_3__hOII__xRectangle_int_int\(this, l_rectangle, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_createScreenCapture_1__pO\(this : jl; p_screenRect : jl) return jl is
+impure function \InputRobot__m_createScreenCapture_1__pO__xRectangle\(this : jl; p_screenRect : jl) return jl is
     variable l_screenRect : jl;
 begin
     l_screenRect := p_screenRect;
-    return \jm_createScreenCapture_1__hO\(\InputRobot__uget_robot\(this), l_screenRect);
+    return \jm_createScreenCapture_1__hO__xRectangle\(\InputRobot__uget_robot\(this), l_screenRect);
     return 0;
 end function;
-impure function \InputRobot__m_delay_1__pO\(this : jl; p_ms : jl) return jl is
+impure function \InputRobot__m_delay_1__pO__xInteger\(this : jl; p_ms : jl) return jl is
     variable l_ms : jl;
     variable jdisc : jl;
 begin
     l_ms := p_ms;
-    jdisc := \jm_delay_1__hO\(\InputRobot__uget_robot\(this), l_ms);
+    jdisc := \jm_delay_1__hO__xInteger\(\InputRobot__uget_robot\(this), l_ms);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -195,13 +195,13 @@ begin
     return jm_getAutoDelay_0(\InputRobot__uget_robot\(this));
     return 0;
 end function;
-impure function \InputRobot__m_getPixelColor_2__pOO\(this : jl; p_x : jl; p_y : jl) return jl is
+impure function \InputRobot__m_getPixelColor_2__pOO__xInteger_Integer\(this : jl; p_x : jl; p_y : jl) return jl is
     variable l_x : jl;
     variable l_y : jl;
 begin
     l_x := p_x;
     l_y := p_y;
-    return \jm_getPixelColor_2__hOO\(\InputRobot__uget_robot\(this), l_x, l_y);
+    return \jm_getPixelColor_2__hOO__xInteger_Integer\(\InputRobot__uget_robot\(this), l_x, l_y);
     return 0;
 end function;
 impure function \InputRobot__m_isAutoWaitForIdle_0\(this : jl) return jl is
@@ -209,80 +209,80 @@ begin
     return jm_isAutoWaitForIdle_0(\InputRobot__uget_robot\(this));
     return 0;
 end function;
-impure function \InputRobot__m_keyPress_1__pO\(this : jl; p_keycode : jl) return jl is
+impure function \InputRobot__m_keyPress_1__pO__xInteger\(this : jl; p_keycode : jl) return jl is
     variable l_keycode : jl;
     variable jdisc : jl;
 begin
     l_keycode := p_keycode;
-    jdisc := \jm_keyPress_1__hO\(\InputRobot__uget_robot\(this), l_keycode);
+    jdisc := \jm_keyPress_1__hO__xInteger\(\InputRobot__uget_robot\(this), l_keycode);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_keyRelease_1__pO\(this : jl; p_keycode : jl) return jl is
+impure function \InputRobot__m_keyRelease_1__pO__xInteger\(this : jl; p_keycode : jl) return jl is
     variable l_keycode : jl;
     variable jdisc : jl;
 begin
     l_keycode := p_keycode;
-    jdisc := \jm_keyRelease_1__hO\(\InputRobot__uget_robot\(this), l_keycode);
+    jdisc := \jm_keyRelease_1__hO__xInteger\(\InputRobot__uget_robot\(this), l_keycode);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_mouseMove_2__pOO\(this : jl; p_x : jl; p_y : jl) return jl is
+impure function \InputRobot__m_mouseMove_2__pOO__xInteger_Integer\(this : jl; p_x : jl; p_y : jl) return jl is
     variable l_x : jl;
     variable l_y : jl;
     variable jdisc : jl;
 begin
     l_x := p_x;
     l_y := p_y;
-    jdisc := \jm_mouseMove_2__hOO\(\InputRobot__uget_robot\(this), l_x, l_y);
+    jdisc := \jm_mouseMove_2__hOO__xInteger_Integer\(\InputRobot__uget_robot\(this), l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_mousePress_1__pO\(this : jl; p_buttons : jl) return jl is
+impure function \InputRobot__m_mousePress_1__pO__xInteger\(this : jl; p_buttons : jl) return jl is
     variable l_buttons : jl;
     variable jdisc : jl;
 begin
     l_buttons := p_buttons;
-    jdisc := \jm_mousePress_1__hO\(\InputRobot__uget_robot\(this), l_buttons);
+    jdisc := \jm_mousePress_1__hO__xInteger\(\InputRobot__uget_robot\(this), l_buttons);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_mouseRelease_1__pO\(this : jl; p_buttons : jl) return jl is
+impure function \InputRobot__m_mouseRelease_1__pO__xInteger\(this : jl; p_buttons : jl) return jl is
     variable l_buttons : jl;
     variable jdisc : jl;
 begin
     l_buttons := p_buttons;
-    jdisc := \jm_mouseRelease_1__hO\(\InputRobot__uget_robot\(this), l_buttons);
+    jdisc := \jm_mouseRelease_1__hO__xInteger\(\InputRobot__uget_robot\(this), l_buttons);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_mouseWheel_1__pO\(this : jl; p_wheelAmt : jl) return jl is
+impure function \InputRobot__m_mouseWheel_1__pO__xInteger\(this : jl; p_wheelAmt : jl) return jl is
     variable l_wheelAmt : jl;
     variable jdisc : jl;
 begin
     l_wheelAmt := p_wheelAmt;
-    jdisc := \jm_mouseWheel_1__hO\(\InputRobot__uget_robot\(this), l_wheelAmt);
+    jdisc := \jm_mouseWheel_1__hO__xInteger\(\InputRobot__uget_robot\(this), l_wheelAmt);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \InputRobot__m_setAutoDelay_1__pO\(this : jl; p_ms : jl) return jl is
+impure function \InputRobot__m_setAutoDelay_1__pO__xInteger\(this : jl; p_ms : jl) return jl is
     variable l_ms : jl;
     variable jdisc : jl;
 begin
     l_ms := p_ms;
-    jdisc := \jm_setAutoDelay_1__hO\(\InputRobot__uget_robot\(this), l_ms);
+    jdisc := \jm_setAutoDelay_1__hO__xInteger\(\InputRobot__uget_robot\(this), l_ms);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -73,7 +73,7 @@ begin
     return \ActivityFractureUtilAPI19__sget_instance19\;
     return 0;
 end function;
-impure function \ActivityFractureUtilAPI19__m_setFullScreen_1__pO\(this : jl; p_activity : jl) return jl is
+impure function \ActivityFractureUtilAPI19__m_setFullScreen_1__pO__xActivity\(this : jl; p_activity : jl) return jl is
     variable l_activity : jl;
     variable l_decorView : jl;
     variable l_visibility : jl;
@@ -84,7 +84,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_visibility := (jr_bor((jr_bor(\View__sget_SYSTEM_UI_FLAG_IMMERSIVE_STICKY\, \View__sget_SYSTEM_UI_FLAG_HIDE_NAVIGATION\)), \View__sget_SYSTEM_UI_FLAG_FULLSCREEN\));
+    l_visibility := jr_bor(jr_bor(\View__sget_SYSTEM_UI_FLAG_IMMERSIVE_STICKY\, \View__sget_SYSTEM_UI_FLAG_HIDE_NAVIGATION\), \View__sget_SYSTEM_UI_FLAG_FULLSCREEN\);
     jdisc := \jm_setSystemUiVisibility_1__hI\(l_decorView, l_visibility);
     if (jexc /= 0) then
         return 0;

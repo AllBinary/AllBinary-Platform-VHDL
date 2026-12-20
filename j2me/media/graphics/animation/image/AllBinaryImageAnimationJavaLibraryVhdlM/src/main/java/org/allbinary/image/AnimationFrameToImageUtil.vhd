@@ -73,7 +73,7 @@ begin
     return \AnimationFrameToImageUtil__sget_instance\;
     return 0;
 end function;
-impure function \AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO\(this : jl; p_width : jl; p_height : jl; p_animationInterface : jl) return jl is
+impure function \AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation\(this : jl; p_width : jl; p_height : jl; p_animationInterface : jl) return jl is
     variable l_width : jl;
     variable l_height : jl;
     variable l_animationInterface : jl;
@@ -100,18 +100,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(l_animationInterface, l_graphics, 0, 0);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(l_animationInterface, l_graphics, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_translate_2__hII\(l_graphics, ji((0 - l_tranlateX)), ji((0 - l_tranlateY)));
+    jdisc := \jm_translate_2__hII\(l_graphics, ji(0 - l_tranlateX), ji(0 - l_tranlateY));
     if (jexc /= 0) then
         return 0;
     end if;
     return l_image;
     return 0;
 end function;
-impure function \AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO\(this : jl; p_width : jl; p_height : jl; p_animationInterface : jl) return jl is
+impure function \AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation\(this : jl; p_width : jl; p_height : jl; p_animationInterface : jl) return jl is
     variable l_width : jl;
     variable l_height : jl;
     variable l_animationInterface : jl;
@@ -130,7 +130,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(l_animationInterface, l_graphics, 0, 0);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(l_animationInterface, l_graphics, 0, 0);
     if (jexc /= 0) then
         return 0;
     end if;

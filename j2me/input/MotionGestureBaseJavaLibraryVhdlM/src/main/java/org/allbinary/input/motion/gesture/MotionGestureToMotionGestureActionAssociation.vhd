@@ -64,7 +64,7 @@ begin
     return \MotionGestureToMotionGestureActionAssociation__uget_list\(this);
     return 0;
 end function;
-impure function \MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO\(this : jl; p_list : jl) return jl is
+impure function \MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable jdisc : jl;
 begin
@@ -77,7 +77,7 @@ begin
     return \MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction\(this);
     return 0;
 end function;
-impure function \MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO\(this : jl; p_commandAction : jl) return jl is
+impure function \MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent\(this : jl; p_commandAction : jl) return jl is
     variable l_commandAction : jl;
     variable jdisc : jl;
 begin
@@ -85,7 +85,7 @@ begin
     jdisc := \MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction\(this, l_commandAction);
     return 0;
 end function;
-impure function \MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO\(this : jl; p_aList : jl) return jl is
+impure function \MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList\(this : jl; p_aList : jl) return jl is
     variable l_aList : jl;
     variable l_size : jl;
     variable l_i : jl;
@@ -103,7 +103,7 @@ begin
     jfirst_N67100 := true;
     loop
         if (not jfirst_N67100) then
-            l_i := ji((l_i - 1));
+            l_i := ji(l_i - 1);
         end if;
         jfirst_N67100 := false;
         if (not (l_i >= 0)) then

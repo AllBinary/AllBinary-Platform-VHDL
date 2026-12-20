@@ -72,7 +72,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI\(this : jl; p_imageCache : jl; p_level : jl) return jl is
+impure function \TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int\(this : jl; p_imageCache : jl; p_level : jl) return jl is
     variable l_imageCache : jl;
     variable l_level : jl;
     variable jdisc : jl;

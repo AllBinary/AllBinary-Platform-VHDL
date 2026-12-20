@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AnyRandomDropCellPositionGenerator__m_update_2__pOO\(this : jl; p_allBinaryGameLayerManager : jl; p_geographicMapInterface : jl) return jl is
+impure function \AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap\(this : jl; p_allBinaryGameLayerManager : jl; p_geographicMapInterface : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable l_geographicMapInterface : jl;
     variable jdisc : jl;
@@ -117,8 +117,8 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if jt(\jm_isDropAllowedAt_1__hO\(this, l_geographicMapCellPosition)) then
-            jdisc := \jm_add_1__hO\(\AnyRandomDropCellPositionGenerator__uget_list\(this), l_geographicMapCellPosition);
+        if jt(\jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition\(this, l_geographicMapCellPosition)) then
+            jdisc := \jm_add_1__hO__xGeographicMapCellPosition\(\AnyRandomDropCellPositionGenerator__uget_list\(this), l_geographicMapCellPosition);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -129,7 +129,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AnyRandomDropCellPositionGenerator__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;

@@ -96,7 +96,7 @@ begin
     return \InputAutomationBundleActivator__sget_bundleContext\;
     return 0;
 end function;
-impure function \InputAutomationBundleActivator__m_start_1__pO\(this : jl; p_bundleContext : jl) return jl is
+impure function \InputAutomationBundleActivator__m_start_1__pO__xBundleContext\(this : jl; p_bundleContext : jl) return jl is
     variable l_bundleContext : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -165,7 +165,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputAutomationBundleActivator__m_stop_1__pO\(this : jl; p_context : jl) return jl is
+impure function \InputAutomationBundleActivator__m_stop_1__pO__xBundleContext\(this : jl; p_context : jl) return jl is
     variable l_context : jl;
     variable jdisc : jl;
 begin

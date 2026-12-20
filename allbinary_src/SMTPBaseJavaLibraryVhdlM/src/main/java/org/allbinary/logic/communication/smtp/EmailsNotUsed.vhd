@@ -66,13 +66,13 @@ begin
     end if;
     return this;
 end function;
-impure function \EmailsNotUsed__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \EmailsNotUsed__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable jdisc : jl;
     variable l_node : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70765 : boolean;
+    variable jfirst_N72063 : boolean;
     variable l_email : jl;
     variable l_emailNode : jl;
     variable l_e : jl;
@@ -95,12 +95,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N70765 := true;
+        jfirst_N72063 := true;
         loop
-            if (not jfirst_N70765) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72063) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70765 := false;
+            jfirst_N72063 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -108,12 +108,12 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_emailNode := \jm_toXmlNode_1__hO\(l_email, l_document);
+            l_emailNode := \jm_toXmlNode_1__hO__xDocument\(l_email, l_document);
             if (jexc /= 0) then
                 exit;
             end if;
             if (l_emailNode /= 0) then
-                jdisc := \jm_appendChild_1__hO\(l_node, l_emailNode);
+                jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_emailNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -141,7 +141,7 @@ begin
             end if;
         end if;
         l_error := jr_str("Error Processing Order.  Please contact us if error persists.<p/>");
-        return \BasicErrorNodeUtil__s_get_2__hOS\(l_document, l_error);
+        return \BasicErrorNodeUtil__s_get_2__hOS__xDocument_String\(l_document, l_error);
     end if;
     if (jexc /= 0) then
         return 0;

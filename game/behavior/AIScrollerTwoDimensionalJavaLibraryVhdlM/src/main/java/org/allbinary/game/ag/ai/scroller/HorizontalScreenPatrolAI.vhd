@@ -113,7 +113,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HorizontalScreenPatrolAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
     variable l_layerInterface : jl;
@@ -136,7 +136,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if (l_currentOwnerLayerX < ji((0 - jm_getWidth_0(l_layerInterface)))) then
+        if (l_currentOwnerLayerX < ji(0 - jm_getWidth_0(l_layerInterface))) then
             l_y := \jm_getAbsoluteNextIntAllowZero_1__hI\(\MyRandomFactory__s_getInstance_0\, 50);
             if (jexc /= 0) then
                 return 0;
@@ -155,7 +155,7 @@ begin
                 return 0;
             end if;
         end if;
-        if ((l_currentOwnerLayerX < \HorizontalScreenPatrolAI__uget_firingX\(this)) and (l_currentOwnerLayerX > ji((0 - jm_getWidth_0(l_layerInterface))))) then
+        if ((l_currentOwnerLayerX < \HorizontalScreenPatrolAI__uget_firingX\(this)) and (l_currentOwnerLayerX > ji(0 - jm_getWidth_0(l_layerInterface)))) then
             jdisc := \BasicAI__m_processKeyAI_1__hI\(this, \Canvas__sget_KEY_NUM1\);
             if (jexc /= 0) then
                 return 0;
@@ -172,7 +172,7 @@ begin
                 jdisc := \HorizontalScreenPatrolAI__uset_firedIndex\(this, 0);
                 jdisc := \HorizontalScreenPatrolAI__uset_firingX\(this, \Integer__sget_MIN_VALUE\);
             end if;
-            jdisc := \HorizontalScreenPatrolAI__uset_firedIndex\(this, ji((\HorizontalScreenPatrolAI__uget_firedIndex\(this) + 1)));
+            jdisc := \HorizontalScreenPatrolAI__uset_firedIndex\(this, ji(\HorizontalScreenPatrolAI__uget_firedIndex\(this) + 1));
         end if;
     end if;
     return 0;

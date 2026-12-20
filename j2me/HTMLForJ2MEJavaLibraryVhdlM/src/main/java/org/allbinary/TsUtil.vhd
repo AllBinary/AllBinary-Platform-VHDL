@@ -87,14 +87,14 @@ begin
     return \Float__s_intBitsToFloat_1__hI\(l_bits);
     return 0;
 end function;
-impure function \TsUtil__m_hashCode_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \TsUtil__m_hashCode_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
     return jm_hashCode_0(l_anyType);
     return 0;
 end function;
-impure function \TsUtil__m_waitFor_2__pOL\(this : jl; p_any : jl; p_timeoutMillis : jl) return jl is
+impure function \TsUtil__m_waitFor_2__pOL__xAny_long\(this : jl; p_any : jl; p_timeoutMillis : jl) return jl is
     variable l_any : jl;
     variable l_timeoutMillis : jl;
     variable jdisc : jl;
@@ -107,13 +107,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \TsUtil__m_getRecord_2__pOI\(this : jl; p_anyType : jl; p_recordId : jl) return jl is
+impure function \TsUtil__m_getRecord_2__pOI__xAny_int\(this : jl; p_anyType : jl; p_recordId : jl) return jl is
     variable l_anyType : jl;
     variable l_recordId : jl;
     variable l_recordStore : jl;
     variable l_data : jl;
     variable jdisc : jl;
-    variable jtmp1 : jl;
+    variable jtmp_N75175 : jl;
 begin
     l_anyType := p_anyType;
     l_recordId := p_recordId;
@@ -123,16 +123,16 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_getRecord_3__hIAI\(l_recordStore, l_recordId, l_data, 0);
+    jdisc := \jm_getRecord_3__hIAI__xint_byteA_int\(l_recordStore, l_recordId, l_data, 0);
     if (jexc /= 0) then
         return 0;
     end if;
     if (jr_alen(l_data) < 1) then
-        jtmp1 := jgetf_NULL_BYTE_ARRAY(\NullUtil__s_getInstance_0\);
+        jtmp_N75175 := jgetf_NULL_BYTE_ARRAY(\NullUtil__s_getInstance_0\);
     else
-        jtmp1 := l_data;
+        jtmp_N75175 := l_data;
     end if;
-    return jtmp1;
+    return jtmp_N75175;
     return 0;
 end function;
 impure function \TsUtil__m_compareTo_2__pSS\(this : jl; p_a : jl; p_b : jl) return jl is
@@ -153,13 +153,13 @@ begin
     return \jm_equalsIgnoreCase_1__hS\(l_a, l_b);
     return 0;
 end function;
-impure function \TsUtil__m_equalsNotstring_2__pOO\(this : jl; p_anyType : jl; p_object2 : jl) return jl is
+impure function \TsUtil__m_equalsNotstring_2__pOO__xAny_Any\(this : jl; p_anyType : jl; p_object2 : jl) return jl is
     variable l_anyType : jl;
     variable l_object2 : jl;
 begin
     l_anyType := p_anyType;
     l_object2 := p_object2;
-    return \jm_equals_1__hO\(l_anyType, l_object2);
+    return \jm_equals_1__hO__xAny\(l_anyType, l_object2);
     return 0;
 end function;
 impure function \TsUtil__m_toNumberFromChar_1__pC\(this : jl; p_value : jl) return jl is
@@ -183,7 +183,7 @@ begin
     return jm_getBytes_0(l_string);
     return 0;
 end function;
-impure function \TsUtil__m_isItemListener_1__pO\(this : jl; p_owner : jl) return jl is
+impure function \TsUtil__m_isItemListener_1__pO__xDisplayable\(this : jl; p_owner : jl) return jl is
     variable l_owner : jl;
 begin
     l_owner := p_owner;

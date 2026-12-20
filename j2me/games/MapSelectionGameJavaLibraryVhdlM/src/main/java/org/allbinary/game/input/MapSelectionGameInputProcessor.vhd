@@ -91,7 +91,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MapSelectionGameInputProcessor__m_onInput_1__pO\(this : jl; p_list : jl) return jl is
+impure function \MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
@@ -110,7 +110,7 @@ begin
     jfirst_N85961 := true;
     loop
         if (not jfirst_N85961) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N85961 := false;
         if (not (l_index < l_size)) then
@@ -120,7 +120,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_key := \GameKeyEventUtil__s_getKey_1__hO\(l_anyType);
+        l_key := \GameKeyEventUtil__s_getKey_1__hO__xAny\(l_anyType);
         if (jexc /= 0) then
             exit;
         end if;
@@ -147,7 +147,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_processThread_1__hO\(\ThreadObjectUtil__s_getInstance_0\, \MapSelectionGameInputProcessor__uget_abRunnable\(this));
+                    jdisc := \jm_processThread_1__hO__xABRunnable\(\ThreadObjectUtil__s_getInstance_0\, \MapSelectionGameInputProcessor__uget_abRunnable\(this));
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -170,7 +170,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MapSelectionGameInputProcessor__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
 begin
     l_layerManager := p_layerManager;
@@ -190,7 +190,7 @@ begin
     return \MapSelectionGameInputProcessor__uget_playerGameInput\(this);
     return 0;
 end function;
--- jclass MapSelectionRunnable extends Processor
+-- jclass MapSelectionRunnable extends ABRunnable
 -- jfield MapSelectionRunnable jouter inputProcessor
 -- jouter MapSelectionRunnable MapSelectionGameInputProcessor
 variable \MapSelectionRunnable__sinit\ : jl := 0;
@@ -201,39 +201,40 @@ begin
         return 0;
     end if;
     \MapSelectionRunnable__sinit\ := 1;
-    jdisc := \Processor__clinit\;
+    jdisc := \ABRunnable__clinit\;
     return 0;
 end function;
 impure function \MapSelectionRunnable__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \MapSelectionGameInputProcessor__init_1\(this : jl; p_inputProcessor : jl) return jl is
-    variable l_inputProcessor : jl;
+impure function \MapSelectionRunnable__init_2\(this : jl; p_jouter : jl; p_inputProcessor : jl) return jl is
     variable jdisc : jl;
+    variable l_inputProcessor : jl;
 begin
+    jdisc := \MapSelectionRunnable__uset_jouter\(this, p_jouter);
     l_inputProcessor := p_inputProcessor;
-    jdisc := \Processor__init_0\(this);
+    jdisc := \ABRunnable__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MapSelectionGameInputProcessor__initFields\(this);
-    jdisc := \MapSelectionGameInputProcessor__uset_inputProcessor\(this, l_inputProcessor);
+    jdisc := \MapSelectionRunnable__initFields\(this);
+    jdisc := \MapSelectionRunnable__uset_inputProcessor\(this, l_inputProcessor);
     return 0;
 end function;
-impure function \MapSelectionGameInputProcessor__new_1\(p_inputProcessor : jl) return jl is
+impure function \MapSelectionRunnable__new_2\(p_jouter : jl; p_inputProcessor : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \MapSelectionGameInputProcessor__clinit\;
-    this := jnew(jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor);
-    jdisc := \MapSelectionGameInputProcessor__init_1\(this, p_inputProcessor);
+    jdisc := \MapSelectionRunnable__clinit\;
+    this := jnew(jcid_MapSelectionRunnable, jsize_MapSelectionRunnable);
+    jdisc := \MapSelectionRunnable__init_2\(this, p_jouter, p_inputProcessor);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \MapSelectionGameInputProcessor__m_run_0\(this : jl) return jl is
+impure function \MapSelectionRunnable__m_run_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_track : jl;
     variable l_wave : jl;
@@ -250,23 +251,23 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_track := ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(\MapSelectionGameInputProcessor__uget_inputProcessor\(this)))) + 1));
+        l_track := ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(\MapSelectionRunnable__uget_inputProcessor\(this)))) + 1));
         if (jexc /= 0) then
             exit;
         end if;
-        l_wave := \jm_getFirstWaveWithTrack_1__hI\(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(\MapSelectionGameInputProcessor__uget_inputProcessor\(this)), l_track);
+        l_wave := \jm_getFirstWaveWithTrack_1__hI\(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(\MapSelectionRunnable__uget_inputProcessor\(this)), l_track);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setCurrentLevel_1__hI\(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(\MapSelectionGameInputProcessor__uget_inputProcessor\(this)))), l_wave);
+        jdisc := \jm_setCurrentLevel_1__hI\(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(\MapSelectionRunnable__uget_inputProcessor\(this)))), l_wave);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_buildGameInit_1__hZ\(jgetf_gameCanvas(\MapSelectionGameInputProcessor__uget_inputProcessor\(this)), 0);
+        jdisc := \jm_buildGameInit_1__hZ\(jgetf_gameCanvas(\MapSelectionRunnable__uget_inputProcessor\(this)), 0);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_removeListener_1__hU\(\GameKeyEventHandler__s_getInstance_0\, jm_getPlayerGameInput_0(\MapSelectionGameInputProcessor__uget_inputProcessor\(this)));
+        jdisc := \jm_removeListener_1__hU\(\GameKeyEventHandler__s_getInstance_0\, jm_getPlayerGameInput_0(\MapSelectionRunnable__uget_inputProcessor\(this)));
         if (jexc /= 0) then
             exit;
         end if;

@@ -59,7 +59,7 @@ begin
     return \ScreenRelationalUtil__sget_instance\;
     return 0;
 end function;
-impure function \ScreenRelationalUtil__m_getScaleImage_1__pO\(this : jl; p_image : jl) return jl is
+impure function \ScreenRelationalUtil__m_getScaleImage_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
 begin
     l_image := p_image;

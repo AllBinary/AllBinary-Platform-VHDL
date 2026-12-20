@@ -73,7 +73,7 @@ begin
     return \LinePathRelativeAnimation__sget_instanceC\;
     return 0;
 end function;
-impure function \LinePathRelativeAnimation__m_paint_4__pOOOO\(this : jl; p_graphics : jl; p_point : jl; p_nextPoint : jl; p_tiledLayer : jl) return jl is
+impure function \LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer\(this : jl; p_graphics : jl; p_point : jl; p_nextPoint : jl; p_tiledLayer : jl) return jl is
     variable l_graphics : jl;
     variable l_point : jl;
     variable l_nextPoint : jl;

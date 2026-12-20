@@ -72,7 +72,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addActionListener_1__hO\(l_submitButton, \NewWorkAreaJDialog_1__new_1\(this));
+        jdisc := \jm_addActionListener_1__hO__xActionListener\(l_submitButton, \NewWorkAreaJDialog_1__new_1\(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -80,19 +80,19 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setLayout_1__hO\(jm_getContentPane_0(this), \GridLayout__new_2\(5, 2));
+        jdisc := \jm_setLayout_1__hO__xGridLayout\(jm_getContentPane_0(this), \GridLayout__new_2\(5, 2));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str("Please enter")));
+        jdisc := \jm_add_1__hO__xJLabel\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str("Please enter")));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str(" the size.")));
+        jdisc := \jm_add_1__hO__xJLabel\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str(" the size.")));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str("Name:")));
+        jdisc := \jm_add_1__hO__xJLabel\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str("Name:")));
         if (jexc /= 0) then
             exit;
         end if;
@@ -100,7 +100,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str("X: ")));
+        jdisc := \jm_add_1__hO__xJLabel\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str("X: ")));
         if (jexc /= 0) then
             exit;
         end if;
@@ -108,7 +108,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str("Y: ")));
+        jdisc := \jm_add_1__hO__xJLabel\(jm_getContentPane_0(this), \JLabel__new_1\(jr_str("Y: ")));
         if (jexc /= 0) then
             exit;
         end if;
@@ -116,7 +116,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(jm_getContentPane_0(this), l_submitButton);
+        jdisc := \jm_add_1__hO__xJButton\(jm_getContentPane_0(this), l_submitButton);
         if (jexc /= 0) then
             exit;
         end if;
@@ -182,11 +182,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setLayout_1__hO\(l_workAreaJPanel, \GridLayout__new_2\(1, 1));
+        jdisc := \jm_setLayout_1__hO__xGridLayout\(l_workAreaJPanel, \GridLayout__new_2\(1, 1));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\NewWorkAreaJDialog__uget_parent\(this), l_workAreaJPanel);
+        jdisc := \jm_add_1__hO__xWorkAreaJPanelInterface\(\NewWorkAreaJDialog__uget_parent\(this), l_workAreaJPanel);
         if (jexc /= 0) then
             exit;
         end if;
@@ -212,7 +212,7 @@ end function;
 impure function \NewWorkAreaJDialog__m_initComponents_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \NewWorkAreaJDialog__u_addWindowListener_1__hO\(this, \NewWorkAreaJDialog_2__new_1\(this));
+    jdisc := \NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter\(this, \NewWorkAreaJDialog_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -222,7 +222,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NewWorkAreaJDialog__m_closeDialog_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -287,7 +287,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NewWorkAreaJDialog_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -336,12 +336,12 @@ begin
     end if;
     return this;
 end function;
-impure function \NewWorkAreaJDialog_2__m_windowClosing_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \NewWorkAreaJDialog_2__u_closeDialog_1__hU\(this, l_evt);
+    jdisc := \NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

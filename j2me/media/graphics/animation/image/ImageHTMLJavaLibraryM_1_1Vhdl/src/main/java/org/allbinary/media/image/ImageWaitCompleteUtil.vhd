@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageWaitCompleteUtil__m_waitForImage_2__pOS\(this : jl; p_image : jl; p_name : jl) return jl is
+impure function \ImageWaitCompleteUtil__m_waitForImage_2__pOS__xImage_String\(this : jl; p_image : jl; p_name : jl) return jl is
     variable l_image : jl;
     variable l_name : jl;
     variable jdisc : jl;
@@ -96,7 +96,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageWaitCompleteUtil__m_waitForATime_3__pOSO\(this : jl; p_image : jl; p_name : jl; p_timeDelayHelper : jl) return jl is
+impure function \ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper\(this : jl; p_image : jl; p_name : jl; p_timeDelayHelper : jl) return jl is
     variable l_image : jl;
     variable l_name : jl;
     variable l_timeDelayHelper : jl;
@@ -137,7 +137,7 @@ impure function \ImageWaitCompleteUtil__m_waitForAll_0\(this : jl) return jl is
     variable l_objectArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73918 : boolean;
+    variable jfirst_N73988 : boolean;
 begin
     jdisc := jm_setStartTimeTNT_0(\ImageWaitCompleteUtil__uget_allTimeDelayHelper\(this));
     if (jexc /= 0) then
@@ -147,7 +147,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectArray := \jm_getKeysAsArray_1__hO\(\HashtableUtil__s_getInstance_0\, l_hashtable);
+    l_objectArray := \jm_getKeysAsArray_1__hO__xABHashtable\(\HashtableUtil__s_getInstance_0\, l_hashtable);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -157,12 +157,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N73918 := true;
+    jfirst_N73988 := true;
     loop
-        if (not jfirst_N73918) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73988) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73918 := false;
+        jfirst_N73988 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

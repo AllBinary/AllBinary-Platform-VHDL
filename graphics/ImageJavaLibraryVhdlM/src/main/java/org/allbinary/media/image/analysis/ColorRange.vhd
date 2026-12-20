@@ -137,7 +137,7 @@ begin
     jdisc := \ColorRange__uset_maxBlue\(this, l_maxBlue);
     return 0;
 end function;
-impure function \ColorRange__m_isInRange_1__pO\(this : jl; p_color : jl) return jl is
+impure function \ColorRange__m_isInRange_1__pO__xColor\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
 begin
     l_color := p_color;

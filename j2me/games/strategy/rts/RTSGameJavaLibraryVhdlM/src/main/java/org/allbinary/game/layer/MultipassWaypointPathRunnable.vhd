@@ -216,7 +216,7 @@ begin
                 exit;
             end if;
         end if;
-        jdisc := \MultipassWaypointPathRunnable__uset_pathFindingInfo\(this, \jm_getPathFindingInfo_1__hO\(jm_getWaypoint_0(jm_getWaypointBehavior_0(\MultipassWaypointPathRunnable__uget_targetPathFindingLayer\(this))), l_geographicMapCellPosition));
+        jdisc := \MultipassWaypointPathRunnable__uset_pathFindingInfo\(this, \jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition\(jm_getWaypoint_0(jm_getWaypointBehavior_0(\MultipassWaypointPathRunnable__uget_targetPathFindingLayer\(this))), l_geographicMapCellPosition));
         if (jexc /= 0) then
             exit;
         end if;
@@ -356,7 +356,7 @@ begin
     end if;
     return 0;
 end function;
--- jclass FirstRunnable extends WaypointPathRunnableBase
+-- jclass FirstRunnable extends ARunnable
 -- jfield FirstRunnable jouter multipassWaypointPathRunnable
 -- jouter FirstRunnable MultipassWaypointPathRunnable
 variable \FirstRunnable__sinit\ : jl := 0;
@@ -367,48 +367,49 @@ begin
         return 0;
     end if;
     \FirstRunnable__sinit\ := 1;
-    jdisc := \WaypointPathRunnableBase__clinit\;
+    jdisc := \ARunnable__clinit\;
     return 0;
 end function;
 impure function \FirstRunnable__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \MultipassWaypointPathRunnable__init_1\(this : jl; p_multipassWaypointPathRunnable : jl) return jl is
-    variable l_multipassWaypointPathRunnable : jl;
+impure function \FirstRunnable__init_2\(this : jl; p_jouter : jl; p_multipassWaypointPathRunnable : jl) return jl is
     variable jdisc : jl;
+    variable l_multipassWaypointPathRunnable : jl;
 begin
+    jdisc := \FirstRunnable__uset_jouter\(this, p_jouter);
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-    jdisc := \WaypointPathRunnableBase__init_0\(this);
+    jdisc := \ARunnable__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MultipassWaypointPathRunnable__initFields\(this);
-    jdisc := \MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable\(this, l_multipassWaypointPathRunnable);
+    jdisc := \FirstRunnable__initFields\(this);
+    jdisc := \FirstRunnable__uset_multipassWaypointPathRunnable\(this, l_multipassWaypointPathRunnable);
     return 0;
 end function;
-impure function \MultipassWaypointPathRunnable__new_1\(p_multipassWaypointPathRunnable : jl) return jl is
+impure function \FirstRunnable__new_2\(p_jouter : jl; p_multipassWaypointPathRunnable : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \MultipassWaypointPathRunnable__clinit\;
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    jdisc := \MultipassWaypointPathRunnable__init_1\(this, p_multipassWaypointPathRunnable);
+    jdisc := \FirstRunnable__clinit\;
+    this := jnew(jcid_FirstRunnable, jsize_FirstRunnable);
+    jdisc := \FirstRunnable__init_2\(this, p_jouter, p_multipassWaypointPathRunnable);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \MultipassWaypointPathRunnable__m_run_0\(this : jl) return jl is
+impure function \FirstRunnable__m_run_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := jm_processFirstRunnable_0(\MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable\(this));
+    jdisc := jm_processFirstRunnable_0(\FirstRunnable__uget_multipassWaypointPathRunnable\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
--- jclass SecondRunnable extends WaypointPathRunnableBase
+-- jclass SecondRunnable extends ARunnable
 -- jfield SecondRunnable jouter multipassWaypointPathRunnable
 -- jouter SecondRunnable MultipassWaypointPathRunnable
 variable \SecondRunnable__sinit\ : jl := 0;
@@ -419,48 +420,49 @@ begin
         return 0;
     end if;
     \SecondRunnable__sinit\ := 1;
-    jdisc := \WaypointPathRunnableBase__clinit\;
+    jdisc := \ARunnable__clinit\;
     return 0;
 end function;
 impure function \SecondRunnable__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \MultipassWaypointPathRunnable__init_1\(this : jl; p_multipassWaypointPathRunnable : jl) return jl is
-    variable l_multipassWaypointPathRunnable : jl;
+impure function \SecondRunnable__init_2\(this : jl; p_jouter : jl; p_multipassWaypointPathRunnable : jl) return jl is
     variable jdisc : jl;
+    variable l_multipassWaypointPathRunnable : jl;
 begin
+    jdisc := \SecondRunnable__uset_jouter\(this, p_jouter);
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-    jdisc := \WaypointPathRunnableBase__init_0\(this);
+    jdisc := \ARunnable__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MultipassWaypointPathRunnable__initFields\(this);
-    jdisc := \MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable\(this, l_multipassWaypointPathRunnable);
+    jdisc := \SecondRunnable__initFields\(this);
+    jdisc := \SecondRunnable__uset_multipassWaypointPathRunnable\(this, l_multipassWaypointPathRunnable);
     return 0;
 end function;
-impure function \MultipassWaypointPathRunnable__new_1\(p_multipassWaypointPathRunnable : jl) return jl is
+impure function \SecondRunnable__new_2\(p_jouter : jl; p_multipassWaypointPathRunnable : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \MultipassWaypointPathRunnable__clinit\;
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    jdisc := \MultipassWaypointPathRunnable__init_1\(this, p_multipassWaypointPathRunnable);
+    jdisc := \SecondRunnable__clinit\;
+    this := jnew(jcid_SecondRunnable, jsize_SecondRunnable);
+    jdisc := \SecondRunnable__init_2\(this, p_jouter, p_multipassWaypointPathRunnable);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \MultipassWaypointPathRunnable__m_run_0\(this : jl) return jl is
+impure function \SecondRunnable__m_run_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := jm_processSecondRunnable_0(\MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable\(this));
+    jdisc := jm_processSecondRunnable_0(\SecondRunnable__uget_multipassWaypointPathRunnable\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
--- jclass EndRunnable extends WaypointPathRunnableBase
+-- jclass EndRunnable extends ARunnable
 -- jfield EndRunnable jouter multipassWaypointPathRunnable
 -- jouter EndRunnable MultipassWaypointPathRunnable
 variable \EndRunnable__sinit\ : jl := 0;
@@ -471,42 +473,43 @@ begin
         return 0;
     end if;
     \EndRunnable__sinit\ := 1;
-    jdisc := \WaypointPathRunnableBase__clinit\;
+    jdisc := \ARunnable__clinit\;
     return 0;
 end function;
 impure function \EndRunnable__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \MultipassWaypointPathRunnable__init_1\(this : jl; p_multipassWaypointPathRunnable : jl) return jl is
-    variable l_multipassWaypointPathRunnable : jl;
+impure function \EndRunnable__init_2\(this : jl; p_jouter : jl; p_multipassWaypointPathRunnable : jl) return jl is
     variable jdisc : jl;
+    variable l_multipassWaypointPathRunnable : jl;
 begin
+    jdisc := \EndRunnable__uset_jouter\(this, p_jouter);
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-    jdisc := \WaypointPathRunnableBase__init_0\(this);
+    jdisc := \ARunnable__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MultipassWaypointPathRunnable__initFields\(this);
-    jdisc := \MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable\(this, l_multipassWaypointPathRunnable);
+    jdisc := \EndRunnable__initFields\(this);
+    jdisc := \EndRunnable__uset_multipassWaypointPathRunnable\(this, l_multipassWaypointPathRunnable);
     return 0;
 end function;
-impure function \MultipassWaypointPathRunnable__new_1\(p_multipassWaypointPathRunnable : jl) return jl is
+impure function \EndRunnable__new_2\(p_jouter : jl; p_multipassWaypointPathRunnable : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \MultipassWaypointPathRunnable__clinit\;
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    jdisc := \MultipassWaypointPathRunnable__init_1\(this, p_multipassWaypointPathRunnable);
+    jdisc := \EndRunnable__clinit\;
+    this := jnew(jcid_EndRunnable, jsize_EndRunnable);
+    jdisc := \EndRunnable__init_2\(this, p_jouter, p_multipassWaypointPathRunnable);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \MultipassWaypointPathRunnable__m_run_0\(this : jl) return jl is
+impure function \EndRunnable__m_run_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := jm_processEndRunnable_0(\MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable\(this));
+    jdisc := jm_processEndRunnable_0(\EndRunnable__uget_multipassWaypointPathRunnable\(this));
     if (jexc /= 0) then
         return 0;
     end if;

@@ -114,7 +114,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MusicManager__m_nextSong_3__pOII\(this : jl; p_nextSongSound : jl; p_leftVolume : jl; p_rightVolume : jl) return jl is
+impure function \MusicManager__m_nextSong_3__pOII__xSound_int_int\(this : jl; p_nextSongSound : jl; p_leftVolume : jl; p_rightVolume : jl) return jl is
     variable l_nextSongSound : jl;
     variable l_leftVolume : jl;
     variable l_rightVolume : jl;
@@ -170,15 +170,15 @@ begin
 end function;
 impure function \MusicManager__m_show_0\(this : jl) return jl is
     variable l_index : jl;
-    variable jfirst_N71307 : boolean;
+    variable jfirst_N72810 : boolean;
     variable l_sound : jl;
     variable l_duration : jl;
     variable jdisc : jl;
 begin
     l_index := jm_size_0(\MusicManager__uget_songList\(this));
-    jfirst_N71307 := true;
+    jfirst_N72810 := true;
     loop
-        jfirst_N71307 := false;
+        jfirst_N72810 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -305,7 +305,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_startService_1__hO\(l_activity, l_musicPauseIntent);
+    jdisc := \jm_startService_1__hO__xIntent\(l_activity, l_musicPauseIntent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -334,7 +334,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_startService_1__hO\(l_activity, l_musicResumeIntent);
+        jdisc := \jm_startService_1__hO__xIntent\(l_activity, l_musicResumeIntent);
         if (jexc /= 0) then
             return 0;
         end if;

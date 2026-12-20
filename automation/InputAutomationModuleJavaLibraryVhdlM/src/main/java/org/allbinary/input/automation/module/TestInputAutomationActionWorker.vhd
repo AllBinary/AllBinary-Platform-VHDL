@@ -87,7 +87,7 @@ impure function \TestInputAutomationActionWorker__m_process_0\(this : jl) return
     variable l_inputTypeNameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71549 : boolean;
+    variable jfirst_N71592 : boolean;
     variable l_inputTypeNameString : jl;
     variable l_robot : jl;
 begin
@@ -109,12 +109,12 @@ begin
     end if;
     l_size := jr_alen(l_inputTypeNameArray);
     l_index := 0;
-    jfirst_N71549 := true;
+    jfirst_N71592 := true;
     loop
-        if (not jfirst_N71549) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71592) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71549 := false;
+        jfirst_N71592 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

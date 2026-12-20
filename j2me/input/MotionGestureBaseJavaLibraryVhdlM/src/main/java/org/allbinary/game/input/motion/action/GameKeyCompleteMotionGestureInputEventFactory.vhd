@@ -83,12 +83,12 @@ begin
     return \GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON\;
     return 0;
 end function;
-impure function \GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO\(this : jl; p_gameKeyCompleteMotionGestureInputEvent : jl) return jl is
+impure function \GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent\(this : jl; p_gameKeyCompleteMotionGestureInputEvent : jl) return jl is
     variable l_gameKeyCompleteMotionGestureInputEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyCompleteMotionGestureInputEvent := p_gameKeyCompleteMotionGestureInputEvent;
-    jdisc := \jm_add_1__hO\(\GameKeyCompleteMotionGestureInputEventFactory__uget_eventList\(this), l_gameKeyCompleteMotionGestureInputEvent);
+    jdisc := \jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent\(\GameKeyCompleteMotionGestureInputEventFactory__uget_eventList\(this), l_gameKeyCompleteMotionGestureInputEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -108,7 +108,7 @@ begin
     jfirst_N68532 := true;
     loop
         if (not jfirst_N68532) then
-            l_index := ji((l_index - 1));
+            l_index := ji(l_index - 1);
         end if;
         jfirst_N68532 := false;
         if (not (l_index >= 0)) then

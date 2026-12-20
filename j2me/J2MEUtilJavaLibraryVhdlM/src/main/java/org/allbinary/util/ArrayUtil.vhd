@@ -65,7 +65,7 @@ begin
     return \ArrayUtil__sget_instance\;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOf_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOf_2__pAI__xAnyA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
 begin
@@ -74,7 +74,7 @@ begin
     return \jm_copyOfType_3__hAIU\(this, l_original, l_newLength, jr_classNameOf(l_original));
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOfType_3__pAIO\(this : jl; p_original : jl; p_newLength : jl; p_newType : jl) return jl is
+impure function \ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class\(this : jl; p_original : jl; p_newLength : jl; p_newType : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_newType : jl;
@@ -95,7 +95,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOfbyte_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_copy : jl;
@@ -114,7 +114,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOfshort_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOfshort_2__pAI__xshortA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_copy : jl;
@@ -133,7 +133,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOfint_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOfint_2__pAI__xintA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_copy : jl;
@@ -152,7 +152,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOflong_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOflong_2__pAI__xlongA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_copy : jl;
@@ -171,7 +171,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOfchar_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOfchar_2__pAI__xcharA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_copy : jl;
@@ -190,7 +190,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOffloat_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_copy : jl;
@@ -209,7 +209,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOfdouble_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_copy : jl;
@@ -228,7 +228,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_copyOfboolean_2__pAI\(this : jl; p_original : jl; p_newLength : jl) return jl is
+impure function \ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int\(this : jl; p_original : jl; p_newLength : jl) return jl is
     variable l_original : jl;
     variable l_newLength : jl;
     variable l_copy : jl;
@@ -247,7 +247,7 @@ begin
     return l_copy;
     return 0;
 end function;
-impure function \ArrayUtil__m_reverse_1__pA\(this : jl; p_intArray : jl) return jl is
+impure function \ArrayUtil__m_reverse_1__pA__xintA\(this : jl; p_intArray : jl) return jl is
     variable l_intArray : jl;
     variable l_length : jl;
     variable l_temp : jl;
@@ -264,7 +264,7 @@ begin
     jfirst_N70021 := true;
     loop
         if (not jfirst_N70021) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N70021 := false;
         if (not (l_index <= l_size)) then
@@ -288,7 +288,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ArrayUtil__m_flip_3__pAII\(this : jl; p_intArray : jl; p_width : jl; p_height : jl) return jl is
+impure function \ArrayUtil__m_flip_3__pAII__xintA_int_int\(this : jl; p_intArray : jl; p_width : jl; p_height : jl) return jl is
     variable l_intArray : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -313,7 +313,7 @@ begin
     jfirst_N70424 := true;
     loop
         if (not jfirst_N70424) then
-            l_y := ji((l_y + 1));
+            l_y := ji(l_y + 1);
         end if;
         jfirst_N70424 := false;
         if (not (l_y <= jidiv(l_length, 2))) then
@@ -323,7 +323,7 @@ begin
         jfirst_N70432 := true;
         loop
             if (not jfirst_N70432) then
-                l_x := ji((l_x + 1));
+                l_x := ji(l_x + 1);
             end if;
             jfirst_N70432 := false;
             if (not (l_x < l_width)) then
@@ -353,7 +353,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA\(this : jl; p_twoDimensionalIntArray : jl) return jl is
+impure function \ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA\(this : jl; p_twoDimensionalIntArray : jl) return jl is
     variable l_twoDimensionalIntArray : jl;
     variable l_stringBuffer : jl;
     variable l_commonSeps : jl;
@@ -383,7 +383,7 @@ begin
     jfirst_N71144 := true;
     loop
         if (not jfirst_N71144) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71144 := false;
         if (not (l_index < l_endIndex)) then
@@ -397,7 +397,7 @@ begin
         jfirst_N71191 := true;
         loop
             if (not jfirst_N71191) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N71191 := false;
             if (not (l_index2 < l_endIndex2)) then
@@ -430,7 +430,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \ArrayUtil__m_toStringFromObjectArray_1__pA\(this : jl; p_objectArray : jl) return jl is
+impure function \ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA\(this : jl; p_objectArray : jl) return jl is
     variable l_objectArray : jl;
     variable l_stringBuffer : jl;
     variable l_commonSeps : jl;
@@ -451,7 +451,7 @@ begin
     jfirst_N71693 := true;
     loop
         if (not jfirst_N71693) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71693 := false;
         if (not (l_index < jr_alen(l_objectArray))) then
@@ -472,7 +472,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \ArrayUtil__m_toStringFromByteArray_1__pA\(this : jl; p_byteArray : jl) return jl is
+impure function \ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA\(this : jl; p_byteArray : jl) return jl is
     variable l_byteArray : jl;
     variable l_stringBuffer : jl;
     variable l_commonSeps : jl;
@@ -493,7 +493,7 @@ begin
     jfirst_N72073 := true;
     loop
         if (not jfirst_N72073) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N72073 := false;
         if (not (l_index < jr_alen(l_byteArray))) then

@@ -65,12 +65,12 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicWeblisketSession__m_setRole_1__pO\(this : jl; p_aRole : jl) return jl is
+impure function \BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole\(this : jl; p_aRole : jl) return jl is
     variable l_aRole : jl;
     variable jdisc : jl;
 begin
     l_aRole := p_aRole;
-    jdisc := \jm_setAttribute_2__hSO\(\BasicWeblisketSession__uget_session\(this), jm_toString_0(\BasicUserRoleData__sget_NAME\), l_aRole);
+    jdisc := \jm_setAttribute_2__hSO__xString_BasicUserRole\(\BasicWeblisketSession__uget_session\(this), jm_toString_0(\BasicUserRoleData__sget_NAME\), l_aRole);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,12 +123,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicWeblisketSession__m_setAttempts_1__pO\(this : jl; p_value : jl) return jl is
+impure function \BasicWeblisketSession__m_setAttempts_1__pO__xInteger\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
     l_value := p_value;
-    jdisc := \jm_setAttribute_2__hSO\(\BasicWeblisketSession__uget_session\(this), \WeblisketSessionData__sget_ATTEMPTS\, l_value);
+    jdisc := \jm_setAttribute_2__hSO__xString_Integer\(\BasicWeblisketSession__uget_session\(this), \WeblisketSessionData__sget_ATTEMPTS\, l_value);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -150,7 +150,7 @@ impure function \BasicWeblisketSession__m_setStoreName_1__pS\(this : jl; p_value
     variable jdisc : jl;
 begin
     l_value := p_value;
-    jdisc := \jm_setAttribute_2__hUS\(\BasicWeblisketSession__uget_session\(this), jgetf_NAME(\StoreFrontData__s_getInstance_0\), l_value);
+    jdisc := \jm_setAttribute_2__hSS\(\BasicWeblisketSession__uget_session\(this), jgetf_NAME(\StoreFrontData__s_getInstance_0\), l_value);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -193,7 +193,7 @@ begin
 end function;
 impure function \BasicWeblisketSession__m_getStoreName_0\(this : jl) return jl is
 begin
-    return \jm_getAttribute_1__hU\(\BasicWeblisketSession__uget_session\(this), jgetf_NAME(\StoreFrontData__s_getInstance_0\));
+    return \jm_getAttribute_1__hS\(\BasicWeblisketSession__uget_session\(this), jgetf_NAME(\StoreFrontData__s_getInstance_0\));
     return 0;
 end function;
 impure function \BasicWeblisketSession__m_setAuthenticated_1__pZ\(this : jl; p_value : jl) return jl is

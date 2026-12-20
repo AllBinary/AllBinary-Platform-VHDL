@@ -51,13 +51,13 @@ begin
     end if;
     return this;
 end function;
-impure function \ComparableObject__m_compareTo_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \ComparableObject__m_compareTo_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
 begin
     l_anyType := p_anyType;
-    if (\jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, this) < \jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, l_anyType)) then
-        return ((-1));
-    elsif (\jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, this) > \jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, l_anyType)) then
+    if (\jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, this) < \jm_hashCode_1__hO__xAny\(\TsUtil__s_getInstance_0\, l_anyType)) then
+        return (-1);
+    elsif (\jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, this) > \jm_hashCode_1__hO__xAny\(\TsUtil__s_getInstance_0\, l_anyType)) then
         return 1;
     end if;
     return 0;

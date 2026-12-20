@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentTransactionInterfaceFactory__m_getInstance_1__pO\(this : jl; p_orderReview : jl) return jl is
+impure function \PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory\(this : jl; p_orderReview : jl) return jl is
     variable l_orderReview : jl;
     variable l_gatewayName : jl;
     variable l_paymentType : jl;
@@ -105,7 +105,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_paymentTransactionInterface := \jm_getInstance_1__hO\(l_paymentTransactionInterfaceFactoryInterface, l_orderReview);
+            l_paymentTransactionInterface := \jm_getInstance_1__hO__xOrderHistory\(l_paymentTransactionInterfaceFactoryInterface, l_orderReview);
             if (jexc /= 0) then
                 exit;
             end if;

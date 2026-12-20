@@ -70,7 +70,7 @@ begin
     return \ColorCacheable__uget_color\(this);
     return 0;
 end function;
-impure function \ColorCacheable__m_setColor_1__pO\(this : jl; p_color : jl) return jl is
+impure function \ColorCacheable__m_setColor_1__pO__xColor\(this : jl; p_color : jl) return jl is
     variable l_color : jl;
     variable jdisc : jl;
 begin

@@ -80,17 +80,17 @@ begin
     end if;
     return this;
 end function;
-impure function \StylesValidationFactory__m_getInstance_1__pO\(this : jl; p_document : jl) return jl is
+impure function \StylesValidationFactory__m_getInstance_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_commonStrings : jl;
     variable l_nodeList : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N70095 : boolean;
+    variable jfirst_N71223 : boolean;
     variable l_stylesNode : jl;
     variable l_styleNodeList : jl;
     variable l_styleNodesIndex : jl;
-    variable jfirst_N70379 : boolean;
+    variable jfirst_N71507 : boolean;
     variable l_styleNode : jl;
     variable l_cssElementStyleNodeList : jl;
 begin
@@ -104,7 +104,7 @@ begin
         return 0;
     end if;
     if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_VIEW(\LogConfigTypeFactory__s_getInstance_0\))) then
-        jdisc := \jm_putF_3__hSOS\(\StylesValidationFactory__uget_logUtil\(this), jr_concat(jr_str("Style Present: "), \XmlDocumentHelper__s_toString_1__hO\(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings));
+        jdisc := \jm_putF_3__hSOS\(\StylesValidationFactory__uget_logUtil\(this), jr_concat(jr_str("Style Present: "), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -116,12 +116,12 @@ begin
         end if;
     end if;
     l_index := 0;
-    jfirst_N70095 := true;
+    jfirst_N71223 := true;
     loop
-        if (not jfirst_N70095) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71223) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70095 := false;
+        jfirst_N71223 := false;
         if (not (l_index < jm_getLength_0(l_nodeList))) then
             exit;
         end if;
@@ -140,12 +140,12 @@ begin
             end if;
         end if;
         l_styleNodesIndex := 0;
-        jfirst_N70379 := true;
+        jfirst_N71507 := true;
         loop
-            if (not jfirst_N70379) then
-                l_styleNodesIndex := ji((l_styleNodesIndex + 1));
+            if (not jfirst_N71507) then
+                l_styleNodesIndex := ji(l_styleNodesIndex + 1);
             end if;
-            jfirst_N70379 := false;
+            jfirst_N71507 := false;
             if (not (l_styleNodesIndex < jm_size_0(l_styleNodeList))) then
                 exit;
             end if;
@@ -163,7 +163,7 @@ begin
                     exit;
                 end if;
             end if;
-            return \CssElementsValidationFactory__s_getInstance_1__hO\(l_cssElementStyleNodeList);
+            return \CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList\(l_cssElementStyleNodeList);
         end loop;
         if (jexc /= 0) then
             exit;
@@ -181,7 +181,7 @@ begin
     return \BasicArrayListD__new_0\;
     return 0;
 end function;
-impure function \StylesValidationFactory__s_getInstance_1__pO\(p_hashMap : jl) return jl is
+impure function \StylesValidationFactory__s_getInstance_1__pO__xHashMap\(p_hashMap : jl) return jl is
     variable jdisc : jl;
     variable l_hashMap : jl;
     variable l_stylesDocument : jl;
@@ -192,7 +192,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getInstance_1__hO\(\StylesValidationFactory__s_getInstance_0\, l_stylesDocument);
+    return \jm_getInstance_1__hO__xDocument\(\StylesValidationFactory__s_getInstance_0\, l_stylesDocument);
     return 0;
 end function;
 

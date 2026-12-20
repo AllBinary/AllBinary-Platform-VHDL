@@ -96,7 +96,7 @@ begin
                 return 0;
             end if;
         else
-            if (l_reset /= ((-1))) then
+            if (l_reset /= (-1)) then
                 jdisc := jthrow(\RuntimeException__new_0\);
                 if (jexc /= 0) then
                     return 0;

@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScreenRepaintProcessorFactory__m_create_1__pO\(this : jl; p_displayable : jl) return jl is
+impure function \ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable\(this : jl; p_displayable : jl) return jl is
     variable l_displayable : jl;
 begin
     l_displayable := p_displayable;

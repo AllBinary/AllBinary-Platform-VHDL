@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageComparator__m_process_2__pOO\(this : jl; p_imageComparisonInfo : jl; p_point : jl) return jl is
+impure function \ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint\(this : jl; p_imageComparisonInfo : jl; p_point : jl) return jl is
     variable l_imageComparisonInfo : jl;
     variable l_point : jl;
     variable l_isCollsionWithAvoidRectangles : jl;
@@ -73,7 +73,7 @@ impure function \ImageComparator__m_process_2__pOO\(this : jl; p_imageComparison
 begin
     l_imageComparisonInfo := p_imageComparisonInfo;
     l_point := p_point;
-    l_isCollsionWithAvoidRectangles := \jm_isCollisionWithAvoidRectangles_1__hO\(\ImageComparator__uget_imageComparatorConstraintsInterface\(this), l_point);
+    l_isCollsionWithAvoidRectangles := \jm_isCollisionWithAvoidRectangles_1__hO__xGPoint\(\ImageComparator__uget_imageComparatorConstraintsInterface\(this), l_point);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -94,7 +94,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_colorCacheable := \jm_get_1__hO\(l_automaticCacheInterface, l_colorInteger);
+        l_colorCacheable := \jm_get_1__hO__xInteger\(l_automaticCacheInterface, l_colorInteger);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -106,7 +106,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_colorCacheable2 := \jm_get_1__hO\(l_automaticCacheInterface, l_colorInteger);
+        l_colorCacheable2 := \jm_get_1__hO__xInteger\(l_automaticCacheInterface, l_colorInteger);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -114,9 +114,9 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if (jt(\jm_isColorAllowed_3__hIOO\(\ImageComparator__uget_imageComparatorConstraintsInterface\(this), 0, l_point, l_color)) or jt(\jm_isColorAllowed_3__hIOO\(\ImageComparator__uget_imageComparatorConstraintsInterface\(this), 1, l_point, l_color2))) then
+        if (jt(\jm_isColorAllowed_3__hIOO__xint_GPoint_Color\(\ImageComparator__uget_imageComparatorConstraintsInterface\(this), 0, l_point, l_color)) or jt(\jm_isColorAllowed_3__hIOO__xint_GPoint_Color\(\ImageComparator__uget_imageComparatorConstraintsInterface\(this), 1, l_point, l_color2))) then
             if (jr_iabs(ji((l_rgb1 - l_rgb2))) <= jm_getTolerance_0(l_imageComparisonInfo)) then
-                jdisc := jsetf_pixelsThatMatch(l_imageComparisonInfo, ji((jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1)));
+                jdisc := jsetf_pixelsThatMatch(l_imageComparisonInfo, ji(jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1));
             else
                 jdisc := \jm_add_1__hU\(l_imageComparisonInfo, \PixelDeltaFactory__s_getInstance_4__hIIII\(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2));
                 if (jexc /= 0) then
@@ -125,11 +125,11 @@ begin
             end if;
         end if;
     else
-        jdisc := jsetf_pixelsIgnored(l_imageComparisonInfo, ji((jgetf_pixelsIgnored(l_imageComparisonInfo) + 1)));
+        jdisc := jsetf_pixelsIgnored(l_imageComparisonInfo, ji(jgetf_pixelsIgnored(l_imageComparisonInfo) + 1));
     end if;
     return 0;
 end function;
-impure function \ImageComparator__m_compare_5__pOOOOI\(this : jl; p_bufferedImage1 : jl; p_bufferedImage2 : jl; p_frameOne : jl; p_frameTwo : jl; p_tolerance : jl) return jl is
+impure function \ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int\(this : jl; p_bufferedImage1 : jl; p_bufferedImage2 : jl; p_frameOne : jl; p_frameTwo : jl; p_tolerance : jl) return jl is
     variable l_bufferedImage1 : jl;
     variable l_bufferedImage2 : jl;
     variable l_frameOne : jl;
@@ -141,10 +141,10 @@ begin
     l_frameOne := p_frameOne;
     l_frameTwo := p_frameTwo;
     l_tolerance := p_tolerance;
-    return \jm_compare_6__hOOOOIS\(this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
+    return \jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String\(this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\));
     return 0;
 end function;
-impure function \ImageComparator__m_compare_6__pOOOOIS\(this : jl; p_bufferedImage1 : jl; p_bufferedImage2 : jl; p_frameOne : jl; p_frameTwo : jl; p_tolerance : jl; p_name : jl) return jl is
+impure function \ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String\(this : jl; p_bufferedImage1 : jl; p_bufferedImage2 : jl; p_frameOne : jl; p_frameTwo : jl; p_tolerance : jl; p_name : jl) return jl is
     variable l_bufferedImage1 : jl;
     variable l_bufferedImage2 : jl;
     variable l_frameOne : jl;
@@ -178,7 +178,7 @@ begin
     jfirst_N70214 := true;
     loop
         if (not jfirst_N70214) then
-            l_indexY := ji((l_indexY + 1));
+            l_indexY := ji(l_indexY + 1);
         end if;
         jfirst_N70214 := false;
         if (not (l_indexY < jgetf_imageHeight(l_imageComparisonInfo))) then
@@ -188,7 +188,7 @@ begin
         jfirst_N70222 := true;
         loop
             if (not jfirst_N70222) then
-                l_indexX := ji((l_indexX + 1));
+                l_indexX := ji(l_indexX + 1);
             end if;
             jfirst_N70222 := false;
             if (not (l_indexX < jgetf_imageWidth(l_imageComparisonInfo))) then

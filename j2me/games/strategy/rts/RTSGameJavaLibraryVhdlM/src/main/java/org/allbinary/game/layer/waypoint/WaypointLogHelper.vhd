@@ -73,7 +73,7 @@ begin
     return \WaypointLogHelper__sget_instance\;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_onWaypointEvent_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
+impure function \WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_advancedRTSGameLayer : jl;
 begin
@@ -81,7 +81,7 @@ begin
     l_advancedRTSGameLayer := p_advancedRTSGameLayer;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_addWaypointFromBuilding_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
+impure function \WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_advancedRTSGameLayer : jl;
 begin
@@ -89,7 +89,7 @@ begin
     l_advancedRTSGameLayer := p_advancedRTSGameLayer;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl; p_list : jl) return jl is
+impure function \WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_advancedRTSGameLayer : jl; p_list : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_advancedRTSGameLayer : jl;
     variable l_list : jl;
@@ -99,7 +99,7 @@ begin
     l_list := p_list;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_insertWaypoint_4__pOIOS\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_index : jl; p_rtsLayer : jl; p_waypointName : jl) return jl is
+impure function \WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_index : jl; p_rtsLayer : jl; p_waypointName : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_index : jl;
     variable l_rtsLayer : jl;
@@ -111,7 +111,7 @@ begin
     l_waypointName := p_waypointName;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_insertWaypointList_5__pOIOSO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_index : jl; p_rtsLayer : jl; p_waypointName : jl; p_list : jl) return jl is
+impure function \WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_index : jl; p_rtsLayer : jl; p_waypointName : jl; p_list : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_index : jl;
     variable l_rtsLayer : jl;
@@ -125,7 +125,7 @@ begin
     l_list := p_list;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_pathsList : jl) return jl is
+impure function \WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_pathsList : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_pathsList : jl;
 begin
@@ -133,13 +133,13 @@ begin
     l_pathsList := p_pathsList;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_moveAwayFromBuilding_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
 begin
     l_associatedAdvancedRTSGameLayer := p_associatedAdvancedRTSGameLayer;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_needToMove_2__pOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_unitWaypointBehavior : jl) return jl is
+impure function \WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_unitWaypointBehavior : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_unitWaypointBehavior : jl;
 begin
@@ -147,13 +147,13 @@ begin
     l_unitWaypointBehavior := p_unitWaypointBehavior;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
+impure function \WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface\(this : jl; p_associatedAdvancedRTSGameLayer : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
 begin
     l_associatedAdvancedRTSGameLayer := p_associatedAdvancedRTSGameLayer;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_existingCurrentPathGeographicMapCellPosition : jl; p_currentPathGeographicMapCellPosition : jl) return jl is
+impure function \WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_existingCurrentPathGeographicMapCellPosition : jl; p_currentPathGeographicMapCellPosition : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_existingCurrentPathGeographicMapCellPosition : jl;
     variable l_currentPathGeographicMapCellPosition : jl;
@@ -163,7 +163,7 @@ begin
     l_currentPathGeographicMapCellPosition := p_currentPathGeographicMapCellPosition;
     return 0;
 end function;
-impure function \WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_existingNextUnvisitedPathGeographicMapCellPosition : jl; p_nextUnvisitedPathGeographicMapCellPosition : jl) return jl is
+impure function \WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_associatedAdvancedRTSGameLayer : jl; p_existingNextUnvisitedPathGeographicMapCellPosition : jl; p_nextUnvisitedPathGeographicMapCellPosition : jl) return jl is
     variable l_associatedAdvancedRTSGameLayer : jl;
     variable l_existingNextUnvisitedPathGeographicMapCellPosition : jl;
     variable l_nextUnvisitedPathGeographicMapCellPosition : jl;

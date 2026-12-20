@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AnalogControllerVisitor__m_process_2__pOO\(this : jl; p_allbinaryLayerManager : jl; p_analogLocationInputProcessor : jl) return jl is
+impure function \AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor\(this : jl; p_allbinaryLayerManager : jl; p_analogLocationInputProcessor : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_analogLocationInputProcessor : jl;
 begin

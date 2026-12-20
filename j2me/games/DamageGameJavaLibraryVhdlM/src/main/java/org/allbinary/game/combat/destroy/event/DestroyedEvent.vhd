@@ -50,7 +50,7 @@ begin
         return 0;
     end if;
     jdisc := \DestroyedEvent__initFields\(this);
-    jdisc := \jm_setAllBinaryGameCanvas_1__hO\(this, l_combatGameCanvas);
+    jdisc := \jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas\(this, l_combatGameCanvas);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -78,7 +78,7 @@ begin
     return \DestroyedEvent__uget_allBinaryLayerInterface\(this);
     return 0;
 end function;
-impure function \DestroyedEvent__m_setAllBinaryGameCanvas_1__pO\(this : jl; p_allBinaryGameCanvas : jl) return jl is
+impure function \DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas\(this : jl; p_allBinaryGameCanvas : jl) return jl is
     variable l_allBinaryGameCanvas : jl;
     variable jdisc : jl;
 begin
@@ -86,7 +86,7 @@ begin
     jdisc := \DestroyedEvent__uset_allBinaryGameCanvas\(this, l_allBinaryGameCanvas);
     return 0;
 end function;
-impure function \DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO\(this : jl; p_allBinaryLayerInterface : jl) return jl is
+impure function \DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer\(this : jl; p_allBinaryLayerInterface : jl) return jl is
     variable l_allBinaryLayerInterface : jl;
     variable jdisc : jl;
 begin

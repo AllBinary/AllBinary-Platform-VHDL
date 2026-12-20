@@ -56,7 +56,7 @@ begin
         return 0;
     end if;
     jdisc := \ImageArrayAnimation__initFields\(this);
-    jdisc := \jm_setImageArray_1__hA\(this, l_imageArray);
+    jdisc := \jm_setImageArray_1__hA__xImageA\(this, l_imageArray);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
     return \ImageArrayAnimation__uget_totalFrames\(this);
     return 0;
 end function;
-impure function \ImageArrayAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \ImageArrayAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;
@@ -141,7 +141,7 @@ begin
     return \ImageArrayAnimation__uget_imageArray\(this);
     return 0;
 end function;
-impure function \ImageArrayAnimation__m_setImageArray_1__pA\(this : jl; p_imageArray : jl) return jl is
+impure function \ImageArrayAnimation__m_setImageArray_1__pA__xImageA\(this : jl; p_imageArray : jl) return jl is
     variable l_imageArray : jl;
     variable jdisc : jl;
 begin
@@ -154,7 +154,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageArrayAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

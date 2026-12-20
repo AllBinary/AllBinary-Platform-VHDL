@@ -42,14 +42,14 @@ begin
     end if;
     return this;
 end function;
-impure function \CryptFileReader__m_get_1__pO\(this : jl; p_fileAbPath : jl) return jl is
+impure function \CryptFileReader__m_get_1__pO__xAbPath\(this : jl; p_fileAbPath : jl) return jl is
     variable l_fileAbPath : jl;
 begin
     l_fileAbPath := p_fileAbPath;
     return 0;
     return 0;
 end function;
-impure function \CryptFileReader__m_getInputStream_1__pO\(this : jl; p_fileAbPath : jl) return jl is
+impure function \CryptFileReader__m_getInputStream_1__pO__xAbPath\(this : jl; p_fileAbPath : jl) return jl is
     variable l_fileAbPath : jl;
 begin
     l_fileAbPath := p_fileAbPath;

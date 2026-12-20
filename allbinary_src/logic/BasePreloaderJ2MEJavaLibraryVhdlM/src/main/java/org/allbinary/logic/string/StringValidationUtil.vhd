@@ -107,7 +107,7 @@ begin
     jfirst_N66526 := true;
     loop
         if (not jfirst_N66526) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66526 := false;
         if (not (l_index < jm_length_0(l_value))) then
@@ -121,7 +121,7 @@ begin
             return 0;
         end if;
         if (l_digit = 46) then
-            l_numberOfDecimalPoints := ji((l_numberOfDecimalPoints + 1));
+            l_numberOfDecimalPoints := ji(l_numberOfDecimalPoints + 1);
             if (l_numberOfDecimalPoints > 1) then
                 return 0;
             end if;

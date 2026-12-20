@@ -98,11 +98,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_moveDXY_2__hII\(l_terrainTiledLayer, ji((0 - l_dx)), ji((0 - l_dy)));
+    jdisc := \jm_moveDXY_2__hII\(l_terrainTiledLayer, ji(0 - l_dx), ji(0 - l_dy));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setDxDy_2__hII\(\ScrollMapPlayerGameInput__uget_scrollMapEvent\(this), ji((0 - l_dx)), ji((0 - l_dy)));
+    jdisc := \jm_setDxDy_2__hII\(\ScrollMapPlayerGameInput__uget_scrollMapEvent\(this), ji(0 - l_dx), ji(0 - l_dy));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -139,7 +139,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_move_2__hII\(this, ji((0 - jm_getXP_0(l_terrainTiledLayer))), 0);
+    jdisc := \jm_move_2__hII\(this, ji(0 - jm_getXP_0(l_terrainTiledLayer)), 0);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -148,7 +148,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_move_2__hII\(this, ji((0 - l_diffX)), 0);
+        jdisc := \jm_move_2__hII\(this, ji(0 - l_diffX), 0);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -228,7 +228,7 @@ begin
         return 0;
     end if;
     if jt(\jm_keepOnMapMinY_1__hI\(this, l_y)) then
-        jdisc := \jm_move_2__hII\(this, 0, ((-10)));
+        jdisc := \jm_move_2__hII\(this, 0, (-10));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -239,7 +239,7 @@ impure function \ScrollMapPlayerGameInput__m_down_0\(this : jl) return jl is
     variable l_y : jl;
     variable jdisc : jl;
 begin
-    l_y := ji((ji((0 - jm_getYP_0(jm_getAllBinaryTiledLayer_0(\ScrollMapPlayerGameInput__uget_geographicMapInterface\(this))))) + 10));
+    l_y := ji((ji(0 - jm_getYP_0(jm_getAllBinaryTiledLayer_0(\ScrollMapPlayerGameInput__uget_geographicMapInterface\(this)))) + 10));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -271,12 +271,12 @@ impure function \ScrollMapPlayerGameInput__m_left_0\(this : jl) return jl is
     variable l_x : jl;
     variable jdisc : jl;
 begin
-    l_x := ji((ji((0 - jm_getYP_0(jm_getAllBinaryTiledLayer_0(\ScrollMapPlayerGameInput__uget_geographicMapInterface\(this))))) - 10));
+    l_x := ji((ji(0 - jm_getYP_0(jm_getAllBinaryTiledLayer_0(\ScrollMapPlayerGameInput__uget_geographicMapInterface\(this)))) - 10));
     if (jexc /= 0) then
         return 0;
     end if;
     if jt(\jm_keepOnMapMaxX_1__hI\(this, l_x)) then
-        jdisc := \jm_move_2__hII\(this, ((-10)), 0);
+        jdisc := \jm_move_2__hII\(this, (-10), 0);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -319,12 +319,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \ScrollMapPlayerGameInput__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
     variable l_size : jl;
     variable l_key : jl;
     variable l_index : jl;
-    variable jfirst_N81940 : boolean;
+    variable jfirst_N82018 : boolean;
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -337,12 +337,12 @@ begin
         end if;
         l_key := 0;
         l_index := 0;
-        jfirst_N81940 := true;
+        jfirst_N82018 := true;
         loop
-            if (not jfirst_N81940) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N82018) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N81940 := false;
+            jfirst_N82018 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -451,7 +451,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (l_y < ji((0 - \ScrollMapPlayerGameInput__uget_border\(this)))) then
+    if (l_y < ji(0 - \ScrollMapPlayerGameInput__uget_border\(this))) then
         return 0;
     else
         return 1;
@@ -467,7 +467,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (l_x < ji((ji((0 - \ScrollMapPlayerGameInput__uget_maxRight\(this))) - \ScrollMapPlayerGameInput__uget_border\(this)))) then
+    if (l_x < ji((ji(0 - \ScrollMapPlayerGameInput__uget_maxRight\(this)) - \ScrollMapPlayerGameInput__uget_border\(this)))) then
         return 0;
     else
         return 1;

@@ -69,12 +69,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO\(this : jl; p_imageComparisonResultsEvent : jl) return jl is
+impure function \MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent\(this : jl; p_imageComparisonResultsEvent : jl) return jl is
     variable l_imageComparisonResultsEvent : jl;
     variable jdisc : jl;
 begin
     l_imageComparisonResultsEvent := p_imageComparisonResultsEvent;
-    jdisc := \jm_add_1__hO\(\MotionRectanglesWorker__uget_imageComparisonInfoVector\(this), l_imageComparisonResultsEvent);
+    jdisc := \jm_add_1__hO__xImageComparisonResultsEvent\(\MotionRectanglesWorker__uget_imageComparisonInfoVector\(this), l_imageComparisonResultsEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -84,12 +84,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \MotionRectanglesWorker__m_onEvent_1__pO\(this : jl; p_allBinaryEventObject : jl) return jl is
+impure function \MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_allBinaryEventObject : jl) return jl is
     variable l_allBinaryEventObject : jl;
     variable jdisc : jl;
 begin
     l_allBinaryEventObject := p_allBinaryEventObject;
-    jdisc := \jm_onImageComparisonResultsEvent_1__hO\(this, l_allBinaryEventObject);
+    jdisc := \jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent\(this, l_allBinaryEventObject);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -151,7 +151,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\AllMotionRectanglesResultsCacheSingleton__s_getInstance_0\, \MotionRectanglesResultsFrameCacheable__new_2\(l_allMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
+        jdisc := \jm_add_1__hO__xMotionRectanglesResultsFrameCacheable\(\AllMotionRectanglesResultsCacheSingleton__s_getInstance_0\, \MotionRectanglesResultsFrameCacheable__new_2\(l_allMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -159,7 +159,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0\, \MotionRectanglesResultsFrameCacheable__new_2\(l_consolidatedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
+        jdisc := \jm_add_1__hO__xMotionRectanglesResultsFrameCacheable\(\ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0\, \MotionRectanglesResultsFrameCacheable__new_2\(l_consolidatedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -167,19 +167,19 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_applyMotionRectangleConstraints_1__hO\(l_constrainedMotionRectangles, l_consolidatedMotionRectangles);
+        jdisc := \jm_applyMotionRectangleConstraints_1__hO__xConsolidateMotionRectangles\(l_constrainedMotionRectangles, l_consolidatedMotionRectangles);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0\, \MotionRectanglesResultsFrameCacheable__new_2\(l_constrainedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
+        jdisc := \jm_add_1__hO__xMotionRectanglesResultsFrameCacheable\(\ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0\, \MotionRectanglesResultsFrameCacheable__new_2\(l_constrainedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_fireEvent_1__hO\(this, \MotionRectanglesResultsEvent__new_3\(this, jm_getFrameTwo_0(l_imageComparisonInfo), l_constrainedMotionRectangles));
+        jdisc := \jm_fireEvent_1__hO__xMotionRectanglesResultsEvent\(this, \MotionRectanglesResultsEvent__new_3\(this, jm_getFrameTwo_0(l_imageComparisonInfo), l_constrainedMotionRectangles));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_remove_1__hO\(\MotionRectanglesWorker__uget_imageComparisonInfoVector\(this), l_imageComparisonResultsEvent);
+        jdisc := \jm_remove_1__hO__xImageComparisonResultsEvent\(\MotionRectanglesWorker__uget_imageComparisonInfoVector\(this), l_imageComparisonResultsEvent);
         if (jexc /= 0) then
             exit;
         end if;

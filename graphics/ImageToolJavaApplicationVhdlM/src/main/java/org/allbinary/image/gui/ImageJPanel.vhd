@@ -81,7 +81,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageJPanel__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ImageJPanel__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -107,7 +107,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;

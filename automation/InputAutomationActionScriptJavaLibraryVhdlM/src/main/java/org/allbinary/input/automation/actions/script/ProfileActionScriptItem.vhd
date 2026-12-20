@@ -291,7 +291,7 @@ impure function \ProfileActionScriptItem__m_init_0\(this : jl) return jl is
     variable l_jMenuItemEdit : jl;
     variable l_jMenuItemDelete : jl;
 begin
-    jdisc := \jm_setJPopupMenu_1__hO\(this, \JPopupMenu__new_0\);
+    jdisc := \jm_setJPopupMenu_1__hO__xJPopupMenu\(this, \JPopupMenu__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -311,17 +311,17 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(jm_getJPopupMenu_0(this), l_jMenuItemEdit);
+    jdisc := \jm_add_1__hO__xJMenuItem\(jm_getJPopupMenu_0(this), l_jMenuItemEdit);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(jm_getJPopupMenu_0(this), l_jMenuItemDelete);
+    jdisc := \jm_add_1__hO__xJMenuItem\(jm_getJPopupMenu_0(this), l_jMenuItemDelete);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ProfileActionScriptItem__m_process_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \ProfileActionScriptItem__m_process_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable jdisc : jl;
 begin
@@ -346,7 +346,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ProfileActionScriptItem__m_actionPerformed_1__pO\(this : jl; p_actionEvent : jl) return jl is
+impure function \ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_actionEvent : jl) return jl is
     variable l_actionEvent : jl;
     variable jdisc : jl;
 begin
@@ -359,7 +359,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ProfileActionScriptItem__m_setJPopupMenu_1__pO\(this : jl; p_jPopupMenu : jl) return jl is
+impure function \ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu\(this : jl; p_jPopupMenu : jl) return jl is
     variable l_jPopupMenu : jl;
     variable jdisc : jl;
 begin

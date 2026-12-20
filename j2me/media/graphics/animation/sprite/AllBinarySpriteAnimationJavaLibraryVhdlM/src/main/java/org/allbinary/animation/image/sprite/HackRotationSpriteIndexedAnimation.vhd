@@ -68,7 +68,7 @@ begin
     return jm_getSize_0(this);
     return 0;
 end function;
-impure function \HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII\(this : jl; p_g : jl; p_frame : jl; p_x : jl; p_y : jl) return jl is
+impure function \HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int\(this : jl; p_g : jl; p_frame : jl; p_x : jl; p_y : jl) return jl is
     variable l_g : jl;
     variable l_frame : jl;
     variable l_x : jl;
@@ -83,13 +83,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintXY_3__hOII\(this, l_g, l_x, l_y);
+    jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(this, l_g, l_x, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII\(this : jl; p_g : jl; p_x : jl; p_y : jl) return jl is
+impure function \HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_g : jl; p_x : jl; p_y : jl) return jl is
     variable l_g : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -102,18 +102,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(this, l_g);
+    jdisc := \jm_paint_1__hO__xGraphics\(this, l_g);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \HackRotationSpriteIndexedAnimation__m_paint_1__pO\(this : jl; p_g : jl) return jl is
+impure function \HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics\(this : jl; p_g : jl) return jl is
     variable l_g : jl;
     variable jdisc : jl;
 begin
     l_g := p_g;
-    jdisc := \jm_paint_1__hO\(\HackRotationSpriteIndexedAnimation__uget_sprite\(this), l_g);
+    jdisc := \jm_paint_1__hO__xGraphics\(\HackRotationSpriteIndexedAnimation__uget_sprite\(this), l_g);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -158,7 +158,7 @@ begin
     return jm_getFrame_0(\HackRotationSpriteIndexedAnimation__uget_sprite\(this));
     return 0;
 end function;
-impure function \HackRotationSpriteIndexedAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
 begin
     l_sequence := p_sequence;

@@ -81,7 +81,7 @@ begin
     return \SpriteIndexedAnimation__new_4\(l_sprite, jm_getImage_0(this), \ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray\(this), jm_getOrCreateInstance_0(\ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory\(this)));
     return 0;
 end function;
-impure function \ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO\(this : jl; p_animationInterface : jl) return jl is
+impure function \ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation\(this : jl; p_animationInterface : jl) return jl is
     variable l_animationInterface : jl;
 begin
     l_animationInterface := p_animationInterface;

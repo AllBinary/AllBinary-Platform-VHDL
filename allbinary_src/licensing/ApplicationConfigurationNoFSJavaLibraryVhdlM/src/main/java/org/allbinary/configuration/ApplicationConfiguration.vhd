@@ -133,7 +133,7 @@ impure function \ApplicationConfiguration__m_write_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \ApplicationConfiguration__m_update_1__pO\(this : jl; p_gameFeature : jl) return jl is
+impure function \ApplicationConfiguration__m_update_1__pO__xFeature\(this : jl; p_gameFeature : jl) return jl is
     variable l_gameFeature : jl;
     variable l_features : jl;
     variable jdisc : jl;
@@ -144,7 +144,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if jt(\jm_isFeature_1__hO\(l_features, l_gameFeature)) then
+        if jt(\jm_isFeature_1__hO__xFeature\(l_features, l_gameFeature)) then
             if jt(jnot(jm_isFullscreen_0(this))) then
                 jdisc := \jm_setFullscreen_1__hZ\(this, 1);
                 if (jexc /= 0) then

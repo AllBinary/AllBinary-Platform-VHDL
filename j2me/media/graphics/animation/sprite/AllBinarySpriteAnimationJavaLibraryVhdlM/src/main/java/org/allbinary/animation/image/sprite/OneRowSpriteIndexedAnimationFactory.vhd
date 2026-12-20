@@ -164,7 +164,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jsetf_dx(\OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((jgetf_dx(\OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)) + ji((0 - (jishr(jgetf_width(\OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), 2)))))));
+    jdisc := jsetf_dx(\OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this), ji((jgetf_dx(\OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)) + ji(0 - (jishr(jgetf_width(\OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor\(this)), 2))))));
     return 0;
 end function;
 impure function \OneRowSpriteIndexedAnimationFactory__m_getInstance_1__pI\(this : jl; p_instanceId : jl) return jl is

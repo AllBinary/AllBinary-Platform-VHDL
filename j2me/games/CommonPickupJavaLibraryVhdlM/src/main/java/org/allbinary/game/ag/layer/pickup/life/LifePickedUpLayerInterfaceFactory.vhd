@@ -95,12 +95,12 @@ begin
     return \LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface\;
     return 0;
 end function;
-impure function \LifePickedUpLayerInterfaceFactory__m_process_1__pO\(this : jl; p_sourceLayerInterface : jl) return jl is
+impure function \LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer\(this : jl; p_sourceLayerInterface : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable jdisc : jl;
 begin
     l_sourceLayerInterface := p_sourceLayerInterface;
-    jdisc := \jm_visit_1__hO\(\LifePickedUpLayerInterfaceFactory__uget_pool\(this), l_sourceLayerInterface);
+    jdisc := \jm_visit_1__hO__xAllBinaryLayer\(\LifePickedUpLayerInterfaceFactory__uget_pool\(this), l_sourceLayerInterface);
     if (jexc /= 0) then
         return 0;
     end if;

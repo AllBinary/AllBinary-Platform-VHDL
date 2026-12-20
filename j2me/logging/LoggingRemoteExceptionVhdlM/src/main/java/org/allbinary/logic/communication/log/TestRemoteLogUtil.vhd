@@ -67,7 +67,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_put_4__hSSSO\(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("Test"), jr_str("TestClass"), \Exception__new_1\(jr_str("Pretend Exception")));
+    jdisc := \jm_put_4__hSSSO__xString_String_String_Exception\(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("Test"), jr_str("TestClass"), \Exception__new_1\(jr_str("Pretend Exception")));
     if (jexc /= 0) then
         return 0;
     end if;

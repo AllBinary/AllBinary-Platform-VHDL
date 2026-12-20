@@ -84,14 +84,14 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO\(this : jl; p_image : jl) return jl is
+impure function \OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable l_imageName : jl;
     variable l_isNormalScaling : jl;
     variable l_size : jl;
     variable l_name : jl;
     variable l_index : jl;
-    variable jfirst_N70735 : boolean;
+    variable jfirst_N70762 : boolean;
 begin
     l_image := p_image;
     l_imageName := jm_getName_0(l_image);
@@ -111,12 +111,12 @@ begin
         end if;
         l_name := 0;
         l_index := 0;
-        jfirst_N70735 := true;
+        jfirst_N70762 := true;
         loop
-            if (not jfirst_N70735) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N70762) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70735 := false;
+            jfirst_N70762 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

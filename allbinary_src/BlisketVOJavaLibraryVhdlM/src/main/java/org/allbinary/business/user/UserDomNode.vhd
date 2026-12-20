@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UserDomNode__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UserDomNode__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_EMPTY_STRING : jl;
     variable l_hashMap : jl;
@@ -83,7 +83,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, \UserData__sget_NAME\, l_hashMap);
+    return \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, \UserData__sget_NAME\, l_hashMap);
     return 0;
 end function;
 impure function \UserDomNode__m_toXmlDoc_0\(this : jl) return jl is

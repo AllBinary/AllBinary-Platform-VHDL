@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UnitItemArrayFactory__m_createFlagItem_2__pOO\(this : jl; p_flagResources : jl; p_layerInterfaceFactoryInterface : jl) return jl is
+impure function \UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface\(this : jl; p_flagResources : jl; p_layerInterfaceFactoryInterface : jl) return jl is
     variable l_flagResources : jl;
     variable l_layerInterfaceFactoryInterface : jl;
     variable l_name : jl;
@@ -99,10 +99,10 @@ begin
             return 0;
         end if;
     end if;
-    return \jm_createNamedFlagItem_3__hOSO\(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
+    return \jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface\(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
     return 0;
 end function;
-impure function \UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO\(this : jl; p_flagResources : jl; p_name : jl; p_layerInterfaceFactoryInterface : jl) return jl is
+impure function \UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface\(this : jl; p_flagResources : jl; p_name : jl; p_layerInterfaceFactoryInterface : jl) return jl is
     variable l_flagResources : jl;
     variable l_name : jl;
     variable l_layerInterfaceFactoryInterface : jl;
@@ -138,19 +138,19 @@ begin
     return \UnitItemArrayFactory__uget_resources\(this);
     return 0;
 end function;
-impure function \UnitItemArrayFactory__m_indexOf_1__pO\(this : jl; p_basicGameResources : jl) return jl is
+impure function \UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources\(this : jl; p_basicGameResources : jl) return jl is
     variable l_basicGameResources : jl;
     variable l_index : jl;
-    variable jfirst_N78789 : boolean;
+    variable jfirst_N79033 : boolean;
 begin
     l_basicGameResources := p_basicGameResources;
     l_index := ji((jr_alen(\UnitItemArrayFactory__uget_resources\(this)) - 1));
-    jfirst_N78789 := true;
+    jfirst_N79033 := true;
     loop
-        if (not jfirst_N78789) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N79033) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N78789 := false;
+        jfirst_N79033 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -161,7 +161,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

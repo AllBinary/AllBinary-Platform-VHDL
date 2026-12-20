@@ -66,19 +66,19 @@ begin
     end if;
     return this;
 end function;
-impure function \NullEmulatorView__m_setMidlet_1__pO\(this : jl; p_midlet : jl) return jl is
+impure function \NullEmulatorView__m_setMidlet_1__pO__xMIDlet\(this : jl; p_midlet : jl) return jl is
     variable l_midlet : jl;
 begin
     l_midlet := p_midlet;
     return 0;
 end function;
-impure function \NullEmulatorView__m_onEmulatorInitComplete_1__pO\(this : jl; p_midletActivity : jl) return jl is
+impure function \NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny\(this : jl; p_midletActivity : jl) return jl is
     variable l_midletActivity : jl;
 begin
     l_midletActivity := p_midletActivity;
     return 0;
 end function;
-impure function \NullEmulatorView__m_onSetDisplayable_1__pO\(this : jl; p_displayable : jl) return jl is
+impure function \NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable\(this : jl; p_displayable : jl) return jl is
     variable l_displayable : jl;
 begin
     l_displayable := p_displayable;

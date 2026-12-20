@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameFeatureItemCommandListener__m_commandAction_2__pOO\(this : jl; p_command : jl; p_item : jl) return jl is
+impure function \GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem\(this : jl; p_command : jl; p_item : jl) return jl is
     variable l_command : jl;
     variable l_item : jl;
     variable l_itemLabel : jl;

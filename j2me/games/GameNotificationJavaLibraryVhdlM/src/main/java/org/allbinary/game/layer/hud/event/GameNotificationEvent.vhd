@@ -63,7 +63,7 @@ begin
         return 0;
     end if;
     jdisc := \GameNotificationEvent__uset_seconds\(this, l_seconds);
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -110,7 +110,7 @@ begin
     jdisc := \GameNotificationEvent__uset_string\(this, l_string);
     return 0;
 end function;
-impure function \GameNotificationEvent__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin

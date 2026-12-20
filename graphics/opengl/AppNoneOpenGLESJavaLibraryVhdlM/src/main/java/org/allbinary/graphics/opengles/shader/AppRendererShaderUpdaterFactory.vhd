@@ -92,7 +92,7 @@ begin
     return \AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray\(this);
     return 0;
 end function;
-impure function \AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO\(this : jl; p_object3d : jl) return jl is
+impure function \AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny\(this : jl; p_object3d : jl) return jl is
     variable l_object3d : jl;
 begin
     l_object3d := p_object3d;

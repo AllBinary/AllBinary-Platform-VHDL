@@ -190,7 +190,7 @@ begin
     l_startIndex := 0;
     loop
         l_startIndex := \jm_indexOf_1__hS\(l_documentString, l_start);
-        exit when not ((l_startIndex) /= ((-1)));
+        exit when not ((l_startIndex) /= (-1));
         if (l_startIndex >= 0) then
             l_endIndex := \jm_indexOf_2__hSI\(l_documentString, l_end, l_startIndex);
             if (jexc /= 0) then

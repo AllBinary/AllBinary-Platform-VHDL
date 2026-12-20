@@ -94,7 +94,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_anyType := \jm_getInstance_4__hOSAA\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, \InitDbHelperFactory__uget_CLASSNAME\(0), l_classes, l_params);
+    l_anyType := \jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA\(\AbeFactory__s_getInstance_0\, l_abeClientInformation, \InitDbHelperFactory__uget_CLASSNAME\(0), l_classes, l_params);
     if (jexc /= 0) then
         return 0;
     end if;

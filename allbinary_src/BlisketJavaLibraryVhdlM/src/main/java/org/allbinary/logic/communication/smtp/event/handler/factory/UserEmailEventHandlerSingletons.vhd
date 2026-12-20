@@ -94,7 +94,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UserEmailEventHandlerSingletons__m_getInstance_3__pOOO\(this : jl; p_abeClientInformation : jl; p_userEmailEventNameData : jl; p_userInterface : jl) return jl is
+impure function \UserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface\(this : jl; p_abeClientInformation : jl; p_userEmailEventNameData : jl; p_userInterface : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_userEmailEventNameData : jl;
     variable l_userInterface : jl;
@@ -112,7 +112,7 @@ begin
             return 0;
         end if;
     end if;
-    l_userEmailEventHandler := \jm_get_1__hO\(\UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData);
+    l_userEmailEventHandler := \jm_get_1__hO__xUserEmailEventNameData\(\UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -127,19 +127,19 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_vector := \EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO\(l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
+        l_vector := \EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface\(l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_addListener_1__hO\(l_newUserEmailEventHandler, l_vector);
+        jdisc := \jm_addListener_1__hO__xBasicArrayList\(l_newUserEmailEventHandler, l_vector);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_addListener_1__hO\(l_newUserEmailEventHandler, \LogUserEmailEventListenerModule__new_0\);
+        jdisc := \jm_addListener_1__hO__xLogUserEmailEventListenerModule\(l_newUserEmailEventHandler, \LogUserEmailEventListenerModule__new_0\);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hOO\(\UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
+        jdisc := \jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler\(\UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap\(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
         if (jexc /= 0) then
             return 0;
         end if;

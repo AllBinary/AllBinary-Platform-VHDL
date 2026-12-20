@@ -124,7 +124,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AllBinaryMediaManager__s_shutdown_1__hO\(l_soundsFactoryInterface);
+    jdisc := \AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface\(l_soundsFactoryInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -188,7 +188,7 @@ begin
         jfirst_N76307 := true;
         loop
             if (not jfirst_N76307) then
-                l_i := ji((l_i + 1));
+                l_i := ji(l_i + 1);
             end if;
             jfirst_N76307 := false;
             if (not (l_i < jr_alen(l_soundInterfaceArray))) then
@@ -250,7 +250,7 @@ impure function \AllBinaryMediaManager__s_createPlayer_1__pS\(p_resource : jl) r
 begin
     jdisc := \AllBinaryMediaManager__clinit\;
     l_resource := p_resource;
-    jdisc := \AllBinaryMediaManager__sset_mostUsedTotal\(ji((\AllBinaryMediaManager__sget_mostUsedTotal\ + 1)));
+    jdisc := \AllBinaryMediaManager__sset_mostUsedTotal\(ji(\AllBinaryMediaManager__sget_mostUsedTotal\ + 1));
     l_logUtil := \LogUtil__s_getInstance_0\;
     if (jexc /= 0) then
         return 0;

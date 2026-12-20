@@ -65,13 +65,13 @@ begin
     end if;
     return this;
 end function;
-impure function \Advertisements__m_addPage_1__pO\(this : jl; p_advertisementProcessorInterface : jl) return jl is
+impure function \Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface\(this : jl; p_advertisementProcessorInterface : jl) return jl is
     variable l_advertisementProcessorInterface : jl;
     variable jdisc : jl;
 begin
     l_advertisementProcessorInterface := p_advertisementProcessorInterface;
-    if jt(jnot(\jm_contains_1__hO\(\Advertisements__uget_pageList\(this), l_advertisementProcessorInterface))) then
-        jdisc := \jm_add_1__hO\(\Advertisements__uget_pageList\(this), l_advertisementProcessorInterface);
+    if jt(jnot(\jm_contains_1__hO__xAdvertisementProcessorInterface\(\Advertisements__uget_pageList\(this), l_advertisementProcessorInterface))) then
+        jdisc := \jm_add_1__hO__xAdvertisementProcessorInterface\(\Advertisements__uget_pageList\(this), l_advertisementProcessorInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -160,13 +160,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \Advertisements__m_addBanner_1__pO\(this : jl; p_advertisementProcessorInterface : jl) return jl is
+impure function \Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface\(this : jl; p_advertisementProcessorInterface : jl) return jl is
     variable l_advertisementProcessorInterface : jl;
     variable jdisc : jl;
 begin
     l_advertisementProcessorInterface := p_advertisementProcessorInterface;
-    if jt(jnot(\jm_contains_1__hO\(\Advertisements__uget_bannerList\(this), l_advertisementProcessorInterface))) then
-        jdisc := \jm_add_1__hO\(\Advertisements__uget_bannerList\(this), l_advertisementProcessorInterface);
+    if jt(jnot(\jm_contains_1__hO__xAdvertisementProcessorInterface\(\Advertisements__uget_bannerList\(this), l_advertisementProcessorInterface))) then
+        jdisc := \jm_add_1__hO__xAdvertisementProcessorInterface\(\Advertisements__uget_bannerList\(this), l_advertisementProcessorInterface);
         if (jexc /= 0) then
             return 0;
         end if;

@@ -88,7 +88,7 @@ begin
     return jm_getZ_0(this);
     return 0;
 end function;
-impure function \ViewPositionBase__m_setAllbinaryLayer_1__pO\(this : jl; p_allbinaryLayer : jl) return jl is
+impure function \ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny\(this : jl; p_allbinaryLayer : jl) return jl is
     variable l_allbinaryLayer : jl;
 begin
     l_allbinaryLayer := p_allbinaryLayer;

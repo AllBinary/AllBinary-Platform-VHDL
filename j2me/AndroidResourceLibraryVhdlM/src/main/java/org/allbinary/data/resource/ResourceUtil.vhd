@@ -110,7 +110,7 @@ begin
     return \ResourceUtil__uget_context\(this);
     return 0;
 end function;
-impure function \ResourceUtil__m_setContextFromActivity_1__pO\(this : jl; p_activity : jl) return jl is
+impure function \ResourceUtil__m_setContextFromActivity_1__pO__xActivity\(this : jl; p_activity : jl) return jl is
     variable l_activity : jl;
     variable jdisc : jl;
 begin
@@ -118,7 +118,7 @@ begin
     jdisc := \ResourceUtil__uset_context\(this, l_activity);
     return 0;
 end function;
-impure function \ResourceUtil__m_setContext_1__pO\(this : jl; p_aContext : jl) return jl is
+impure function \ResourceUtil__m_setContext_1__pO__xContext\(this : jl; p_aContext : jl) return jl is
     variable l_aContext : jl;
     variable jdisc : jl;
 begin
@@ -145,7 +145,7 @@ begin
     return l_value;
     return 0;
 end function;
-impure function \ResourceUtil__m_addResource_2__pSO\(this : jl; p_resource : jl; p_value : jl) return jl is
+impure function \ResourceUtil__m_addResource_2__pSO__xString_Integer\(this : jl; p_resource : jl; p_value : jl) return jl is
     variable l_resource : jl;
     variable l_value : jl;
     variable jdisc : jl;
@@ -157,25 +157,25 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        if jt(\jm_containsDuplicate_2__hSO\(this, l_resource, l_value)) then
+        if jt(\jm_containsDuplicate_2__hSO__xString_Integer\(this, l_resource, l_value)) then
             jdisc := \ForcedLogUtil__s_log_2__hSO\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Found Duplicate Resource: ")), l_resource)), this);
             if (jexc /= 0) then
                 return 0;
             end if;
         end if;
     end if;
-    jdisc := \jm_put_2__hSO\(\ResourceUtil__uget_hashMap\(this), l_resource, l_value);
+    jdisc := \jm_put_2__hSO__xString_Integer\(\ResourceUtil__uget_hashMap\(this), l_resource, l_value);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ResourceUtil__m_containsDuplicate_2__pSO\(this : jl; p_resource : jl; p_value : jl) return jl is
+impure function \ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer\(this : jl; p_resource : jl; p_value : jl) return jl is
     variable l_resource : jl;
     variable l_value : jl;
     variable l_objectArray : jl;
     variable l_index : jl;
-    variable jfirst_N72382 : boolean;
+    variable jfirst_N73928 : boolean;
     variable l_integer : jl;
 begin
     l_resource := p_resource;
@@ -185,14 +185,14 @@ begin
         return 0;
     end if;
     l_index := jr_alen(l_objectArray);
-    jfirst_N72382 := true;
+    jfirst_N73928 := true;
     loop
-        jfirst_N72382 := false;
+        jfirst_N73928 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
         end if;
-        l_integer := \jm_get_1__hO\(\ResourceUtil__uget_hashMap\(this), jr_aget(l_objectArray, l_index));
+        l_integer := \jm_get_1__hO__xAny\(\ResourceUtil__uget_hashMap\(this), jr_aget(l_objectArray, l_index));
         if (jexc /= 0) then
             exit;
         end if;
@@ -210,7 +210,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ResourceUtil__m_setResources_1__pO\(this : jl; p_resources : jl) return jl is
+impure function \ResourceUtil__m_setResources_1__pO__xResources\(this : jl; p_resources : jl) return jl is
     variable l_resources : jl;
     variable jdisc : jl;
 begin

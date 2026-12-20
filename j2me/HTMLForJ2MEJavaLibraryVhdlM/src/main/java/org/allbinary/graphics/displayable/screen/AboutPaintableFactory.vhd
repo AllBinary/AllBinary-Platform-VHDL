@@ -73,7 +73,7 @@ begin
         return 0;
     end if;
     l_DEVELOPERS := jr_arrayOf(jl_vec'(jr_str("Developed By:"), jr_str("Travis Berthelot")));
-    jdisc := \AboutPaintableFactory__uset_paintableArray\(this, jm_getPaintableArrayInstance_0(\AboutPaintable__s_getInstance_2__hAA\(l_INFO, l_DEVELOPERS)));
+    jdisc := \AboutPaintableFactory__uset_paintableArray\(this, jm_getPaintableArrayInstance_0(\AboutPaintable__s_getInstance_2__hAA__xStringA_StringA\(l_INFO, l_DEVELOPERS)));
     if (jexc /= 0) then
         return 0;
     end if;

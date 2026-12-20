@@ -77,20 +77,20 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicLayerProcessor__m_add_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
 begin
     l_layerInterface := p_layerInterface;
-    if jt(jnot(\jm_contains_1__hO\(\BasicLayerProcessor__uget_list\(this), l_layerInterface))) then
-        jdisc := \jm_add_1__hO\(\BasicLayerProcessor__uget_list\(this), l_layerInterface);
+    if jt(jnot(\jm_contains_1__hO__xAllBinaryLayer\(\BasicLayerProcessor__uget_list\(this), l_layerInterface))) then
+        jdisc := \jm_add_1__hO__xAllBinaryLayer\(\BasicLayerProcessor__uget_list\(this), l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \BasicLayerProcessor__m_process_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin

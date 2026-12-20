@@ -130,7 +130,7 @@ begin
     return \LayerManagerLogging__sget_instance\;
     return 0;
 end function;
-impure function \LayerManagerLogging__m_append_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManagerLogging__m_append_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
 begin
@@ -145,7 +145,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerManagerLogging__m_appendAt_2__pOI\(this : jl; p_layerInterface : jl; p_index : jl) return jl is
+impure function \LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int\(this : jl; p_layerInterface : jl; p_index : jl) return jl is
     variable l_layerInterface : jl;
     variable l_index : jl;
     variable jdisc : jl;
@@ -162,7 +162,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerManagerLogging__m_remove_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
 begin
@@ -172,7 +172,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\LayerManagerLogging__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\LayerManagerLogging__uget_stringBuilder\(this), \jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, this)), \LayerManagerLogging__uget_ATTEMPT_REMOVE_\(this)), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_layerInterface))), this, \LayerManagerLogging__uget_REMOVE\(this));
+        jdisc := \jm_putF_3__hSOS\(\LayerManagerLogging__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\LayerManagerLogging__uget_stringBuilder\(this), \jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, this)), \LayerManagerLogging__uget_ATTEMPT_REMOVE_\(this)), \jm_toString_1__hO__xAllBinaryLayer\(\StringUtil__s_getInstance_0\, l_layerInterface))), this, \LayerManagerLogging__uget_REMOVE\(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -188,7 +188,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerManagerLogging__m_removeResult_3__pOOZ\(this : jl; p_layerManager : jl; p_layerInterface : jl; p_result : jl) return jl is
+impure function \LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean\(this : jl; p_layerManager : jl; p_layerInterface : jl; p_result : jl) return jl is
     variable l_layerManager : jl;
     variable l_layerInterface : jl;
     variable l_result : jl;
@@ -202,7 +202,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_putF_3__hSOS\(\LayerManagerLogging__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\LayerManagerLogging__uget_stringBuilder\(this), \jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, this)), \LayerManagerLogging__uget_REMOVE_\(this)), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_layerInterface))), this, \LayerManagerLogging__uget_REMOVE\(this));
+        jdisc := \jm_putF_3__hSOS\(\LayerManagerLogging__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_appendint_1__hI\(\LayerManagerLogging__uget_stringBuilder\(this), \jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, this)), \LayerManagerLogging__uget_REMOVE_\(this)), \jm_toString_1__hO__xAllBinaryLayer\(\StringUtil__s_getInstance_0\, l_layerInterface))), this, \LayerManagerLogging__uget_REMOVE\(this));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -230,14 +230,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \LayerManagerLogging__m_log_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \LayerManagerLogging__m_log_1__pO__xLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_commonSeps : jl;
     variable l_allBinaryLayer : jl;
     variable l_index : jl;
-    variable jfirst_N72931 : boolean;
+    variable jfirst_N72946 : boolean;
 begin
     l_layerManager := p_layerManager;
     jdisc := \jm_delete_2__hII\(\LayerManagerLogging__uget_stringBuilder\(this), 0, jm_length_0(\LayerManagerLogging__uget_stringBuilder\(this)));
@@ -252,7 +252,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(\jm_append_1__hS\(\LayerManagerLogging__uget_stringBuilder\(this), \Integer__s_toHexString_1__hI\(\jm_hashCode_1__hO\(\TsUtil__s_getInstance_0\, l_layerManager))), jgetf_COLON_SEP(l_commonSeps));
+    jdisc := \jm_append_1__hS\(\jm_append_1__hS\(\LayerManagerLogging__uget_stringBuilder\(this), \Integer__s_toHexString_1__hI\(\jm_hashCode_1__hO__xLayerManager\(\TsUtil__s_getInstance_0\, l_layerManager))), jgetf_COLON_SEP(l_commonSeps));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -262,12 +262,12 @@ begin
     end if;
     l_allBinaryLayer := 0;
     l_index := 0;
-    jfirst_N72931 := true;
+    jfirst_N72946 := true;
     loop
-        if (not jfirst_N72931) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N72946) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72931 := false;
+        jfirst_N72946 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

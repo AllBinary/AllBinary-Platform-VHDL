@@ -62,7 +62,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO\(this : jl; p_geographicMapInterface : jl) return jl is
+impure function \SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap\(this : jl; p_geographicMapInterface : jl) return jl is
     variable l_geographicMapInterface : jl;
 begin
     l_geographicMapInterface := p_geographicMapInterface;

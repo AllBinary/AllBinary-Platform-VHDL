@@ -79,7 +79,7 @@ begin
     return \ShaderInitializer__sget_instance\;
     return 0;
 end function;
-impure function \ShaderInitializer__m_init_3__pOAA\(this : jl; p_gl : jl; p_shader : jl; p_attributeArray : jl) return jl is
+impure function \ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA\(this : jl; p_gl : jl; p_shader : jl; p_attributeArray : jl) return jl is
     variable l_gl : jl;
     variable l_shader : jl;
     variable l_attributeArray : jl;
@@ -87,7 +87,7 @@ begin
     l_gl := p_gl;
     l_shader := p_shader;
     l_attributeArray := p_attributeArray;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

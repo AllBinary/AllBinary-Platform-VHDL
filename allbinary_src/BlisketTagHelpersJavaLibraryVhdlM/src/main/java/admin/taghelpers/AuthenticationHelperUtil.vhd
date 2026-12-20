@@ -79,7 +79,7 @@ begin
     return \AuthenticationHelperUtil__sget_instance\;
     return 0;
 end function;
-impure function \AuthenticationHelperUtil__m_isAuthorized_2__pOS\(this : jl; p_authenticationHelper : jl; p_filePath : jl) return jl is
+impure function \AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String\(this : jl; p_authenticationHelper : jl; p_filePath : jl) return jl is
     variable l_authenticationHelper : jl;
     variable l_filePath : jl;
     variable jdisc : jl;
@@ -122,7 +122,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_contains_1__hO\(l_userRoles, l_basicUserRole)) then
+    if jt(\jm_contains_1__hO__xBasicUserRole\(l_userRoles, l_basicUserRole)) then
         if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_VIEW(\LogConfigTypeFactory__s_getInstance_0\))) then
             jdisc := \jm_putF_3__hSOS\(\AuthenticationHelperUtil__uget_logUtil\(this), jr_str("Authorized"), this, jr_str("isAuthorized()"));
             if (jexc /= 0) then

@@ -263,7 +263,7 @@ begin
     return \Health__uget_health\(this);
     return 0;
 end function;
-impure function \Health__m_addListener_1__pO\(this : jl; p_healthGraphic : jl) return jl is
+impure function \Health__m_addListener_1__pO__xHealthListenerInterface\(this : jl; p_healthGraphic : jl) return jl is
     variable l_healthGraphic : jl;
     variable jdisc : jl;
 begin

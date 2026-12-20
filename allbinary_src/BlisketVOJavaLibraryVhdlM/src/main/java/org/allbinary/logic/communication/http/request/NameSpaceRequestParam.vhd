@@ -49,8 +49,8 @@ impure function \NameSpaceRequestParam__init_2\(this : jl; p_nameSpace : jl; p_v
     variable l_list : jl;
     variable l_index : jl;
     variable l_size : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N71631 : jl;
+    variable jtmp_N71641 : jl;
     variable l_nameSpaceWithProperties : jl;
     variable l_nameSpaceAndPropertiesVector : jl;
     variable l_packageName : jl;
@@ -91,7 +91,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_nameSpaceWithPropertiesVector := \jm_getTokensFromString_2__hSO\(l_sepTokenizer, l_packages, \BasicArrayListD__new_0\);
+    l_nameSpaceWithPropertiesVector := \jm_getTokensFromString_2__hSO__xString_BasicArrayListD\(l_sepTokenizer, l_packages, \BasicArrayListD__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -116,10 +116,10 @@ begin
         return 0;
     end if;
     while (l_index < l_size) loop
-        jtmp2 := l_nameSpaceWithPropertiesVector;
-        jtmp1 := l_index;
+        jtmp_N71631 := l_nameSpaceWithPropertiesVector;
+        jtmp_N71641 := l_index;
         l_index := ji(l_index + 1);
-        l_nameSpaceWithProperties := \jm_get_1__hI\(jtmp2, jtmp1);
+        l_nameSpaceWithProperties := \jm_get_1__hI\(jtmp_N71631, jtmp_N71641);
         if (jexc /= 0) then
             exit;
         end if;
@@ -127,7 +127,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_nameSpaceAndPropertiesVector := \jm_getTokensFromString_2__hSO\(l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list);
+        l_nameSpaceAndPropertiesVector := \jm_getTokensFromString_2__hSO__xString_BasicArrayList\(l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list);
         if (jexc /= 0) then
             exit;
         end if;
@@ -161,12 +161,12 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_put_2__hSO\(\NameSpaceRequestParam__uget_nameSpacePropertiesHashMap\(this), jr_strOfLong(l_packageIndex), l_packagePropertiesHashMap);
+                jdisc := \jm_put_2__hSO__xString_HashMap\(\NameSpaceRequestParam__uget_nameSpacePropertiesHashMap\(this), jr_strOfLong(l_packageIndex), l_packagePropertiesHashMap);
                 if (jexc /= 0) then
                     exit;
                 end if;
             end if;
-            l_packageIndex := ji((l_packageIndex + 1));
+            l_packageIndex := ji(l_packageIndex + 1);
         end if;
     end loop;
     if (jexc /= 0) then
@@ -254,11 +254,11 @@ impure function \NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS
     variable jdisc : jl;
     variable l_propertyNameValueVector : jl;
     variable l_index2 : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N73761 : jl;
+    variable jtmp_N73771 : jl;
     variable l_propertyName : jl;
-    variable jtmp3 : jl;
-    variable jtmp4 : jl;
+    variable jtmp_N73927 : jl;
+    variable jtmp_N73937 : jl;
     variable l_propertyValue : jl;
 begin
     l_properties := p_properties;
@@ -270,7 +270,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_propertyVector := \jm_getTokensFromString_2__hSO\(l_propertiesTokenizer, l_properties, \BasicArrayListD__new_0\);
+    l_propertyVector := \jm_getTokensFromString_2__hSO__xString_BasicArrayListD\(l_propertiesTokenizer, l_properties, \BasicArrayListD__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -296,24 +296,24 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_propertyNameValueVector := \jm_getTokensFromString_2__hSO\(l_propertyTokenizer, l_property, l_list);
+        l_propertyNameValueVector := \jm_getTokensFromString_2__hSO__xString_BasicArrayList\(l_propertyTokenizer, l_property, l_list);
         if (jexc /= 0) then
             exit;
         end if;
         l_index2 := 0;
         while (l_index2 < jm_size_0(l_propertyNameValueVector)) loop
-            jtmp2 := l_propertyNameValueVector;
-            jtmp1 := l_index2;
+            jtmp_N73761 := l_propertyNameValueVector;
+            jtmp_N73771 := l_index2;
             l_index2 := ji(l_index2 + 1);
-            l_propertyName := \jm_get_1__hI\(jtmp2, jtmp1);
+            l_propertyName := \jm_get_1__hI\(jtmp_N73761, jtmp_N73771);
             if (jexc /= 0) then
                 exit;
             end if;
             if (jm_size_0(l_propertyNameValueVector) > 1) then
-                jtmp4 := l_propertyNameValueVector;
-                jtmp3 := l_index2;
+                jtmp_N73927 := l_propertyNameValueVector;
+                jtmp_N73937 := l_index2;
                 l_index2 := ji(l_index2 + 1);
-                l_propertyValue := \jm_get_1__hI\(jtmp4, jtmp3);
+                l_propertyValue := \jm_get_1__hI\(jtmp_N73927, jtmp_N73937);
                 if (jexc /= 0) then
                     exit;
                 end if;

@@ -134,7 +134,7 @@ begin
     jdisc := \AdvertisementArea__uset_description\(this, l_description);
     return 0;
 end function;
-impure function \AdvertisementArea__m_setConstraints_1__pO\(this : jl; p_advertisementConstraintsInterface : jl) return jl is
+impure function \AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface\(this : jl; p_advertisementConstraintsInterface : jl) return jl is
     variable l_advertisementConstraintsInterface : jl;
     variable jdisc : jl;
 begin

@@ -63,13 +63,13 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentGatewaysView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \PaymentGatewaysView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_storeName : jl;
     variable l_paymentGatewaysNode : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71319 : boolean;
+    variable jfirst_N72447 : boolean;
     variable l_paymentType : jl;
     variable l_hashMap : jl;
     variable jdisc : jl;
@@ -91,12 +91,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N71319 := true;
+        jfirst_N72447 := true;
         loop
-            if (not jfirst_N71319) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72447) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71319 := false;
+            jfirst_N72447 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -112,11 +112,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_paymentGatewayNode := \ModDomHelper__s_createNodeWithValueNodes_3__hOSO\(l_document, jm_toString_0(\PaymentGatewayData__sget_NAME\), l_hashMap);
+            l_paymentGatewayNode := \ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, jm_toString_0(\PaymentGatewayData__sget_NAME\), l_hashMap);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hO\(l_paymentGatewaysNode, l_paymentGatewayNode);
+            jdisc := \jm_appendChild_1__hO__xNode\(l_paymentGatewaysNode, l_paymentGatewayNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -149,7 +149,7 @@ end function;
 impure function \PaymentGatewaysView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

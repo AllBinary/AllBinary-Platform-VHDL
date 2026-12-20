@@ -64,8 +64,7 @@ begin
 end function;
 impure function \TrueTypeFontUtil__init_0\(this : jl) return jl is
     variable jdisc : jl;
-    variable jtmp1 : jl;
-    variable jtmp2 : jl;
+    variable jtmp_N80137 : jl;
 begin
     jdisc := \TrueTypeFontUtilBase__init_1\(this, 2);
     if (jexc /= 0) then
@@ -83,13 +82,12 @@ begin
             return 0;
         end if;
     end if;
-    jtmp2 := this;
-    if (\TrueTypeFontUtil__uget_scale\(this) = 2) then
-        jtmp1 := jd(1.2);
+    if ((\TrueTypeFontUtil__uget_scale\(this) = 2)) then
+        jtmp_N80137 := jd(1.2);
     else
-        jtmp1 := jd(1.0);
+        jtmp_N80137 := jd(1.0);
     end if;
-    jdisc := \TrueTypeFontUtil__uset_widthScale\(jtmp2, jtmp1);
+    jdisc := \TrueTypeFontUtil__uset_widthScale\(this, jtmp_N80137);
     return 0;
 end function;
 impure function \TrueTypeFontUtil__new_0\ return jl is
@@ -104,7 +102,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO\(this : jl; p_gl : jl; p_filename : jl; p_cellSize : jl; p_basicColor : jl) return jl is
+impure function \TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor\(this : jl; p_gl : jl; p_filename : jl; p_cellSize : jl; p_basicColor : jl) return jl is
     variable l_gl : jl;
     variable l_filename : jl;
     variable l_cellSize : jl;
@@ -142,7 +140,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \TrueTypeFontUtil__uset_fontImage\(this, \jm_encapsulate_1__hO\(\TrueTypeFontUtil__uget_preResourceImageUtil\(this), l_image));
+                jdisc := \TrueTypeFontUtil__uset_fontImage\(this, \jm_encapsulate_1__hO__xImage\(\TrueTypeFontUtil__uget_preResourceImageUtil\(this), l_image));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -156,7 +154,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \TrueTypeFontUtil__uset_fontImage\(this, \jm_encapsulate_1__hO\(\TrueTypeFontUtil__uget_preResourceImageUtil\(this), l_image));
+                jdisc := \TrueTypeFontUtil__uset_fontImage\(this, \jm_encapsulate_1__hO__xImage\(\TrueTypeFontUtil__uget_preResourceImageUtil\(this), l_image));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -170,7 +168,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \TrueTypeFontUtil__uset_fontImage\(this, \jm_encapsulate_1__hO\(\TrueTypeFontUtil__uget_preResourceImageUtil\(this), l_image));
+                jdisc := \TrueTypeFontUtil__uset_fontImage\(this, \jm_encapsulate_1__hO__xImage\(\TrueTypeFontUtil__uget_preResourceImageUtil\(this), l_image));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -211,9 +209,9 @@ impure function \TrueTypeFontUtil__m_saveFontAtlasAsFile_0\(this : jl) return jl
     variable jdisc : jl;
     variable l_imageData : jl;
     variable l_index : jl;
-    variable jfirst_N81788 : boolean;
+    variable jfirst_N81920 : boolean;
     variable l_row : jl;
-    variable jfirst_N81903 : boolean;
+    variable jfirst_N82035 : boolean;
 begin
     l_image := \jm_getFontBitmap_3__hNUU\(this, 0, \TrueTypeFontUtil__uget_cellSize\(this), jgetf_WHITE(\BasicColorFactory__s_getInstance_0\));
     if (jexc /= 0) then
@@ -235,7 +233,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_getRGB_7__hAIIIIII\(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height);
+    jdisc := \jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int\(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -244,16 +242,16 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N81788 := true;
+    jfirst_N81920 := true;
     loop
-        if (not jfirst_N81788) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N81920) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N81788 := false;
+        jfirst_N81920 := false;
         if (not (l_index < jr_alen(l_pixels))) then
             exit;
         end if;
-        jdisc := jr_aset(l_pixels, l_index, (jr_band(jr_aget(l_pixels, l_index), 16777215)));
+        jdisc := jr_aset(l_pixels, l_index, jr_band(jr_aget(l_pixels, l_index), 16777215));
         if (jexc /= 0) then
             exit;
         end if;
@@ -262,16 +260,16 @@ begin
         return 0;
     end if;
     l_row := 0;
-    jfirst_N81903 := true;
+    jfirst_N82035 := true;
     loop
-        if (not jfirst_N81903) then
-            l_row := ji((l_row + 1));
+        if (not jfirst_N82035) then
+            l_row := ji(l_row + 1);
         end if;
-        jfirst_N81903 := false;
+        jfirst_N82035 := false;
         if (not (l_row < l_height)) then
             exit;
         end if;
-        jdisc := \jm_setPixels_5__hIIIAI\(l_imageData, 0, l_row, l_width, l_pixels, ji((l_row * l_width)));
+        jdisc := \jm_setPixels_5__hIIIAI__xint_int_int_intA_int\(l_imageData, 0, l_row, l_width, l_pixels, ji((l_row * l_width)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -293,7 +291,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TrueTypeFontUtil__m_getFontBitmap_3__pSIO\(this : jl; p_filename : jl; p_cellSize : jl; p_basicColor : jl) return jl is
+impure function \TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor\(this : jl; p_filename : jl; p_cellSize : jl; p_basicColor : jl) return jl is
     variable l_filename : jl;
     variable l_cellSize : jl;
     variable l_basicColor : jl;
@@ -311,7 +309,7 @@ impure function \TrueTypeFontUtil__m_getFontBitmap_3__pSIO\(this : jl; p_filenam
     variable l_x : jl;
     variable l_y : jl;
     variable l_index : jl;
-    variable jfirst_N82923 : boolean;
+    variable jfirst_N83055 : boolean;
 begin
     l_filename := p_filename;
     l_cellSize := p_cellSize;
@@ -342,12 +340,12 @@ begin
     l_x := 0;
     l_y := 0;
     l_index := 0;
-    jfirst_N82923 := true;
+    jfirst_N83055 := true;
     loop
-        if (not jfirst_N82923) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N83055) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N82923 := false;
+        jfirst_N83055 := false;
         if (not (l_index < \TrueTypeFontUtil__uget_size\(this))) then
             exit;
         end if;
@@ -371,7 +369,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_y := ji((0 - (jishr(l_cellSize, 1))));
+        l_y := ji(0 - (jishr(l_cellSize, 1)));
         if (l_index >= \TrueTypeFontUtil__uget_CELLS_PER_ROW\(this)) then
             l_y := ji((l_y + l_cellSize));
         end if;
@@ -411,7 +409,7 @@ impure function \TrueTypeFontUtil__m_getFontWidths_2__pSI\(this : jl; p_filename
     variable l_fontSize : jl;
     variable l_commonStrings : jl;
     variable l_index : jl;
-    variable jfirst_N84071 : boolean;
+    variable jfirst_N84203 : boolean;
     variable jdisc : jl;
     variable l_shortPatternIndex : jl;
     variable l_w : jl;
@@ -423,12 +421,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N84071 := true;
+    jfirst_N84203 := true;
     loop
-        if (not jfirst_N84071) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N84203) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N84071 := false;
+        jfirst_N84203 := false;
         if (not (l_index < \TrueTypeFontUtil__uget_size\(this))) then
             exit;
         end if;

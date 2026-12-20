@@ -38,7 +38,7 @@ begin
     end if;
     \GameKey__sinit\ := 1;
     jdisc := \Input__clinit\;
-    \GameKey__sv_NULL_GAME_KEY\ := \GameKey__new_2\(((-1)), jgetf_NULL_STRING(\StringUtil__s_getInstance_0\));
+    \GameKey__sv_NULL_GAME_KEY\ := \GameKey__new_2\((-1), jgetf_NULL_STRING(\StringUtil__s_getInstance_0\));
     return 0;
 end function;
 impure function \GameKey__initFields\(this : jl) return jl is

@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SelectRTSLayerVisitorFactory__m_create_1__pO\(this : jl; p_selectedRTSLayersPlayerGameInput : jl) return jl is
+impure function \SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput\(this : jl; p_selectedRTSLayersPlayerGameInput : jl) return jl is
     variable l_selectedRTSLayersPlayerGameInput : jl;
 begin
     l_selectedRTSLayersPlayerGameInput := p_selectedRTSLayersPlayerGameInput;

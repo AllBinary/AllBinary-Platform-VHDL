@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TransformInfoHttpStoreFactory__m_getInstance_3__pOOO\(this : jl; p_databaseHashMap : jl; p_propertiesHashMap : jl; p_pageContext : jl) return jl is
+impure function \TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext\(this : jl; p_databaseHashMap : jl; p_propertiesHashMap : jl; p_pageContext : jl) return jl is
     variable l_databaseHashMap : jl;
     variable l_propertiesHashMap : jl;
     variable l_pageContext : jl;

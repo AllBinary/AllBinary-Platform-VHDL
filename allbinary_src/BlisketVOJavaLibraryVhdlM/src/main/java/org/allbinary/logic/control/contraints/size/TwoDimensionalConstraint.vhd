@@ -65,7 +65,7 @@ begin
     return \TwoDimensionalConstraint__uget_widthSizeConstraintInterface\(this);
     return 0;
 end function;
-impure function \TwoDimensionalConstraint__m_setHeight_1__pO\(this : jl; p_heightSizeConstraintInterface : jl) return jl is
+impure function \TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface\(this : jl; p_heightSizeConstraintInterface : jl) return jl is
     variable l_heightSizeConstraintInterface : jl;
     variable jdisc : jl;
 begin
@@ -73,7 +73,7 @@ begin
     jdisc := \TwoDimensionalConstraint__uset_heightSizeConstraintInterface\(this, l_heightSizeConstraintInterface);
     return 0;
 end function;
-impure function \TwoDimensionalConstraint__m_setWidth_1__pO\(this : jl; p_widthSizeConstraintInterface : jl) return jl is
+impure function \TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface\(this : jl; p_widthSizeConstraintInterface : jl) return jl is
     variable l_widthSizeConstraintInterface : jl;
     variable jdisc : jl;
 begin

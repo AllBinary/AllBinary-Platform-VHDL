@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputMappingEvent__m_setInputToGameKeyMapping_1__pO\(this : jl; p_inputToGameKeyMapping : jl) return jl is
+impure function \InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping\(this : jl; p_inputToGameKeyMapping : jl) return jl is
     variable l_inputToGameKeyMapping : jl;
     variable jdisc : jl;
 begin

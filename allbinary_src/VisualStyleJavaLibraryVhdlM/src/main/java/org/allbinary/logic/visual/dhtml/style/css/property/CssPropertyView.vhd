@@ -122,11 +122,11 @@ begin
     return \CssPropertyView__uget_cssProperty\(this);
     return 0;
 end function;
-impure function \CssPropertyView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \CssPropertyView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
-    return \jm_toXmlNode_1__hO\(\CssPropertyView__uget_cssProperty\(this), l_document);
+    return \jm_toXmlNode_1__hO__xDocument\(\CssPropertyView__uget_cssProperty\(this), l_document);
     return 0;
 end function;
 

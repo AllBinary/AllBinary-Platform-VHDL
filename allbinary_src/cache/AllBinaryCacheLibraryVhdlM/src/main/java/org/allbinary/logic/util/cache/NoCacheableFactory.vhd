@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoCacheableFactory__m_getInstance_1__pO\(this : jl; p_key : jl) return jl is
+impure function \NoCacheableFactory__m_getInstance_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable jdisc : jl;
 begin

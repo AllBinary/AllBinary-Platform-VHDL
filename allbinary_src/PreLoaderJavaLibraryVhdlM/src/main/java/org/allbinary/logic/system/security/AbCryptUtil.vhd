@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AbCryptUtil__m_decrypt_2__pOS\(this : jl; p_inputStream : jl; p_key : jl) return jl is
+impure function \AbCryptUtil__m_decrypt_2__pOS__xInputStream_String\(this : jl; p_inputStream : jl; p_key : jl) return jl is
     variable l_inputStream : jl;
     variable l_key : jl;
     variable l_outputStream : jl;
@@ -92,7 +92,7 @@ begin
     l_key := p_key;
     l_outputStream := 0;
     loop
-        l_outputStream := \jm_get_3__hOOA\(\AbCryptUtil__uget_streamUtil\(this), l_inputStream, \ByteArrayOutputStream__new_0\, jr_newArray(16384));
+        l_outputStream := \jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA\(\AbCryptUtil__uget_streamUtil\(this), l_inputStream, \ByteArrayOutputStream__new_0\, jr_newArray(16384));
         if (jexc /= 0) then
             exit;
         end if;
@@ -109,11 +109,11 @@ begin
     end loop;
     jsave_N68465 := jexc;
     jexc := 0;
-    jdisc := \jm_close_1__hO\(\AbCryptUtil__uget_streamUtil\(this), l_outputStream);
+    jdisc := \jm_close_1__hO__xByteArrayOutputStream\(\AbCryptUtil__uget_streamUtil\(this), l_outputStream);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_close_1__hO\(\AbCryptUtil__uget_streamUtil\(this), l_inputStream);
+    jdisc := \jm_close_1__hO__xInputStream\(\AbCryptUtil__uget_streamUtil\(this), l_inputStream);
     if (jexc /= 0) then
         return 0;
     end if;

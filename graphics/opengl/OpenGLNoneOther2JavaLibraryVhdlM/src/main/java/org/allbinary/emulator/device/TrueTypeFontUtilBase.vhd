@@ -58,14 +58,14 @@ impure function \TrueTypeFontUtilBase__m_getAsTextureSize_1__pI\(this : jl; p_te
     variable l_textureSize : jl;
 begin
     l_textureSize := p_textureSize;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 impure function \TrueTypeFontUtilBase__m_getCellSize_1__pI\(this : jl; p_cellSize : jl) return jl is
     variable l_cellSize : jl;
 begin
     l_cellSize := p_cellSize;
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

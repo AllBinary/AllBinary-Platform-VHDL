@@ -46,7 +46,7 @@ begin
         return 0;
     end if;
     jdisc := \GameScrollMenuPaintable__initFields\(this);
-    jdisc := \jm_setColor_1__hO\(this, l_basicColor);
+    jdisc := \jm_setColor_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -79,13 +79,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameScrollMenuPaintable__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
 begin
     l_eventObject := p_eventObject;
     return 0;
 end function;
-impure function \GameScrollMenuPaintable__m_setColor_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable l_mainGameDemoStatePaintable : jl;
     variable l_formPaintable : jl;
@@ -94,7 +94,7 @@ impure function \GameScrollMenuPaintable__m_setColor_1__pO\(this : jl; p_basicCo
     variable l_item : jl;
     variable l_stringComponent : jl;
     variable l_index : jl;
-    variable jfirst_N74560 : boolean;
+    variable jfirst_N74595 : boolean;
 begin
     l_basicColor := p_basicColor;
     l_mainGameDemoStatePaintable := jm_getMainDemoStatePaintable_0(this);
@@ -109,23 +109,23 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setBasicColorP_1__hO\(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setButtonBasicColor_1__hO\(l_scrollSelectionForm, l_basicColor);
+    jdisc := \jm_setButtonBasicColor_1__hO__xBasicColor\(l_scrollSelectionForm, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
     l_item := 0;
     l_stringComponent := 0;
     l_index := ji((jm_size_0(l_scrollSelectionForm) - 1));
-    jfirst_N74560 := true;
+    jfirst_N74595 := true;
     loop
-        if (not jfirst_N74560) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N74595) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N74560 := false;
+        jfirst_N74595 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -138,7 +138,7 @@ begin
             exit;
         end if;
         if (l_stringComponent /= 0) then
-            jdisc := \jm_setForegroundBasicColor_1__hO\(l_stringComponent, l_basicColor);
+            jdisc := \jm_setForegroundBasicColor_1__hO__xBasicColor\(l_stringComponent, l_basicColor);
             if (jexc /= 0) then
                 exit;
             end if;

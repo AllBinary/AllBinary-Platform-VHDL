@@ -44,7 +44,7 @@ begin
     end if;
     jdisc := \MotionRectanglesResultsFrameCacheable__initFields\(this);
     jdisc := \MotionRectanglesResultsFrameCacheable__uset_frame\(this, l_frame);
-    jdisc := \jm_setMotionRectangles_1__hO\(this, l_motionRectangles);
+    jdisc := \jm_setMotionRectangles_1__hO__xMotionRectangles\(this, l_motionRectangles);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -72,7 +72,7 @@ begin
     return \MotionRectanglesResultsFrameCacheable__uget_motionRectangles\(this);
     return 0;
 end function;
-impure function \MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO\(this : jl; p_motionRectangles : jl) return jl is
+impure function \MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles\(this : jl; p_motionRectangles : jl) return jl is
     variable l_motionRectangles : jl;
     variable jdisc : jl;
 begin

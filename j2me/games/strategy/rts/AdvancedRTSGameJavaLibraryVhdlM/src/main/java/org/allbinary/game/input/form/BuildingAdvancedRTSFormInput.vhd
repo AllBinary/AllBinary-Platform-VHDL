@@ -70,14 +70,14 @@ begin
     end if;
     return this;
 end function;
-impure function \BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
     variable l_geographicMapCompositeInterface : jl;
     variable l_geographicMapInterface : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO\(this, l_allBinaryGameLayerManager);
+    jdisc := \BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(this, l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -101,7 +101,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerInterface : jl) return jl is
+impure function \BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerInterface : jl;
     variable l_advancedRTSPlayerLayerInterface : jl;
@@ -133,10 +133,10 @@ begin
         end if;
         return 0;
     end if;
-    return \BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO\(this, l_rtsPlayerLayerInterface, l_layerInterface);
+    return \BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer\(this, l_rtsPlayerLayerInterface, l_layerInterface);
     return 0;
 end function;
-impure function \BuildingAdvancedRTSFormInput__m_add_3__pOOO\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_layerInterface : jl) return jl is
+impure function \BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer\(this : jl; p_rtsPlayerLayerInterface : jl; p_layerManager : jl; p_layerInterface : jl) return jl is
     variable l_rtsPlayerLayerInterface : jl;
     variable l_layerManager : jl;
     variable l_layerInterface : jl;
@@ -145,7 +145,7 @@ begin
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
     l_layerManager := p_layerManager;
     l_layerInterface := p_layerInterface;
-    jdisc := \jm_setRtsLayer_1__hO\(\BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT\(this), l_layerInterface);
+    jdisc := \jm_setRtsLayer_1__hO__xRTSLayer\(\BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -159,7 +159,7 @@ begin
             return 0;
         end if;
     end if;
-    jdisc := \BuildingRTSFormInput__m_add_3__hOOO\(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
+    jdisc := \BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer\(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;

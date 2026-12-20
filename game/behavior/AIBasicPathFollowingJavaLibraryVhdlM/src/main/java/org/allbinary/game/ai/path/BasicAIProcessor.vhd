@@ -64,7 +64,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setNewPath_2__hOO\(this, l_geographicMapCellHistory, l_chosenPathList);
+    jdisc := \jm_setNewPath_2__hOO__xGeographicMapCellHistory_BasicArrayList\(this, l_geographicMapCellHistory, l_chosenPathList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -86,14 +86,14 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicAIProcessor__m_setNewPath_2__pOO\(this : jl; p_geographicMapCellHistory : jl; p_chosenPathList : jl) return jl is
+impure function \BasicAIProcessor__m_setNewPath_2__pOO__xGeographicMapCellHistory_BasicArrayList\(this : jl; p_geographicMapCellHistory : jl; p_chosenPathList : jl) return jl is
     variable l_geographicMapCellHistory : jl;
     variable l_chosenPathList : jl;
     variable jdisc : jl;
 begin
     l_geographicMapCellHistory := p_geographicMapCellHistory;
     l_chosenPathList := p_chosenPathList;
-    jdisc := \jm_setGeographicMapCellHistory_1__hO\(this, l_geographicMapCellHistory);
+    jdisc := \jm_setGeographicMapCellHistory_1__hO__xGeographicMapCellHistory\(this, l_geographicMapCellHistory);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -111,11 +111,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPreviousOnPathGeographicMapCellPosition_1__hO\(\BasicAIProcessor__uget_geographicMapCellPathHistoryInfo\(this), \jm_get_1__hI\(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this), ji((jm_size_0(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this)) - 1))));
+    jdisc := \jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition\(\BasicAIProcessor__uget_geographicMapCellPathHistoryInfo\(this), \jm_get_1__hI\(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this), ji((jm_size_0(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this)) - 1))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setNextOnPathGeographicMapCellPosition_1__hO\(\BasicAIProcessor__uget_geographicMapCellPathHistoryInfo\(this), \jm_get_1__hI\(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this), ji((jm_size_0(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this)) - 1))));
+    jdisc := \jm_setNextOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition\(\BasicAIProcessor__uget_geographicMapCellPathHistoryInfo\(this), \jm_get_1__hI\(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this), ji((jm_size_0(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this)) - 1))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -125,29 +125,29 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO\(this : jl; p_currentGeographicMapCellPosition : jl) return jl is
+impure function \BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_currentGeographicMapCellPosition : jl) return jl is
     variable l_currentGeographicMapCellPosition : jl;
     variable l_keyDirection : jl;
     variable l_goToGeographicMapCellPosition : jl;
     variable l_geographicMapDirectionData : jl;
 begin
     l_currentGeographicMapCellPosition := p_currentGeographicMapCellPosition;
-    l_keyDirection := ((-1));
+    l_keyDirection := (-1);
     l_goToGeographicMapCellPosition := jm_getNextChosenOnPathGeographicMapCellPosition_0(\BasicAIProcessor__uget_geographicMapCellPathHistoryInfo\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_geographicMapDirectionData := \jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO\(\BasicAIProcessor__uget_geographicMapDirectionUtil\(this), l_currentGeographicMapCellPosition, l_goToGeographicMapCellPosition);
+    l_geographicMapDirectionData := \jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition\(\BasicAIProcessor__uget_geographicMapDirectionUtil\(this), l_currentGeographicMapCellPosition, l_goToGeographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_geographicMapDirectionData = jgetf_NOT_BORDERED_WITH(\DirectionFactory__s_getInstance_0\)) then
-        l_geographicMapDirectionData := \jm_getDirectionFromCellPositionToCellPosition_2__hOO\(\BasicAIProcessor__uget_geographicMapDirectionUtil\(this), l_currentGeographicMapCellPosition, l_goToGeographicMapCellPosition);
+        l_geographicMapDirectionData := \jm_getDirectionFromCellPositionToCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition\(\BasicAIProcessor__uget_geographicMapDirectionUtil\(this), l_currentGeographicMapCellPosition, l_goToGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    l_keyDirection := \jm_getAIKeyPressedFromDirection_1__hO\(\BasicAIProcessor__uget_basicAI\(this), l_geographicMapDirectionData);
+    l_keyDirection := \jm_getAIKeyPressedFromDirection_1__hO__xDirection\(\BasicAIProcessor__uget_basicAI\(this), l_geographicMapDirectionData);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -167,7 +167,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicAIProcessor__m_processAI_2__pOO\(this : jl; p_myManager : jl; p_currentGeographicMapCellPosition : jl) return jl is
+impure function \BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPosition\(this : jl; p_myManager : jl; p_currentGeographicMapCellPosition : jl) return jl is
     variable l_myManager : jl;
     variable l_currentGeographicMapCellPosition : jl;
     variable l_keyDirection : jl;
@@ -175,22 +175,22 @@ impure function \BasicAIProcessor__m_processAI_2__pOO\(this : jl; p_myManager : 
 begin
     l_myManager := p_myManager;
     l_currentGeographicMapCellPosition := p_currentGeographicMapCellPosition;
-    l_keyDirection := ((-1));
-    if jt(\jm_contains_1__hO\(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this), l_currentGeographicMapCellPosition)) then
+    l_keyDirection := (-1);
+    if jt(\jm_contains_1__hO__xGeographicMapCellPosition\(\BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList\(this), l_currentGeographicMapCellPosition)) then
         jdisc := jm_update_0(this);
         if (jexc /= 0) then
             return 0;
         end if;
-        l_keyDirection := \jm_goTowardNextChosenOnPathPosition_1__hO\(this, l_currentGeographicMapCellPosition);
+        l_keyDirection := \jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition\(this, l_currentGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setPreviousOnPathGeographicMapCellPosition_1__hO\(\BasicAIProcessor__uget_geographicMapCellPathHistoryInfo\(this), l_currentGeographicMapCellPosition);
+        jdisc := \jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition\(\BasicAIProcessor__uget_geographicMapCellPathHistoryInfo\(this), l_currentGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        l_keyDirection := \jm_goTowardNextChosenOnPathPosition_1__hO\(this, l_currentGeographicMapCellPosition);
+        l_keyDirection := \jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition\(this, l_currentGeographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -216,7 +216,7 @@ begin
     return \BasicAIProcessor__uget_geographicMapCellPathHistoryInfo\(this);
     return 0;
 end function;
-impure function \BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO\(this : jl; p_geographicMapCellPathHistoryInfo : jl) return jl is
+impure function \BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO__xGeographicMapCellPathHistoryInfo\(this : jl; p_geographicMapCellPathHistoryInfo : jl) return jl is
     variable l_geographicMapCellPathHistoryInfo : jl;
     variable jdisc : jl;
 begin
@@ -229,7 +229,7 @@ begin
     return \BasicAIProcessor__uget_geographicMapCellHistory\(this);
     return 0;
 end function;
-impure function \BasicAIProcessor__m_setGeographicMapCellHistory_1__pO\(this : jl; p_geographicMapCellHistory : jl) return jl is
+impure function \BasicAIProcessor__m_setGeographicMapCellHistory_1__pO__xGeographicMapCellHistory\(this : jl; p_geographicMapCellHistory : jl) return jl is
     variable l_geographicMapCellHistory : jl;
     variable jdisc : jl;
 begin

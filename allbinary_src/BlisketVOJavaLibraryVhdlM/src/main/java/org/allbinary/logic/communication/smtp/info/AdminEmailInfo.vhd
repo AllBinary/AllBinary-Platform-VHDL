@@ -95,7 +95,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setEmailServerConfigurationInterface_1__hO\(this, l_emailServerConfigurationInterface);
+    jdisc := \jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface\(this, l_emailServerConfigurationInterface);
     if (jexc /= 0) then
         return 0;
     end if;

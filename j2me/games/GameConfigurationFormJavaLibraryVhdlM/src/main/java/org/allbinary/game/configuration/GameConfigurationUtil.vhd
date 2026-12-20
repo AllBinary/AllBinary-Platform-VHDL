@@ -99,7 +99,7 @@ begin
     return \GameConfigurationUtil__sget_instance\;
     return 0;
 end function;
-impure function \GameConfigurationUtil__m_change_2__pOO\(this : jl; p_gameOptionsForm : jl; p_gauge : jl) return jl is
+impure function \GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge\(this : jl; p_gameOptionsForm : jl; p_gauge : jl) return jl is
     variable l_gameOptionsForm : jl;
     variable l_gauge : jl;
     variable jdisc : jl;
@@ -108,7 +108,7 @@ impure function \GameConfigurationUtil__m_change_2__pOO\(this : jl; p_gameOption
 begin
     l_gameOptionsForm := p_gameOptionsForm;
     l_gauge := p_gauge;
-    jdisc := \jm_update_1__hO\(this, l_gauge);
+    jdisc := \jm_update_1__hO__xGameConfigurationGauge\(this, l_gauge);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -120,13 +120,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_updateChallange_2__hOO\(this, l_gameOptionsForm, l_gameConfiguration);
+    jdisc := \jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration\(this, l_gameOptionsForm, l_gameConfiguration);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameConfigurationUtil__m_update_1__pO\(this : jl; p_gauge : jl) return jl is
+impure function \GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge\(this : jl; p_gauge : jl) return jl is
     variable l_gauge : jl;
     variable l_gameConfigurationSingleton : jl;
     variable l_gameConfiguration : jl;
@@ -184,13 +184,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setValue_1__hO\(l_gameConfiguration, l_value);
+    jdisc := \jm_setValue_1__hO__xInteger\(l_gameConfiguration, l_value);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameConfigurationUtil__m_setDefault_1__pO\(this : jl; p_gauge : jl) return jl is
+impure function \GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge\(this : jl; p_gauge : jl) return jl is
     variable l_gauge : jl;
     variable l_gameConfigurationSingleton : jl;
     variable l_gameConfiguration : jl;
@@ -240,7 +240,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameConfigurationUtil__m_updateChallange_2__pOO\(this : jl; p_gameOptionsForm : jl; p_gameConfiguration : jl) return jl is
+impure function \GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration\(this : jl; p_gameOptionsForm : jl; p_gameConfiguration : jl) return jl is
     variable l_gameOptionsForm : jl;
     variable l_gameConfiguration : jl;
     variable l_gameConfigurationSingleton : jl;
@@ -248,7 +248,7 @@ impure function \GameConfigurationUtil__m_updateChallange_2__pOO\(this : jl; p_g
     variable jdisc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79827 : boolean;
+    variable jfirst_N81035 : boolean;
     variable l_item : jl;
     variable l_gauge : jl;
     variable l_name : jl;
@@ -290,12 +290,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N79827 := true;
+        jfirst_N81035 := true;
         loop
-            if (not jfirst_N79827) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N81035) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N79827 := false;
+            jfirst_N81035 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

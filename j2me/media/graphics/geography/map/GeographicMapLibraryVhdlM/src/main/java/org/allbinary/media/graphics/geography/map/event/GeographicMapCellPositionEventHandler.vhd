@@ -80,13 +80,13 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapCellPositionEventHandler__m_addListener_1__pO\(this : jl; p_miniMapLayer : jl) return jl is
+impure function \GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer\(this : jl; p_miniMapLayer : jl) return jl is
     variable l_miniMapLayer : jl;
     variable jdisc : jl;
 begin
     l_miniMapLayer := p_miniMapLayer;
-    if jt(jnot(\jm_contains_1__hO\(\GeographicMapCellPositionEventHandler__uget_list\(this), l_miniMapLayer))) then
-        jdisc := \jm_add_1__hO\(\GeographicMapCellPositionEventHandler__uget_list\(this), l_miniMapLayer);
+    if jt(jnot(\jm_contains_1__hO__xMiniMapLayer\(\GeographicMapCellPositionEventHandler__uget_list\(this), l_miniMapLayer))) then
+        jdisc := \jm_add_1__hO__xMiniMapLayer\(\GeographicMapCellPositionEventHandler__uget_list\(this), l_miniMapLayer);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -106,34 +106,34 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellPositionEventHandler__m_removeListener_1__pO\(this : jl; p_eventListenerInterface : jl) return jl is
+impure function \GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface\(this : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventListenerInterface : jl;
     variable jdisc : jl;
 begin
     l_eventListenerInterface := p_eventListenerInterface;
-    jdisc := \jm_remove_1__hO\(\GeographicMapCellPositionEventHandler__uget_list\(this), l_eventListenerInterface);
+    jdisc := \jm_remove_1__hO__xEventListenerInterface\(\GeographicMapCellPositionEventHandler__uget_list\(this), l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_removeListener_1__hO\(this, l_eventListenerInterface);
+    jdisc := \BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface\(this, l_eventListenerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellPositionEventHandler__m_fireEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable l_index : jl;
-    variable jfirst_N70512 : boolean;
+    variable jfirst_N70527 : boolean;
     variable l_miniMapLayer : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_eventObject := p_eventObject;
     l_index := jm_size_0(\GeographicMapCellPositionEventHandler__uget_list\(this));
-    jfirst_N70512 := true;
+    jfirst_N70527 := true;
     loop
-        jfirst_N70512 := false;
+        jfirst_N70527 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -143,7 +143,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_onGeographicMapCellPositionEvent_1__hO\(l_miniMapLayer, l_eventObject);
+            jdisc := \jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent\(l_miniMapLayer, l_eventObject);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -164,31 +164,31 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \BasicEventHandler__m_fireEvent_1__hO\(this, l_eventObject);
+    jdisc := \BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject\(this, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable l_list : jl;
     variable l_index : jl;
-    variable jfirst_N70951 : boolean;
+    variable jfirst_N70966 : boolean;
     variable l_miniMapLayer : jl;
     variable jdisc : jl;
     variable l_e : jl;
     variable l_eventListenerInterface : jl;
     variable l_geographicMapCellPositionEventListenerInterface : jl;
     variable l_size : jl;
-    variable jfirst_N71359 : boolean;
+    variable jfirst_N71374 : boolean;
 begin
     l_eventObject := p_eventObject;
     l_list := \GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList\(this);
     l_index := jm_size_0(\GeographicMapCellPositionEventHandler__uget_list\(this));
-    jfirst_N70951 := true;
+    jfirst_N70966 := true;
     loop
-        jfirst_N70951 := false;
+        jfirst_N70966 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -198,7 +198,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_onRemoveGeographicMapCellPositionEvent_1__hO\(l_miniMapLayer, l_eventObject);
+            jdisc := \jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent\(l_miniMapLayer, l_eventObject);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -226,12 +226,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N71359 := true;
+    jfirst_N71374 := true;
     loop
-        if (not jfirst_N71359) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71374) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71359 := false;
+        jfirst_N71374 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -241,7 +241,7 @@ begin
                 exit;
             end if;
             l_geographicMapCellPositionEventListenerInterface := (l_eventListenerInterface);
-            jdisc := \jm_onRemoveGeographicMapCellPositionEvent_1__hO\(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
+            jdisc := \jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent\(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -264,7 +264,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapCellPositionEventHandler__m_process_2__pOO\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
+impure function \GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface\(this : jl; p_eventObject : jl; p_eventListenerInterface : jl) return jl is
     variable l_eventObject : jl;
     variable l_eventListenerInterface : jl;
     variable l_geographicMapCellPositionEventListenerInterface : jl;
@@ -273,7 +273,7 @@ begin
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_geographicMapCellPositionEventListenerInterface := (l_eventListenerInterface);
-    jdisc := \jm_onGeographicMapCellPositionEvent_1__hO\(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
+    jdisc := \jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent\(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
     if (jexc /= 0) then
         return 0;
     end if;

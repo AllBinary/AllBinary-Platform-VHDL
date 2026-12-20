@@ -386,13 +386,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \AuthenticationHelper__m_isAuthenticationSessionValid_1__pO\(this : jl; p_roles : jl) return jl is
+impure function \AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList\(this : jl; p_roles : jl) return jl is
     variable l_roles : jl;
     variable l_basicUserRole : jl;
     variable l_basicUserRoleArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N76171 : boolean;
+    variable jfirst_N76273 : boolean;
     variable l_mustBeOfRole : jl;
     variable l_userEntityInterface : jl;
     variable l_userInterface : jl;
@@ -414,12 +414,12 @@ begin
                     end if;
                     l_size := jr_alen(l_basicUserRoleArray);
                     l_index := 0;
-                    jfirst_N76171 := true;
+                    jfirst_N76273 := true;
                     loop
-                        if (not jfirst_N76171) then
-                            l_index := ji((l_index + 1));
+                        if (not jfirst_N76273) then
+                            l_index := ji(l_index + 1);
                         end if;
-                        jfirst_N76171 := false;
+                        jfirst_N76273 := false;
                         if (not (l_index < l_size)) then
                             exit;
                         end if;
@@ -427,7 +427,7 @@ begin
                         if (jexc /= 0) then
                             exit;
                         end if;
-                        if jt(\jm_equals_1__hO\(l_basicUserRole, l_mustBeOfRole)) then
+                        if jt(\jm_equals_1__hO__xBasicUserRole\(l_basicUserRole, l_mustBeOfRole)) then
                             if jt(\jm_equals_1__hU\(l_basicUserRole, jgetf_CUSTOMER(\UserRoleFactory__s_getInstance_0\))) then
                                 l_userEntityInterface := \UserEntityFactory__s_getInstance_0\;
                                 if (jexc /= 0) then
@@ -481,12 +481,12 @@ impure function \AuthenticationHelper__m_nextAttempt_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if ((\AuthenticationHelper__uget_attemptsInteger\(this) /= 0) and (jm_intValue_0(\AuthenticationHelper__uget_attemptsInteger\(this)) > 0)) then
-        jdisc := \jm_setAttempts_1__hO\(\AuthenticationHelper__uget_weblisketSession\(this), \Integer__new_1\(ji((jm_intValue_0(\AuthenticationHelper__uget_attemptsInteger\(this)) + 1))));
+        jdisc := \jm_setAttempts_1__hO__xInteger\(\AuthenticationHelper__uget_weblisketSession\(this), \Integer__new_1\(ji((jm_intValue_0(\AuthenticationHelper__uget_attemptsInteger\(this)) + 1))));
         if (jexc /= 0) then
             return 0;
         end if;
     else
-        jdisc := \jm_setAttempts_1__hO\(\AuthenticationHelper__uget_weblisketSession\(this), \Integer__new_1\(1));
+        jdisc := \jm_setAttempts_1__hO__xInteger\(\AuthenticationHelper__uget_weblisketSession\(this), \Integer__new_1\(1));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -527,7 +527,7 @@ begin
                     exit;
                 end if;
                 if jt(jm_booleanValue_0(jm_isSessionValid_0(l_userInterface))) then
-                    jdisc := \jm_setAttempts_1__hO\(\AuthenticationHelper__uget_weblisketSession\(this), \Integer__new_1\(0));
+                    jdisc := \jm_setAttempts_1__hO__xInteger\(\AuthenticationHelper__uget_weblisketSession\(this), \Integer__new_1\(0));
                     if (jexc /= 0) then
                         exit;
                     end if;

@@ -79,7 +79,7 @@ begin
     return \AlwaysRepaintBehavior__sget_instanceC\;
     return 0;
 end function;
-impure function \AlwaysRepaintBehavior__m_repaint_1__pO\(this : jl; p_canvas : jl) return jl is
+impure function \AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas\(this : jl; p_canvas : jl) return jl is
     variable l_canvas : jl;
     variable l_features : jl;
     variable l_openGLFeatureFactory : jl;
@@ -112,7 +112,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AlwaysRepaintBehavior__m_onChangeRepaint_1__pO\(this : jl; p_canvas : jl) return jl is
+impure function \AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas\(this : jl; p_canvas : jl) return jl is
     variable l_canvas : jl;
 begin
     l_canvas := p_canvas;

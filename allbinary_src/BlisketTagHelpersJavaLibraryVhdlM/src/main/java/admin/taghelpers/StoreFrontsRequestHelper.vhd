@@ -109,7 +109,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_update_1__hO\(jm_getStoreFrontsEntityInstance_0(\StoreFrontsEntityFactory__s_getInstance_0\), l_hashMapData);
+        jdisc := \jm_update_1__hO__xHashMap\(jm_getStoreFrontsEntityInstance_0(\StoreFrontsEntityFactory__s_getInstance_0\), l_hashMapData);
         if (jexc /= 0) then
             exit;
         end if;
@@ -329,7 +329,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_insert_1__hO\(jm_getStoreFrontsEntityInstance_0(\StoreFrontsEntityFactory__s_getInstance_0\), l_values);
+        jdisc := \jm_insert_1__hO__xBasicArrayList\(jm_getStoreFrontsEntityInstance_0(\StoreFrontsEntityFactory__s_getInstance_0\), l_values);
         if (jexc /= 0) then
             exit;
         end if;

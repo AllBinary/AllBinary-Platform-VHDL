@@ -77,25 +77,25 @@ begin
     return \Vector__m_isEmpty_0\(this);
     return 0;
 end function;
-impure function \ABVector__m_contains_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABVector__m_contains_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Vector__m_contains_1__hO\(this, l_obj);
+    return \Vector__m_contains_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
-impure function \ABVector__m_indexOf_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABVector__m_indexOf_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Vector__m_indexOf_1__hO\(this, l_obj);
+    return \Vector__m_indexOf_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
-impure function \ABVector__m_lastIndexOf_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABVector__m_lastIndexOf_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Vector__m_lastIndexOf_1__hO\(this, l_obj);
+    return \Vector__m_lastIndexOf_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
 impure function \ABVector__m_elementAt_1__pI\(this : jl; p_index : jl) return jl is
@@ -115,14 +115,14 @@ begin
     return \Vector__m_lastElement_0\(this);
     return 0;
 end function;
-impure function \ABVector__m_setElementAt_2__pOI\(this : jl; p_obj : jl; p_index : jl) return jl is
+impure function \ABVector__m_setElementAt_2__pOI__xE_int\(this : jl; p_obj : jl; p_index : jl) return jl is
     variable l_obj : jl;
     variable l_index : jl;
     variable jdisc : jl;
 begin
     l_obj := p_obj;
     l_index := p_index;
-    jdisc := \Vector__m_setElementAt_2__hOI\(this, l_obj, l_index);
+    jdisc := \Vector__m_setElementAt_2__hOI__xE_int\(this, l_obj, l_index);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -139,35 +139,35 @@ begin
     end if;
     return 0;
 end function;
-impure function \ABVector__m_addElement_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABVector__m_addElement_1__pO__xE\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
     variable jdisc : jl;
 begin
     l_obj := p_obj;
-    jdisc := \Vector__m_addElement_1__hO\(this, l_obj);
+    jdisc := \Vector__m_addElement_1__hO__xE\(this, l_obj);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ABVector__m_insertElementAt_2__pOI\(this : jl; p_obj : jl; p_index : jl) return jl is
+impure function \ABVector__m_insertElementAt_2__pOI__xE_int\(this : jl; p_obj : jl; p_index : jl) return jl is
     variable l_obj : jl;
     variable l_index : jl;
     variable jdisc : jl;
 begin
     l_obj := p_obj;
     l_index := p_index;
-    jdisc := \Vector__m_insertElementAt_2__hOI\(this, l_obj, l_index);
+    jdisc := \Vector__m_insertElementAt_2__hOI__xE_int\(this, l_obj, l_index);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ABVector__m_removeElement_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABVector__m_removeElement_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Vector__m_removeElement_1__hO\(this, l_obj);
+    return \Vector__m_removeElement_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
 impure function \ABVector__m_removeAllElements_0\(this : jl) return jl is
@@ -189,37 +189,37 @@ begin
     return \Vector__m_toArray_0\(this);
     return 0;
 end function;
-impure function \ABVector__m_set_2__pIO\(this : jl; p_index : jl; p_element : jl) return jl is
+impure function \ABVector__m_set_2__pIO__xint_E\(this : jl; p_index : jl; p_element : jl) return jl is
     variable l_index : jl;
     variable l_element : jl;
 begin
     l_index := p_index;
     l_element := p_element;
-    return \Vector__m_set_2__hIO\(this, l_index, l_element);
+    return \Vector__m_set_2__hIO__xint_E\(this, l_index, l_element);
     return 0;
 end function;
-impure function \ABVector__m_add_1__pO\(this : jl; p_element : jl) return jl is
+impure function \ABVector__m_add_1__pO__xE\(this : jl; p_element : jl) return jl is
     variable l_element : jl;
 begin
     l_element := p_element;
-    return \Vector__m_add_1__hO\(this, l_element);
+    return \Vector__m_add_1__hO__xE\(this, l_element);
     return 0;
 end function;
-impure function \ABVector__m_remove_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABVector__m_remove_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Vector__m_remove_1__hO\(this, l_obj);
+    return \Vector__m_remove_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
-impure function \ABVector__m_add_2__pIO\(this : jl; p_index : jl; p_element : jl) return jl is
+impure function \ABVector__m_add_2__pIO__xint_E\(this : jl; p_index : jl; p_element : jl) return jl is
     variable l_index : jl;
     variable l_element : jl;
     variable jdisc : jl;
 begin
     l_index := p_index;
     l_element := p_element;
-    jdisc := \Vector__m_add_2__hIO\(this, l_index, l_element);
+    jdisc := \Vector__m_add_2__hIO__xint_E\(this, l_index, l_element);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -241,11 +241,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \ABVector__m_equals_1__pO\(this : jl; p_obj : jl) return jl is
+impure function \ABVector__m_equals_1__pO__xAny\(this : jl; p_obj : jl) return jl is
     variable l_obj : jl;
 begin
     l_obj := p_obj;
-    return \Vector__m_equals_1__hO\(this, l_obj);
+    return \Vector__m_equals_1__hO__xAny\(this, l_obj);
     return 0;
 end function;
 impure function \ABVector__m_hashCode_0\(this : jl) return jl is

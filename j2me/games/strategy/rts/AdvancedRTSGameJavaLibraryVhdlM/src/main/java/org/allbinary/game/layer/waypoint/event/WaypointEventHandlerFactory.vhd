@@ -83,16 +83,16 @@ end function;
 impure function \WaypointEventHandlerFactory__s_removeAll_0\ return jl is
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N67895 : boolean;
+    variable jfirst_N69105 : boolean;
 begin
     jdisc := \WaypointEventHandlerFactory__clinit\;
     l_index := ji((jr_alen(\WaypointEventHandlerFactory__sget_eventHandlerArray\) - 1));
-    jfirst_N67895 := true;
+    jfirst_N69105 := true;
     loop
-        if (not jfirst_N67895) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N69105) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N67895 := false;
+        jfirst_N69105 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;

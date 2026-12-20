@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HardwareFactory__m_getInstance_1__pO\(this : jl; p_os : jl) return jl is
+impure function \HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface\(this : jl; p_os : jl) return jl is
     variable l_os : jl;
     variable l_e : jl;
     variable jdisc : jl;

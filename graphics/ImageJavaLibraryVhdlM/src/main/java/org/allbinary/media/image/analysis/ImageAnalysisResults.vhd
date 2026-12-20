@@ -66,7 +66,7 @@ begin
     return \ImageAnalysisResults__uget_imageColorRangeResults\(this);
     return 0;
 end function;
-impure function \ImageAnalysisResults__m_setImageColorRangeResults_1__pO\(this : jl; p_imageColorRangeResults : jl) return jl is
+impure function \ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults\(this : jl; p_imageColorRangeResults : jl) return jl is
     variable l_imageColorRangeResults : jl;
     variable jdisc : jl;
 begin
@@ -92,7 +92,7 @@ begin
     return \ImageAnalysisResults__uget_imageColorResults\(this);
     return 0;
 end function;
-impure function \ImageAnalysisResults__m_setImageColorResults_1__pO\(this : jl; p_imageColorResults : jl) return jl is
+impure function \ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults\(this : jl; p_imageColorResults : jl) return jl is
     variable l_imageColorResults : jl;
     variable jdisc : jl;
 begin

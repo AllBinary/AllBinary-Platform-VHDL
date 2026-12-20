@@ -51,14 +51,14 @@ begin
     end if;
     return this;
 end function;
-impure function \PlatformImage__m_getImage_1__pO\(this : jl; p_graphicsSurface2 : jl) return jl is
+impure function \PlatformImage__m_getImage_1__pO__xAny\(this : jl; p_graphicsSurface2 : jl) return jl is
     variable l_graphicsSurface2 : jl;
 begin
     l_graphicsSurface2 := p_graphicsSurface2;
     return \NullImage__sget_NULL_IMAGE\;
     return 0;
 end function;
-impure function \PlatformImage__m_getSurfaceWidth_2__pOI\(this : jl; p_graphicsSurface2 : jl; p_width : jl) return jl is
+impure function \PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int\(this : jl; p_graphicsSurface2 : jl; p_width : jl) return jl is
     variable l_graphicsSurface2 : jl;
     variable l_width : jl;
 begin
@@ -67,7 +67,7 @@ begin
     return l_width;
     return 0;
 end function;
-impure function \PlatformImage__m_getSurfaceHeight_2__pOI\(this : jl; p_graphicsSurface2 : jl; p_height : jl) return jl is
+impure function \PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int\(this : jl; p_graphicsSurface2 : jl; p_height : jl) return jl is
     variable l_graphicsSurface2 : jl;
     variable l_height : jl;
 begin
@@ -76,7 +76,7 @@ begin
     return l_height;
     return 0;
 end function;
-impure function \PlatformImage__m_getWidth_2__pOI\(this : jl; p_image : jl; p_width : jl) return jl is
+impure function \PlatformImage__m_getWidth_2__pOI__xImage_int\(this : jl; p_image : jl; p_width : jl) return jl is
     variable l_image : jl;
     variable l_width : jl;
 begin
@@ -85,7 +85,7 @@ begin
     return l_width;
     return 0;
 end function;
-impure function \PlatformImage__m_getHeight_2__pOI\(this : jl; p_image : jl; p_height : jl) return jl is
+impure function \PlatformImage__m_getHeight_2__pOI__xImage_int\(this : jl; p_image : jl; p_height : jl) return jl is
     variable l_image : jl;
     variable l_height : jl;
 begin
@@ -94,7 +94,7 @@ begin
     return l_height;
     return 0;
 end function;
-impure function \PlatformImage__m_getGraphics_4__pOIIO\(this : jl; p_graphicsSurface : jl; p_width : jl; p_height : jl; p_image : jl) return jl is
+impure function \PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image\(this : jl; p_graphicsSurface : jl; p_width : jl; p_height : jl; p_image : jl) return jl is
     variable l_graphicsSurface : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -111,7 +111,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PlatformImage__m_drawImage_6__pOIIIOO\(this : jl; p_image : jl; p_x : jl; p_y : jl; p_anchor : jl; p_g2 : jl; p_g : jl) return jl is
+impure function \PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any\(this : jl; p_image : jl; p_x : jl; p_y : jl; p_anchor : jl; p_g2 : jl; p_g : jl) return jl is
     variable l_image : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -127,7 +127,7 @@ begin
     l_g := p_g;
     return 0;
 end function;
-impure function \PlatformImage__m_drawRegion_10__pOIIIIIIIIO\(this : jl; p_image : jl; p_x_src : jl; p_y_src : jl; p_width : jl; p_height : jl; p_transform : jl; p_x_dst : jl; p_y_dst : jl; p_anchor : jl; p_g : jl) return jl is
+impure function \PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics\(this : jl; p_image : jl; p_x_src : jl; p_y_src : jl; p_width : jl; p_height : jl; p_transform : jl; p_x_dst : jl; p_y_dst : jl; p_anchor : jl; p_g : jl) return jl is
     variable l_image : jl;
     variable l_x_src : jl;
     variable l_y_src : jl;
@@ -151,7 +151,7 @@ begin
     l_g := p_g;
     return 0;
 end function;
-impure function \PlatformImage__m_getRGB_8__pAIIIIIIO\(this : jl; p_argb : jl; p_offset : jl; p_scanlength : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl; p_image : jl) return jl is
+impure function \PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image\(this : jl; p_argb : jl; p_offset : jl; p_scanlength : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl; p_image : jl) return jl is
     variable l_argb : jl;
     variable l_offset : jl;
     variable l_scanlength : jl;
@@ -171,7 +171,7 @@ begin
     l_image := p_image;
     return 0;
 end function;
-impure function \PlatformImage__m_setRGB_8__pAIIIIIIO\(this : jl; p_argb : jl; p_offset : jl; p_scanlength : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl; p_image : jl) return jl is
+impure function \PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image\(this : jl; p_argb : jl; p_offset : jl; p_scanlength : jl; p_x : jl; p_y : jl; p_width : jl; p_height : jl; p_image : jl) return jl is
     variable l_argb : jl;
     variable l_offset : jl;
     variable l_scanlength : jl;
@@ -191,7 +191,7 @@ begin
     l_image := p_image;
     return 0;
 end function;
-impure function \PlatformImage__m_getData_1__pO\(this : jl; p_image : jl) return jl is
+impure function \PlatformImage__m_getData_1__pO__xImage\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
 begin
     l_image := p_image;

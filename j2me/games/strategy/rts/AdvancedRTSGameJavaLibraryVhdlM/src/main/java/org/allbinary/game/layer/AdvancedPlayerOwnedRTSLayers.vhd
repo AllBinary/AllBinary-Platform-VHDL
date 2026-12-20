@@ -85,156 +85,156 @@ begin
     end if;
     return this;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_unitsList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_unitsList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_waypointsList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_waypointsList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_baseList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_baseList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_garrisonList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_garrisonList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_houseList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_houseList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_labList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_labList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_factoryList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_factoryList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
+    jdisc := \jm_add_1__hO__xRTSLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO\(this : jl; p_gameLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer\(this : jl; p_gameLayer : jl) return jl is
     variable l_gameLayer : jl;
     variable jdisc : jl;
 begin
     l_gameLayer := p_gameLayer;
-    jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_unitsList\(this), l_gameLayer);
+    jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_unitsList\(this), l_gameLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_gameLayer);
+    jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_gameLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO\(this : jl; p_gameLayer : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer\(this : jl; p_gameLayer : jl) return jl is
     variable l_gameLayer : jl;
     variable jdisc : jl;
 begin
     l_gameLayer := p_gameLayer;
-    jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_waypointsList\(this), l_gameLayer);
+    jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_waypointsList\(this), l_gameLayer);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_gameLayer);
+    jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_gameLayer);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -280,37 +280,37 @@ begin
     return ji((ji((ji((ji((jm_size_0(\AdvancedPlayerOwnedRTSLayers__uget_baseList\(this)) + jm_size_0(\AdvancedPlayerOwnedRTSLayers__uget_garrisonList\(this)))) + jm_size_0(\AdvancedPlayerOwnedRTSLayers__uget_houseList\(this)))) + jm_size_0(\AdvancedPlayerOwnedRTSLayers__uget_labList\(this)))) + jm_size_0(\AdvancedPlayerOwnedRTSLayers__uget_factoryList\(this))));
     return 0;
 end function;
-impure function \AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
     variable jdisc : jl;
 begin
     l_layerInterface := p_layerInterface;
-    jdisc := \jm_add_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_layerInterface);
+    jdisc := \jm_add_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_buildingList\(this), l_layerInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    if jt(\jm_remove_1__hO\(jm_getBaseList_0(this), l_layerInterface)) then
-        jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
+    if jt(\jm_remove_1__hO__xAllBinaryGameLayer\(jm_getBaseList_0(this), l_layerInterface)) then
+        jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
-    elsif jt(\jm_remove_1__hO\(jm_getFactoryList_0(this), l_layerInterface)) then
-        jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
+    elsif jt(\jm_remove_1__hO__xAllBinaryGameLayer\(jm_getFactoryList_0(this), l_layerInterface)) then
+        jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
-    elsif jt(\jm_remove_1__hO\(jm_getGarrisonList_0(this), l_layerInterface)) then
-        jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
+    elsif jt(\jm_remove_1__hO__xAllBinaryGameLayer\(jm_getGarrisonList_0(this), l_layerInterface)) then
+        jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
-    elsif jt(\jm_remove_1__hO\(jm_getLabList_0(this), l_layerInterface)) then
-        jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
+    elsif jt(\jm_remove_1__hO__xAllBinaryGameLayer\(jm_getLabList_0(this), l_layerInterface)) then
+        jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;
-    elsif jt(\jm_remove_1__hO\(jm_getHouseList_0(this), l_layerInterface)) then
-        jdisc := \jm_remove_1__hO\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
+    elsif jt(\jm_remove_1__hO__xAllBinaryGameLayer\(jm_getHouseList_0(this), l_layerInterface)) then
+        jdisc := \jm_remove_1__hO__xAllBinaryGameLayer\(\AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList\(this), l_layerInterface);
         if (jexc /= 0) then
             return 0;
         end if;

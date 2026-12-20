@@ -68,7 +68,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_orderHistoryInterfaceVector := \jm_getStoreOrders_1__hO\(l_orderHistoryEntityInterface, l_storeFrontInterface);
+    l_orderHistoryInterfaceVector := \jm_getStoreOrders_1__hO__xStoreFrontInterface\(l_orderHistoryEntityInterface, l_storeFrontInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -82,7 +82,7 @@ begin
     jfirst_N71042 := true;
     loop
         if (not jfirst_N71042) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N71042 := false;
         if (not (l_index < l_size)) then

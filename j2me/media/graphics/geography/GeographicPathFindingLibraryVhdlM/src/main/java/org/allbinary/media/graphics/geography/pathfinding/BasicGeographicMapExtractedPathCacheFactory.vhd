@@ -75,13 +75,13 @@ begin
         jfirst_N66590 := true;
         loop
             if (not jfirst_N66590) then
-                l_index := ji((l_index - 1));
+                l_index := ji(l_index - 1);
             end if;
             jfirst_N66590 := false;
             if (not (l_index >= \BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths\(this))) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(\BasicGeographicMapExtractedPathCacheFactory__uget_list\(this), \BasicArrayListS__new_1\(l_maxPaths));
+            jdisc := \jm_add_1__hO__xBasicArrayListS\(\BasicGeographicMapExtractedPathCacheFactory__uget_list\(this), \BasicArrayListS__new_1\(l_maxPaths));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -103,7 +103,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO\(this : jl; p_list : jl) return jl is
+impure function \BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable jdisc : jl;
 begin
@@ -112,7 +112,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\BasicGeographicMapExtractedPathCacheFactory__uget_list\(this), l_list);
+    jdisc := \jm_add_1__hO__xBasicArrayList\(\BasicGeographicMapExtractedPathCacheFactory__uget_list\(this), l_list);
     if (jexc /= 0) then
         return 0;
     end if;

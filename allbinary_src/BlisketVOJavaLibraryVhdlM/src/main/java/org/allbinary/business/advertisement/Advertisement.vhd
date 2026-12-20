@@ -137,7 +137,7 @@ begin
     return \Advertisement__uget_listPrice\(this);
     return 0;
 end function;
-impure function \Advertisement__m_setListPrice_1__pO\(this : jl; p_listPrice : jl) return jl is
+impure function \Advertisement__m_setListPrice_1__pO__xMoney\(this : jl; p_listPrice : jl) return jl is
     variable l_listPrice : jl;
     variable jdisc : jl;
 begin
@@ -150,7 +150,7 @@ begin
     return \Advertisement__uget_ourPrice\(this);
     return 0;
 end function;
-impure function \Advertisement__m_setOurPrice_1__pO\(this : jl; p_ourPrice : jl) return jl is
+impure function \Advertisement__m_setOurPrice_1__pO__xMoney\(this : jl; p_ourPrice : jl) return jl is
     variable l_ourPrice : jl;
     variable jdisc : jl;
 begin
@@ -176,7 +176,7 @@ begin
     return \Advertisement__uget_image\(this);
     return 0;
 end function;
-impure function \Advertisement__m_setImage_1__pO\(this : jl; p_image : jl) return jl is
+impure function \Advertisement__m_setImage_1__pO__xAdvertisementImageInterface\(this : jl; p_image : jl) return jl is
     variable l_image : jl;
     variable jdisc : jl;
 begin
@@ -189,7 +189,7 @@ begin
     return \Advertisement__uget_product\(this);
     return 0;
 end function;
-impure function \Advertisement__m_setProduct_1__pO\(this : jl; p_product : jl) return jl is
+impure function \Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface\(this : jl; p_product : jl) return jl is
     variable l_product : jl;
     variable jdisc : jl;
 begin
@@ -202,7 +202,7 @@ begin
     return \Advertisement__uget_thumbnail\(this);
     return 0;
 end function;
-impure function \Advertisement__m_setThumbnail_1__pO\(this : jl; p_thumbnail : jl) return jl is
+impure function \Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface\(this : jl; p_thumbnail : jl) return jl is
     variable l_thumbnail : jl;
     variable jdisc : jl;
 begin

@@ -82,7 +82,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CustomLoaderHelperFactory__m_getInstance_2__pOO\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
+impure function \CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext\(this : jl; p_hashMap : jl; p_pageContext : jl) return jl is
     variable l_hashMap : jl;
     variable l_pageContext : jl;
     variable l_abeClientInformation : jl;
@@ -93,14 +93,14 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \HelperFactory__s_getInstance_5__hOSSOO\(l_abeClientInformation, \CustomLoaderHelperFactory__uget_FACTORYNAME\(this), \CustomLoaderHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_pageContext);
+    return \HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext\(l_abeClientInformation, \CustomLoaderHelperFactory__uget_FACTORYNAME\(this), \CustomLoaderHelperFactory__uget_CLASSNAME\(this), l_hashMap, l_pageContext);
     return 0;
 end function;
-impure function \CustomLoaderHelperFactory__m_getInstance_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
-    return \HelperFactory__s_getInstance_3__hOSS\(l_abeClientInformation, \CustomLoaderHelperFactory__uget_FACTORYNAME\(this), \CustomLoaderHelperFactory__sget_CLASSNAME\);
+    return \HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String\(l_abeClientInformation, \CustomLoaderHelperFactory__uget_FACTORYNAME\(this), \CustomLoaderHelperFactory__sget_CLASSNAME\);
     return 0;
 end function;
 

@@ -131,7 +131,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_create_1__hO\(\DbInitInfo__uget_directory\(this), l_PATH);
+    jdisc := \jm_create_1__hO__xAbPath\(\DbInitInfo__uget_directory\(this), l_PATH);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -140,7 +140,7 @@ begin
         return 0;
     end if;
     loop
-        l_newFile := \AbFile__s_createAbFileFromAbPath_1__hO\(l_FILEABPATH);
+        l_newFile := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_FILEABPATH);
         if (jexc /= 0) then
             exit;
         end if;
@@ -148,7 +148,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_dataOutputStream := \jm_getInstanceForAbFile_1__hO\(\DataOutputStreamFactory__s_getInstance_0\, l_newFile);
+        l_dataOutputStream := \jm_getInstanceForAbFile_1__hO__xAbFile\(\DataOutputStreamFactory__s_getInstance_0\, l_newFile);
         if (jexc /= 0) then
             exit;
         end if;
@@ -181,31 +181,31 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedJdbcDriver));
+            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedJdbcDriver));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedName));
+            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedName));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedUserName));
+            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedUserName));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedPassword));
+            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedPassword));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedSchema));
+            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedSchema));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedServer));
+            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedServer));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA\(l_cryptedPort));
+            jdisc := \jm_writeUTF_1__hS\(l_dataOutputStream, \DatabaseEncoder__s_encode_1__hA__xbyteA\(l_cryptedPort));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -214,7 +214,7 @@ begin
         end loop;
         jsave_N73701 := jexc;
         jexc := 0;
-        jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_dataOutputStream);
+        jdisc := \jm_close_1__hO__xAbDataOutputStream\(\StreamUtil__s_getInstance_0\, l_dataOutputStream);
         if (jexc /= 0) then
             exit;
         end if;
@@ -263,12 +263,12 @@ begin
         return 0;
     end if;
     loop
-        l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_FILEABPATH);
+        l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_FILEABPATH);
         if (jexc /= 0) then
             exit;
         end if;
         if jt(jm_isFile_0(l_file)) then
-            l_iFile := \AbFileInputStream__s_createFromAbFile_1__hO\(l_file);
+            l_iFile := \AbFileInputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -341,7 +341,7 @@ begin
             end loop;
             jsave_N75381 := jexc;
             jexc := 0;
-            jdisc := \jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_iData);
+            jdisc := \jm_close_1__hO__xAbDataInputStream\(\StreamUtil__s_getInstance_0\, l_iData);
             if (jexc /= 0) then
                 exit;
             end if;

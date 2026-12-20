@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OSGIServiceUtil__m_getServicesObjectVector_2__pOA\(this : jl; p_bundleContext : jl; p_serviceReferences : jl) return jl is
+impure function \OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA\(this : jl; p_bundleContext : jl; p_serviceReferences : jl) return jl is
     variable l_bundleContext : jl;
     variable l_serviceReferences : jl;
     variable l_vector : jl;
@@ -107,7 +107,7 @@ begin
         jfirst_N68816 := true;
         loop
             if (not jfirst_N68816) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N68816 := false;
             if (not (l_index < l_size)) then
@@ -118,7 +118,7 @@ begin
                 exit;
             end if;
             if (l_serviceReference /= 0) then
-                l_osgiServiceInterface := \jm_getService_1__hO\(l_bundleContext, l_serviceReference);
+                l_osgiServiceInterface := \jm_getService_1__hO__xServiceReference\(l_bundleContext, l_serviceReference);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -128,7 +128,7 @@ begin
                         exit;
                     end if;
                 end if;
-                jdisc := \jm_add_1__hO\(l_vector, l_osgiServiceInterface);
+                jdisc := \jm_add_1__hO__xOSGIServiceInterface\(l_vector, l_osgiServiceInterface);
                 if (jexc /= 0) then
                     exit;
                 end if;

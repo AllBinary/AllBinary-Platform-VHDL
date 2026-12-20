@@ -43,7 +43,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLObject3dProcessor__m_process_2__pOO\(this : jl; p_gl : jl; p_object3d : jl) return jl is
+impure function \OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any\(this : jl; p_gl : jl; p_object3d : jl) return jl is
     variable l_gl : jl;
     variable l_object3d : jl;
 begin
@@ -51,7 +51,7 @@ begin
     l_object3d := p_object3d;
     return 0;
 end function;
-impure function \OpenGLObject3dProcessor__m_process_3__pOOI\(this : jl; p_gl : jl; p_object3d : jl; p_index : jl) return jl is
+impure function \OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int\(this : jl; p_gl : jl; p_object3d : jl; p_index : jl) return jl is
     variable l_gl : jl;
     variable l_object3d : jl;
     variable l_index : jl;

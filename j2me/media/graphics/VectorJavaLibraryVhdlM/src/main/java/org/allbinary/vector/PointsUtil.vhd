@@ -73,7 +73,7 @@ begin
     return \PointsUtil__sget_instance\;
     return 0;
 end function;
-impure function \PointsUtil__m_adjustXY_3__pAII\(this : jl; p_points : jl; p_x : jl; p_y : jl) return jl is
+impure function \PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int\(this : jl; p_points : jl; p_x : jl; p_y : jl) return jl is
     variable l_points : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -98,7 +98,7 @@ begin
     jfirst_N66026 := true;
     loop
         if (not jfirst_N66026) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66026 := false;
         if (not (l_index < l_size)) then
@@ -116,7 +116,7 @@ begin
         jfirst_N66152 := true;
         loop
             if (not jfirst_N66152) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N66152 := false;
             if (not (l_index2 < l_size2)) then
@@ -152,16 +152,16 @@ begin
     return l_newPoints;
     return 0;
 end function;
-impure function \PointsUtil__m_adjust_2__pAI\(this : jl; p_points : jl; p_both : jl) return jl is
+impure function \PointsUtil__m_adjust_2__pAI__xintAA_int\(this : jl; p_points : jl; p_both : jl) return jl is
     variable l_points : jl;
     variable l_both : jl;
 begin
     l_points := p_points;
     l_both := p_both;
-    return \jm_adjust_3__hAII\(this, l_points, l_both, l_both);
+    return \jm_adjust_3__hAII__xintAA_int_int\(this, l_points, l_both, l_both);
     return 0;
 end function;
-impure function \PointsUtil__m_adjust_3__pAII\(this : jl; p_points : jl; p_x : jl; p_y : jl) return jl is
+impure function \PointsUtil__m_adjust_3__pAII__xintAA_int_int\(this : jl; p_points : jl; p_x : jl; p_y : jl) return jl is
     variable l_points : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -181,7 +181,7 @@ begin
     jfirst_N67001 := true;
     loop
         if (not jfirst_N67001) then
-            l_index2 := ji((l_index2 + 1));
+            l_index2 := ji(l_index2 + 1);
         end if;
         jfirst_N67001 := false;
         if (not (l_index2 < jr_alen(l_points))) then

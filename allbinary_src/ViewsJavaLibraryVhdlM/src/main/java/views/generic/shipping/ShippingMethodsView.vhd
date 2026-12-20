@@ -68,7 +68,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ShippingMethodsView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ShippingMethodsView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_shippingMethodsNode : jl;
     variable l_order : jl;
@@ -78,7 +78,7 @@ impure function \ShippingMethodsView__m_toXmlNode_1__pO\(this : jl; p_document :
     variable l_shippingVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N73750 : boolean;
+    variable jfirst_N74878 : boolean;
     variable l_shippingMethodNode : jl;
     variable l_shipping : jl;
     variable l_shippingView : jl;
@@ -121,12 +121,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N73750 := true;
+        jfirst_N74878 := true;
         loop
-            if (not jfirst_N73750) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N74878) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N73750 := false;
+            jfirst_N74878 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -139,11 +139,11 @@ begin
                 exit;
             end if;
             l_shippingView := l_shipping;
-            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \jm_toXmlNode_1__hO\(l_shippingView, l_document));
+            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \jm_toXmlNode_1__hO__xDocument\(l_shippingView, l_document));
             if (jexc /= 0) then
                 exit;
             end if;
-            l_shippingCost := \jm_getCost_1__hO\(l_shipping, l_order);
+            l_shippingCost := \jm_getCost_1__hO__xOrderInterface\(l_shipping, l_order);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -151,7 +151,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_taxRate := \jm_getTaxRate_2__hOO\(\jm_getInstance_2__hUO\(\TaxFactory__s_getInstance_0\, \ShippingMethodsView__uget_abeClientInformation\(this), \ShippingMethodsView__uget_storeFrontInterface\(this)), l_streetAddress, \ShippingMethodsView__uget_storeFrontInterface\(this));
+            l_taxRate := \jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface\(\jm_getInstance_2__hUO\(\TaxFactory__s_getInstance_0\, \ShippingMethodsView__uget_abeClientInformation\(this), \ShippingMethodsView__uget_storeFrontInterface\(this)), l_streetAddress, \ShippingMethodsView__uget_storeFrontInterface\(this));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -175,7 +175,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_multiply_1__hO\(l_tax, l_taxRate);
+            jdisc := \jm_multiply_1__hO__xFloat\(l_tax, l_taxRate);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -183,15 +183,15 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \ShippingMethodsData__sget_SHIPPINGCOST\, jm_toString_0(l_shippingCost)));
+            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \ShippingMethodsData__sget_SHIPPINGCOST\, jm_toString_0(l_shippingCost)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \ShippingMethodsData__sget_TAXRATE\, jm_toString_0(l_taxRate)));
+            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \ShippingMethodsData__sget_TAXRATE\, jm_toString_0(l_taxRate)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \ShippingMethodsData__sget_SUBTOTAL\, jm_toString_0(l_subTotal)));
+            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \ShippingMethodsData__sget_SUBTOTAL\, jm_toString_0(l_subTotal)));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -199,15 +199,15 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \ShippingMethodsData__sget_TOTAL\, jm_toString_0(l_total)));
+            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \ShippingMethodsData__sget_TOTAL\, jm_toString_0(l_total)));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, jgetf_DEFAULT(\EntryData__s_getInstance_0\), jm_getName_0(jm_getDefault_0(\ShippingMethodsView__uget_shippingMethods\(this)))));
+            jdisc := \jm_appendChild_1__hU\(l_shippingMethodNode, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, jgetf_DEFAULT(\EntryData__s_getInstance_0\), jm_getName_0(jm_getDefault_0(\ShippingMethodsView__uget_shippingMethods\(this)))));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hO\(l_shippingMethodsNode, l_shippingMethodNode);
+            jdisc := \jm_appendChild_1__hO__xNode\(l_shippingMethodsNode, l_shippingMethodNode);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -240,7 +240,7 @@ end function;
 impure function \ShippingMethodsView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

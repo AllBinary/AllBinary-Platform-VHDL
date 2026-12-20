@@ -54,7 +54,7 @@ begin
     end if;
     return this;
 end function;
-impure function \SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl; p_xAnalogValue : jl) return jl is
+impure function \SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int\(this : jl; p_allbinaryLayerManager : jl; p_gameKeyEvent : jl; p_xAnalogValue : jl) return jl is
     variable l_allbinaryLayerManager : jl;
     variable l_gameKeyEvent : jl;
     variable l_xAnalogValue : jl;

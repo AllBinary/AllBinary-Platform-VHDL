@@ -61,13 +61,13 @@ begin
     end if;
     return this;
 end function;
-impure function \GameAdStateBase__m_initViewArray_1__pA\(this : jl; p_viewArray : jl) return jl is
+impure function \GameAdStateBase__m_initViewArray_1__pA__xAnyA\(this : jl; p_viewArray : jl) return jl is
     variable l_viewArray : jl;
 begin
     l_viewArray := p_viewArray;
     return 0;
 end function;
-impure function \GameAdStateBase__m_onStart_1__pO\(this : jl; p_anyType : jl) return jl is
+impure function \GameAdStateBase__m_onStart_1__pO__xAny\(this : jl; p_anyType : jl) return jl is
     variable l_anyType : jl;
     variable jdisc : jl;
 begin
@@ -102,7 +102,7 @@ impure function \GameAdStateBase__m_hide_0\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \GameAdStateBase__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -113,7 +113,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameAdStateBase__m_processAdState_2__pOO\(this : jl; p_gameState : jl; p_gameType : jl) return jl is
+impure function \GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType\(this : jl; p_gameState : jl; p_gameType : jl) return jl is
     variable l_gameState : jl;
     variable l_gameType : jl;
 begin

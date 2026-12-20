@@ -44,11 +44,11 @@ begin
         return 0;
     end if;
     jdisc := \PaymentGatewayTag__initFields\(this);
-    jdisc := \jm_setTagHelperFactory_1__hO\(this, \PaymentGatewayHelperFactory__new_0\);
+    jdisc := \jm_setTagHelperFactory_1__hO__xPaymentGatewayHelperFactory\(this, \PaymentGatewayHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTagRequestHelperFactory_1__hO\(this, \PaymentGatewayHelperFactory__new_0\);
+    jdisc := \jm_setTagRequestHelperFactory_1__hO__xPaymentGatewayHelperFactory\(this, \PaymentGatewayHelperFactory__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;

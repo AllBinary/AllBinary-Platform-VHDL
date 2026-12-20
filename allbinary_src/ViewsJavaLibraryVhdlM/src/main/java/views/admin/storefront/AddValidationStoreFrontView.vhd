@@ -83,7 +83,7 @@ begin
         if (\StoreFrontFactory__s_getInstance_1__hS\(jm_getName_0(\AddValidationStoreFrontView__uget_newStoreFrontInterface\(this))) /= 0) then
             l_valid := 0;
         end if;
-        if jt(jm_isFile_0(\AbFile__s_createAbFileFromAbPath_1__hO\(\AbPath__new_2\(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\))))) then
+        if jt(jm_isFile_0(\AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(\AbPath__new_2\(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\))))) then
             l_valid := 0;
         end if;
         return l_valid;
@@ -150,7 +150,7 @@ begin
                 exit;
             end if;
         end if;
-        if jt(jm_isFile_0(\AbFile__s_createAbFileFromAbPath_1__hO\(\AbPath__new_2\(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\))))) then
+        if jt(jm_isFile_0(\AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(\AbPath__new_2\(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\))))) then
             jdisc := \jm_append_1__hS\(l_stringBuffer, jr_str("Store name clashes with template name<br/>"));
             if (jexc /= 0) then
                 exit;
@@ -180,7 +180,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \AddValidationStoreFrontView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

@@ -86,7 +86,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_isEnabledString := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_enabledValueNode);
+    l_isEnabledString := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_enabledValueNode);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -102,7 +102,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LogConfig__uset_name\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_nameValueNode));
+    jdisc := \LogConfig__uset_name\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_nameValueNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -110,7 +110,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LogConfig__uset_description\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_descriptionValueNode));
+    jdisc := \LogConfig__uset_description\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_descriptionValueNode));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -118,7 +118,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LogConfig__uset_fileName\(this, \DomNodeHelper__s_getTextNodeValue_1__hO\(l_fileValueNode));
+    jdisc := \LogConfig__uset_fileName\(this, \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_fileValueNode));
     if (jexc /= 0) then
         return 0;
     end if;

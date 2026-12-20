@@ -263,7 +263,7 @@ begin
     return jr_str("Create your own Order.viewOrder");
     return 0;
 end function;
-impure function \Order__m_emailOrder_3__pSSO\(this : jl; p_userName : jl; p_paymentMethod : jl; p_storeFrontInterface : jl) return jl is
+impure function \Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface\(this : jl; p_userName : jl; p_paymentMethod : jl; p_storeFrontInterface : jl) return jl is
     variable l_userName : jl;
     variable l_paymentMethod : jl;
     variable l_storeFrontInterface : jl;
@@ -321,7 +321,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \Order__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \Order__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable l_keySet : jl;
@@ -329,7 +329,7 @@ impure function \Order__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl
     variable l_size : jl;
     variable l_node : jl;
     variable l_i : jl;
-    variable jfirst_N73811 : boolean;
+    variable jfirst_N75109 : boolean;
     variable l_name : jl;
     variable l_value : jl;
     variable jdisc : jl;
@@ -353,12 +353,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N73811 := true;
+    jfirst_N75109 := true;
     loop
-        if (not jfirst_N73811) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N75109) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N73811 := false;
+        jfirst_N75109 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -374,7 +374,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, l_name, l_value));
+        jdisc := \jm_appendChild_1__hU\(l_node, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, l_name, l_value));
         if (jexc /= 0) then
             exit;
         end if;

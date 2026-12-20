@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UploadFileServlet__m_processRequest_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \UploadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable l_isError : jl;
@@ -71,14 +71,14 @@ impure function \UploadFileServlet__m_processRequest_2__pOO\(this : jl; p_reques
     variable l_hashMap : jl;
     variable l_authenticationHelper : jl;
     variable l_e : jl;
-    variable jsave_N73397 : jl;
+    variable jsave_N73499 : jl;
 begin
     l_request := p_request;
     l_response := p_response;
     l_isError := 0;
     l_inputStream := 0;
     loop
-        jdisc := \jm_init_1__hO\(\BlisketServletUtil__s_getInstance_0\, l_request);
+        jdisc := \jm_init_1__hO__xHttpServletRequest\(\BlisketServletUtil__s_getInstance_0\, l_request);
         if (jexc /= 0) then
             exit;
         end if;
@@ -102,12 +102,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_authenticationHelper := \jm_getInstance_2__hOO\(\AuthenticationHelperFactory__new_0\, l_hashMap, l_request);
+        l_authenticationHelper := \jm_getInstance_2__hOO__xHashMap_HttpServletRequest\(\AuthenticationHelperFactory__new_0\, l_hashMap, l_request);
         if (jexc /= 0) then
             exit;
         end if;
         if jt(jm_isAuthenticated_0(l_authenticationHelper)) then
-            if jt(\jm_isAuthorized_2__hOS\(\AuthenticationHelperUtil__s_getInstance_0\, l_authenticationHelper, l_filePath)) then
+            if jt(\jm_isAuthorized_2__hOS__xAuthenticationHelper_String\(\AuthenticationHelperUtil__s_getInstance_0\, l_authenticationHelper, l_filePath)) then
                 jdisc := \jm_saveFile_1__hS\(this, l_filePath);
                 if (jexc /= 0) then
                     exit;
@@ -151,7 +151,7 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N73397 := jexc;
+    jsave_N73499 := jexc;
     jexc := 0;
     if jt(jnot(l_isError)) then
         jdisc := \jm_close_1__hU\(\StreamUtil__s_getInstance_0\, jm_getOutputStream_0(l_response));
@@ -159,10 +159,10 @@ begin
             return 0;
         end if;
     end if;
-    if jt(jnot(\jm_close_1__hO\(\StreamUtil__s_getInstance_0\, l_inputStream))) then
+    if jt(jnot(\jm_close_1__hO__xInputStream\(\StreamUtil__s_getInstance_0\, l_inputStream))) then
     end if;
     if (jexc = 0) then
-        jexc := jsave_N73397;
+        jexc := jsave_N73499;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -177,7 +177,7 @@ impure function \UploadFileServlet__m_saveFile_1__pS\(this : jl; p_filePath : jl
     variable l_file : jl;
     variable l_stringBuffer : jl;
     variable l_byteArray : jl;
-    variable jsave_N74590 : jl;
+    variable jsave_N74692 : jl;
 begin
     l_filePath := p_filePath;
     l_fileOutputStream := 0;
@@ -224,7 +224,7 @@ begin
                     exit;
                 end if;
             end if;
-            jdisc := \HttpFileUploadUtil__s_log_1__hO\(l_fileItem);
+            jdisc := \HttpFileUploadUtil__s_log_1__hO__xFileItem\(l_fileItem);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -242,18 +242,18 @@ begin
                     exit;
                 end if;
             end if;
-            l_fileOutputStream := \AbFileOutputStream__s_createFromAbFile_1__hO\(l_file);
+            l_fileOutputStream := \AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile\(l_file);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_write_1__hA\(l_fileOutputStream, l_byteArray);
+            jdisc := \jm_write_1__hA__xbyteA\(l_fileOutputStream, l_byteArray);
             if (jexc /= 0) then
                 exit;
             end if;
         end if;
         exit;
     end loop;
-    jsave_N74590 := jexc;
+    jsave_N74692 := jexc;
     jexc := 0;
     if (l_fileOutputStream /= 0) then
         jdisc := jm_close_0(l_fileOutputStream);
@@ -262,34 +262,34 @@ begin
         end if;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N74590;
+        jexc := jsave_N74692;
     end if;
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UploadFileServlet__m_doGet_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \UploadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable jdisc : jl;
 begin
     l_request := p_request;
     l_response := p_response;
-    jdisc := \jm_processRequest_2__hOO\(this, l_request, l_response);
+    jdisc := \jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse\(this, l_request, l_response);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UploadFileServlet__m_doPost_2__pOO\(this : jl; p_request : jl; p_response : jl) return jl is
+impure function \UploadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse\(this : jl; p_request : jl; p_response : jl) return jl is
     variable l_request : jl;
     variable l_response : jl;
     variable jdisc : jl;
 begin
     l_request := p_request;
     l_response := p_response;
-    jdisc := \jm_processRequest_2__hOO\(this, l_request, l_response);
+    jdisc := \jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse\(this, l_request, l_response);
     if (jexc /= 0) then
         return 0;
     end if;

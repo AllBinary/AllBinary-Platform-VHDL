@@ -79,7 +79,7 @@ begin
     return \MediaPlayerUtil__sget_instance\;
     return 0;
 end function;
-impure function \MediaPlayerUtil__m_waitForMediaPlayer_1__pO\(this : jl; p_mediaPlayer : jl) return jl is
+impure function \MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer\(this : jl; p_mediaPlayer : jl) return jl is
     variable l_mediaPlayer : jl;
     variable l_MESSAGE : jl;
     variable l_METHOD_NAME : jl;
@@ -99,7 +99,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;

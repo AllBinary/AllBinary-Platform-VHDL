@@ -73,7 +73,7 @@ begin
     return \AboutCommandProcessor__sget_instance\;
     return 0;
 end function;
-impure function \AboutCommandProcessor__m_process_3__pOOO\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
+impure function \AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas\(this : jl; p_midletCommandListener : jl; p_command : jl; p_canvas : jl) return jl is
     variable l_midletCommandListener : jl;
     variable l_command : jl;
     variable l_canvas : jl;
@@ -82,7 +82,7 @@ begin
     l_midletCommandListener := p_midletCommandListener;
     l_command := p_command;
     l_canvas := p_canvas;
-    jdisc := \jm_commandAction_2__hOO\(l_midletCommandListener, l_command, l_canvas);
+    jdisc := \jm_commandAction_2__hOO__xCommand_Canvas\(l_midletCommandListener, l_command, l_canvas);
     if (jexc /= 0) then
         return 0;
     end if;

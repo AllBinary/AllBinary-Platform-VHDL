@@ -61,45 +61,45 @@ begin
     return \HashMap__m_isEmpty_0\(this);
     return 0;
 end function;
-impure function \ABHashMap__m_get_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ABHashMap__m_get_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
 begin
     l_key := p_key;
-    return \HashMap__m_get_1__hO\(this, l_key);
+    return \HashMap__m_get_1__hO__xAny\(this, l_key);
     return 0;
 end function;
-impure function \ABHashMap__m_containsKey_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ABHashMap__m_containsKey_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
 begin
     l_key := p_key;
-    return \HashMap__m_containsKey_1__hO\(this, l_key);
+    return \HashMap__m_containsKey_1__hO__xAny\(this, l_key);
     return 0;
 end function;
-impure function \ABHashMap__m_put_2__pOO\(this : jl; p_key : jl; p_value : jl) return jl is
+impure function \ABHashMap__m_put_2__pOO__xK_V\(this : jl; p_key : jl; p_value : jl) return jl is
     variable l_key : jl;
     variable l_value : jl;
 begin
     l_key := p_key;
     l_value := p_value;
-    return \HashMap__m_put_2__hOO\(this, l_key, l_value);
+    return \HashMap__m_put_2__hOO__xK_V\(this, l_key, l_value);
     return 0;
 end function;
-impure function \ABHashMap__m_putAll_1__pO\(this : jl; p_map : jl) return jl is
+impure function \ABHashMap__m_putAll_1__pO__xMap\(this : jl; p_map : jl) return jl is
     variable l_map : jl;
     variable jdisc : jl;
 begin
     l_map := p_map;
-    jdisc := \HashMap__m_putAll_1__hO\(this, l_map);
+    jdisc := \HashMap__m_putAll_1__hO__xMap\(this, l_map);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ABHashMap__m_remove_1__pO\(this : jl; p_key : jl) return jl is
+impure function \ABHashMap__m_remove_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
 begin
     l_key := p_key;
-    return \HashMap__m_remove_1__hO\(this, l_key);
+    return \HashMap__m_remove_1__hO__xAny\(this, l_key);
     return 0;
 end function;
 impure function \ABHashMap__m_clear_0\(this : jl) return jl is
@@ -111,11 +111,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \ABHashMap__m_containsValue_1__pO\(this : jl; p_value : jl) return jl is
+impure function \ABHashMap__m_containsValue_1__pO__xAny\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
 begin
     l_value := p_value;
-    return \HashMap__m_containsValue_1__hO\(this, l_value);
+    return \HashMap__m_containsValue_1__hO__xAny\(this, l_value);
     return 0;
 end function;
 impure function \ABHashMap__m_keySet_0\(this : jl) return jl is
@@ -128,22 +128,22 @@ begin
     return \HashMap__m_entrySet_0\(this);
     return 0;
 end function;
-impure function \ABHashMap__m_getOrDefault_2__pOO\(this : jl; p_key : jl; p_defaultValue : jl) return jl is
+impure function \ABHashMap__m_getOrDefault_2__pOO__xAny_V\(this : jl; p_key : jl; p_defaultValue : jl) return jl is
     variable l_key : jl;
     variable l_defaultValue : jl;
 begin
     l_key := p_key;
     l_defaultValue := p_defaultValue;
-    return \HashMap__m_getOrDefault_2__hOO\(this, l_key, l_defaultValue);
+    return \HashMap__m_getOrDefault_2__hOO__xAny_V\(this, l_key, l_defaultValue);
     return 0;
 end function;
-impure function \ABHashMap__m_putIfAbsent_2__pOO\(this : jl; p_key : jl; p_value : jl) return jl is
+impure function \ABHashMap__m_putIfAbsent_2__pOO__xK_V\(this : jl; p_key : jl; p_value : jl) return jl is
     variable l_key : jl;
     variable l_value : jl;
 begin
     l_key := p_key;
     l_value := p_value;
-    return \HashMap__m_putIfAbsent_2__hOO\(this, l_key, l_value);
+    return \HashMap__m_putIfAbsent_2__hOO__xK_V\(this, l_key, l_value);
     return 0;
 end function;
 impure function \ABHashMap__m_clone_0\(this : jl) return jl is

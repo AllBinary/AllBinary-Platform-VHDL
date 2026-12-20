@@ -70,14 +70,14 @@ begin
     end if;
     return this;
 end function;
-impure function \StaticPagesEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \StaticPagesEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_values := p_values;
     loop
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -125,7 +125,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_file := \AbSqlBean__m_getField_2__hOS\(this, l_whereHashMap, \SearchData__sget_PAGE\);
+    l_file := \AbSqlBean__m_getField_2__hOS__xHashMap_String\(this, l_whereHashMap, \SearchData__sget_PAGE\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -153,12 +153,12 @@ begin
     return l_returnStr;
     return 0;
 end function;
-impure function \StaticPagesEntity__m_update_1__pO\(this : jl; p_updatedValues : jl) return jl is
+impure function \StaticPagesEntity__m_update_1__pO__xHashMap\(this : jl; p_updatedValues : jl) return jl is
     variable l_updatedValues : jl;
     variable jdisc : jl;
 begin
     l_updatedValues := p_updatedValues;
-    jdisc := \AbSqlBean__m_updateWhere_3__hSOO\(this, jgetf_KEYWORDS(\StaticPagesEntity__uget_basicItemData\(this)), \jm_get_1__hS\(l_updatedValues, jgetf_KEYWORDS(\StaticPagesEntity__uget_basicItemData\(this))), l_updatedValues);
+    jdisc := \AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap\(this, jgetf_KEYWORDS(\StaticPagesEntity__uget_basicItemData\(this)), \jm_get_1__hS\(l_updatedValues, jgetf_KEYWORDS(\StaticPagesEntity__uget_basicItemData\(this))), l_updatedValues);
     if (jexc /= 0) then
         return 0;
     end if;

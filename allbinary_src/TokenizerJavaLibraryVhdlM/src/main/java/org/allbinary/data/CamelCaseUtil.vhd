@@ -79,7 +79,7 @@ begin
     return \CamelCaseUtil__sget_instance\;
     return 0;
 end function;
-impure function \CamelCaseUtil__m_getAsCamelCase_2__pSO\(this : jl; p_string : jl; p_stringBuilder : jl) return jl is
+impure function \CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker\(this : jl; p_string : jl; p_stringBuilder : jl) return jl is
     variable l_string : jl;
     variable l_stringBuilder : jl;
     variable l_stringValidationUtil : jl;
@@ -89,8 +89,8 @@ impure function \CamelCaseUtil__m_getAsCamelCase_2__pSO\(this : jl; p_string : j
     variable l_size : jl;
     variable l_word : jl;
     variable l_i : jl;
-    variable jfirst_N68086 : boolean;
-    variable jtmp1 : jl;
+    variable jfirst_N69269 : boolean;
+    variable jtmp_N69352 : jl;
 begin
     l_string := p_string;
     l_stringBuilder := p_stringBuilder;
@@ -110,7 +110,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_getTokensFromString_2__hSO\(l_tokenizer, l_string, l_list);
+    jdisc := \jm_getTokensFromString_2__hSO__xString_BasicArrayList\(l_tokenizer, l_string, l_list);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -120,12 +120,12 @@ begin
     end if;
     l_word := 0;
     l_i := 0;
-    jfirst_N68086 := true;
+    jfirst_N69269 := true;
     loop
-        if (not jfirst_N68086) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N69269) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N68086 := false;
+        jfirst_N69269 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -134,11 +134,11 @@ begin
             exit;
         end if;
         if jt(\jm_isEmpty_1__hS\(l_stringValidationUtil, l_word)) then
-            jtmp1 := l_word;
+            jtmp_N69352 := l_word;
         else
-            jtmp1 := jm_toString_0(\jm_append_1__hS\(\jm_appendchar_1__hS\(\StringMaker__new_0\, \Character__s_toUpperCase_1__hC\(\jm_charAt_1__hI\(l_word, 0))), jm_toLowerCase_0(\jm_substring_1__hI\(l_word, 1))));
+            jtmp_N69352 := jm_toString_0(\jm_append_1__hS\(\jm_appendchar_1__hS\(\StringMaker__new_0\, \Character__s_toUpperCase_1__hC\(\jm_charAt_1__hI\(l_word, 0))), jm_toLowerCase_0(\jm_substring_1__hI\(l_word, 1))));
         end if;
-        l_word := jtmp1;
+        l_word := jtmp_N69352;
         if (jexc /= 0) then
             exit;
         end if;

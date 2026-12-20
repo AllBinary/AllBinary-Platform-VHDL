@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LinesGraphicItemFactory__m_getInstance_1__pO\(this : jl; p_canvasJPanel : jl) return jl is
+impure function \LinesGraphicItemFactory__m_getInstance_1__pO__xCanvasJPanel\(this : jl; p_canvasJPanel : jl) return jl is
     variable l_canvasJPanel : jl;
 begin
     l_canvasJPanel := p_canvasJPanel;

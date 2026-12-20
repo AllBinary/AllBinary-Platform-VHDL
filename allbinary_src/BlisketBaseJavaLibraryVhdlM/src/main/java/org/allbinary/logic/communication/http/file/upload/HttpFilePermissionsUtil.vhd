@@ -73,13 +73,13 @@ begin
     return \HttpFilePermissionsUtil__sget_instance\;
     return 0;
 end function;
-impure function \HttpFilePermissionsUtil__m_create_1__pO\(this : jl; p_path : jl) return jl is
+impure function \HttpFilePermissionsUtil__m_create_1__pO__xAbPath\(this : jl; p_path : jl) return jl is
     variable l_path : jl;
     variable l_file : jl;
     variable jdisc : jl;
 begin
     l_path := p_path;
-    l_file := \AbFile__s_createAbFileFromAbPath_1__hO\(l_path);
+    l_file := \AbFile__s_createAbFileFromAbPath_1__hO__xAbPath\(l_path);
     if (jexc /= 0) then
         return 0;
     end if;

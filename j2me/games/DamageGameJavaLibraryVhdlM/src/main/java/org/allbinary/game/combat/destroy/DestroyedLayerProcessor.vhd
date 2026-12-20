@@ -84,7 +84,7 @@ begin
     return \DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR\;
     return 0;
 end function;
-impure function \DestroyedLayerProcessor__m_process_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_list : jl;
     variable l_size : jl;
@@ -93,7 +93,7 @@ impure function \DestroyedLayerProcessor__m_process_1__pO\(this : jl; p_allBinar
     variable l_destroyedEvent : jl;
     variable l_layerInterface : jl;
     variable l_index : jl;
-    variable jfirst_N74046 : boolean;
+    variable jfirst_N74061 : boolean;
     variable l_layerInterfaceCanBeNull : jl;
     variable jdisc : jl;
     variable l_commonStrings : jl;
@@ -118,12 +118,12 @@ begin
     l_destroyedEvent := 0;
     l_layerInterface := 0;
     l_index := 0;
-    jfirst_N74046 := true;
+    jfirst_N74061 := true;
     loop
-        if (not jfirst_N74046) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N74061) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N74046 := false;
+        jfirst_N74061 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -133,15 +133,15 @@ begin
         end if;
         if (l_layerInterfaceCanBeNull /= 0) then
             l_layerInterface := l_layerInterfaceCanBeNull;
-            jdisc := \jm_remove_1__hO\(l_allBinaryLayerManager, l_layerInterface);
+            jdisc := \jm_remove_1__hO__xAllBinaryLayer\(l_allBinaryLayerManager, l_layerInterface);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_destroyedEvent := \jm_getInstanceForLayer_1__hO\(l_destroyEventCircularStaticPool, l_layerInterface);
+            l_destroyedEvent := \jm_getInstanceForLayer_1__hO__xAllBinaryLayer\(l_destroyEventCircularStaticPool, l_layerInterface);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_fireEvent_1__hO\(l_destroyedEventHandler, l_destroyedEvent);
+            jdisc := \jm_fireEvent_1__hO__xDestroyedEvent\(l_destroyedEventHandler, l_destroyedEvent);
             if (jexc /= 0) then
                 exit;
             end if;

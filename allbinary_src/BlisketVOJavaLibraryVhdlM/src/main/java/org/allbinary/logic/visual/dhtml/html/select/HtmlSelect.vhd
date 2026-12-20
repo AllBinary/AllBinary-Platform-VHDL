@@ -206,7 +206,7 @@ begin
     jfirst_N70350 := true;
     loop
         if (not jfirst_N70350) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N70350 := false;
         if (not (l_i < l_optionsSize)) then
@@ -261,7 +261,7 @@ begin
     jfirst_N71111 := true;
     loop
         if (not jfirst_N71111) then
-            l_i := ji((l_i + 1));
+            l_i := ji(l_i + 1);
         end if;
         jfirst_N71111 := false;
         if (not (l_i < l_attributeSize)) then

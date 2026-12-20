@@ -120,7 +120,7 @@ begin
     return \BaseRaceTrackGeographicMap__uget_raceTrackInfo\(this);
     return 0;
 end function;
-impure function \BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO\(this : jl; p_aRaceTrackInfo : jl) return jl is
+impure function \BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo\(this : jl; p_aRaceTrackInfo : jl) return jl is
     variable l_aRaceTrackInfo : jl;
     variable jdisc : jl;
 begin
@@ -128,7 +128,7 @@ begin
     jdisc := \BaseRaceTrackGeographicMap__uset_raceTrackInfo\(this, l_aRaceTrackInfo);
     return 0;
 end function;
-impure function \BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO\(this : jl; p_miniBasicGeographicMap : jl) return jl is
+impure function \BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap\(this : jl; p_miniBasicGeographicMap : jl) return jl is
     variable l_miniBasicGeographicMap : jl;
     variable jdisc : jl;
 begin
@@ -146,7 +146,7 @@ begin
     return \BaseRaceTrackGeographicMap__uget_raceTrackData\(this);
     return 0;
 end function;
-impure function \BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO\(this : jl; p_raceTrackData : jl) return jl is
+impure function \BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData\(this : jl; p_raceTrackData : jl) return jl is
     variable l_raceTrackData : jl;
     variable jdisc : jl;
 begin
@@ -185,11 +185,11 @@ begin
     return \BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI\(this, l_cellTypeId);
     return 0;
 end function;
-impure function \BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO\(this : jl; p_cellPosition : jl) return jl is
+impure function \BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition\(this : jl; p_cellPosition : jl) return jl is
     variable l_cellPosition : jl;
 begin
     l_cellPosition := p_cellPosition;
-    return \BasicGeographicMap__m_getCellTypeAt_1__hO\(this, l_cellPosition);
+    return \BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition\(this, l_cellPosition);
     return 0;
 end function;
 impure function \BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0\(this : jl) return jl is

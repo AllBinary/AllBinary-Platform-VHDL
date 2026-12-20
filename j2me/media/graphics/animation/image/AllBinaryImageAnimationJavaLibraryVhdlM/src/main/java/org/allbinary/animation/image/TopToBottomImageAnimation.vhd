@@ -51,7 +51,7 @@ begin
     end if;
     jdisc := \TopToBottomImageAnimation__initFields\(this);
     jdisc := \TopToBottomImageAnimation__uset_currentHeight\(this, 0);
-    if (jr_aget(jm_getSequence_0(this), 0) = ((-1))) then
+    if (jr_aget(jm_getSequence_0(this), 0) = (-1)) then
         jdisc := \jm_setFrame_1__hI\(this, ji((jm_getSize_0(this) - 1)));
         if (jexc /= 0) then
             return 0;
@@ -74,7 +74,7 @@ end function;
 impure function \TopToBottomImageAnimation__m_nextFrame_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    if (jr_aget(jm_getSequence_0(this), 0) = ((-1))) then
+    if (jr_aget(jm_getSequence_0(this), 0) = (-1)) then
         jdisc := \ImageSegmentAnimation__m_previousFrame_0\(this);
         if (jexc /= 0) then
             return 0;
@@ -94,7 +94,7 @@ end function;
 impure function \TopToBottomImageAnimation__m_previousFrame_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    if (jr_aget(jm_getSequence_0(this), 0) = ((-1))) then
+    if (jr_aget(jm_getSequence_0(this), 0) = (-1)) then
         jdisc := \ImageSegmentAnimation__m_nextFrame_0\(this);
         if (jexc /= 0) then
             return 0;
@@ -135,7 +135,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TopToBottomImageAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \TopToBottomImageAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;

@@ -159,12 +159,12 @@ begin
             return 0;
         end if;
         if (l_componentNode /= 0) then
-            jdisc := \jm_removeChild_1__hO\(l_document, l_componentNode);
+            jdisc := \jm_removeChild_1__hO__xNode\(l_document, l_componentNode);
             if (jexc /= 0) then
                 return 0;
             end if;
         end if;
-        jdisc := \jm_appendChild_1__hU\(\jm_item_1__hI\(l_parentComponentsNodeList, 0), \jm_toXmlNode_1__hO\(\TransformInfoDomNodeView__new_1\(l_aParentViewName), l_document));
+        jdisc := \jm_appendChild_1__hU\(\jm_item_1__hI\(l_parentComponentsNodeList, 0), \jm_toXmlNode_1__hO__xDocument\(\TransformInfoDomNodeView__new_1\(l_aParentViewName), l_document));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -183,7 +183,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_appendChild_1__hO\(l_objectConfigNode, l_parentComponentsNode);
+        jdisc := \jm_appendChild_1__hO__xNode\(l_objectConfigNode, l_parentComponentsNode);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -191,7 +191,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_parentComponentsNode, \jm_toXmlNode_1__hO\(l_transformInfoDomNodeView, l_document));
+        jdisc := \jm_appendChild_1__hU\(l_parentComponentsNode, \jm_toXmlNode_1__hO__xDocument\(l_transformInfoDomNodeView, l_document));
         if (jexc /= 0) then
             return 0;
         end if;

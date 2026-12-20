@@ -77,12 +77,12 @@ impure function \TopViewGameLayerBehavior__m_gravity_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
     if (\TopViewGameLayerBehavior__uget_gravityActionIndex\(this) = 0) then
-        jdisc := \TopViewGameLayerBehavior__uset_gravityActionIndex\(this, ji((\TopViewGameLayerBehavior__uget_gravityActionIndex\(this) + 1)));
+        jdisc := \TopViewGameLayerBehavior__uset_gravityActionIndex\(this, ji(\TopViewGameLayerBehavior__uget_gravityActionIndex\(this) + 1));
         jdisc := \TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt\(this, 1);
     end if;
     return 0;
 end function;
-impure function \TopViewGameLayerBehavior__m_land_1__pO\(this : jl; p_velocityProperties : jl) return jl is
+impure function \TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties\(this : jl; p_velocityProperties : jl) return jl is
     variable l_velocityProperties : jl;
     variable jdisc : jl;
 begin
@@ -106,7 +106,7 @@ begin
     jdisc := \TopViewGameLayerBehavior__uset_isJumpOver\(this, 0);
     return 0;
 end function;
-impure function \TopViewGameLayerBehavior__m_up_4__pOOOI\(this : jl; p_velocityProperties : jl; p_acceleration : jl; p_jumpBehavior : jl; p_accelerationMultiplier : jl) return jl is
+impure function \TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int\(this : jl; p_velocityProperties : jl; p_acceleration : jl; p_jumpBehavior : jl; p_accelerationMultiplier : jl) return jl is
     variable l_velocityProperties : jl;
     variable l_acceleration : jl;
     variable l_jumpBehavior : jl;
@@ -120,7 +120,7 @@ begin
     l_accelerationMultiplier := p_accelerationMultiplier;
     if jt(jnot(\TopViewGameLayerBehavior__uget_isJumpOver\(this))) then
         if (\TopViewGameLayerBehavior__uget_gravityActionIndex\(this) < \TopViewGameLayerBehavior__uget_maxGravityActionIndex\(this)) then
-            l_acceleration2 := ji((ji((0 - jm_getForward_0(l_acceleration))) * l_accelerationMultiplier));
+            l_acceleration2 := ji((ji(0 - jm_getForward_0(l_acceleration)) * l_accelerationMultiplier));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -132,7 +132,7 @@ begin
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \TopViewGameLayerBehavior__uset_gravityActionIndex\(this, ji((\TopViewGameLayerBehavior__uget_gravityActionIndex\(this) + 1)));
+            jdisc := \TopViewGameLayerBehavior__uset_gravityActionIndex\(this, ji(\TopViewGameLayerBehavior__uget_gravityActionIndex\(this) + 1));
         else
         end if;
     else
@@ -146,7 +146,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TopViewGameLayerBehavior__m_inputFrames_1__pO\(this : jl; p_velocityProperties : jl) return jl is
+impure function \TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties\(this : jl; p_velocityProperties : jl) return jl is
     variable l_velocityProperties : jl;
     variable jdisc : jl;
 begin

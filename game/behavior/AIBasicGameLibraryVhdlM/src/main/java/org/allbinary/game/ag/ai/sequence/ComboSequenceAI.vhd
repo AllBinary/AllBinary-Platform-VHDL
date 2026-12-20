@@ -58,12 +58,12 @@ begin
     end if;
     return this;
 end function;
-impure function \ComboSequenceAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_artificialIntelligenceInterfaceArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70244 : boolean;
+    variable jfirst_N70259 : boolean;
     variable jdisc : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -73,12 +73,12 @@ begin
     end if;
     l_size := jr_alen(l_artificialIntelligenceInterfaceArray);
     l_index := 0;
-    jfirst_N70244 := true;
+    jfirst_N70259 := true;
     loop
-        if (not jfirst_N70244) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70259) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70244 := false;
+        jfirst_N70259 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -86,7 +86,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \SequenceAI__m_processAI_1__hO\(this, l_allBinaryLayerManager);
+        jdisc := \SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager\(this, l_allBinaryLayerManager);
         if (jexc /= 0) then
             exit;
         end if;

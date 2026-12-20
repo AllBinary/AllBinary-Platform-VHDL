@@ -75,7 +75,7 @@ begin
     end if;
     return 0;
 end function;
--- jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+-- jclass ImageCacheRunnable extends ABRunnable
 -- jfield ImageCacheRunnable jouter imageCache
 -- jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 variable \ImageCacheRunnable__sinit\ : jl := 0;
@@ -86,39 +86,40 @@ begin
         return 0;
     end if;
     \ImageCacheRunnable__sinit\ := 1;
-    jdisc := \BaseImageLoadingProcessor__clinit\;
+    jdisc := \ABRunnable__clinit\;
     return 0;
 end function;
 impure function \ImageCacheRunnable__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \ConcurrentImageLoadingProcessor__init_1\(this : jl; p_imageCache : jl) return jl is
-    variable l_imageCache : jl;
+impure function \ImageCacheRunnable__init_2\(this : jl; p_jouter : jl; p_imageCache : jl) return jl is
     variable jdisc : jl;
+    variable l_imageCache : jl;
 begin
+    jdisc := \ImageCacheRunnable__uset_jouter\(this, p_jouter);
     l_imageCache := p_imageCache;
-    jdisc := \BaseImageLoadingProcessor__init_0\(this);
+    jdisc := \ABRunnable__init_0\(this);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \ConcurrentImageLoadingProcessor__initFields\(this);
-    jdisc := \ConcurrentImageLoadingProcessor__uset_imageCache\(this, l_imageCache);
+    jdisc := \ImageCacheRunnable__initFields\(this);
+    jdisc := \ImageCacheRunnable__uset_imageCache\(this, l_imageCache);
     return 0;
 end function;
-impure function \ConcurrentImageLoadingProcessor__new_1\(p_imageCache : jl) return jl is
+impure function \ImageCacheRunnable__new_2\(p_jouter : jl; p_imageCache : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \ConcurrentImageLoadingProcessor__clinit\;
-    this := jnew(jcid_ConcurrentImageLoadingProcessor, jsize_ConcurrentImageLoadingProcessor);
-    jdisc := \ConcurrentImageLoadingProcessor__init_1\(this, p_imageCache);
+    jdisc := \ImageCacheRunnable__clinit\;
+    this := jnew(jcid_ImageCacheRunnable, jsize_ImageCacheRunnable);
+    jdisc := \ImageCacheRunnable__init_2\(this, p_jouter, p_imageCache);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \ConcurrentImageLoadingProcessor__m_run_0\(this : jl) return jl is
+impure function \ImageCacheRunnable__m_run_0\(this : jl) return jl is
     variable l_logUtil : jl;
     variable jdisc : jl;
     variable l_progressCanvas : jl;
@@ -134,15 +135,15 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jm_waitForLoadNow_0(\ConcurrentImageLoadingProcessor__uget_imageCache\(this));
+        jdisc := jm_waitForLoadNow_0(\ImageCacheRunnable__uget_imageCache\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jm_loadImages_0(\ConcurrentImageLoadingProcessor__uget_imageCache\(this));
+        jdisc := jm_loadImages_0(\ImageCacheRunnable__uget_imageCache\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jm_loadRemainingAnimations_0(\ConcurrentImageLoadingProcessor__uget_imageCache\(this));
+        jdisc := jm_loadRemainingAnimations_0(\ImageCacheRunnable__uget_imageCache\(this));
         if (jexc /= 0) then
             exit;
         end if;

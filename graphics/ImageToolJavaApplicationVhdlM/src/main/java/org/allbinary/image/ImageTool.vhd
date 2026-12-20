@@ -64,7 +64,7 @@ impure function \ImageTool__s_main_1__pA\(p_args : jl) return jl is
 begin
     jdisc := \ImageTool__clinit\;
     l_args := p_args;
-    jdisc := \EventQueue__s_invokeLater_1__hO\(\ImageTool_1__new_1\(0));
+    jdisc := \EventQueue__s_invokeLater_1__hO__xARunnable\(\ImageTool_1__new_1\(0));
     if (jexc /= 0) then
         return 0;
     end if;

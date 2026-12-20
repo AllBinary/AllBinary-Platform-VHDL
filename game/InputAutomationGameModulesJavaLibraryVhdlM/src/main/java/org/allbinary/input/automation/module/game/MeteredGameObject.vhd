@@ -71,19 +71,19 @@ begin
         return 0;
     end if;
     jdisc := \MeteredGameObject__initFields\(this);
-    jdisc := \jm_setRatios_1__hA\(this, jr_newArray(jr_alen(l_bufferedImage)));
+    jdisc := \jm_setRatios_1__hA__xDoubleA\(this, jr_newArray(jr_alen(l_bufferedImage)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinX_1__hO\(this, l_minX);
+    jdisc := \jm_setMinX_1__hO__xInteger\(this, l_minX);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMaxX_1__hO\(this, l_maxX);
+    jdisc := \jm_setMaxX_1__hO__xInteger\(this, l_maxX);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setY_1__hO\(this, l_y);
+    jdisc := \jm_setY_1__hO__xInteger\(this, l_y);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -95,7 +95,7 @@ begin
     jfirst_N67251 := true;
     loop
         if (not jfirst_N67251) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67251 := false;
         if (not (l_index < jr_alen(l_bufferedImage))) then
@@ -207,7 +207,7 @@ begin
     jfirst_N68308 := true;
     loop
         if (not jfirst_N68308) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68308 := false;
         if (not (l_index < jr_alen(jm_getRatios_0(this)))) then
@@ -254,7 +254,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \MeteredGameObject__m_setRatios_1__pA\(this : jl; p_ratios : jl) return jl is
+impure function \MeteredGameObject__m_setRatios_1__pA__xDoubleA\(this : jl; p_ratios : jl) return jl is
     variable l_ratios : jl;
     variable jdisc : jl;
 begin
@@ -267,7 +267,7 @@ begin
     return \MeteredGameObject__uget_minX\(this);
     return 0;
 end function;
-impure function \MeteredGameObject__m_setMinX_1__pO\(this : jl; p_minX : jl) return jl is
+impure function \MeteredGameObject__m_setMinX_1__pO__xInteger\(this : jl; p_minX : jl) return jl is
     variable l_minX : jl;
     variable jdisc : jl;
 begin
@@ -280,7 +280,7 @@ begin
     return \MeteredGameObject__uget_maxX\(this);
     return 0;
 end function;
-impure function \MeteredGameObject__m_setMaxX_1__pO\(this : jl; p_maxX : jl) return jl is
+impure function \MeteredGameObject__m_setMaxX_1__pO__xInteger\(this : jl; p_maxX : jl) return jl is
     variable l_maxX : jl;
     variable jdisc : jl;
 begin
@@ -293,7 +293,7 @@ begin
     return \MeteredGameObject__uget_y\(this);
     return 0;
 end function;
-impure function \MeteredGameObject__m_setY_1__pO\(this : jl; p_y : jl) return jl is
+impure function \MeteredGameObject__m_setY_1__pO__xInteger\(this : jl; p_y : jl) return jl is
     variable l_y : jl;
     variable jdisc : jl;
 begin
@@ -306,7 +306,7 @@ begin
     return \MeteredGameObject__uget_size\(this);
     return 0;
 end function;
-impure function \MeteredGameObject__m_setSize_1__pO\(this : jl; p_size : jl) return jl is
+impure function \MeteredGameObject__m_setSize_1__pO__xInteger\(this : jl; p_size : jl) return jl is
     variable l_size : jl;
     variable jdisc : jl;
 begin

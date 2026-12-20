@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImagesRatioUtil__m_isEqual_2__pAI\(this : jl; p_bufferedImageArray : jl; p_totalImages : jl) return jl is
+impure function \ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int\(this : jl; p_bufferedImageArray : jl; p_totalImages : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_totalImages : jl;
     variable l_end : jl;
@@ -106,7 +106,7 @@ begin
     jfirst_N69540 := true;
     loop
         if (not jfirst_N69540) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69540 := false;
         if (not (l_index < l_end)) then
@@ -122,7 +122,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \ImagesRatioUtil__m_getAverage_2__pAI\(this : jl; p_bufferedImageArray : jl; p_totalImages : jl) return jl is
+impure function \ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int\(this : jl; p_bufferedImageArray : jl; p_totalImages : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_totalImages : jl;
     variable l_ratio : jl;
@@ -141,7 +141,7 @@ begin
     jfirst_N69929 := true;
     loop
         if (not jfirst_N69929) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N69929 := false;
         if (not (l_index < l_end)) then
@@ -158,7 +158,7 @@ begin
     return (jd((jf(l_ratio) / jf(jl2d(l_end)))));
     return 0;
 end function;
-impure function \ImagesRatioUtil__m_fudge_2__pOD\(this : jl; p_bufferedImage : jl; p_ratio : jl) return jl is
+impure function \ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double\(this : jl; p_bufferedImage : jl; p_ratio : jl) return jl is
     variable l_bufferedImage : jl;
     variable l_ratio : jl;
     variable l_imageRatio : jl;
@@ -247,7 +247,7 @@ begin
         jfirst_N71318 := true;
         loop
             if (not jfirst_N71318) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N71318 := false;
             if (not (l_index < jgetf_x(l_point))) then
@@ -283,7 +283,7 @@ begin
         jfirst_N71759 := true;
         loop
             if (not jfirst_N71759) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N71759 := false;
             if (not (l_index < jgetf_y(l_point))) then
@@ -309,7 +309,7 @@ begin
     return l_newBufferedImage;
     return 0;
 end function;
-impure function \ImagesRatioUtil__m_fudge_3__pAID\(this : jl; p_bufferedImageArray : jl; p_totalImages : jl; p_ratio : jl) return jl is
+impure function \ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double\(this : jl; p_bufferedImageArray : jl; p_totalImages : jl; p_ratio : jl) return jl is
     variable l_bufferedImageArray : jl;
     variable l_totalImages : jl;
     variable l_ratio : jl;
@@ -334,7 +334,7 @@ begin
     jfirst_N72304 := true;
     loop
         if (not jfirst_N72304) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N72304 := false;
         if (not (l_index < l_end)) then

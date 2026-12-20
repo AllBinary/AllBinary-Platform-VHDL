@@ -86,12 +86,12 @@ begin
     end if;
     return this;
 end function;
-impure function \VectorCenterGenerator__m_calculate_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \VectorCenterGenerator__m_calculate_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69946 : boolean;
+    variable jfirst_N70048 : boolean;
     variable l_item : jl;
     variable jdisc : jl;
     variable l_max : jl;
@@ -108,12 +108,12 @@ begin
     end if;
     l_size := jr_alen(l_graphicItemArray);
     l_index := 0;
-    jfirst_N69946 := true;
+    jfirst_N70048 := true;
     loop
-        if (not jfirst_N69946) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70048) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69946 := false;
+        jfirst_N70048 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -178,19 +178,19 @@ begin
     jdisc := \VectorCenterGenerator__uset_dy\(this, ji((l_middle - l_currentMiddleY)));
     return 0;
 end function;
-impure function \VectorCenterGenerator__m_transform_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \VectorCenterGenerator__m_transform_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
     variable l_graphicItemArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71412 : boolean;
+    variable jfirst_N71514 : boolean;
     variable l_item : jl;
     variable l_list : jl;
     variable l_newPoints : jl;
 begin
     l_hashMap := p_hashMap;
-    jdisc := \jm_calculate_1__hO\(this, l_hashMap);
+    jdisc := \jm_calculate_1__hO__xHashMap\(this, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -204,12 +204,12 @@ begin
     end if;
     l_size := jr_alen(l_graphicItemArray);
     l_index := 0;
-    jfirst_N71412 := true;
+    jfirst_N71514 := true;
     loop
-        if (not jfirst_N71412) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71514) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71412 := false;
+        jfirst_N71514 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -225,11 +225,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_addPoints_1__hO\(l_newPoints, l_list);
+        jdisc := \jm_addPoints_1__hO__xBasicArrayList\(l_newPoints, l_list);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setPointsInterface_1__hO\(l_item, l_newPoints);
+        jdisc := \jm_setPointsInterface_1__hO__xPoints\(l_item, l_newPoints);
         if (jexc /= 0) then
             exit;
         end if;
@@ -239,11 +239,11 @@ begin
     end if;
     return 0;
 end function;
-impure function \VectorCenterGenerator__m_getInstance_1__pO\(this : jl; p_pointVector : jl) return jl is
+impure function \VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList\(this : jl; p_pointVector : jl) return jl is
     variable l_pointVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71861 : boolean;
+    variable jfirst_N71963 : boolean;
     variable l_point : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -255,12 +255,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N71861 := true;
+        jfirst_N71963 := true;
         loop
-            if (not jfirst_N71861) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71963) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71861 := false;
+            jfirst_N71963 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

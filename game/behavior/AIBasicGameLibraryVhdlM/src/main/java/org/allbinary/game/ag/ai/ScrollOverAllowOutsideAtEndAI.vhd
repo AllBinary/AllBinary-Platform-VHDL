@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_ownerLayerInterface : jl;
     variable l_x : jl;
@@ -92,24 +92,24 @@ begin
         return 0;
     end if;
     if (l_x > jm_getLastWidth_0(l_displayInfo)) then
-        jdisc := \jm_setPosition_3__hIII\(l_ownerLayerInterface, ji((0 - l_width)), l_y, jm_getZP_0(l_ownerLayerInterface));
+        jdisc := \jm_setPosition_3__hIII\(l_ownerLayerInterface, ji(0 - l_width), l_y, jm_getZP_0(l_ownerLayerInterface));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     if (l_y > jm_getLastHeight_0(l_displayInfo)) then
-        jdisc := \jm_setPosition_3__hIII\(l_ownerLayerInterface, l_x, ji((0 - l_height)), jm_getZP_0(l_ownerLayerInterface));
+        jdisc := \jm_setPosition_3__hIII\(l_ownerLayerInterface, l_x, ji(0 - l_height), jm_getZP_0(l_ownerLayerInterface));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    if (l_x < ji((0 - l_width))) then
+    if (l_x < ji(0 - l_width)) then
         jdisc := \jm_setPosition_3__hIII\(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) + l_width)), l_y, jm_getZP_0(l_ownerLayerInterface));
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
-    if (l_y < ji((0 - l_height))) then
+    if (l_y < ji(0 - l_height)) then
         jdisc := \jm_setPosition_3__hIII\(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) + l_height)), jm_getZP_0(l_ownerLayerInterface));
         if (jexc /= 0) then
             return 0;

@@ -73,11 +73,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_initCommands_1__hO\(this, l_commandListener);
+    jdisc := \jm_initCommands_1__hO__xCommandListener\(this, l_commandListener);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setItemStateListener_1__hO\(this, \GameFeatureItemStateListener__new_1\(this));
+    jdisc := \jm_setItemStateListener_1__hO__xGameFeatureItemStateListener\(this, \GameFeatureItemStateListener__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -99,7 +99,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameOptionsForm__m_closeClientInformation_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable jdisc : jl;
 begin
@@ -108,7 +108,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_save_1__hO\(this, l_abeClientInformation);
+    jdisc := \jm_save_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -153,7 +153,7 @@ impure function \GameOptionsForm__m_addTextFields_0\(this : jl) return jl is
     variable l_gameConfigurationTextInput : jl;
     variable l_textField : jl;
     variable l_index : jl;
-    variable jfirst_N82421 : boolean;
+    variable jfirst_N83527 : boolean;
     variable jdisc : jl;
 begin
     l_hashtable := \GameConfigurationTextInput__s_getHashtable_0\;
@@ -164,23 +164,23 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectArray := \jm_getKeysAsArray_1__hO\(\HashtableUtil__s_getInstance_0\, l_hashtable);
+    l_objectArray := \jm_getKeysAsArray_1__hO__xABHashtable\(\HashtableUtil__s_getInstance_0\, l_hashtable);
     if (jexc /= 0) then
         return 0;
     end if;
     l_gameConfigurationTextInput := 0;
     l_textField := 0;
     l_index := 0;
-    jfirst_N82421 := true;
+    jfirst_N83527 := true;
     loop
-        if (not jfirst_N82421) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N83527) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N82421 := false;
+        jfirst_N83527 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
-        l_gameConfigurationTextInput := \jm_get_1__hO\(l_hashtable, jr_aget(l_objectArray, l_index));
+        l_gameConfigurationTextInput := \jm_get_1__hO__xAny\(l_hashtable, jr_aget(l_objectArray, l_index));
         if (jexc /= 0) then
             exit;
         end if;
@@ -208,7 +208,7 @@ impure function \GameOptionsForm__m_addConfiguration_0\(this : jl) return jl is
     variable l_gameConfiguration : jl;
     variable l_gauge : jl;
     variable l_index : jl;
-    variable jfirst_N83059 : boolean;
+    variable jfirst_N84165 : boolean;
     variable jdisc : jl;
 begin
     l_METHOD_NAME := jr_str("addConfiguration");
@@ -232,12 +232,12 @@ begin
     l_gameConfiguration := 0;
     l_gauge := 0;
     l_index := 0;
-    jfirst_N83059 := true;
+    jfirst_N84165 := true;
     loop
-        if (not jfirst_N83059) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N84165) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N83059 := false;
+        jfirst_N84165 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -257,11 +257,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setDefaultCommand_1__hO\(l_gauge, l_GAUGE_CHANGE);
+        jdisc := \jm_setDefaultCommand_1__hO__xCommand\(l_gauge, l_GAUGE_CHANGE);
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setItemCommandListener_1__hO\(l_gauge, \GameFeatureItemCommandListener__new_1\(this));
+        jdisc := \jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener\(l_gauge, \GameFeatureItemCommandListener__new_1\(this));
         if (jexc /= 0) then
             exit;
         end if;
@@ -275,7 +275,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameOptionsForm__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \GameOptionsForm__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable l_gameCommandsFactory : jl;
     variable jdisc : jl;
@@ -297,18 +297,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCommandListener_1__hO\(this, l_cmdListener);
+    jdisc := \jm_setCommandListener_1__hO__xCommandListener\(this, l_cmdListener);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameOptionsForm__m_save_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_size : jl;
     variable l_item : jl;
     variable l_index : jl;
-    variable jfirst_N83800 : boolean;
+    variable jfirst_N84906 : boolean;
     variable jdisc : jl;
     variable l_hashtable : jl;
     variable l_SCALE : jl;
@@ -316,7 +316,7 @@ impure function \GameOptionsForm__m_save_1__pO\(this : jl; p_abeClientInformatio
     variable l_list : jl;
     variable l_size2 : jl;
     variable l_integer : jl;
-    variable jfirst_N84577 : boolean;
+    variable jfirst_N85683 : boolean;
 begin
     l_abeClientInformation := p_abeClientInformation;
     l_size := jm_size_0(this);
@@ -325,12 +325,12 @@ begin
     end if;
     l_item := 0;
     l_index := 0;
-    jfirst_N83800 := true;
+    jfirst_N84906 := true;
     loop
-        if (not jfirst_N83800) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N84906) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N83800 := false;
+        jfirst_N84906 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -339,12 +339,12 @@ begin
             exit;
         end if;
         if jisa(jclass(l_item), jcid_GameConfigurationGauge) then
-            jdisc := \jm_update_1__hO\(\GameConfigurationUtil__s_getInstance_0\, l_item);
+            jdisc := \jm_update_1__hO__xGameConfigurationGauge\(\GameConfigurationUtil__s_getInstance_0\, l_item);
             if (jexc /= 0) then
                 exit;
             end if;
         elsif jisa(jclass(l_item), jcid_TextField) then
-            jdisc := \GameConfigurationTextInput__s_update_1__hO\(l_item);
+            jdisc := \GameConfigurationTextInput__s_update_1__hO__xTextField\(l_item);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -377,7 +377,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_loadAll_1__hO\(l_keyValuePersistance, l_abeClientInformation);
+    jdisc := \jm_loadAll_1__hO__xAbeClientInformationInterface\(l_keyValuePersistance, l_abeClientInformation);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -385,7 +385,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_save_2__hOO\(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
+    jdisc := \jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable\(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -395,12 +395,12 @@ begin
     end if;
     l_integer := 0;
     l_index := 0;
-    jfirst_N84577 := true;
+    jfirst_N85683 := true;
     loop
-        if (not jfirst_N84577) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N85683) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N84577 := false;
+        jfirst_N85683 := false;
         if (not (l_index < l_size2)) then
             exit;
         end if;
@@ -408,7 +408,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_delete_2__hOI\(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
+        jdisc := \jm_delete_2__hOI__xAbeClientInformationInterface_int\(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
         if (jexc /= 0) then
             exit;
         end if;

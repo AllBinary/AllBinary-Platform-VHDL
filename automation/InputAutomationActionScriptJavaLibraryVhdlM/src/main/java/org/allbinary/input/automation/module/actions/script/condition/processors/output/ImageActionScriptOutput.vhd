@@ -65,7 +65,7 @@ impure function \ImageActionScriptOutput__init_1\(this : jl; p_node : jl) return
     variable l_actionNode : jl;
     variable l_nodeList : jl;
     variable l_index : jl;
-    variable jfirst_N70459 : boolean;
+    variable jfirst_N71757 : boolean;
     variable l_childNode : jl;
     variable l_booleanString : jl;
 begin
@@ -89,12 +89,12 @@ begin
             return 0;
         end if;
         l_index := 0;
-        jfirst_N70459 := true;
+        jfirst_N71757 := true;
         loop
-            if (not jfirst_N70459) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N71757) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N70459 := false;
+            jfirst_N71757 := false;
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 exit;
             end if;
@@ -103,7 +103,7 @@ begin
                 exit;
             end if;
             if (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ImageActionScriptOutputData__sget_SAVE\) = 0) then
-                l_booleanString := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_booleanString := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -112,7 +112,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ImageActionScriptOutputData__sget_DISPLAY\) = 0) then
-                l_booleanString := \DomNodeHelper__s_getTextNodeValue_1__hO\(l_childNode);
+                l_booleanString := \DomNodeHelper__s_getTextNodeValue_1__hO__xNode\(l_childNode);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -121,7 +121,7 @@ begin
                     exit;
                 end if;
             elsif (\jm_compareTo_1__hS\(jm_getNodeName_0(l_childNode), \ImageActionScriptOutputData__sget_TYPES\) = 0) then
-                jdisc := \jm_setImageTypes_1__hO\(this, \ImageTypes__new_1\(l_childNode));
+                jdisc := \jm_setImageTypes_1__hO__xImageTypes\(this, \ImageTypes__new_1\(l_childNode));
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -171,7 +171,7 @@ begin
         return 0;
     end if;
     jdisc := \ImageActionScriptOutput__initFields\(this);
-    jdisc := \jm_setImageTypes_1__hO\(this, \ImageTypes__new_0\);
+    jdisc := \jm_setImageTypes_1__hO__xImageTypes\(this, \ImageTypes__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -225,14 +225,14 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \ImageActionScriptOutput__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_newNode : jl;
     variable jdisc : jl;
 begin
     l_document := p_document;
-    l_node := \BasicProfileActionScriptOutput__m_toXmlNode_1__hO\(this, l_document);
+    l_node := \BasicProfileActionScriptOutput__m_toXmlNode_1__hO__xDocument\(this, l_document);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -240,18 +240,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_newNode, \jm_toXmlNode_1__hO\(jm_getImageTypes_0(this), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_newNode, \jm_toXmlNode_1__hO__xDocument\(jm_getImageTypes_0(this), l_document));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hO\(l_node, l_newNode);
+    jdisc := \jm_appendChild_1__hO__xNode\(l_node, l_newNode);
     if (jexc /= 0) then
         return 0;
     end if;
     return l_node;
     return 0;
 end function;
-impure function \ImageActionScriptOutput__m_process_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \ImageActionScriptOutput__m_process_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable jdisc : jl;
 begin
@@ -346,7 +346,7 @@ begin
     return \ImageActionScriptOutput__uget_imageTypes\(this);
     return 0;
 end function;
-impure function \ImageActionScriptOutput__m_setImageTypes_1__pO\(this : jl; p_imageTypes : jl) return jl is
+impure function \ImageActionScriptOutput__m_setImageTypes_1__pO__xImageTypes\(this : jl; p_imageTypes : jl) return jl is
     variable l_imageTypes : jl;
     variable jdisc : jl;
 begin

@@ -77,7 +77,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if ((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) /= ((-1))) and (jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) /= ((-1)))) then
+    if ((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) /= (-1)) and (jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) /= (-1))) then
         jdisc := \jm_mouseMove_1__hU\(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface));
         if (jexc /= 0) then
             return 0;

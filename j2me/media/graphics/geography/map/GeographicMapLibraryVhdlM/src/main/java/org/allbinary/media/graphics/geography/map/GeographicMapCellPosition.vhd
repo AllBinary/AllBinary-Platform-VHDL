@@ -98,7 +98,7 @@ begin
     return \GeographicMapCellPosition__uget_midPoint\(this);
     return 0;
 end function;
-impure function \GeographicMapCellPosition__m_setMidPoint_1__pO\(this : jl; p_midPoint : jl) return jl is
+impure function \GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint\(this : jl; p_midPoint : jl) return jl is
     variable l_midPoint : jl;
     variable jdisc : jl;
 begin

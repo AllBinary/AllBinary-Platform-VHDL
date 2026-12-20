@@ -77,13 +77,13 @@ begin
     end if;
     return this;
 end function;
-impure function \GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_font : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \WaypointInfoHudPaintable__m_updateMeasurement_1__hO\(this, l_graphics);
+    jdisc := \WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -103,7 +103,7 @@ impure function \GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0\(th
     variable l_list : jl;
     variable l_total : jl;
     variable l_index : jl;
-    variable jfirst_N77123 : boolean;
+    variable jfirst_N77138 : boolean;
     variable l_geographicMapCellPosition : jl;
 begin
     jdisc := \WaypointInfoHudPaintable__m_updateSelectionInfo_0\(this);
@@ -117,9 +117,9 @@ begin
     end if;
     l_total := 0;
     l_index := jm_size_0(l_list);
-    jfirst_N77123 := true;
+    jfirst_N77138 := true;
     loop
-        jfirst_N77123 := false;
+        jfirst_N77138 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -142,12 +142,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeologicalResourceInfoHudPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \WaypointInfoHudPaintable__m_paint_1__hO\(this, l_graphics);
+    jdisc := \WaypointInfoHudPaintable__m_paint_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

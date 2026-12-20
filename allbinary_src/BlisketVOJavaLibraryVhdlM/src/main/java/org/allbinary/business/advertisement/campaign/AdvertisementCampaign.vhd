@@ -88,7 +88,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AdvertisementCampaign__m_search_1__pO\(this : jl; p_advertisementSearchInterface : jl) return jl is
+impure function \AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface\(this : jl; p_advertisementSearchInterface : jl) return jl is
     variable l_advertisementSearchInterface : jl;
 begin
     l_advertisementSearchInterface := p_advertisementSearchInterface;

@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullCommandListener__m_commandAction_2__pOO\(this : jl; p_c : jl; p_d : jl) return jl is
+impure function \NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable\(this : jl; p_c : jl; p_d : jl) return jl is
     variable l_c : jl;
     variable l_d : jl;
 begin

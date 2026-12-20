@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int\(this : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_index : jl;
     variable l_item : jl;
     variable l_dx : jl;
@@ -66,7 +66,7 @@ begin
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    return \jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII\(\ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm\(this), l_index, l_item, l_dx, l_dy);
+    return \jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII__xint_ABCustomItem_int_int\(\ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm\(this), l_index, l_item, l_dx, l_dy);
     return 0;
 end function;
 

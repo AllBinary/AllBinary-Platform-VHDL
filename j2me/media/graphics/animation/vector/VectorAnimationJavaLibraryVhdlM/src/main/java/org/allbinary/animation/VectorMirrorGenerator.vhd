@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VectorMirrorGenerator__m_getInstance_2__pAI\(this : jl; p_points : jl; p_width : jl) return jl is
+impure function \VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int\(this : jl; p_points : jl; p_width : jl) return jl is
     variable l_points : jl;
     variable l_width : jl;
     variable l_pointFactory : jl;
@@ -122,7 +122,7 @@ begin
         jfirst_N68710 := true;
         loop
             if (not jfirst_N68710) then
-                l_frame := ji((l_frame + 1));
+                l_frame := ji(l_frame + 1);
             end if;
             jfirst_N68710 := false;
             if (not (l_frame < l_size)) then
@@ -141,7 +141,7 @@ begin
             jfirst_N68828 := true;
             loop
                 if (not jfirst_N68828) then
-                    l_index := ji((l_index + 1));
+                    l_index := ji(l_index + 1);
                 end if;
                 jfirst_N68828 := false;
                 if (not (l_index < l_size2)) then
@@ -155,7 +155,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_pointsBasicArrayList, l_pointBasicArrayList);
+            jdisc := \jm_add_1__hO__xBasicArrayList\(l_pointsBasicArrayList, l_pointBasicArrayList);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -167,13 +167,13 @@ begin
         jfirst_N69097 := true;
         loop
             if (not jfirst_N69097) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N69097 := false;
             if (not (l_index < jr_alen(l_points))) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hU\(l_pointsBasicArrayList, \jm_getInstance_2__hOI\(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
+            jdisc := \jm_add_1__hU\(l_pointsBasicArrayList, \jm_getInstance_2__hOI__xBasicArrayList_int\(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -181,7 +181,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_newPoints := \jm_toAnimationArrayFromListOfPointList_1__hO\(\VectorMirrorGenerator__uget_vectorAnimationUtil\(this), l_pointsBasicArrayList);
+        l_newPoints := \jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList\(\VectorMirrorGenerator__uget_vectorAnimationUtil\(this), l_pointsBasicArrayList);
         if (jexc /= 0) then
             exit;
         end if;
@@ -206,7 +206,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \VectorMirrorGenerator__m_getInstance_2__pOI\(this : jl; p_pointBasicArrayList : jl; p_width : jl) return jl is
+impure function \VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int\(this : jl; p_pointBasicArrayList : jl; p_width : jl) return jl is
     variable l_pointBasicArrayList : jl;
     variable l_width : jl;
     variable l_graphicsPipe : jl;

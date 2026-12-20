@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ColorChangeEvent__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin

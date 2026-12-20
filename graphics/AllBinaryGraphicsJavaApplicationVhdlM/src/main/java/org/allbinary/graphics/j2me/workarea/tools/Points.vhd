@@ -71,12 +71,12 @@ begin
     return \Points__uget_pointVector\(this);
     return 0;
 end function;
-impure function \Points__m_addPoints_1__pO\(this : jl; p_vector : jl) return jl is
+impure function \Points__m_addPoints_1__pO__xBasicArrayList\(this : jl; p_vector : jl) return jl is
     variable l_vector : jl;
     variable jdisc : jl;
 begin
     l_vector := p_vector;
-    jdisc := \jm_addAll2_1__hO\(\Points__uget_pointVector\(this), l_vector);
+    jdisc := \jm_addAll2_1__hO__xBasicArrayList\(\Points__uget_pointVector\(this), l_vector);
     if (jexc /= 0) then
         return 0;
     end if;

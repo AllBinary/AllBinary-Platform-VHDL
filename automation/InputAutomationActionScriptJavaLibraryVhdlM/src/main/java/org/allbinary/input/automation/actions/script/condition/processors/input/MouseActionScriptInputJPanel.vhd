@@ -76,7 +76,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setModel_1__hO\(\MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox\(this), l_defaultComboBoxModel);
+    jdisc := \jm_setModel_1__hO__xDefaultComboBoxModel\(\MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox\(this), l_defaultComboBoxModel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -110,7 +110,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\))) /= 0) then
+    if ((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\)) /= 0) then
         jdisc := \jm_setSelected_1__hZ\(\MouseActionScriptInputJPanel__uget_button1JCheckBox\(this), 1);
         if (jexc /= 0) then
             return 0;
@@ -121,7 +121,7 @@ begin
             return 0;
         end if;
     end if;
-    if (((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\))) /= 0) then
+    if ((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\)) /= 0) then
         jdisc := \jm_setSelected_1__hZ\(\MouseActionScriptInputJPanel__uget_button2JCheckBox\(this), 1);
         if (jexc /= 0) then
             return 0;
@@ -189,8 +189,8 @@ begin
         return 0;
     end if;
     if jt(jm_isSelected_0(\MouseActionScriptInputJPanel__uget_button1JCheckBox\(this))) then
-        if (((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\))) = 0) then
-            jdisc := \jm_setButtonClicks_1__hU\(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this), (jr_bor(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\)));
+        if ((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\)) = 0) then
+            jdisc := \jm_setButtonClicks_1__hU\(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this), jr_bor(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -200,8 +200,8 @@ begin
             end if;
         end if;
     else
-        if (((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\))) /= 0) then
-            jdisc := \jm_setButtonClicks_1__hU\(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this), (jr_bxor(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\)));
+        if ((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\)) /= 0) then
+            jdisc := \jm_setButtonClicks_1__hU\(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this), jr_bxor(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON1_MASK\));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -212,8 +212,8 @@ begin
         end if;
     end if;
     if jt(jm_isSelected_0(\MouseActionScriptInputJPanel__uget_button2JCheckBox\(this))) then
-        if (((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\))) = 0) then
-            jdisc := \jm_setButtonClicks_1__hU\(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this), (jr_bor(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\)));
+        if ((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\)) = 0) then
+            jdisc := \jm_setButtonClicks_1__hU\(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this), jr_bor(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -223,8 +223,8 @@ begin
             end if;
         end if;
     else
-        if (((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\))) /= 0) then
-            jdisc := \jm_setButtonClicks_1__hU\(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this), (jr_bxor(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\)));
+        if ((jr_band(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\)) /= 0) then
+            jdisc := \jm_setButtonClicks_1__hU\(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this), jr_bxor(jm_getButtonClicks_0(\MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface\(this)), \InputEvent__sget_BUTTON2_MASK\));
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -265,7 +265,7 @@ begin
     return \MouseActionScriptInputJPanel__uget_mouseActionJDialog\(this);
     return 0;
 end function;
-impure function \MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO\(this : jl; p_mouseActionJDialog : jl) return jl is
+impure function \MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO__xJDialog\(this : jl; p_mouseActionJDialog : jl) return jl is
     variable l_mouseActionJDialog : jl;
     variable jdisc : jl;
 begin
@@ -346,7 +346,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\MouseActionScriptInputJPanel__uget_mouseActionJDialog\(this), \Dimension__new_2\(275, 185));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\MouseActionScriptInputJPanel__uget_mouseActionJDialog\(this), \Dimension__new_2\(275, 185));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -358,7 +358,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MouseActionScriptInputJPanel__uget_okJButton\(this), \MouseActionScriptInputJPanel_1__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MouseActionScriptInputJPanel__uget_okJButton\(this), \MouseActionScriptInputJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -378,7 +378,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMargin_1__hO\(\MouseActionScriptInputJPanel__uget_button1JCheckBox\(this), \Insets__new_4\(0, 0, 0, 0));
+    jdisc := \jm_setMargin_1__hO__xInsets\(\MouseActionScriptInputJPanel__uget_button1JCheckBox\(this), \Insets__new_4\(0, 0, 0, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -390,11 +390,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMargin_1__hO\(\MouseActionScriptInputJPanel__uget_button2JCheckBox\(this), \Insets__new_4\(0, 0, 0, 0));
+    jdisc := \jm_setMargin_1__hO__xInsets\(\MouseActionScriptInputJPanel__uget_button2JCheckBox\(this), \Insets__new_4\(0, 0, 0, 0));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MouseActionScriptInputJPanel__uget_button2JCheckBox\(this), \MouseActionScriptInputJPanel_2__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MouseActionScriptInputJPanel__uget_button2JCheckBox\(this), \MouseActionScriptInputJPanel_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -430,19 +430,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(jm_getContentPane_0(\MouseActionScriptInputJPanel__uget_mouseActionJDialog\(this)), l_mouseActionJDialogLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(jm_getContentPane_0(\MouseActionScriptInputJPanel__uget_mouseActionJDialog\(this)), l_mouseActionJDialogLayout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_mouseActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jm_addContainerGap_0(\jm_addGroup_1__hU\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_mouseActionJDialogLayout)), \jm_addGroup_2__hUU\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_inputTypeJLabel\(this)), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \jm_addGroup_1__hU\(\jm_addGroup_2__hUU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \jm_addGap_3__hIII\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_jLabel2\(this)), 25, 25, 25)), \jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel3\(this)), \MouseActionScriptInputJPanel__uget_jLabel6\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)))), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_addGroup_2__hUU\(\jm_addGroup_1__hU\(\jm_addComponent_5__hOUUII\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_mouseDelayJTextField\(this), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \GroupLayout__sget_DEFAULT_SIZE\, 154, \Short__sget_MAX_VALUE\), \jm_addGap_3__hIII\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_titleJLabel\(this)), 45, 45, 45)), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \jm_addComponent_4__hOIII\(\jm_addPreferredGap_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox\(this), 0, 154, \Short__sget_MAX_VALUE\)), \jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_button1JCheckBox\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_button2JCheckBox\(this))), \jm_addComponent_4__hOUII\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_TRAILING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_okJButton\(this))), \jm_addComponent_4__hOUIU\(\jm_addPreferredGap_3__hUII\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_jLabel4\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), 5, \Short__sget_MAX_VALUE\), \MouseActionScriptInputJPanel__uget_mouseXJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, 59, \GroupLayout__sget_PREFERRED_SIZE\))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_jLabel5\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_mouseYJTextField\(this), \GroupLayout__sget_DEFAULT_SIZE\, 62, \Short__sget_MAX_VALUE\))))))));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_mouseActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jm_addContainerGap_0(\jm_addGroup_1__hU\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_mouseActionJDialogLayout)), \jm_addGroup_2__hUU\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_inputTypeJLabel\(this)), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \jm_addGroup_1__hU\(\jm_addGroup_2__hUU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \jm_addGap_3__hIII\(\jm_addComponent_1__hO__xJLabel\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_jLabel2\(this)), 25, 25, 25)), \jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \jm_addComponent_1__hO__xJLabel\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel3\(this)), \MouseActionScriptInputJPanel__uget_jLabel6\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)))), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_addGroup_2__hUU\(\jm_addGroup_1__hU\(\jm_addComponent_5__hOUUII\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_mouseDelayJTextField\(this), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \GroupLayout__sget_DEFAULT_SIZE\, 154, \Short__sget_MAX_VALUE\), \jm_addGap_3__hIII\(\jm_addComponent_1__hO__xJLabel\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_titleJLabel\(this)), 45, 45, 45)), jgetf_TRAILING(\GroupLayout__sget_Alignment\), \jm_addComponent_4__hOIII__xJComboBox_int_int_short\(\jm_addPreferredGap_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox\(this), 0, 154, \Short__sget_MAX_VALUE\)), \jm_addComponent_1__hO__xJCheckBox\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJCheckBox\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_button1JCheckBox\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_button2JCheckBox\(this))), \jm_addComponent_4__hOUII\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJLabel\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_TRAILING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_okJButton\(this))), \jm_addComponent_4__hOUIU\(\jm_addPreferredGap_3__hUII\(\jm_addComponent_1__hO__xJLabel\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_jLabel4\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), 5, \Short__sget_MAX_VALUE\), \MouseActionScriptInputJPanel__uget_mouseXJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, 59, \GroupLayout__sget_PREFERRED_SIZE\))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_jLabel5\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \MouseActionScriptInputJPanel__uget_mouseYJTextField\(this), \GroupLayout__sget_DEFAULT_SIZE\, 62, \Short__sget_MAX_VALUE\))))))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_mouseActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jm_addContainerGap_0(\jm_addComponent_1__hO\(\jm_addPreferredGap_3__hUUI\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_titleJLabel\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_inputTypeJLabel\(this)), \MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addGroup_1__hU\(\jm_addComponent_4__hOUIU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel2\(this), \GroupLayout__sget_PREFERRED_SIZE\, 15, \GroupLayout__sget_PREFERRED_SIZE\), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_button1JCheckBox\(this)), \MouseActionScriptInputJPanel__uget_button2JCheckBox\(this)))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel6\(this)), \MouseActionScriptInputJPanel__uget_mouseDelayJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_4__hOUUU\(\jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel3\(this)), \MouseActionScriptInputJPanel__uget_jLabel4\(this)), \MouseActionScriptInputJPanel__uget_jLabel5\(this)), \MouseActionScriptInputJPanel__uget_mouseYJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \MouseActionScriptInputJPanel__uget_mouseXJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\), \MouseActionScriptInputJPanel__uget_okJButton\(this)))));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_mouseActionJDialogLayout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jm_addContainerGap_0(\jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_3__hUUI\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJLabel\(jm_createSequentialGroup_0(l_mouseActionJDialogLayout), \MouseActionScriptInputJPanel__uget_titleJLabel\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_inputTypeJLabel\(this)), \MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addGroup_1__hU\(\jm_addComponent_4__hOUIU\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel2\(this), \GroupLayout__sget_PREFERRED_SIZE\, 15, \GroupLayout__sget_PREFERRED_SIZE\), \jm_addComponent_1__hO__xJCheckBox\(\jm_addComponent_1__hO__xJCheckBox\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_button1JCheckBox\(this)), \MouseActionScriptInputJPanel__uget_button2JCheckBox\(this)))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel6\(this)), \MouseActionScriptInputJPanel__uget_mouseDelayJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \jm_addComponent_4__hOUUU\(\jm_addComponent_4__hOUUU\(\jm_addComponent_1__hO__xJLabel\(\jm_addComponent_1__hO__xJLabel\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_mouseActionJDialogLayout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel3\(this)), \MouseActionScriptInputJPanel__uget_jLabel4\(this)), \MouseActionScriptInputJPanel__uget_jLabel5\(this)), \MouseActionScriptInputJPanel__uget_mouseYJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\), \MouseActionScriptInputJPanel__uget_mouseXJTextField\(this), \GroupLayout__sget_PREFERRED_SIZE\, \GroupLayout__sget_DEFAULT_SIZE\, \GroupLayout__sget_PREFERRED_SIZE\)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), \GroupLayout__sget_DEFAULT_SIZE\, \Short__sget_MAX_VALUE\), \MouseActionScriptInputJPanel__uget_okJButton\(this)))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \MouseActionScriptInputJPanel__u_setMinimumSize_1__hO\(this, \Dimension__new_2\(100, 0));
+    jdisc := \MouseActionScriptInputJPanel__u_setMinimumSize_1__hO__xDimension\(this, \Dimension__new_2\(100, 0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -450,7 +450,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MouseActionScriptInputJPanel__uget_mouseActionJButton\(this), \MouseActionScriptInputJPanel_3__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MouseActionScriptInputJPanel__uget_mouseActionJButton\(this), \MouseActionScriptInputJPanel_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -462,27 +462,27 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO\(\jm_addPreferredGap_3__hUII\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_layout), \MouseActionScriptInputJPanel__uget_jLabel1\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), 36, \Short__sget_MAX_VALUE\), \MouseActionScriptInputJPanel__uget_mouseActionJButton\(this))));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_3__hUII\(\jm_addComponent_1__hO__xJLabel\(jm_createSequentialGroup_0(l_layout), \MouseActionScriptInputJPanel__uget_jLabel1\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\), 36, \Short__sget_MAX_VALUE\), \MouseActionScriptInputJPanel__uget_mouseActionJButton\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel1\(this)), \MouseActionScriptInputJPanel__uget_mouseActionJButton\(this))));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \MouseActionScriptInputJPanel__uget_jLabel1\(this)), \MouseActionScriptInputJPanel__uget_mouseActionJButton\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
     return 0;
 end function;
-impure function \MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -512,7 +512,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -550,12 +550,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -588,12 +588,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -626,12 +626,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

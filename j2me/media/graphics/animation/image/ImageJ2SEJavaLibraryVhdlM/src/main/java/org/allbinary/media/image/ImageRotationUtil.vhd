@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageRotationUtil__m_rotateImage_3__pOOI\(this : jl; p_originalImage : jl; p_image : jl; p_totalAngle : jl) return jl is
+impure function \ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int\(this : jl; p_originalImage : jl; p_image : jl; p_totalAngle : jl) return jl is
     variable l_originalImage : jl;
     variable l_image : jl;
     variable l_totalAngle : jl;
@@ -113,7 +113,7 @@ begin
                 return 0;
             end if;
         end if;
-        jdisc := \jm_rotateImage_3__hOOI\(\ImageRotationUtil__uget_imageJ2SERotationUtil\(this), l_originalAwtImage, l_newBufferedImage, l_totalAngle);
+        jdisc := \jm_rotateImage_3__hOOI__xImage_BufferedImage_int\(\ImageRotationUtil__uget_imageJ2SERotationUtil\(this), l_originalAwtImage, l_newBufferedImage, l_totalAngle);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -125,7 +125,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \ImageRotationUtil__m_createRotatedImage_2__pOI\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
+impure function \ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int\(this : jl; p_originalImage : jl; p_rotationInDegrees : jl) return jl is
     variable l_originalImage : jl;
     variable l_rotationInDegrees : jl;
     variable l_image : jl;
@@ -162,7 +162,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_bufferedImage := \jm_createRotatedImage_3__hOOI\(\ImageRotationUtil__uget_imageJ2SERotationUtil\(this), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees);
+        l_bufferedImage := \jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int\(\ImageRotationUtil__uget_imageJ2SERotationUtil\(this), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees);
         if (jexc /= 0) then
             return 0;
         end if;

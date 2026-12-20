@@ -65,7 +65,7 @@ begin
     l_deviceId := p_deviceId;
     return 0;
 end function;
-impure function \InputProcessor__m_keyReleasedByDevice_3__pOII\(this : jl; p_canvas : jl; p_keyCode : jl; p_deviceId : jl) return jl is
+impure function \InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int\(this : jl; p_canvas : jl; p_keyCode : jl; p_deviceId : jl) return jl is
     variable l_canvas : jl;
     variable l_keyCode : jl;
     variable l_deviceId : jl;

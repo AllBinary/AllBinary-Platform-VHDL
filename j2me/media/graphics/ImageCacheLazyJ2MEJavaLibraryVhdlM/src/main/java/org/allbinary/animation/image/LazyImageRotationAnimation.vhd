@@ -91,7 +91,7 @@ begin
         return 0;
     end if;
     -- local class ActualRotationAnimation
-    jdisc := \LazyImageRotationAnimation__uset_animation\(this, \ActualRotationAnimation__new_1\(this));
+    jdisc := \LazyImageRotationAnimation__uset_animation\(this, \ActualRotationAnimation__newc_1\(l_animationBehavior, this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -124,7 +124,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setState_1__hO\(\LazyImageRotationAnimation__uget_animation\(this), l_animation);
+        jdisc := \jm_setState_1__hO__xIndexedAnimation\(\LazyImageRotationAnimation__uget_animation\(this), l_animation);
         if (jexc /= 0) then
             exit;
         end if;
@@ -161,12 +161,12 @@ begin
     return jm_getAnimationBehavior_0(\LazyImageRotationAnimation__uget_animation\(this));
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__m_set_1__pO\(this : jl; p_gl : jl) return jl is
+impure function \LazyImageRotationAnimation__m_set_1__pO__xGL\(this : jl; p_gl : jl) return jl is
     variable l_gl : jl;
     variable jdisc : jl;
 begin
     l_gl := p_gl;
-    jdisc := \jm_set_1__hO\(\LazyImageRotationAnimation__uget_animation\(this), l_gl);
+    jdisc := \jm_set_1__hO__xGL\(\LazyImageRotationAnimation__uget_animation\(this), l_gl);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -284,12 +284,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__m_changeBasicColor_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
     l_basicColor := p_basicColor;
-    jdisc := \jm_changeBasicColor_1__hO\(\LazyImageRotationAnimation__uget_animation\(this), l_basicColor);
+    jdisc := \jm_changeBasicColor_1__hO__xBasicColor\(\LazyImageRotationAnimation__uget_animation\(this), l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -388,12 +388,12 @@ begin
     return jm_isLastFrame_0(\LazyImageRotationAnimation__uget_animation\(this));
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__m_setSequence_1__pA\(this : jl; p_sequence : jl) return jl is
+impure function \LazyImageRotationAnimation__m_setSequence_1__pA__xintA\(this : jl; p_sequence : jl) return jl is
     variable l_sequence : jl;
     variable jdisc : jl;
 begin
     l_sequence := p_sequence;
-    jdisc := \jm_setSequence_1__hA\(\LazyImageRotationAnimation__uget_animation\(this), l_sequence);
+    jdisc := \jm_setSequence_1__hA__xintA\(\LazyImageRotationAnimation__uget_animation\(this), l_sequence);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -409,7 +409,7 @@ begin
     return jm_getWidth_0(\LazyImageRotationAnimation__uget_animation\(this));
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -420,7 +420,7 @@ begin
     l_x := p_x;
     l_y := p_y;
     loop
-        jdisc := \jm_paintXY_3__hOII\(\LazyImageRotationAnimation__uget_animation\(this), l_graphics, l_x, l_y);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(\LazyImageRotationAnimation__uget_animation\(this), l_graphics, l_x, l_y);
         if (jexc /= 0) then
             exit;
         end if;
@@ -439,7 +439,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -452,7 +452,7 @@ begin
     l_y := p_y;
     l_z := p_z;
     loop
-        jdisc := \jm_paintThreedXYZ_4__hOIII\(\LazyImageRotationAnimation__uget_animation\(this), l_graphics, l_x, l_y, l_z);
+        jdisc := \jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int\(\LazyImageRotationAnimation__uget_animation\(this), l_graphics, l_x, l_y, l_z);
         if (jexc /= 0) then
             exit;
         end if;
@@ -487,7 +487,7 @@ begin
     return 0;
 end function;
 -- jclass ActualRotationAnimation extends RotationAnimation
--- jfield ActualRotationAnimation lazyImageRotationAnimation index
+-- jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
 -- jouter ActualRotationAnimation LazyImageRotationAnimation
 variable \ActualRotationAnimation__sinit\ : jl := 0;
 impure function \ActualRotationAnimation__clinit\ return jl is
@@ -504,45 +504,58 @@ impure function \ActualRotationAnimation__initFields\(this : jl) return jl is
 begin
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__init_1\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
+impure function \ActualRotationAnimation__init_1\(this : jl; p_lazyImageRotationAnimation : jl) return jl is
     variable l_lazyImageRotationAnimation : jl;
     variable jdisc : jl;
 begin
     l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
-    jdisc := \RotationAnimation__init_3\(this, \AngleInfo__s_getInstance_1__hI\(jgetf_QUARTER_TOTAL_ANGLE(\AngleFactory__s_getInstance_0\)), \CircularIndexUtil__s_createInstance_1__hI\(4), \LazyImageRotationAnimation__uget_animationBehavior\(this));
+    jdisc := \RotationAnimation__init_3\(this, \AngleInfo__s_getInstance_1__hI\(jgetf_QUARTER_TOTAL_ANGLE(\AngleFactory__s_getInstance_0\)), \CircularIndexUtil__s_createInstance_1__hI\(4), \ActualRotationAnimation__uget_c_animationBehavior\(this));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \LazyImageRotationAnimation__initFields\(this);
-    jdisc := \LazyImageRotationAnimation__uset_lazyImageRotationAnimation\(this, l_lazyImageRotationAnimation);
+    jdisc := \ActualRotationAnimation__initFields\(this);
+    jdisc := \ActualRotationAnimation__uset_lazyImageRotationAnimation\(this, l_lazyImageRotationAnimation);
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__new_1\(p_lazyImageRotationAnimation : jl) return jl is
+impure function \ActualRotationAnimation__new_1\(p_lazyImageRotationAnimation : jl) return jl is
     variable jdisc : jl;
     variable this : jl;
 begin
-    jdisc := \LazyImageRotationAnimation__clinit\;
-    this := jnew(jcid_LazyImageRotationAnimation, jsize_LazyImageRotationAnimation);
-    jdisc := \LazyImageRotationAnimation__init_1\(this, p_lazyImageRotationAnimation);
+    jdisc := \ActualRotationAnimation__clinit\;
+    this := jnew(jcid_ActualRotationAnimation, jsize_ActualRotationAnimation);
+    jdisc := \ActualRotationAnimation__init_1\(this, p_lazyImageRotationAnimation);
     if (jexc /= 0) then
         return 0;
     end if;
     return this;
 end function;
-impure function \LazyImageRotationAnimation__m_setFrame_1__pI\(this : jl; p_index : jl) return jl is
+impure function \ActualRotationAnimation__newc_1\(p_c_animationBehavior : jl; p_lazyImageRotationAnimation : jl) return jl is
+    variable jdisc : jl;
+    variable this : jl;
+begin
+    jdisc := \ActualRotationAnimation__clinit\;
+    this := jnew(jcid_ActualRotationAnimation, jsize_ActualRotationAnimation);
+    jdisc := \ActualRotationAnimation__uset_c_animationBehavior\(this, p_c_animationBehavior);
+    jdisc := \ActualRotationAnimation__init_1\(this, p_lazyImageRotationAnimation);
+    if (jexc /= 0) then
+        return 0;
+    end if;
+    return this;
+end function;
+impure function \ActualRotationAnimation__m_setFrame_1__pI\(this : jl; p_index : jl) return jl is
     variable l_index : jl;
     variable jdisc : jl;
 begin
     l_index := p_index;
-    jdisc := \LazyImageRotationAnimation__uset_index\(this, l_index);
+    jdisc := \ActualRotationAnimation__uset_index\(this, l_index);
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__m_getFrame_0\(this : jl) return jl is
+impure function \ActualRotationAnimation__m_getFrame_0\(this : jl) return jl is
 begin
-    return \LazyImageRotationAnimation__uget_index\(this);
+    return \ActualRotationAnimation__uget_index\(this);
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__m_paintXY_3__pOII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
+impure function \ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -554,11 +567,11 @@ begin
     l_x := p_x;
     l_y := p_y;
     loop
-        jdisc := \jm_insertFirst_1__hO\(\ImageCacheFactory__s_getInstance_0\, this);
+        jdisc := \jm_insertFirst_1__hO\(\ImageCacheFactory__s_getInstance_0\, \ActualRotationAnimation__uget_jouter\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jsetf_animation(\LazyImageRotationAnimation__uget_lazyImageRotationAnimation\(this), jgetf_NULL_INDEX_ANIMATION(\LazyImageRotationAnimation__uget_lazyImageRotationAnimation\(this)));
+        jdisc := jsetf_animation(\ActualRotationAnimation__uget_lazyImageRotationAnimation\(this), jgetf_NULL_INDEX_ANIMATION(\ActualRotationAnimation__uget_lazyImageRotationAnimation\(this)));
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -568,7 +581,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_4__hSOSU\(l_logUtil, jgetf_EXCEPTION(\LazyImageRotationAnimation__uget_commonStrings\(this)), this, jgetf_PROCESS(\LazyImageRotationAnimation__uget_commonStrings\(this)), l_e);
+        jdisc := \jm_put_4__hSOSU\(l_logUtil, jgetf_EXCEPTION(\ActualRotationAnimation__uget_commonStrings\(this)), this, jgetf_PROCESS(\ActualRotationAnimation__uget_commonStrings\(this)), l_e);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -578,7 +591,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_graphics : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -592,11 +605,11 @@ begin
     l_y := p_y;
     l_z := p_z;
     loop
-        jdisc := \jm_insertFirst_1__hO\(\ImageCacheFactory__s_getInstance_0\, this);
+        jdisc := \jm_insertFirst_1__hO\(\ImageCacheFactory__s_getInstance_0\, \ActualRotationAnimation__uget_jouter\(this));
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jsetf_animation(\LazyImageRotationAnimation__uget_lazyImageRotationAnimation\(this), jgetf_NULL_INDEX_ANIMATION(\LazyImageRotationAnimation__uget_lazyImageRotationAnimation\(this)));
+        jdisc := jsetf_animation(\ActualRotationAnimation__uget_lazyImageRotationAnimation\(this), jgetf_NULL_INDEX_ANIMATION(\ActualRotationAnimation__uget_lazyImageRotationAnimation\(this)));
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then
@@ -606,7 +619,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_4__hSOSU\(l_logUtil, jgetf_EXCEPTION(\LazyImageRotationAnimation__uget_commonStrings\(this)), this, jgetf_PROCESS(\LazyImageRotationAnimation__uget_commonStrings\(this)), l_e);
+        jdisc := \jm_put_4__hSOSU\(l_logUtil, jgetf_EXCEPTION(\ActualRotationAnimation__uget_commonStrings\(this)), this, jgetf_PROCESS(\ActualRotationAnimation__uget_commonStrings\(this)), l_e);
         if (jexc /= 0) then
             return 0;
         end if;

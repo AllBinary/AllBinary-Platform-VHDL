@@ -130,7 +130,7 @@ begin
     l_heading := p_heading;
     l_columnTwoHeading := p_columnTwoHeading;
     l_recordComparatorInterface := p_recordComparatorInterface;
-    l_highScoresCanBeNull := \jm_get_1__hO\(\RecordStoreHighScores__sget_hashTable\, l_highScoreName);
+    l_highScoresCanBeNull := \jm_get_1__hO__xAny\(\RecordStoreHighScores__sget_hashTable\, l_highScoreName);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -139,7 +139,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_put_2__hSO\(\RecordStoreHighScores__sget_hashTable\, jm_getName_0(l_highScores), l_highScores);
+        jdisc := \jm_put_2__hSO__xString_HighScores\(\RecordStoreHighScores__sget_hashTable\, jm_getName_0(l_highScores), l_highScores);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -148,21 +148,21 @@ begin
     return l_highScoresCanBeNull;
     return 0;
 end function;
-impure function \RecordStoreHighScores__m_getRecordId_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
-    return \jm_getRecordId_2__hOS\(\RecordStoreHighScores__uget_platformRecordIdUtil\(this), l_abeClientInformation, jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_UNDERSCORE(\CommonSeps__s_getInstance_0\)), jm_getName_0(this)), \RecordStoreHighScores__uget_RECORD_ID\(this))));
+    return \jm_getRecordId_2__hOS__xAbeClientInformationInterface_String\(\RecordStoreHighScores__uget_platformRecordIdUtil\(this), l_abeClientInformation, jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_UNDERSCORE(\CommonSeps__s_getInstance_0\)), jm_getName_0(this)), \RecordStoreHighScores__uget_RECORD_ID\(this))));
     return 0;
 end function;
-impure function \RecordStoreHighScores__m_addHighScore_1__pO\(this : jl; p_newHighScore : jl) return jl is
+impure function \RecordStoreHighScores__m_addHighScore_1__pO__xHighScore\(this : jl; p_newHighScore : jl) return jl is
     variable l_newHighScore : jl;
     variable l_recordStore : jl;
     variable jdisc : jl;
     variable l_highScoreBytes : jl;
     variable l_recordId : jl;
     variable l_e : jl;
-    variable jsave_N74206 : jl;
+    variable jsave_N74249 : jl;
 begin
     l_newHighScore := p_newHighScore;
     l_recordStore := \NullRecordStore__sget_NULL_RECORD_STORE\;
@@ -189,7 +189,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_recordId := \jm_addRecord_3__hAII\(l_recordStore, l_highScoreBytes, 0, jr_alen(l_highScoreBytes));
+        l_recordId := \jm_addRecord_3__hAII__xbyteA_int_int\(l_recordStore, l_highScoreBytes, 0, jr_alen(l_highScoreBytes));
         if (jexc /= 0) then
             exit;
         end if;
@@ -221,7 +221,7 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N74206 := jexc;
+    jsave_N74249 := jexc;
     jexc := 0;
     loop
         if (l_recordStore /= 0) then
@@ -248,7 +248,7 @@ begin
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N74206;
+        jexc := jsave_N74249;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -269,7 +269,7 @@ impure function \RecordStoreHighScores__m_removeLowestHighScore_0\(this : jl) re
     variable l_nextCurrentHighScore : jl;
     variable jdisc : jl;
     variable l_e : jl;
-    variable jsave_N75288 : jl;
+    variable jsave_N75331 : jl;
 begin
     l_recordStore := \NullRecordStore__sget_NULL_RECORD_STORE\;
     loop
@@ -282,7 +282,7 @@ begin
             exit;
         end if;
         l_scoreComparator := (\RecordStoreHighScores__uget_recordComparatorInterface\(this));
-        l_bestHighScore := \HighScore__new_4\(((-1)), jr_str("none"), \GameInfo__sget_NONE\, jm_getBestScore_0(l_scoreComparator));
+        l_bestHighScore := \HighScore__new_4\((-1), jr_str("none"), \GameInfo__sget_NONE\, jm_getBestScore_0(l_scoreComparator));
         if (jexc /= 0) then
             exit;
         end if;
@@ -294,7 +294,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_recordAsBytes := \jm_getRecord_2__hOI\(\RecordStoreHighScores__uget_tsUtil\(this), l_recordStore, l_id);
+            l_recordAsBytes := \jm_getRecord_2__hOI__xRecordStore_int\(\RecordStoreHighScores__uget_tsUtil\(this), l_recordStore, l_id);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -327,7 +327,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        if (jm_getId_0(l_bestHighScore) /= ((-1))) then
+        if (jm_getId_0(l_bestHighScore) /= (-1)) then
             jdisc := \jm_putF_3__hSOS\(\RecordStoreHighScores__uget_logUtil\(this), jm_toString_0(\jm_appendlong_1__hL\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("Removing Lowest HighScore: ")), jm_getScore_0(l_bestHighScore))), this, jgetf_LOAD(\RecordStoreHighScores__uget_commonStrings\(this)));
             if (jexc /= 0) then
                 exit;
@@ -354,7 +354,7 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N75288 := jexc;
+    jsave_N75331 := jexc;
     jexc := 0;
     loop
         if (l_recordStore /= 0) then
@@ -381,7 +381,7 @@ begin
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N75288;
+        jexc := jsave_N75331;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -403,10 +403,10 @@ impure function \RecordStoreHighScores__m_load_0\(this : jl) return jl is
     variable l_size : jl;
     variable l_lastIndex : jl;
     variable l_index : jl;
-    variable jfirst_N77882 : boolean;
+    variable jfirst_N77925 : boolean;
     variable l_highScore : jl;
     variable l_e : jl;
-    variable jsave_N76851 : jl;
+    variable jsave_N76894 : jl;
 begin
     l_recordStore := \NullRecordStore__sget_NULL_RECORD_STORE\;
     loop
@@ -414,7 +414,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setList_1__hO\(this, \BasicArrayListD__new_0\);
+        jdisc := \jm_setList_1__hO__xBasicArrayListD\(this, \BasicArrayListD__new_0\);
         if (jexc /= 0) then
             exit;
         end if;
@@ -430,7 +430,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            l_recordAsBytes := \jm_getRecord_2__hOI\(\RecordStoreHighScores__uget_tsUtil\(this), l_recordStore, l_id);
+            l_recordAsBytes := \jm_getRecord_2__hOI__xRecordStore_int\(\RecordStoreHighScores__uget_tsUtil\(this), l_recordStore, l_id);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -466,12 +466,12 @@ begin
                     end if;
                     l_lastIndex := l_size;
                     l_index := 0;
-                    jfirst_N77882 := true;
+                    jfirst_N77925 := true;
                     loop
-                        if (not jfirst_N77882) then
-                            l_index := ji((l_index + 1));
+                        if (not jfirst_N77925) then
+                            l_index := ji(l_index + 1);
                         end if;
-                        jfirst_N77882 := false;
+                        jfirst_N77925 := false;
                         if (not (l_index < l_size)) then
                             exit;
                         end if;
@@ -487,7 +487,7 @@ begin
                     if (jexc /= 0) then
                         exit;
                     end if;
-                    jdisc := \jm_addAt_2__hIO\(l_list, l_lastIndex, l_newHighScore);
+                    jdisc := \jm_addAt_2__hIO__xint_HighScore\(l_list, l_lastIndex, l_newHighScore);
                     if (jexc /= 0) then
                         exit;
                     end if;
@@ -544,7 +544,7 @@ begin
             return 0;
         end if;
     end if;
-    jsave_N76851 := jexc;
+    jsave_N76894 := jexc;
     jexc := 0;
     loop
         if (l_recordStore /= 0) then
@@ -571,7 +571,7 @@ begin
         return 0;
     end if;
     if (jexc = 0) then
-        jexc := jsave_N76851;
+        jexc := jsave_N76894;
     end if;
     if (jexc /= 0) then
         return 0;
@@ -592,13 +592,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \RecordStoreHighScores__m_isBestScore_1__pO\(this : jl; p_newHighScore : jl) return jl is
+impure function \RecordStoreHighScores__m_isBestScore_1__pO__xHighScore\(this : jl; p_newHighScore : jl) return jl is
     variable l_newHighScore : jl;
     variable jdisc : jl;
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79105 : boolean;
+    variable jfirst_N79148 : boolean;
     variable l_highScore : jl;
     variable l_e : jl;
 begin
@@ -620,12 +620,12 @@ begin
                 exit;
             end if;
             l_index := 0;
-            jfirst_N79105 := true;
+            jfirst_N79148 := true;
             loop
-                if (not jfirst_N79105) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N79148) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N79105 := false;
+                jfirst_N79148 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -675,7 +675,7 @@ impure function \RecordStoreHighScores__m_toString_0\(this : jl) return jl is
     variable l_list : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79856 : boolean;
+    variable jfirst_N79899 : boolean;
     variable l_highScore : jl;
 begin
     l_stringBuffer := \StringMaker__new_0\;
@@ -695,12 +695,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N79856 := true;
+    jfirst_N79899 := true;
     loop
-        if (not jfirst_N79856) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79899) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79856 := false;
+        jfirst_N79899 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

@@ -60,12 +60,12 @@ begin
         return 0;
     end if;
     if jt(\jm_isFeature_1__hU\(\Features__s_getInstance_0\, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) then
-        jdisc := \jm_setCompleteMotionGestureInputEventListener_1__hO\(\AccelerometerSensorFactory__s_getInstance_0\, \SingleKeyPressGameKeyFromMotionGestureEventListener__new_0\);
+        jdisc := \jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener\(\AccelerometerSensorFactory__s_getInstance_0\, \SingleKeyPressGameKeyFromMotionGestureEventListener__new_0\);
         if (jexc /= 0) then
             return 0;
         end if;
     elsif jt(\jm_isFeature_1__hU\(\Features__s_getInstance_0\, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) then
-        jdisc := \jm_setCompleteMotionGestureInputEventListener_1__hO\(\AccelerometerSensorFactory__s_getInstance_0\, \SingleKeyPressGameKeyFromMotionGestureEventListener__new_0\);
+        jdisc := \jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener\(\AccelerometerSensorFactory__s_getInstance_0\, \SingleKeyPressGameKeyFromMotionGestureEventListener__new_0\);
         if (jexc /= 0) then
             return 0;
         end if;

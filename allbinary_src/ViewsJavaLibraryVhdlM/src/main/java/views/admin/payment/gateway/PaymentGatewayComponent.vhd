@@ -81,7 +81,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, l_domNodeInterface);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, l_domNodeInterface);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -118,7 +118,7 @@ begin
     jfirst_N70566 := true;
     loop
         if (not jfirst_N70566) then
-            l_column := ji((l_column + 1));
+            l_column := ji(l_column + 1);
         end if;
         jfirst_N70566 := false;
         if (not (l_column < l_columns)) then
@@ -128,7 +128,7 @@ begin
         jfirst_N70574 := true;
         loop
             if (not jfirst_N70574) then
-                l_row := ji((l_row + 1));
+                l_row := ji(l_row + 1);
             end if;
             jfirst_N70574 := false;
             if (not (l_row < l_rows)) then
@@ -148,7 +148,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicGeographicMapCellPositionFactory__m_visit_1__pO\(this : jl; p_geographicMapCelPositionFactoryInitVisitorInterface : jl) return jl is
+impure function \BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface\(this : jl; p_geographicMapCelPositionFactoryInitVisitorInterface : jl) return jl is
     variable l_geographicMapCelPositionFactoryInitVisitorInterface : jl;
     variable l_tiledLayer : jl;
     variable l_columns : jl;
@@ -178,7 +178,7 @@ begin
         jfirst_N70970 := true;
         loop
             if (not jfirst_N70970) then
-                l_column := ji((l_column + 1));
+                l_column := ji(l_column + 1);
             end if;
             jfirst_N70970 := false;
             if (not (l_column < l_columns)) then
@@ -188,7 +188,7 @@ begin
             jfirst_N70978 := true;
             loop
                 if (not jfirst_N70978) then
-                    l_row := ji((l_row + 1));
+                    l_row := ji(l_row + 1);
                 end if;
                 jfirst_N70978 := false;
                 if (not (l_row < l_rows)) then
@@ -198,7 +198,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_visit_2__hOO\(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition);
+                jdisc := \jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition\(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -242,7 +242,7 @@ begin
     return jr_aget(jr_aget(\BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray\(this), l_i_row), l_i_column);
     return 0;
 end function;
-impure function \BasicGeographicMapCellPositionFactory__m_getInstance_1__pO\(this : jl; p_anotherMapGeographicMapCellPosition : jl) return jl is
+impure function \BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition\(this : jl; p_anotherMapGeographicMapCellPosition : jl) return jl is
     variable l_anotherMapGeographicMapCellPosition : jl;
 begin
     l_anotherMapGeographicMapCellPosition := p_anotherMapGeographicMapCellPosition;

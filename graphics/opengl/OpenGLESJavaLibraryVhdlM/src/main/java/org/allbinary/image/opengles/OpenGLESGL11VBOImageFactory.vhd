@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO\(this : jl; p_image : jl; p_bitmapFactory : jl; p_textureFactory : jl) return jl is
+impure function \OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory\(this : jl; p_image : jl; p_bitmapFactory : jl; p_textureFactory : jl) return jl is
     variable l_image : jl;
     variable l_bitmapFactory : jl;
     variable l_textureFactory : jl;

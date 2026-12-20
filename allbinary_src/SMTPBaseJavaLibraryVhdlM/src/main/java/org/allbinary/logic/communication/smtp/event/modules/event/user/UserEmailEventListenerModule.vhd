@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UserEmailEventListenerModule__m_onEmailSendFailure_1__pO\(this : jl; p_emailEvent : jl) return jl is
+impure function \UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent\(this : jl; p_emailEvent : jl) return jl is
     variable l_emailEvent : jl;
     variable l_to : jl;
     variable l_email : jl;
@@ -76,13 +76,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_offer_1__hO\(\EmailQueueFactory__s_getInstance_0\, jm_getEmail_0(l_email));
+    jdisc := \jm_offer_1__hO__xEmailInterface\(\EmailQueueFactory__s_getInstance_0\, jm_getEmail_0(l_email));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \UserEmailEventListenerModule__m_onEmailSendRequest_1__pO\(this : jl; p_emailEvent : jl) return jl is
+impure function \UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent\(this : jl; p_emailEvent : jl) return jl is
     variable l_emailEvent : jl;
     variable jdisc : jl;
     variable l_to : jl;
@@ -103,7 +103,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_offer_1__hO\(\EmailQueueFactory__s_getInstance_0\, jm_getEmail_0(l_email));
+    jdisc := \jm_offer_1__hO__xEmailInterface\(\EmailQueueFactory__s_getInstance_0\, jm_getEmail_0(l_email));
     if (jexc /= 0) then
         return 0;
     end if;

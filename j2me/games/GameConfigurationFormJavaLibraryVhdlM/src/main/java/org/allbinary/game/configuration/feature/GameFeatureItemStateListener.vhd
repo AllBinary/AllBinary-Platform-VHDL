@@ -119,15 +119,15 @@ impure function \GameFeatureItemStateListener__s_add_1__pO\(p_gameFeature : jl) 
 begin
     jdisc := \GameFeatureItemStateListener__clinit\;
     l_gameFeature := p_gameFeature;
-    if jt(jnot(\jm_contains_1__hO\(\GameFeatureItemStateListener__sget_toggleList\, l_gameFeature))) then
-        jdisc := \jm_add_1__hO\(\GameFeatureItemStateListener__sget_toggleList\, l_gameFeature);
+    if jt(jnot(\jm_contains_1__hO__xGameFeature\(\GameFeatureItemStateListener__sget_toggleList\, l_gameFeature))) then
+        jdisc := \jm_add_1__hO__xGameFeature\(\GameFeatureItemStateListener__sget_toggleList\, l_gameFeature);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \GameFeatureItemStateListener__m_itemStateChanged_1__pO\(this : jl; p_item : jl) return jl is
+impure function \GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem\(this : jl; p_item : jl) return jl is
     variable l_item : jl;
     variable l_itemLabel : jl;
     variable jdisc : jl;
@@ -156,12 +156,12 @@ begin
                 exit;
             end if;
             if jt(\jm_isExclusive_1__hS\(l_gameFeatureUtil, l_itemLabel)) then
-                jdisc := \jm_updateExclusiveForChoiceGroup_1__hO\(l_gameFeatureUtil, l_item);
+                jdisc := \jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup\(l_gameFeatureUtil, l_item);
                 if (jexc /= 0) then
                     exit;
                 end if;
             else
-                jdisc := \jm_updateMultiple_1__hO\(l_gameFeatureUtil, l_item);
+                jdisc := \jm_updateMultiple_1__hO__xChoiceGroup\(l_gameFeatureUtil, l_item);
                 if (jexc /= 0) then
                     exit;
                 end if;

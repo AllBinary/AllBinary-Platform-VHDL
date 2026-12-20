@@ -46,7 +46,7 @@ begin
         return 0;
     end if;
     jdisc := \ColorFillBasePaintable__initFields\(this);
-    jdisc := \jm_setBasicColorP_1__hO\(this, l_basicColor);
+    jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(this, l_basicColor);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -64,7 +64,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ColorFillBasePaintable__m_setBasicColorP_1__pO\(this : jl; p_basicColor : jl) return jl is
+impure function \ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor\(this : jl; p_basicColor : jl) return jl is
     variable l_basicColor : jl;
     variable jdisc : jl;
 begin
@@ -94,7 +94,7 @@ begin
     jdisc := \ColorFillBasePaintable__uset_colorP\(this, l_color);
     return 0;
 end function;
-impure function \ColorFillBasePaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \ColorFillBasePaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

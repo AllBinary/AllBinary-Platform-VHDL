@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \Usb__m_compareTo_1__pO\(this : jl; p_componentInterface : jl) return jl is
+impure function \Usb__m_compareTo_1__pO__xHardwareComponentInterface\(this : jl; p_componentInterface : jl) return jl is
     variable l_componentInterface : jl;
 begin
     l_componentInterface := p_componentInterface;

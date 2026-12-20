@@ -77,7 +77,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GameMotionGestureListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -88,95 +88,95 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
     l_ev := p_ev;
-    jdisc := \jm_onMotionGestureEvent_1__hO\(this, l_ev);
+    jdisc := \jm_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
     l_ev := p_ev;
-    jdisc := \jm_onMotionGestureEvent_1__hO\(this, l_ev);
+    jdisc := \jm_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
     l_ev := p_ev;
-    jdisc := \jm_onMotionGestureEvent_1__hO\(this, l_ev);
+    jdisc := \jm_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
     l_ev := p_ev;
-    jdisc := \jm_onMotionGestureEvent_1__hO\(this, l_ev);
+    jdisc := \jm_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
     l_ev := p_ev;
-    jdisc := \jm_onMotionGestureEvent_1__hO\(this, l_ev);
+    jdisc := \jm_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
     l_ev := p_ev;
-    jdisc := \jm_onMotionGestureEvent_1__hO\(this, l_ev);
+    jdisc := \jm_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
     l_ev := p_ev;
-    jdisc := \jm_onMotionGestureEvent_1__hO\(this, l_ev);
+    jdisc := \jm_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
     l_ev := p_ev;
-    jdisc := \jm_onMotionGestureEvent_1__hO\(this, l_ev);
+    jdisc := \jm_onMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
 begin
@@ -187,7 +187,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_released_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -234,13 +234,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
 begin
     l_motionGestureEvent := p_motionGestureEvent;
     return 0;
 end function;
-impure function \GameMotionGestureListener__m_onMotionGestureEvent_1__pO\(this : jl; p_ev : jl) return jl is
+impure function \GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent\(this : jl; p_ev : jl) return jl is
     variable l_ev : jl;
     variable l_motionGestureInput : jl;
     variable jdisc : jl;
@@ -254,17 +254,17 @@ begin
             exit;
         end if;
         if (l_motionGestureInput = jgetf_PRESSED(\TouchMotionGestureFactory__s_getInstance_0\)) then
-            jdisc := \jm_onPressedMotionGestureEvent_1__hO\(this, l_ev);
+            jdisc := \jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent\(this, l_ev);
             if (jexc /= 0) then
                 exit;
             end if;
         elsif (l_motionGestureInput = jgetf_RELEASED(\TouchMotionGestureFactory__s_getInstance_0\)) then
-            jdisc := \jm_released_1__hO\(this, l_ev);
+            jdisc := \jm_released_1__hO__xMotionGestureEvent\(this, l_ev);
             if (jexc /= 0) then
                 exit;
             end if;
         else
-            jdisc := \jm_add_1__hO\(\GameMotionGestureListener__uget_motionGestureCollection\(this), l_motionGestureInput);
+            jdisc := \jm_add_1__hO__xMotionGestureInput\(\GameMotionGestureListener__uget_motionGestureCollection\(this), l_motionGestureInput);
             if (jexc /= 0) then
                 exit;
             end if;

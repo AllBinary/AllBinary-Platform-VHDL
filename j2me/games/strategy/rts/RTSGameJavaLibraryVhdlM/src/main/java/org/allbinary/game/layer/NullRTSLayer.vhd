@@ -75,7 +75,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRTSLayer__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
     variable jdisc : jl;
 begin
@@ -113,7 +113,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO\(this : jl; p_currentScrollSelectionForm : jl) return jl is
+impure function \NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm\(this : jl; p_currentScrollSelectionForm : jl) return jl is
     variable l_currentScrollSelectionForm : jl;
     variable jdisc : jl;
 begin
@@ -142,7 +142,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRTSLayer__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -153,7 +153,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRTSLayer__m_onDestroyed_1__pO\(this : jl; p_destroyedEvent : jl) return jl is
+impure function \NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent\(this : jl; p_destroyedEvent : jl) return jl is
     variable l_destroyedEvent : jl;
     variable jdisc : jl;
 begin
@@ -164,7 +164,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \NullRTSLayer__m_processTick_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -189,7 +189,7 @@ begin
     return \NullRTSFormInputFactory__s_getInstance_0\;
     return 0;
 end function;
-impure function \NullRTSLayer__m_add_1__pO\(this : jl; p_sound : jl) return jl is
+impure function \NullRTSLayer__m_add_1__pO__xSound\(this : jl; p_sound : jl) return jl is
     variable l_sound : jl;
     variable jdisc : jl;
 begin

@@ -80,7 +80,7 @@ begin
     return \GameOptionsFormFactory__sget_instance\;
     return 0;
 end function;
-impure function \GameOptionsFormFactory__m_init_4__pOSOO\(this : jl; p_commandListener : jl; p_title : jl; p_backgrounBasicColor : jl; p_foregroundBasicColor : jl) return jl is
+impure function \GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor\(this : jl; p_commandListener : jl; p_title : jl; p_backgrounBasicColor : jl; p_foregroundBasicColor : jl) return jl is
     variable l_commandListener : jl;
     variable l_title : jl;
     variable l_backgrounBasicColor : jl;

@@ -187,7 +187,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbSqlBean__m_getField_2__pOS\(this : jl; p_keysAndValues : jl; p_requestedField : jl) return jl is
+impure function \AbSqlBean__m_getField_2__pOS__xHashMap_String\(this : jl; p_keysAndValues : jl; p_requestedField : jl) return jl is
     variable l_keysAndValues : jl;
     variable l_requestedField : jl;
     variable l_stringBuffer : jl;
@@ -247,7 +247,7 @@ begin
         jfirst_N73321 := true;
         loop
             if (not jfirst_N73321) then
-                l_i := ji((l_i + 1));
+                l_i := ji(l_i + 1);
             end if;
             jfirst_N73321 := false;
             if (not (l_i < l_size)) then
@@ -354,7 +354,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbSqlBean__m_isSubsetOfEntry_3__pSSO\(this : jl; p_key : jl; p_value : jl; p_columnsAndValues : jl) return jl is
+impure function \AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap\(this : jl; p_key : jl; p_value : jl; p_columnsAndValues : jl) return jl is
     variable l_key : jl;
     variable l_value : jl;
     variable l_columnsAndValues : jl;
@@ -402,7 +402,7 @@ begin
         jfirst_N74846 := true;
         loop
             if (not jfirst_N74846) then
-                l_i := ji((l_i + 1));
+                l_i := ji(l_i + 1);
             end if;
             jfirst_N74846 := false;
             if (not (l_i < l_size)) then
@@ -468,7 +468,7 @@ begin
             jfirst_N75537 := true;
             loop
                 if (not jfirst_N75537) then
-                    l_i := ji((l_i + 1));
+                    l_i := ji(l_i + 1);
                 end if;
                 jfirst_N75537 := false;
                 if (not (l_i < l_size2)) then
@@ -482,7 +482,7 @@ begin
                 if (jexc /= 0) then
                     exit;
                 end if;
-                if (\jm_compareTo_1__hO\(l_field, \jm_get_1__hS\(l_columnsAndValues, l_columnName)) /= 0) then
+                if (\jm_compareTo_1__hO__xString\(l_field, \jm_get_1__hS\(l_columnsAndValues, l_columnName)) /= 0) then
                     return \GLOBALS2__sget_NOTASUBSET\;
                 end if;
             end loop;

@@ -78,7 +78,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicTextJDialog__m_addCloseListener_1__pO\(this : jl; p_closeListenerInterface : jl) return jl is
+impure function \BasicTextJDialog__m_addCloseListener_1__pO__xCloseJDialogListenerInterface\(this : jl; p_closeListenerInterface : jl) return jl is
     variable l_closeListenerInterface : jl;
     variable jdisc : jl;
 begin
@@ -138,7 +138,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\BasicTextJDialog__uget_jButton1\(this), \BasicTextJDialog_1__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\BasicTextJDialog__uget_jButton1\(this), \BasicTextJDialog_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -150,15 +150,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\BasicTextJDialog__u_getContentPane_0\(this), l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\BasicTextJDialog__u_getContentPane_0\(this), l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jm_addContainerGap_0(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_layout), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_layout), 80, 80, 80), \BasicTextJDialog__uget_jButton1\(this))), \jm_addComponent_4__hOUII\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), \BasicTextJDialog__uget_textJLabel\(this), \GroupLayout__sget_DEFAULT_SIZE\, 184, \Short__sget_MAX_VALUE\))))));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), jm_addContainerGap_0(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_layout), \jm_addGroup_1__hU\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO__xJButton\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_layout), 80, 80, 80), \BasicTextJDialog__uget_jButton1\(this))), \jm_addComponent_4__hOUII\(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), \BasicTextJDialog__uget_textJLabel\(this), \GroupLayout__sget_DEFAULT_SIZE\, 184, \Short__sget_MAX_VALUE\))))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO\(\jm_addGap_3__hIII\(\jm_addComponent_4__hOUIU\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_layout), 20, 20, 20), \BasicTextJDialog__uget_textJLabel\(this), \GroupLayout__sget_PREFERRED_SIZE\, 20, \GroupLayout__sget_PREFERRED_SIZE\), 30, 30, 30), \BasicTextJDialog__uget_jButton1\(this))));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_1__hO__xJButton\(\jm_addGap_3__hIII\(\jm_addComponent_4__hOUIU\(\jm_addGap_3__hIII\(jm_createSequentialGroup_0(l_layout), 20, 20, 20), \BasicTextJDialog__uget_textJLabel\(this), \GroupLayout__sget_PREFERRED_SIZE\, 20, \GroupLayout__sget_PREFERRED_SIZE\), 30, 30, 30), \BasicTextJDialog__uget_jButton1\(this))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -168,7 +168,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicTextJDialog__m_jButton1ActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \BasicTextJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -191,7 +191,7 @@ impure function \BasicTextJDialog__s_main_1__pA\(p_args : jl) return jl is
 begin
     jdisc := \BasicTextJDialog__clinit\;
     l_args := p_args;
-    jdisc := \EventQueue__s_invokeLater_1__hO\(\BasicTextJDialog_2__new_1\(0));
+    jdisc := \EventQueue__s_invokeLater_1__hO__xARunnable\(\BasicTextJDialog_2__new_1\(0));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -224,12 +224,12 @@ begin
     end if;
     return this;
 end function;
-impure function \BasicTextJDialog_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \BasicTextJDialog_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU\(this, l_evt);
+    jdisc := \BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

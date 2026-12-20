@@ -58,7 +58,7 @@ impure function \TouchButtonAndroidResources__m_init_0\(this : jl) return jl is
     variable l_RESOURCE_ARRAY : jl;
     variable jdisc : jl;
     variable l_index : jl;
-    variable jfirst_N70302 : boolean;
+    variable jfirst_N70449 : boolean;
 begin
     l_resourceUtil := \ResourceUtil__s_getInstance_0\;
     if (jexc /= 0) then
@@ -158,12 +158,12 @@ begin
         end if;
     end if;
     l_index := 0;
-    jfirst_N70302 := true;
+    jfirst_N70449 := true;
     loop
-        if (not jfirst_N70302) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70449) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70302 := false;
+        jfirst_N70449 := false;
         if (not (l_index < jr_alen(l_RESOURCE_ARRAY))) then
             exit;
         end if;

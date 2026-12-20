@@ -37,7 +37,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CollisionThreedProcessor__m_isCollision_2__pOO\(this : jl; p_myLayer : jl; p_myLayer2 : jl) return jl is
+impure function \CollisionThreedProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer\(this : jl; p_myLayer : jl; p_myLayer2 : jl) return jl is
     variable l_myLayer : jl;
     variable l_myLayer2 : jl;
 begin

@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO\(this : jl; p_layer : jl; p_direction : jl; p_x : jl; p_y : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition\(this : jl; p_layer : jl; p_direction : jl; p_x : jl; p_y : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_layer : jl;
     variable l_direction : jl;
     variable l_x : jl;
@@ -67,7 +67,7 @@ begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     return 0;
 end function;
-impure function \TopViewCharacterBehavior__m_terrainMove_4__pOAII\(this : jl; p_layer : jl; p_geographicMapInterfaceArray : jl; p_x : jl; p_y : jl) return jl is
+impure function \TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int\(this : jl; p_layer : jl; p_geographicMapInterfaceArray : jl; p_x : jl; p_y : jl) return jl is
     variable l_layer : jl;
     variable l_geographicMapInterfaceArray : jl;
     variable l_x : jl;
@@ -79,25 +79,25 @@ begin
     l_y := p_y;
     return 0;
 end function;
-impure function \TopViewCharacterBehavior__m_hasSolidBlock_2__pAA\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl) return jl is
+impure function \TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA\(this : jl; p_geographicMapInterfaceArray : jl; p_geographicMapCellTypeArray : jl) return jl is
     variable l_geographicMapInterfaceArray : jl;
     variable l_geographicMapCellTypeArray : jl;
     variable l_size : jl;
     variable l_basicTopViewGeographicMapCellTypeFactory : jl;
     variable l_index : jl;
-    variable jfirst_N70375 : boolean;
+    variable jfirst_N70390 : boolean;
 begin
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
     l_geographicMapCellTypeArray := p_geographicMapCellTypeArray;
     l_size := jr_alen(l_geographicMapInterfaceArray);
     l_basicTopViewGeographicMapCellTypeFactory := 0;
     l_index := 0;
-    jfirst_N70375 := true;
+    jfirst_N70390 := true;
     loop
-        if (not jfirst_N70375) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70390) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70375 := false;
+        jfirst_N70390 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

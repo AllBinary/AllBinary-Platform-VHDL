@@ -121,24 +121,24 @@ begin
     end if;
     return this;
 end function;
-impure function \RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jdisc := \jm_setAllBinaryGameLayerManager_1__hO\(\RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput\(this), l_allBinaryGameLayerManager);
+    jdisc := \jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(\RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput\(this), l_allBinaryGameLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
     if (\RTSPlayerGameInput__uget_selectedRtsFormInput\(this) /= \NullRTSFormInputFactory__s_getInstance_0\) then
-        jdisc := \jm_setAllBinaryGameLayerManager_1__hO\(\RTSPlayerGameInput__uget_selectedRtsFormInput\(this), l_allBinaryGameLayerManager);
+        jdisc := \jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager\(\RTSPlayerGameInput__uget_selectedRtsFormInput\(this), l_allBinaryGameLayerManager);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO\(this : jl; p_displayChangeEvent : jl) return jl is
+impure function \RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent\(this : jl; p_displayChangeEvent : jl) return jl is
     variable l_displayChangeEvent : jl;
     variable jdisc : jl;
     variable l_e : jl;
@@ -243,19 +243,19 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSPlayerGameInput__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_key : jl;
     variable l_index : jl;
-    variable jfirst_N97708 : boolean;
+    variable jfirst_N97809 : boolean;
     variable l_gameKeyEvent : jl;
     variable l_e : jl;
 begin
     l_layerManager := p_layerManager;
     loop
-        jdisc := \jm_processMotionInput_1__hO\(this, l_layerManager);
+        jdisc := \jm_processMotionInput_1__hO__xAllBinaryLayerManager\(this, l_layerManager);
         if (jexc /= 0) then
             exit;
         end if;
@@ -265,12 +265,12 @@ begin
         end if;
         l_key := 0;
         l_index := 0;
-        jfirst_N97708 := true;
+        jfirst_N97809 := true;
         loop
-            if (not jfirst_N97708) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N97809) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N97708 := false;
+            jfirst_N97809 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -290,11 +290,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_processEvent_2__hOO\(jr_aget(\RTSPlayerGameInput__uget_inputProcessorArray\(this), l_key), l_layerManager, l_gameKeyEvent);
+            jdisc := \jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent\(jr_aget(\RTSPlayerGameInput__uget_inputProcessorArray\(this), l_key), l_layerManager, l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_processEvent_2__hOO\(jr_aget(\RTSPlayerGameInput__uget_removeInputProcessorArray\(this), l_key), l_layerManager, l_gameKeyEvent);
+            jdisc := \jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent\(jr_aget(\RTSPlayerGameInput__uget_removeInputProcessorArray\(this), l_key), l_layerManager, l_gameKeyEvent);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -328,13 +328,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSPlayerGameInput__m_processMotionInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
 begin
     l_layerManager := p_layerManager;
     return 0;
 end function;
-impure function \RTSPlayerGameInput__m_select_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
     variable l_point : jl;
     variable l_geographicMapCompositeInterface : jl;
@@ -382,7 +382,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        l_layer := \jm_getLayerInterface_1__hO\(\RTSPlayerGameInput__uget_layerPositionFinderInterface\(this), l_geographicMapCellPosition);
+        l_layer := \jm_getLayerInterface_1__hO__xGeographicMapCellPosition\(\RTSPlayerGameInput__uget_layerPositionFinderInterface\(this), l_geographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -398,7 +398,7 @@ begin
             end if;
         end if;
         l_foundRTSLayer := l_layer;
-        jdisc := \jm_setSelectedRTSLayer_2__hOO\(this, l_foundRTSLayer, l_geographicMapCellPosition);
+        jdisc := \jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition\(this, l_foundRTSLayer, l_geographicMapCellPosition);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -414,20 +414,20 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO\(this : jl; p_rtsLayer : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition\(this : jl; p_rtsLayer : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_rtsLayer : jl;
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    jdisc := \jm_setSelectedRTSLayer_1__hO\(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer);
+    jdisc := \jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer\(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \RTSPlayerGameInput__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \RTSPlayerGameInput__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_geographicMapCellPosition : jl;
     variable l_geographicMapCompositeInterface : jl;
@@ -438,7 +438,7 @@ impure function \RTSPlayerGameInput__m_paint_1__pO\(this : jl; p_graphics : jl) 
     variable l_width : jl;
     variable l_height : jl;
     variable l_index : jl;
-    variable jfirst_N100237 : boolean;
+    variable jfirst_N100338 : boolean;
     variable l_rtsLayer : jl;
     variable l_point : jl;
 begin
@@ -471,12 +471,12 @@ begin
     l_height := 0;
     if (jm_size_0(l_list) > 0) then
         l_index := ji((jm_size_0(l_list) - 1));
-        jfirst_N100237 := true;
+        jfirst_N100338 := true;
         loop
-            if (not jfirst_N100237) then
-                l_index := ji((l_index - 1));
+            if (not jfirst_N100338) then
+                l_index := ji(l_index - 1);
             end if;
-            jfirst_N100237 := false;
+            jfirst_N100338 := false;
             if (not (l_index >= 0)) then
                 exit;
             end if;
@@ -534,12 +534,12 @@ begin
     return \RTSPlayerGameInput__uget_selectedRtsFormInput\(this);
     return 0;
 end function;
-impure function \RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO\(this : jl; p_selectedRtsFormInput : jl) return jl is
+impure function \RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput\(this : jl; p_selectedRtsFormInput : jl) return jl is
     variable l_selectedRtsFormInput : jl;
     variable jdisc : jl;
 begin
     l_selectedRtsFormInput := p_selectedRtsFormInput;
-    jdisc := \jm_putF_3__hSOS\(\RTSPlayerGameInput__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("RTSFormInput: ")), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"));
+    jdisc := \jm_putF_3__hSOS\(\RTSPlayerGameInput__uget_logUtil\(this), jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jr_str("RTSFormInput: ")), \jm_toString_1__hO__xRTSFormInput\(\StringUtil__s_getInstance_0\, l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"));
     if (jexc /= 0) then
         return 0;
     end if;

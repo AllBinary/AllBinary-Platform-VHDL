@@ -111,7 +111,7 @@ begin
     return \CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC\;
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO\(this : jl; p_append : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput\(this : jl; p_append : jl; p_touchButtonInput : jl) return jl is
     variable l_append : jl;
     variable l_touchButtonInput : jl;
     variable l_stringBuffer : jl;
@@ -186,56 +186,56 @@ begin
     end if;
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
     variable jdisc : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    jdisc := \jm_appendTouchButtonInput_2__hSO\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED\(this), l_touchButtonInput);
+    jdisc := \jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED\(this), l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
     variable jdisc : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    jdisc := \jm_appendTouchButtonInput_2__hSO\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2\(this), l_touchButtonInput);
+    jdisc := \jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2\(this), l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
     variable jdisc : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    jdisc := \jm_appendTouchButtonInput_2__hSO\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED\(this), l_touchButtonInput);
+    jdisc := \jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED\(this), l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
     variable jdisc : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    jdisc := \jm_appendTouchButtonInput_2__hSO\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED\(this), l_touchButtonInput);
+    jdisc := \jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED\(this), l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
     variable jdisc : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    jdisc := \jm_appendTouchButtonInput_2__hSO\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED\(this), l_touchButtonInput);
+    jdisc := \jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput\(this, \CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED\(this), l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -262,13 +262,13 @@ begin
     return l_touchButtonInput;
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
     variable l_isRemoved : jl;
     variable jdisc : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    l_isRemoved := \CurrentlyPressedTouchButtonSingleton__m_remove_1__hO\(this, l_touchButtonInput);
+    l_isRemoved := \CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput\(this, l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -283,12 +283,12 @@ begin
     return l_isRemoved;
     return 0;
 end function;
-impure function \CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO\(this : jl; p_touchButtonInput : jl) return jl is
+impure function \CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput\(this : jl; p_touchButtonInput : jl) return jl is
     variable l_touchButtonInput : jl;
     variable jdisc : jl;
 begin
     l_touchButtonInput := p_touchButtonInput;
-    jdisc := \CurrentlyPressedTouchButtonSingleton__m_add_1__hO\(this, l_touchButtonInput);
+    jdisc := \CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput\(this, l_touchButtonInput);
     if (jexc /= 0) then
         return 0;
     end if;

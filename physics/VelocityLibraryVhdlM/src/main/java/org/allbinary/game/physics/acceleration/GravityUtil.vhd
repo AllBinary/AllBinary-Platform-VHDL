@@ -83,7 +83,7 @@ begin
     return \GravityUtil__sget_instance\;
     return 0;
 end function;
-impure function \GravityUtil__m_process_2__pOI\(this : jl; p_velocityProperties : jl; p_customGravity : jl) return jl is
+impure function \GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int\(this : jl; p_velocityProperties : jl; p_customGravity : jl) return jl is
     variable l_velocityProperties : jl;
     variable l_customGravity : jl;
     variable jdisc : jl;

@@ -63,7 +63,7 @@ end function;
 impure function \UserView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, \UserDomNode__new_1\(\UserView__uget_user\(this)));
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, \UserDomNode__new_1\(\UserView__uget_user\(this)));
     if (jexc /= 0) then
         return 0;
     end if;

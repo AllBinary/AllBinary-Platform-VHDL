@@ -74,12 +74,12 @@ begin
     end if;
     return this;
 end function;
-impure function \SequenceAI__m_processAI_1__pO\(this : jl; p_allBinaryLayerManager : jl) return jl is
+impure function \SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager\(this : jl; p_allBinaryLayerManager : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable jdisc : jl;
 begin
     l_allBinaryLayerManager := p_allBinaryLayerManager;
-    jdisc := \jm_processAI_1__hO\(jr_aget(jm_getArtificialIntelligenceInterface_0(this), \SequenceAI__uget_index\(this)), l_allBinaryLayerManager);
+    jdisc := \jm_processAI_1__hO__xAllBinaryLayerManager\(jr_aget(jm_getArtificialIntelligenceInterface_0(this), \SequenceAI__uget_index\(this)), l_allBinaryLayerManager);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -90,7 +90,7 @@ impure function \SequenceAI__m_next_0\(this : jl) return jl is
     variable l_artificialIntelligenceInterface : jl;
     variable l_artificialIntelligenceTransitionInterface : jl;
 begin
-    jdisc := \SequenceAI__uset_index\(this, ji((\SequenceAI__uget_index\(this) + 1)));
+    jdisc := \SequenceAI__uset_index\(this, ji(\SequenceAI__uget_index\(this) + 1));
     l_artificialIntelligenceInterface := jm_getSelectedArtificialIntelligenceInterface_0(this);
     if (jexc /= 0) then
         return 0;

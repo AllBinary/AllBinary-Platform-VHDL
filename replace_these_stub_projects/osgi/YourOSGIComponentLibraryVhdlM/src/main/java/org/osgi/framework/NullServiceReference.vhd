@@ -63,7 +63,7 @@ begin
     return jm_getArrayInstance_0(\StringUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \NullServiceReference__m_compareTo_1__pO\(this : jl; p_o : jl) return jl is
+impure function \NullServiceReference__m_compareTo_1__pO__xAny\(this : jl; p_o : jl) return jl is
     variable l_o : jl;
     variable jdisc : jl;
 begin

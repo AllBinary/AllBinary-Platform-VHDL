@@ -57,7 +57,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_emailConfigurationNode := \DomSearchHelper__s_getNode_2__hSO\(\UserEmailConfigurationData__sget_NAME\, l_childNodeList);
+    l_emailConfigurationNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(\UserEmailConfigurationData__sget_NAME\, l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -69,11 +69,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setUserEmailConfigurationInterface_1__hO\(\UserConfigurationView__uget_userConfigurationInterface\(this), l_userEmailConfigurationInterface);
+    jdisc := \jm_setUserEmailConfigurationInterface_1__hO__xUserEmailConfigurationInterface\(\UserConfigurationView__uget_userConfigurationInterface\(this), l_userEmailConfigurationInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_timeCreatedNode := \DomSearchHelper__s_getNode_2__hSO\(jgetf_TIMECREATED(\EntryData__s_getInstance_0\), l_childNodeList);
+    l_timeCreatedNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(jgetf_TIMECREATED(\EntryData__s_getInstance_0\), l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -85,7 +85,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_timeLastModifiedNode := \DomSearchHelper__s_getNode_2__hSO\(jgetf_LASTMODIFIED(\EntryData__s_getInstance_0\), l_childNodeList);
+    l_timeLastModifiedNode := \DomSearchHelper__s_getNode_2__hSO__xString_NodeList\(jgetf_LASTMODIFIED(\EntryData__s_getInstance_0\), l_childNodeList);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -141,7 +141,7 @@ begin
     return \UserConfigurationView__uget_userConfigurationInterface\(this);
     return 0;
 end function;
-impure function \UserConfigurationView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UserConfigurationView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable l_userEmailConfigurationView : jl;
@@ -158,7 +158,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_userEmailConfigurationView, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_userEmailConfigurationView, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -166,7 +166,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_timeCreatedView, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_timeCreatedView, l_document));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -174,7 +174,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(l_timeLastModifiedView, l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(l_timeLastModifiedView, l_document));
     if (jexc /= 0) then
         return 0;
     end if;

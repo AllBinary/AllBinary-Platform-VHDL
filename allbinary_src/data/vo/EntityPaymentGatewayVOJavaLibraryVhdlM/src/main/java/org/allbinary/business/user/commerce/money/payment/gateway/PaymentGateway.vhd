@@ -41,7 +41,7 @@ begin
         return 0;
     end if;
     jdisc := \PaymentGateway__initFields\(this);
-    jdisc := \jm_getFormData_1__hO\(this, l_hashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -59,7 +59,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentGateway__m_getFormData_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \PaymentGateway__m_getFormData_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable l_stringUtil : jl;
     variable l_empty : jl;
@@ -79,27 +79,27 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PaymentGateway__uset_enable\(this, \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(jgetf_ENABLE(\EntryData__s_getInstance_0\)))));
+    jdisc := \PaymentGateway__uset_enable\(this, \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(jgetf_ENABLE(\EntryData__s_getInstance_0\)))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PaymentGateway__uset_paymentMethod\(this, \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentData__sget_METHOD\))));
+    jdisc := \PaymentGateway__uset_paymentMethod\(this, \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentData__sget_METHOD\))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PaymentGateway__uset_mode\(this, \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentGatewayData__sget_MODE\))));
+    jdisc := \PaymentGateway__uset_mode\(this, \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentGatewayData__sget_MODE\))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PaymentGateway__uset_testProtocol\(this, \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentGatewayData__sget_TESTPROTOCOL\))));
+    jdisc := \PaymentGateway__uset_testProtocol\(this, \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentGatewayData__sget_TESTPROTOCOL\))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PaymentGateway__uset_testServer\(this, \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentGatewayData__sget_TESTSERVER\))));
+    jdisc := \PaymentGateway__uset_testServer\(this, \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentGatewayData__sget_TESTSERVER\))));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \PaymentGateway__uset_testPort\(this, \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentGatewayData__sget_TESTPORT\))));
+    jdisc := \PaymentGateway__uset_testPort\(this, \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashMap, jm_toString_0(\PaymentGatewayData__sget_TESTPORT\))));
     if (jexc /= 0) then
         return 0;
     end if;

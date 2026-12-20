@@ -80,7 +80,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AbFileUploadFactory__m_getFileItemStreamList_1__pO\(this : jl; p_httpServletRequest : jl) return jl is
+impure function \AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest\(this : jl; p_httpServletRequest : jl) return jl is
     variable l_httpServletRequest : jl;
     variable l_fileUpload : jl;
     variable l_iterator : jl;
@@ -97,7 +97,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_iterator := \jm_getItemIterator_1__hO\(l_fileUpload, l_httpServletRequest);
+        l_iterator := \jm_getItemIterator_1__hO__xHttpServletRequest\(l_fileUpload, l_httpServletRequest);
         if (jexc /= 0) then
             exit;
         end if;
@@ -110,15 +110,15 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \HttpFileUploadUtil__s_log_1__hO\(l_fileItemStream);
+            jdisc := \HttpFileUploadUtil__s_log_1__hO__xFileItemStream\(l_fileItemStream);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_fileItem := \AbFileItem__new_3\(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), \jm_getBytes_1__hO\(\FileItemUtil__s_getInstance_0\, l_fileItemStream));
+            l_fileItem := \AbFileItem__new_3\(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), \jm_getBytes_1__hO__xFileItemStream\(\FileItemUtil__s_getInstance_0\, l_fileItemStream));
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_add_1__hO\(l_items, l_fileItem);
+            jdisc := \jm_add_1__hO__xAbFileItem\(l_items, l_fileItem);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -152,7 +152,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbFileUploadFactory__m_getFileItemList_1__pO\(this : jl; p_httpServletRequest : jl) return jl is
+impure function \AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest\(this : jl; p_httpServletRequest : jl) return jl is
     variable l_httpServletRequest : jl;
     variable l_abFileUpload : jl;
     variable l_e : jl;
@@ -165,7 +165,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        return \jm_parseRequest_1__hO\(l_abFileUpload, l_httpServletRequest);
+        return \jm_parseRequest_1__hO__xHttpServletRequest\(l_abFileUpload, l_httpServletRequest);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

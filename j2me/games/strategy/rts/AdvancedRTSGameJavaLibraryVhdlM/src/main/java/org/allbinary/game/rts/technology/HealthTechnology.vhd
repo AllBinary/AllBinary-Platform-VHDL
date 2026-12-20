@@ -113,7 +113,7 @@ impure function \HealthTechnology__m_upgrade_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_unitTechnologySingletonFactory : jl;
 begin
-    jdisc := \HealthTechnology__uset_level\(this, ji((\HealthTechnology__uget_level\(this) + 1)));
+    jdisc := \HealthTechnology__uset_level\(this, ji(\HealthTechnology__uget_level\(this) + 1));
     l_unitTechnologySingletonFactory := \UnitTechnologySingletonFactory__s_getInstance_0\;
     if (jexc /= 0) then
         return 0;

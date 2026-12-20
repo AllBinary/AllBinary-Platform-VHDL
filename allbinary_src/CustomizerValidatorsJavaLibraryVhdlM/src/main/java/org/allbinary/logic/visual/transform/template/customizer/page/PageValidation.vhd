@@ -105,7 +105,7 @@ begin
         return 0;
     end if;
     jdisc := \PageValidation__initFields\(this);
-    jdisc := \jm_getFormData_1__hO\(this, l_hashMap);
+    jdisc := \jm_getFormData_1__hO__xHashMap\(this, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -123,7 +123,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PageValidation__m_getFormData_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \PageValidation__m_getFormData_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable jdisc : jl;
 begin
@@ -215,14 +215,14 @@ begin
     return 0;
     return 0;
 end function;
-impure function \PageValidation__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \PageValidation__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;
     return 0;
     return 0;
 end function;
-impure function \PageValidation__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \PageValidation__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_node : jl;
     variable jdisc : jl;
@@ -232,7 +232,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO\(\PageValidation__uget_title\(this), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_node, \jm_toXmlNode_1__hO__xDocument\(\PageValidation__uget_title\(this), l_document));
     if (jexc /= 0) then
         return 0;
     end if;

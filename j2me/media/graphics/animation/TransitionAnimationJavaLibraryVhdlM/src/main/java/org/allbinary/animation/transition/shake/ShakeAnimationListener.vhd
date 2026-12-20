@@ -63,7 +63,7 @@ impure function \ShakeAnimationListener__m_onLargeShakeEvent_0\(this : jl) retur
 begin
     return 0;
 end function;
-impure function \ShakeAnimationListener__m_onShakeEvent_1__pO\(this : jl; p_shakeEvent : jl) return jl is
+impure function \ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent\(this : jl; p_shakeEvent : jl) return jl is
     variable l_shakeEvent : jl;
 begin
     l_shakeEvent := p_shakeEvent;

@@ -94,14 +94,14 @@ begin
     end if;
     return this;
 end function;
-impure function \UserEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \UserEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_values := p_values;
     loop
-        jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+        jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
         if (jexc /= 0) then
             exit;
         end if;
@@ -133,7 +133,7 @@ begin
     return \jm_getUsersWithRole_1__hU\(this, jgetf_ADMINISTRATOR(\UserRoleFactory__s_getInstance_0\));
     return 0;
 end function;
-impure function \UserEntity__m_getStoreManagers_1__pO\(this : jl; p_storeFrontInterface : jl) return jl is
+impure function \UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface\(this : jl; p_storeFrontInterface : jl) return jl is
     variable l_storeFrontInterface : jl;
     variable l_keysAndValues : jl;
     variable l_usersVector : jl;
@@ -141,7 +141,7 @@ impure function \UserEntity__m_getStoreManagers_1__pO\(this : jl; p_storeFrontIn
     variable l_usersHashMapVector : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N79182 : boolean;
+    variable jfirst_N79284 : boolean;
     variable l_userHashMap : jl;
 begin
     l_storeFrontInterface := p_storeFrontInterface;
@@ -161,7 +161,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_usersHashMapVector := \AbSqlBean__m_getRows_1__hO\(this, l_keysAndValues);
+    l_usersHashMapVector := \AbSqlBean__m_getRows_1__hO__xHashMap\(this, l_keysAndValues);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -170,12 +170,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N79182 := true;
+    jfirst_N79284 := true;
     loop
-        if (not jfirst_N79182) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N79284) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N79182 := false;
+        jfirst_N79284 := false;
         if (not (l_i < l_size)) then
             exit;
         end if;
@@ -184,7 +184,7 @@ begin
             exit;
         end if;
         if (l_userHashMap /= 0) then
-            jdisc := \jm_add_1__hO\(l_usersVector, \User__new_1\(l_userHashMap));
+            jdisc := \jm_add_1__hO__xUser\(l_usersVector, \User__new_1\(l_userHashMap));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -201,7 +201,7 @@ begin
     return \jm_getUsersWithRole_1__hU\(this, jgetf_CUSTOMER(\UserRoleFactory__s_getInstance_0\));
     return 0;
 end function;
-impure function \UserEntity__m_getUsersWithRole_1__pO\(this : jl; p_userRole : jl) return jl is
+impure function \UserEntity__m_getUsersWithRole_1__pO__xUserRole\(this : jl; p_userRole : jl) return jl is
     variable l_userRole : jl;
     variable l_keysAndValues : jl;
     variable l_usersVector : jl;
@@ -209,7 +209,7 @@ impure function \UserEntity__m_getUsersWithRole_1__pO\(this : jl; p_userRole : j
     variable l_usersHashMapVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N79792 : boolean;
+    variable jfirst_N79894 : boolean;
     variable l_userHashMap : jl;
 begin
     l_userRole := p_userRole;
@@ -225,7 +225,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_usersHashMapVector := \AbSqlBean__m_getRows_1__hO\(this, l_keysAndValues);
+    l_usersHashMapVector := \AbSqlBean__m_getRows_1__hO__xHashMap\(this, l_keysAndValues);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -234,12 +234,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N79792 := true;
+    jfirst_N79894 := true;
     loop
-        if (not jfirst_N79792) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N79894) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N79792 := false;
+        jfirst_N79894 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -248,7 +248,7 @@ begin
             exit;
         end if;
         if (l_userHashMap /= 0) then
-            jdisc := \jm_add_1__hO\(l_usersVector, \User__new_1\(l_userHashMap));
+            jdisc := \jm_add_1__hO__xUser\(l_usersVector, \User__new_1\(l_userHashMap));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -260,7 +260,7 @@ begin
     return l_usersVector;
     return 0;
 end function;
-impure function \UserEntity__m_getUsers_1__pO\(this : jl; p_storeFrontInterface : jl) return jl is
+impure function \UserEntity__m_getUsers_1__pO__xStoreFrontInterface\(this : jl; p_storeFrontInterface : jl) return jl is
     variable l_storeFrontInterface : jl;
     variable l_keysAndValues : jl;
     variable l_usersVector : jl;
@@ -268,7 +268,7 @@ impure function \UserEntity__m_getUsers_1__pO\(this : jl; p_storeFrontInterface 
     variable l_usersHashMapVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N80319 : boolean;
+    variable jfirst_N80421 : boolean;
     variable l_userHashMap : jl;
 begin
     l_storeFrontInterface := p_storeFrontInterface;
@@ -284,7 +284,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_usersHashMapVector := \AbSqlBean__m_getRows_1__hO\(this, l_keysAndValues);
+    l_usersHashMapVector := \AbSqlBean__m_getRows_1__hO__xHashMap\(this, l_keysAndValues);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -293,12 +293,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N80319 := true;
+    jfirst_N80421 := true;
     loop
-        if (not jfirst_N80319) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N80421) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N80319 := false;
+        jfirst_N80421 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -307,7 +307,7 @@ begin
             exit;
         end if;
         if (l_userHashMap /= 0) then
-            jdisc := \jm_add_1__hO\(l_usersVector, \User__new_1\(l_userHashMap));
+            jdisc := \jm_add_1__hO__xUser\(l_usersVector, \User__new_1\(l_userHashMap));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -334,12 +334,12 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_userHashMap := \AbSqlBean__m_getRow_1__hO\(this, l_row);
+    l_userHashMap := \AbSqlBean__m_getRow_1__hO__xHashMap\(this, l_row);
     if (jexc /= 0) then
         return 0;
     end if;
     if (l_userHashMap /= 0) then
-        return \CreateUserFactory__s_getInstance_1__hO\(l_userHashMap);
+        return \CreateUserFactory__s_getInstance_1__hO__xHashMap\(l_userHashMap);
     else
         return 0;
     end if;
@@ -512,14 +512,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \UserEntity__m_update_2__pSO\(this : jl; p_userName : jl; p_updatedValues : jl) return jl is
+impure function \UserEntity__m_update_2__pSO__xString_HashMap\(this : jl; p_userName : jl; p_updatedValues : jl) return jl is
     variable l_userName : jl;
     variable l_updatedValues : jl;
     variable jdisc : jl;
 begin
     l_userName := p_userName;
     l_updatedValues := p_updatedValues;
-    jdisc := \AbSqlBean__m_updateWhere_3__hSSO\(this, \UserData__sget_USERNAME\, l_userName, l_updatedValues);
+    jdisc := \AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap\(this, \UserData__sget_USERNAME\, l_userName, l_updatedValues);
     if (jexc /= 0) then
         return 0;
     end if;

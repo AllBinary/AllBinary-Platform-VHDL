@@ -89,25 +89,25 @@ begin
     return jm_size_0(\PathCacheFactory__uget_hashtable\(this));
     return 0;
 end function;
-impure function \PathCacheFactory__m_add_2__pOO\(this : jl; p_pathId : jl; p_list : jl) return jl is
+impure function \PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList\(this : jl; p_pathId : jl; p_list : jl) return jl is
     variable l_pathId : jl;
     variable l_list : jl;
     variable jdisc : jl;
 begin
     l_pathId := p_pathId;
     l_list := p_list;
-    jdisc := \jm_put_2__hOO\(\PathCacheFactory__uget_hashtable\(this), l_pathId, l_list);
+    jdisc := \jm_put_2__hOO__xInteger_BasicArrayList\(\PathCacheFactory__uget_hashtable\(this), l_pathId, l_list);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PathCacheFactory__m_remove_1__pO\(this : jl; p_pathId : jl) return jl is
+impure function \PathCacheFactory__m_remove_1__pO__xInteger\(this : jl; p_pathId : jl) return jl is
     variable l_pathId : jl;
     variable jdisc : jl;
 begin
     l_pathId := p_pathId;
-    jdisc := \jm_remove_1__hO\(\PathCacheFactory__uget_hashtable\(this), l_pathId);
+    jdisc := \jm_remove_1__hO__xInteger\(\PathCacheFactory__uget_hashtable\(this), l_pathId);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -128,12 +128,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \PathCacheFactory__m_getOrCreate_1__pO\(this : jl; p_pathIdInteger : jl) return jl is
+impure function \PathCacheFactory__m_getOrCreate_1__pO__xInteger\(this : jl; p_pathIdInteger : jl) return jl is
     variable l_pathIdInteger : jl;
     variable l_listCanBeNull : jl;
 begin
     l_pathIdInteger := p_pathIdInteger;
-    l_listCanBeNull := \jm_get_1__hO\(\PathCacheFactory__uget_hashtable\(this), l_pathIdInteger);
+    l_listCanBeNull := \jm_get_1__hO__xInteger\(\PathCacheFactory__uget_hashtable\(this), l_pathIdInteger);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -104,7 +104,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InventoryUploadMediaUtil__m_saveFiles_3__pASO\(this : jl; p_byteArray : jl; p_fileName : jl; p_mediaData : jl) return jl is
+impure function \InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData\(this : jl; p_byteArray : jl; p_fileName : jl; p_mediaData : jl) return jl is
     variable l_byteArray : jl;
     variable l_fileName : jl;
     variable l_mediaData : jl;
@@ -207,7 +207,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_write_2__hOO\(l_fileUtil, \ByteArrayInputStream__new_1\(l_byteArray), l_originalImageFile);
+    jdisc := \jm_write_2__hOO__xByteArrayInputStream_AbFile\(l_fileUtil, \ByteArrayInputStream__new_1\(l_byteArray), l_originalImageFile);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -299,20 +299,20 @@ begin
                     return 0;
                 end if;
             end if;
-            jdisc := \jm_saveImageFile_6__hOSSOII\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getSmallImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_mediaData, \InventoryUploadMediaUtil__uget_SMALLWIDTH\(this), \InventoryUploadMediaUtil__uget_SMALLHEIGHT\(this));
+            jdisc := \jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getSmallImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_mediaData, \InventoryUploadMediaUtil__uget_SMALLWIDTH\(this), \InventoryUploadMediaUtil__uget_SMALLHEIGHT\(this));
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_saveImageFile_6__hOSSOII\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getMediumImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_mediaData, \InventoryUploadMediaUtil__uget_MEDIUMWIDTH\(this), \InventoryUploadMediaUtil__uget_MEDIUMHEIGHT\(this));
+            jdisc := \jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getMediumImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_mediaData, \InventoryUploadMediaUtil__uget_MEDIUMWIDTH\(this), \InventoryUploadMediaUtil__uget_MEDIUMHEIGHT\(this));
             if (jexc /= 0) then
                 return 0;
             end if;
-            jdisc := \jm_saveImageFile_6__hOSSOII\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getLargeImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_mediaData, \InventoryUploadMediaUtil__uget_LARGEWIDTH\(this), \InventoryUploadMediaUtil__uget_LARGEHEIGHT\(this));
+            jdisc := \jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getLargeImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_mediaData, \InventoryUploadMediaUtil__uget_LARGEWIDTH\(this), \InventoryUploadMediaUtil__uget_LARGEHEIGHT\(this));
             if (jexc /= 0) then
                 return 0;
             end if;
         else
-            l_isConvertable := \jm_isConvertableTo_1__hO\(l_mediaData, l_defaultMediaData);
+            l_isConvertable := \jm_isConvertableTo_1__hO__xMediaData\(l_mediaData, l_defaultMediaData);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -357,15 +357,15 @@ begin
                         return 0;
                     end if;
                 end if;
-                jdisc := \jm_saveImageFile_6__hOSSOII\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getSmallImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_defaultMediaData, \InventoryUploadMediaUtil__uget_SMALLWIDTH\(this), \InventoryUploadMediaUtil__uget_SMALLHEIGHT\(this));
+                jdisc := \jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getSmallImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_defaultMediaData, \InventoryUploadMediaUtil__uget_SMALLWIDTH\(this), \InventoryUploadMediaUtil__uget_SMALLHEIGHT\(this));
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                jdisc := \jm_saveImageFile_6__hOSSOII\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getMediumImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_defaultMediaData, \InventoryUploadMediaUtil__uget_MEDIUMWIDTH\(this), \InventoryUploadMediaUtil__uget_MEDIUMHEIGHT\(this));
+                jdisc := \jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getMediumImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_defaultMediaData, \InventoryUploadMediaUtil__uget_MEDIUMWIDTH\(this), \InventoryUploadMediaUtil__uget_MEDIUMHEIGHT\(this));
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                jdisc := \jm_saveImageFile_6__hOSSOII\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getLargeImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_defaultMediaData, \InventoryUploadMediaUtil__uget_LARGEWIDTH\(this), \InventoryUploadMediaUtil__uget_LARGEHEIGHT\(this));
+                jdisc := \jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int\(\InventoryUploadMediaUtil__uget_mediaUtil\(this), l_originalImageFile, jm_getLargeImage_0(\InventoryUploadMediaUtil__uget_itemInterface\(this)), l_fullPath, l_defaultMediaData, \InventoryUploadMediaUtil__uget_LARGEWIDTH\(this), \InventoryUploadMediaUtil__uget_LARGEHEIGHT\(this));
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -378,7 +378,7 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                jdisc := \jm_write_2__hOO\(l_fileUtil, \ByteArrayInputStream__new_1\(l_byteArray), l_smallImageFile);
+                jdisc := \jm_write_2__hOO__xByteArrayInputStream_AbFile\(l_fileUtil, \ByteArrayInputStream__new_1\(l_byteArray), l_smallImageFile);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -390,7 +390,7 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                jdisc := \jm_write_2__hOO\(l_fileUtil, \ByteArrayInputStream__new_1\(l_byteArray), l_mediumImageFile);
+                jdisc := \jm_write_2__hOO__xByteArrayInputStream_AbFile\(l_fileUtil, \ByteArrayInputStream__new_1\(l_byteArray), l_mediumImageFile);
                 if (jexc /= 0) then
                     return 0;
                 end if;
@@ -402,7 +402,7 @@ begin
                 if (jexc /= 0) then
                     return 0;
                 end if;
-                jdisc := \jm_write_2__hOO\(l_fileUtil, \ByteArrayInputStream__new_1\(l_byteArray), l_largeImageFile);
+                jdisc := \jm_write_2__hOO__xByteArrayInputStream_AbFile\(l_fileUtil, \ByteArrayInputStream__new_1\(l_byteArray), l_largeImageFile);
                 if (jexc /= 0) then
                     return 0;
                 end if;

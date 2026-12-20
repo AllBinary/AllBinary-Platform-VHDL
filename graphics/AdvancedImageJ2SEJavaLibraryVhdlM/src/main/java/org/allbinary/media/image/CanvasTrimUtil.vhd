@@ -83,7 +83,7 @@ begin
     return \CanvasTrimUtil__sget_instance\;
     return 0;
 end function;
-impure function \CanvasTrimUtil__m_process_6__pOIIIIO\(this : jl; p_imageProcessorInput : jl; p_cutCanvasFromLeftReduction : jl; p_cutCanvasFromTopReduction : jl; p_cutCanvasFromRightReduction : jl; p_cutCanvasFromBottomReduction : jl; p_visitor : jl) return jl is
+impure function \CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor\(this : jl; p_imageProcessorInput : jl; p_cutCanvasFromLeftReduction : jl; p_cutCanvasFromTopReduction : jl; p_cutCanvasFromRightReduction : jl; p_cutCanvasFromBottomReduction : jl; p_visitor : jl) return jl is
     variable l_imageProcessorInput : jl;
     variable l_cutCanvasFromLeftReduction : jl;
     variable l_cutCanvasFromTopReduction : jl;
@@ -118,7 +118,7 @@ begin
     jfirst_N67711 := true;
     loop
         if (not jfirst_N67711) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67711 := false;
         if (not (l_index < l_size)) then

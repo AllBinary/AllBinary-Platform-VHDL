@@ -107,14 +107,14 @@ begin
     return \GameFeatureChoiceGroups__uget_hashtable\(this);
     return 0;
 end function;
-impure function \GameFeatureChoiceGroups__m_add_2__pSO\(this : jl; p_name : jl; p_list : jl) return jl is
+impure function \GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList\(this : jl; p_name : jl; p_list : jl) return jl is
     variable l_name : jl;
     variable l_list : jl;
     variable jdisc : jl;
 begin
     l_name := p_name;
     l_list := p_list;
-    jdisc := \jm_put_2__hSO\(\GameFeatureChoiceGroups__uget_hashtable\(this), l_name, l_list);
+    jdisc := \jm_put_2__hSO__xString_BasicArrayList\(\GameFeatureChoiceGroups__uget_hashtable\(this), l_name, l_list);
     if (jexc /= 0) then
         return 0;
     end if;

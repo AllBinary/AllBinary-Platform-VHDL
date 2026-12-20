@@ -79,7 +79,7 @@ begin
     return \OrderProcessorUtil__sget_instance\;
     return 0;
 end function;
-impure function \OrderProcessorUtil__m_process_2__pSO\(this : jl; p_userName : jl; p_order : jl) return jl is
+impure function \OrderProcessorUtil__m_process_2__pSO__xString_Order\(this : jl; p_userName : jl; p_order : jl) return jl is
     variable l_userName : jl;
     variable l_order : jl;
     variable l_orderItems : jl;

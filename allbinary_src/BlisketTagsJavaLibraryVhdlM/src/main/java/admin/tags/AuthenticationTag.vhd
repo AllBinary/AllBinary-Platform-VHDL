@@ -97,7 +97,7 @@ begin
     jdisc := \AuthenticationTag__uset_newPassword\(this, l_value);
     return 0;
 end function;
-impure function \AuthenticationTag__m_setRoles_1__pO\(this : jl; p_values : jl) return jl is
+impure function \AuthenticationTag__m_setRoles_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
 begin
@@ -332,12 +332,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_method := \jm_getMethod_2__hSA\(l_addressHelperClass, jr_str("isRoleValid"), l_methodParams);
+        l_method := \jm_getMethod_2__hSA__xString_ClassA\(l_addressHelperClass, jr_str("isRoleValid"), l_methodParams);
         if (jexc /= 0) then
             exit;
         end if;
         l_methodArgs := jr_arrayOf(jl_vec'(\AuthenticationTag__uget_userName\(this), \AuthenticationTag__uget_password\(this), \AuthenticationTag__uget_roles\(this)));
-        l_resultBoolean := \jm_invoke_2__hOA\(l_method, l_anyType, l_methodArgs);
+        l_resultBoolean := \jm_invoke_2__hOA__xAny_AnyA\(l_method, l_anyType, l_methodArgs);
         if (jexc /= 0) then
             exit;
         end if;
@@ -496,12 +496,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_method := \jm_getMethod_2__hSA\(l_addressHelperClass, jr_str("isAuthenticationSessionValid"), l_methodParams);
+        l_method := \jm_getMethod_2__hSA__xString_ClassA\(l_addressHelperClass, jr_str("isAuthenticationSessionValid"), l_methodParams);
         if (jexc /= 0) then
             exit;
         end if;
         l_methodArgs := jr_arrayOf(jl_vec'(0 => \AuthenticationTag__uget_roles\(this)));
-        l_resultBoolean := \jm_invoke_2__hOA\(l_method, l_anyType, l_methodArgs);
+        l_resultBoolean := \jm_invoke_2__hOA__xAny_AnyA\(l_method, l_anyType, l_methodArgs);
         if (jexc /= 0) then
             exit;
         end if;
@@ -554,12 +554,12 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_method := \jm_getMethod_2__hSA\(l_helperClass, jr_str("processIfNewLogin"), l_methodParams);
+        l_method := \jm_getMethod_2__hSA__xString_ClassA\(l_helperClass, jr_str("processIfNewLogin"), l_methodParams);
         if (jexc /= 0) then
             exit;
         end if;
         l_methodArgs := jr_arrayOf(jl_vec'(\AuthenticationTag__uget_userName\(this), \AuthenticationTag__uget_password\(this)));
-        l_resultBoolean := \jm_invoke_2__hOA\(l_method, l_anyType, l_methodArgs);
+        l_resultBoolean := \jm_invoke_2__hOA__xAny_AnyA\(l_method, l_anyType, l_methodArgs);
         if (jexc /= 0) then
             exit;
         end if;
@@ -759,7 +759,7 @@ begin
                         end if;
                     end if;
                 end if;
-                if (((((\AuthenticationTag__uget_userName\(this) = 0) or (\jm_compareTo_1__hS\(\AuthenticationTag__uget_userName\(this), jgetf_EMPTY_STRING(l_stringUtil)) = 0)) and ((\AuthenticationTag__uget_password\(this) = 0) or (\jm_compareTo_1__hS\(\AuthenticationTag__uget_password\(this), jgetf_EMPTY_STRING(l_stringUtil)) = 0))) and (\AuthenticationTag__uget_roles\(this) /= 0)) and jt(jm_isAuthenticationSessionValid_0(this))) then
+                if ((((((\AuthenticationTag__uget_userName\(this) = 0) or (\jm_compareTo_1__hS\(\AuthenticationTag__uget_userName\(this), jgetf_EMPTY_STRING(l_stringUtil)) = 0))) and (((\AuthenticationTag__uget_password\(this) = 0) or (\jm_compareTo_1__hS\(\AuthenticationTag__uget_password\(this), jgetf_EMPTY_STRING(l_stringUtil)) = 0)))) and (\AuthenticationTag__uget_roles\(this) /= 0)) and jt(jm_isAuthenticationSessionValid_0(this))) then
                     if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_JSPTAG(\LogConfigTypeFactory__s_getInstance_0\))) then
                         jdisc := \jm_putF_3__hSOS\(\AuthenticationTag__uget_logUtil\(this), jr_str("Authenticated session is valid"), this, jgetf_DO_START_TAG(\AuthenticationTag__uget_tagStrings\(this)));
                         if (jexc /= 0) then

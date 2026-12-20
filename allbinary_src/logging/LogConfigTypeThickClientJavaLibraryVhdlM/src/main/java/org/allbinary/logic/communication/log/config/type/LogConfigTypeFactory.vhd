@@ -98,7 +98,7 @@ begin
         return 0;
     end if;
     jdisc := \LogConfigTypeFactory__initFields\(this);
-    jdisc := \jm_add_1__hO\(\LogConfigTypes__sget_LOGGING\, \LogConfigTypeFactory__uget_OS\(this));
+    jdisc := \jm_add_1__hO__xLogConfigType\(\LogConfigTypes__sget_LOGGING\, \LogConfigTypeFactory__uget_OS\(this));
     if (jexc /= 0) then
         return 0;
     end if;

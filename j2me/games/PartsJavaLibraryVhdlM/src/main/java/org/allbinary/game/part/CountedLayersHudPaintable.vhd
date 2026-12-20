@@ -92,7 +92,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CountedLayersHudPaintable__m_updateMeasurement_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -123,7 +123,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CountedLayersHudPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CountedLayersHudPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
     variable l_lastWidth : jl;
@@ -136,10 +136,10 @@ impure function \CountedLayersHudPaintable__m_paint_1__pO\(this : jl; p_graphics
     variable l_layerInterface : jl;
     variable l_charArray : jl;
     variable l_index : jl;
-    variable jfirst_N73070 : boolean;
+    variable jfirst_N73085 : boolean;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_process_1__hO\(\CountedLayersHudPaintable__uget_myFontProcessor\(this), l_graphics);
+    jdisc := \jm_process_1__hO__xGraphics\(\CountedLayersHudPaintable__uget_myFontProcessor\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -156,12 +156,12 @@ begin
     l_layerInterface := 0;
     l_charArray := 0;
     l_index := \CountedLayersHudPaintable__uget_startIndex\(this);
-    jfirst_N73070 := true;
+    jfirst_N73085 := true;
     loop
-        if (not jfirst_N73070) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73085) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73070 := false;
+        jfirst_N73085 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -183,7 +183,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_paint_1__hO\(l_layerInterface, l_graphics);
+            jdisc := \jm_paint_1__hO__xGraphics\(l_layerInterface, l_graphics);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -191,7 +191,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_paint_1__hO\(l_countedLayerInterfaceFactory, l_graphics);
+            jdisc := \jm_paint_1__hO__xGraphics\(l_countedLayerInterfaceFactory, l_graphics);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -199,11 +199,11 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_drawChars_6__hAIIIII\(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0);
+            jdisc := \jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int\(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0);
             if (jexc /= 0) then
                 exit;
             end if;
-            l_count := ji((l_count + 1));
+            l_count := ji(l_count + 1);
         end if;
     end loop;
     if (jexc /= 0) then
@@ -221,7 +221,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \CountedLayersHudPaintable__m_paintThreed_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

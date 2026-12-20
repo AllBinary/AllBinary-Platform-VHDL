@@ -58,7 +58,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PaymentGatewayInterfaceFactory__m_getInstance_1__pO\(this : jl; p_httpServletRequest : jl) return jl is
+impure function \PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest\(this : jl; p_httpServletRequest : jl) return jl is
     variable l_httpServletRequest : jl;
     variable l_commonStrings : jl;
     variable jdisc : jl;
@@ -98,7 +98,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PaymentGatewayInterfaceFactory__m_getInstance_1__pO\(this : jl; p_paymentType : jl) return jl is
+impure function \PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType\(this : jl; p_paymentType : jl) return jl is
     variable l_paymentType : jl;
     variable l_hashMap : jl;
     variable jdisc : jl;
@@ -112,10 +112,10 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_getInstance_1__hO\(this, l_hashMap);
+    return \jm_getInstance_1__hO__xHashMap\(this, l_hashMap);
     return 0;
 end function;
-impure function \PaymentGatewayInterfaceFactory__m_getInstance_1__pO\(this : jl; p_hashMap : jl) return jl is
+impure function \PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap\(this : jl; p_hashMap : jl) return jl is
     variable l_hashMap : jl;
     variable l_commonStrings : jl;
     variable l_gatewayName : jl;
@@ -148,7 +148,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        return \jm_getInstance_1__hO\(l_paymentGatewayInterfaceFactoryInterface, l_hashMap);
+        return \jm_getInstance_1__hO__xHashMap\(l_paymentGatewayInterfaceFactoryInterface, l_hashMap);
         exit;
     end loop;
     if ((jexc /= 0) and (jr_catch(jcid_Exception))) then

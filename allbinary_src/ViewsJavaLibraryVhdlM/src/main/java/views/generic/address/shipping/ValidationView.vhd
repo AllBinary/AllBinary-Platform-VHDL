@@ -59,7 +59,7 @@ impure function \ValidationView__m_isValid_0\(this : jl) return jl is
     variable jdisc : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72273 : boolean;
+    variable jfirst_N73401 : boolean;
     variable l_streetAddress : jl;
 begin
     l_billingAddressesEntity := \ShippingAddressesEntity__new_1\(jm_getUserName_0(jm_getWeblisketSession_0(this)));
@@ -78,12 +78,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N72273 := true;
+    jfirst_N73401 := true;
     loop
-        if (not jfirst_N72273) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73401) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N72273 := false;
+        jfirst_N73401 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -92,7 +92,7 @@ begin
             exit;
         end if;
         if (jm_isValid_0(l_streetAddress) = 0) then
-            jdisc := \jm_remove_1__hO\(\ValidationView__uget_streetAddressList\(this), l_streetAddress);
+            jdisc := \jm_remove_1__hO__xStreetAddress\(\ValidationView__uget_streetAddressList\(this), l_streetAddress);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -117,7 +117,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \ValidationView__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \ValidationView__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

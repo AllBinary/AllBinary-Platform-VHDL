@@ -80,38 +80,38 @@ begin
     end if;
     return this;
 end function;
-impure function \SubDirectory__m_search_2__pOO\(this : jl; p_fileFilter : jl; p_file : jl) return jl is
+impure function \SubDirectory__m_search_2__pOO__xFileFilter_AbFile\(this : jl; p_fileFilter : jl; p_file : jl) return jl is
     variable l_fileFilter : jl;
     variable l_file : jl;
 begin
     l_fileFilter := p_fileFilter;
     l_file := p_file;
-    return \jm_search_3__hOOZ\(\SubDirectory__uget_directory\(this), l_fileFilter, l_file, 1);
+    return \jm_search_3__hOOZ__xFileFilter_AbFile_boolean\(\SubDirectory__uget_directory\(this), l_fileFilter, l_file, 1);
     return 0;
 end function;
-impure function \SubDirectory__m_search_1__pO\(this : jl; p_file : jl) return jl is
+impure function \SubDirectory__m_search_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
 begin
     l_file := p_file;
-    return \jm_search_2__hOZ\(\SubDirectory__uget_directory\(this), l_file, 1);
+    return \jm_search_2__hOZ__xAbFile_boolean\(\SubDirectory__uget_directory\(this), l_file, 1);
     return 0;
 end function;
-impure function \SubDirectory__m_search_2__pSO\(this : jl; p_searchValue : jl; p_file : jl) return jl is
+impure function \SubDirectory__m_search_2__pSO__xString_AbFile\(this : jl; p_searchValue : jl; p_file : jl) return jl is
     variable l_searchValue : jl;
     variable l_file : jl;
 begin
     l_searchValue := p_searchValue;
     l_file := p_file;
-    return \jm_search_3__hSOZ\(\SubDirectory__uget_directory\(this), l_searchValue, l_file, 1);
+    return \jm_search_3__hSOZ__xString_AbFile_boolean\(\SubDirectory__uget_directory\(this), l_searchValue, l_file, 1);
     return 0;
 end function;
-impure function \SubDirectory__m_search_2__pIO\(this : jl; p_level : jl; p_file : jl) return jl is
+impure function \SubDirectory__m_search_2__pIO__xint_AbFile\(this : jl; p_level : jl; p_file : jl) return jl is
     variable l_level : jl;
     variable l_file : jl;
 begin
     l_level := p_level;
     l_file := p_file;
-    return \jm_search_3__hIOZ\(\SubDirectory__uget_directory\(this), l_level, l_file, 1);
+    return \jm_search_3__hIOZ__xint_AbFile_boolean\(\SubDirectory__uget_directory\(this), l_level, l_file, 1);
     return 0;
 end function;
 impure function \SubDirectory__s_toString_1__pO\(p_files : jl) return jl is
@@ -142,7 +142,7 @@ begin
     jfirst_N68567 := true;
     loop
         if (not jfirst_N68567) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68567 := false;
         if (not (l_index < l_size)) then

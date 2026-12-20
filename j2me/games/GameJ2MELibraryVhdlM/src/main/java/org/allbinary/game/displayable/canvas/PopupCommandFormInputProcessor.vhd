@@ -69,12 +69,12 @@ begin
     return \CommandFormInputProcessor__m_processInput_1__hI\(this, l_key);
     return 0;
 end function;
-impure function \PopupCommandFormInputProcessor__m_processMotionInput_1__pO\(this : jl; p_motionGestureEvent : jl) return jl is
+impure function \PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent\(this : jl; p_motionGestureEvent : jl) return jl is
     variable l_motionGestureEvent : jl;
     variable jdisc : jl;
 begin
     l_motionGestureEvent := p_motionGestureEvent;
-    jdisc := \CommandFormInputProcessor__m_processMotionInput_1__hO\(this, l_motionGestureEvent);
+    jdisc := \CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent\(this, l_motionGestureEvent);
     if (jexc /= 0) then
         return 0;
     end if;

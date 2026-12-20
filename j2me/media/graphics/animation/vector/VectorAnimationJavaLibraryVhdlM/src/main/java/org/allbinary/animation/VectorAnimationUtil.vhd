@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI\(this : jl; p_vector : jl; p_pointsPerFrame : jl) return jl is
+impure function \VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int\(this : jl; p_vector : jl; p_pointsPerFrame : jl) return jl is
     variable l_vector : jl;
     variable l_pointsPerFrame : jl;
     variable l_size : jl;
@@ -103,7 +103,7 @@ begin
     jfirst_N66680 := true;
     loop
         if (not jfirst_N66680) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66680 := false;
         if (not (l_index < l_size)) then
@@ -113,7 +113,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_framePoints := \jm_toFrameArrayFromPointBasicArrayList_1__hO\(this, l_nextBasicArrayList);
+        l_framePoints := \jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList\(this, l_nextBasicArrayList);
         if (jexc /= 0) then
             exit;
         end if;
@@ -121,7 +121,7 @@ begin
         jfirst_N66784 := true;
         loop
             if (not jfirst_N66784) then
-                l_pointIndex := ji((l_pointIndex + 1));
+                l_pointIndex := ji(l_pointIndex + 1);
             end if;
             jfirst_N66784 := false;
             if (not (l_pointIndex < jr_alen(l_framePoints))) then
@@ -146,7 +146,7 @@ begin
     return l_points;
     return 0;
 end function;
-impure function \VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO\(this : jl; p_vector : jl) return jl is
+impure function \VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList\(this : jl; p_vector : jl) return jl is
     variable l_vector : jl;
     variable l_size : jl;
     variable l_points : jl;
@@ -173,7 +173,7 @@ begin
     jfirst_N67376 := true;
     loop
         if (not jfirst_N67376) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67376 := false;
         if (not (l_index < l_size)) then
@@ -183,7 +183,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_framePoints := \jm_toFrameArrayFromPointBasicArrayList_1__hO\(this, l_nextBasicArrayList);
+        l_framePoints := \jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList\(this, l_nextBasicArrayList);
         if (jexc /= 0) then
             exit;
         end if;
@@ -195,7 +195,7 @@ begin
         jfirst_N67548 := true;
         loop
             if (not jfirst_N67548) then
-                l_pointIndex := ji((l_pointIndex + 1));
+                l_pointIndex := ji(l_pointIndex + 1);
             end if;
             jfirst_N67548 := false;
             if (not (l_pointIndex < jr_alen(l_framePoints))) then
@@ -220,7 +220,7 @@ begin
     return l_points;
     return 0;
 end function;
-impure function \VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO\(this : jl; p_list : jl) return jl is
+impure function \VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_points : jl;
     variable l_size : jl;
@@ -242,7 +242,7 @@ begin
     jfirst_N68045 := true;
     loop
         if (not jfirst_N68045) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68045 := false;
         if (not (l_index < l_size)) then

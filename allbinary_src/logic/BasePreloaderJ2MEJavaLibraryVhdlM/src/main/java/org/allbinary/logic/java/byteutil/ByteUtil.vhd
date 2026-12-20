@@ -74,7 +74,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ByteUtil__m_xor_2__pAI\(this : jl; p_array : jl; p_mask : jl) return jl is
+impure function \ByteUtil__m_xor_2__pAI__xbyteA_byte\(this : jl; p_array : jl; p_mask : jl) return jl is
     variable l_array : jl;
     variable l_mask : jl;
     variable l_bytes : jl;
@@ -97,11 +97,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := jr_aset(l_bytes, l_index, jr_i8(((jr_bxor(l_currentByte, l_mask)))));
+        jdisc := jr_aset(l_bytes, l_index, jr_i8((jr_bxor(l_currentByte, l_mask))));
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -109,7 +109,7 @@ begin
     return l_bytes;
     return 0;
 end function;
-impure function \ByteUtil__m_not_1__pA\(this : jl; p_array : jl) return jl is
+impure function \ByteUtil__m_not_1__pA__xbyteA\(this : jl; p_array : jl) return jl is
     variable l_array : jl;
     variable l_bytes : jl;
     variable l_size : jl;
@@ -124,11 +124,11 @@ begin
     l_size := jr_alen(l_array);
     l_index := 0;
     while (l_index < l_size) loop
-        jdisc := jr_aset(l_bytes, l_index, jr_i8((jr_bnot(jr_aget(l_array, l_index)))));
+        jdisc := jr_aset(l_bytes, l_index, jr_i8(jr_bnot(jr_aget(l_array, l_index))));
         if (jexc /= 0) then
             exit;
         end if;
-        l_index := ji((l_index + 1));
+        l_index := ji(l_index + 1);
     end loop;
     if (jexc /= 0) then
         return 0;
@@ -136,7 +136,7 @@ begin
     return l_bytes;
     return 0;
 end function;
-impure function \ByteUtil__m_xorByte_2__pAI\(this : jl; p_array : jl; p_index : jl) return jl is
+impure function \ByteUtil__m_xorByte_2__pAI__xbyteA_int\(this : jl; p_array : jl; p_index : jl) return jl is
     variable l_array : jl;
     variable l_index : jl;
     variable l_mask : jl;
@@ -166,12 +166,12 @@ begin
         l_mask := 64;
     end if;
     if (l_index = 7) then
-        l_mask := jr_i8(((-127)));
+        l_mask := jr_i8((-127));
     end if;
-    return \jm_xor_2__hAI\(this, l_array, l_mask);
+    return \jm_xor_2__hAI__xbyteA_byte\(this, l_array, l_mask);
     return 0;
 end function;
-impure function \ByteUtil__m_compare_2__pAA\(this : jl; p_newByteArray : jl; p_oldByteArray : jl) return jl is
+impure function \ByteUtil__m_compare_2__pAA__xbyteA_byteA\(this : jl; p_newByteArray : jl; p_oldByteArray : jl) return jl is
     variable l_newByteArray : jl;
     variable l_oldByteArray : jl;
     variable l_size : jl;
@@ -189,7 +189,7 @@ begin
     jfirst_N67088 := true;
     loop
         if (not jfirst_N67088) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67088 := false;
         if (not (l_index < l_size)) then
@@ -205,7 +205,7 @@ begin
     return 1;
     return 0;
 end function;
-impure function \ByteUtil__m_compareWithStats_4__pAIAA\(this : jl; p_newByteArray : jl; p_newSize : jl; p_oldByteArray : jl; p_stats : jl) return jl is
+impure function \ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA\(this : jl; p_newByteArray : jl; p_newSize : jl; p_oldByteArray : jl; p_stats : jl) return jl is
     variable l_newByteArray : jl;
     variable l_newSize : jl;
     variable l_oldByteArray : jl;
@@ -220,7 +220,7 @@ begin
     l_oldByteArray := p_oldByteArray;
     l_stats := p_stats;
     if (l_newSize /= jr_alen(l_oldByteArray)) then
-        jdisc := jr_aset(l_stats, 0, ((-1)));
+        jdisc := jr_aset(l_stats, 0, (-1));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -248,7 +248,7 @@ begin
     jfirst_N67576 := true;
     loop
         if (not jfirst_N67576) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67576 := false;
         if (not (l_index < l_size)) then
@@ -257,7 +257,7 @@ begin
         if (jr_aget(l_newByteArray, l_index) /= jr_aget(l_oldByteArray, l_index)) then
             return 0;
         end if;
-        jdisc := jr_aset(l_stats, 1, ji((jr_aget(l_stats, 1) + 1)));
+        jdisc := jr_aset(l_stats, 1, ji(jr_aget(l_stats, 1) + 1));
         if (jexc /= 0) then
             exit;
         end if;

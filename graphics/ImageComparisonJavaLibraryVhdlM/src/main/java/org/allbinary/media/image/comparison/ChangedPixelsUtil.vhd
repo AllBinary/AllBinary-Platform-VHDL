@@ -165,13 +165,13 @@ begin
     jfirst_N68472 := true;
     loop
         if (not jfirst_N68472) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68472 := false;
         if (not (l_index < jr_alen(l_bufferedImageCacheables))) then
             exit;
         end if;
-        l_bufferedImageCacheable := \jm_remove_1__hO\(l_poolInterface, l_bufferedImageInfo);
+        l_bufferedImageCacheable := \jm_remove_1__hO__xBufferedImageInfo\(l_poolInterface, l_bufferedImageInfo);
         if (jexc /= 0) then
             exit;
         end if;
@@ -199,7 +199,7 @@ begin
     jfirst_N68912 := true;
     loop
         if (not jfirst_N68912) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N68912 := false;
         if (not (l_index < l_size)) then

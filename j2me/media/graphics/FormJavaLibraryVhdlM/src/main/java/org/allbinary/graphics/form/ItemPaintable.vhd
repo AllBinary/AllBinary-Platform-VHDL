@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ItemPaintable__m_paint_4__pOIII\(this : jl; p_graphics : jl; p_currentIndex : jl; p_x : jl; p_y : jl) return jl is
+impure function \ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_currentIndex : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_currentIndex : jl;
     variable l_x : jl;

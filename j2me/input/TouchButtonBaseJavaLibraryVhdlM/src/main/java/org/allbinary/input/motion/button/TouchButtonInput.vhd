@@ -83,7 +83,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TouchButtonInput__m_update_1__pO\(this : jl; p_inputToGameKeyMapping : jl) return jl is
+impure function \TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping\(this : jl; p_inputToGameKeyMapping : jl) return jl is
     variable l_inputToGameKeyMapping : jl;
     variable l_gameKey : jl;
     variable jdisc : jl;

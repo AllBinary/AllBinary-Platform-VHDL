@@ -43,7 +43,7 @@ begin
     end if;
     return this;
 end function;
-impure function \TerrainEventListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -54,7 +54,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \TerrainEventListener__m_onTerrainEvent_1__pO\(this : jl; p_terrainEvent : jl) return jl is
+impure function \TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent\(this : jl; p_terrainEvent : jl) return jl is
     variable l_terrainEvent : jl;
     variable jdisc : jl;
 begin
@@ -63,7 +63,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_add_1__hO\(\TerrainEventListener__uget_list\(this), l_terrainEvent);
+    jdisc := \jm_add_1__hO__xTerrainEvent\(\TerrainEventListener__uget_list\(this), l_terrainEvent);
     if (jexc /= 0) then
         return 0;
     end if;

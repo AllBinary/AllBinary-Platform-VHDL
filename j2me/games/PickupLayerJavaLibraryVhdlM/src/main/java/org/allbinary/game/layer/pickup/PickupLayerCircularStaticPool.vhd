@@ -74,7 +74,7 @@ begin
     return \PickupLayerCircularStaticPool__sget_SINGLETON\;
     return 0;
 end function;
-impure function \PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII\(this : jl; p_pickedUpLayerInterfaceFactoryInterface : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
+impure function \PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int\(this : jl; p_pickedUpLayerInterfaceFactoryInterface : jl; p_x : jl; p_y : jl; p_z : jl) return jl is
     variable l_pickedUpLayerInterfaceFactoryInterface : jl;
     variable l_x : jl;
     variable l_y : jl;

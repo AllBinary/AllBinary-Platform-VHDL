@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \CollisionHelper__m_isCollidable_1__pO\(this : jl; p_layerInterface : jl) return jl is
+impure function \CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer\(this : jl; p_layerInterface : jl) return jl is
     variable l_layerInterface : jl;
 begin
     l_layerInterface := p_layerInterface;
@@ -68,7 +68,7 @@ begin
     return \CollisionHelper__uget_sourceLayerInterface\(this);
     return 0;
 end function;
-impure function \CollisionHelper__m_setOwnerLayerInterface_1__pO\(this : jl; p_sourceLayerInterface : jl) return jl is
+impure function \CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer\(this : jl; p_sourceLayerInterface : jl) return jl is
     variable l_sourceLayerInterface : jl;
     variable jdisc : jl;
 begin

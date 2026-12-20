@@ -72,7 +72,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HtmlLengthInput__m_setMaxLength_1__pO\(this : jl; p_length : jl) return jl is
+impure function \HtmlLengthInput__m_setMaxLength_1__pO__xInteger\(this : jl; p_length : jl) return jl is
     variable l_length : jl;
     variable jdisc : jl;
 begin
@@ -81,13 +81,13 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \HtmlLengthInput__u_addAttribute_2__hSI\(this, \HtmlLengthInput__uget_MAXLENGTH\(this), jr_alen(this));
+    jdisc := \HtmlLengthInput__u_addAttribute_2__hSI\(this, \HtmlLengthInput__uget_MAXLENGTH\(this), \HtmlLengthInput__uget_length\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \HtmlLengthInput__m_setSize_1__pO\(this : jl; p_size : jl) return jl is
+impure function \HtmlLengthInput__m_setSize_1__pO__xInteger\(this : jl; p_size : jl) return jl is
     variable l_size : jl;
     variable jdisc : jl;
 begin

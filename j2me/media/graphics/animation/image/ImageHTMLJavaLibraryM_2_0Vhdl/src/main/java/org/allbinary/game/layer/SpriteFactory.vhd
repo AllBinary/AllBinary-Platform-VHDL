@@ -79,7 +79,7 @@ begin
     return \SpriteFactory__sget_instance\;
     return 0;
 end function;
-impure function \SpriteFactory__m_createSprite_3__pOII\(this : jl; p_image : jl; p_frameWidth : jl; p_frameHeight : jl) return jl is
+impure function \SpriteFactory__m_createSprite_3__pOII__xImage_int_int\(this : jl; p_image : jl; p_frameWidth : jl; p_frameHeight : jl) return jl is
     variable l_image : jl;
     variable l_frameWidth : jl;
     variable l_frameHeight : jl;

@@ -96,7 +96,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO\(this : jl; p_allBinaryGameLayerManager : jl; p_geographicMapInterface : jl) return jl is
+impure function \RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap\(this : jl; p_allBinaryGameLayerManager : jl; p_geographicMapInterface : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable l_geographicMapInterface : jl;
     variable jdisc : jl;
@@ -104,7 +104,7 @@ impure function \RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO\(this
 begin
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
     l_geographicMapInterface := p_geographicMapInterface;
-    jdisc := \RaceTrackDropCellPositionGenerator__m_update_2__hOO\(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
+    jdisc := \RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap\(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -122,7 +122,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI\(this : jl; p_allBinaryLayerManager : jl; p_index : jl) return jl is
+impure function \RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int\(this : jl; p_allBinaryLayerManager : jl; p_index : jl) return jl is
     variable l_allBinaryLayerManager : jl;
     variable l_index : jl;
     variable l_geographicMapCellPosition : jl;
@@ -175,11 +175,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_pickupLayer := \jm_getInstanceXYZ_4__hOIII\(\PickupLayerCircularStaticPool__s_getInstance_0\, l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)));
+    l_pickupLayer := \jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int\(\PickupLayerCircularStaticPool__s_getInstance_0\, l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setTiledLayer_1__hO\(l_pickupLayer, l_tiledLayer);
+    jdisc := \jm_setTiledLayer_1__hO__xAllBinaryTiledLayer\(l_pickupLayer, l_tiledLayer);
     if (jexc /= 0) then
         return 0;
     end if;

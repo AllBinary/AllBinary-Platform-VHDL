@@ -71,7 +71,7 @@ begin
     return jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\);
     return 0;
 end function;
-impure function \NullPlayerGameInputComposite__m_processInput_1__pO\(this : jl; p_layerManager : jl) return jl is
+impure function \NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager\(this : jl; p_layerManager : jl) return jl is
     variable l_layerManager : jl;
 begin
     l_layerManager := p_layerManager;

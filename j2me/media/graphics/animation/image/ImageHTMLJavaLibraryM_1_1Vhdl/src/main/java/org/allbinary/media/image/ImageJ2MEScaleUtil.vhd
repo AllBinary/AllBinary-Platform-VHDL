@@ -80,13 +80,13 @@ begin
     end if;
     return this;
 end function;
-impure function \ImageJ2MEScaleUtil__m_scaleArray_3__pAII\(this : jl; p_images : jl; p_width : jl; p_height : jl) return jl is
+impure function \ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int\(this : jl; p_images : jl; p_width : jl; p_height : jl) return jl is
     variable l_images : jl;
     variable l_width : jl;
     variable l_height : jl;
     variable l_scaledImages : jl;
     variable l_index : jl;
-    variable jfirst_N71999 : boolean;
+    variable jfirst_N72026 : boolean;
     variable jdisc : jl;
 begin
     l_images := p_images;
@@ -97,9 +97,9 @@ begin
         return 0;
     end if;
     l_index := jr_alen(l_images);
-    jfirst_N71999 := true;
+    jfirst_N72026 := true;
     loop
-        jfirst_N71999 := false;
+        jfirst_N72026 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -115,7 +115,7 @@ begin
     return l_scaledImages;
     return 0;
 end function;
-impure function \ImageJ2MEScaleUtil__m_scale_3__pOII\(this : jl; p_image : jl; p_width : jl; p_height : jl) return jl is
+impure function \ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int\(this : jl; p_image : jl; p_width : jl; p_height : jl) return jl is
     variable l_image : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -153,11 +153,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_canvasSurface := \jm_getCanvasSurface_1__hO\(l_htmlImage, l_canvasImage);
+    l_canvasSurface := \jm_getCanvasSurface_1__hO__xCanvasImage\(l_htmlImage, l_canvasImage);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_drawImage_9__hOIIIIIIII\(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_scaledImage), jm_getHeight_0(l_scaledImage), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
+    jdisc := \jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int\(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_scaledImage), jm_getHeight_0(l_scaledImage), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
     if (jexc /= 0) then
         return 0;
     end if;

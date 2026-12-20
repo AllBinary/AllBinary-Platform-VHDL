@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InputPersistance__m_loadAll_1__pO\(this : jl; p_abeClientInformation : jl) return jl is
+impure function \InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface\(this : jl; p_abeClientInformation : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_recordStore : jl;
     variable l_recordEnum : jl;
@@ -71,7 +71,7 @@ impure function \InputPersistance__m_loadAll_1__pO\(this : jl; p_abeClientInform
     variable jdisc : jl;
 begin
     l_abeClientInformation := p_abeClientInformation;
-    l_recordStore := \RecordStore__s_openRecordStore_2__hUZ\(\jm_getRecordId_1__hO\(this, l_abeClientInformation), 1);
+    l_recordStore := \RecordStore__s_openRecordStore_2__hUZ\(\jm_getRecordId_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation), 1);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -106,7 +106,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_add_1__hO\(\InputPersistance__uget_valueList\(this), l_hashtable);
+        jdisc := \jm_add_1__hO__xABHashtable\(\InputPersistance__uget_valueList\(this), l_hashtable);
         if (jexc /= 0) then
             exit;
         end if;
@@ -124,7 +124,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InputPersistance__m_save_2__pOO\(this : jl; p_abeClientInformation : jl; p_hashtable : jl) return jl is
+impure function \InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable\(this : jl; p_abeClientInformation : jl; p_hashtable : jl) return jl is
     variable l_abeClientInformation : jl;
     variable l_hashtable : jl;
     variable jdisc : jl;
@@ -135,35 +135,35 @@ impure function \InputPersistance__m_save_2__pOO\(this : jl; p_abeClientInformat
     variable l_inputObjectArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71295 : boolean;
+    variable jfirst_N71338 : boolean;
     variable l_index2 : jl;
-    variable jfirst_N71420 : boolean;
+    variable jfirst_N71463 : boolean;
 begin
     l_abeClientInformation := p_abeClientInformation;
     l_hashtable := p_hashtable;
-    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_NOT_SAVING(\InputPersistance__uget_persistanceStrings\(this))), \jm_toString_1__hO\(\StringUtil__s_getInstance_0\, l_hashtable))), this, jgetf_SAVE(\InputPersistance__uget_commonStrings\(this)));
+    jdisc := \PreLogUtil__s_put_3__hSOS\(jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\StringMaker__new_0\, jgetf_NOT_SAVING(\InputPersistance__uget_persistanceStrings\(this))), \jm_toString_1__hO__xABHashtable\(\StringUtil__s_getInstance_0\, l_hashtable))), this, jgetf_SAVE(\InputPersistance__uget_commonStrings\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_recordStore := \RecordStore__s_openRecordStore_2__hUZ\(\jm_getRecordId_1__hO\(this, l_abeClientInformation), 1);
+    l_recordStore := \RecordStore__s_openRecordStore_2__hUZ\(\jm_getRecordId_1__hO__xAbeClientInformationInterface\(this, l_abeClientInformation), 1);
     if (jexc /= 0) then
         return 0;
     end if;
     l_gameActionInput := 0;
     l_list := 0;
     l_input := 0;
-    l_inputObjectArray := \jm_getKeysAsArray_1__hO\(\InputPersistance__uget_hashtableUtil\(this), l_hashtable);
+    l_inputObjectArray := \jm_getKeysAsArray_1__hO__xABHashtable\(\InputPersistance__uget_hashtableUtil\(this), l_hashtable);
     if (jexc /= 0) then
         return 0;
     end if;
     l_size := jr_alen(l_inputObjectArray);
     l_index := 0;
-    jfirst_N71295 := true;
+    jfirst_N71338 := true;
     loop
-        if (not jfirst_N71295) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N71338) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N71295 := false;
+        jfirst_N71338 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -176,12 +176,12 @@ begin
             exit;
         end if;
         l_index2 := 0;
-        jfirst_N71420 := true;
+        jfirst_N71463 := true;
         loop
-            if (not jfirst_N71420) then
-                l_index2 := ji((l_index2 + 1));
+            if (not jfirst_N71463) then
+                l_index2 := ji(l_index2 + 1);
             end if;
-            jfirst_N71420 := false;
+            jfirst_N71463 := false;
             if (not (l_index2 < jm_size_0(l_list))) then
                 exit;
             end if;

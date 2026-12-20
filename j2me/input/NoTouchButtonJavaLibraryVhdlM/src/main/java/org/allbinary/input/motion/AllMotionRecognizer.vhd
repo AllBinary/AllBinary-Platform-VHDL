@@ -54,7 +54,7 @@ begin
         return 0;
     end if;
     jdisc := \AllMotionRecognizer__initFields\(this);
-    jdisc := \AllMotionRecognizer__uset_id\(this, ji((\AllMotionRecognizer__sset_index\(ji((\AllMotionRecognizer__sget_index\ + 1))) - 1)));
+    jdisc := \AllMotionRecognizer__uset_id\(this, ji(\AllMotionRecognizer__sset_index\(ji(\AllMotionRecognizer__sget_index\ + 1)) - 1));
     return 0;
 end function;
 impure function \AllMotionRecognizer__new_0\ return jl is

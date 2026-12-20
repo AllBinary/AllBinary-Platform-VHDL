@@ -66,7 +66,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NullEventListener__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
 begin
     l_eventObject := p_eventObject;

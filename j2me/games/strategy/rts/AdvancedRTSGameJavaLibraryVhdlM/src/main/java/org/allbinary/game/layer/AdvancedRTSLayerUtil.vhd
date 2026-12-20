@@ -72,13 +72,13 @@ begin
     return \AdvancedRTSLayerUtil__sget_instance\;
     return 0;
 end function;
-impure function \AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO\(this : jl; p_baseRaceTrackGeographicMap : jl) return jl is
+impure function \AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap\(this : jl; p_baseRaceTrackGeographicMap : jl) return jl is
     variable l_baseRaceTrackGeographicMap : jl;
     variable l_hashtable : jl;
     variable jdisc : jl;
 begin
     l_baseRaceTrackGeographicMap := p_baseRaceTrackGeographicMap;
-    l_hashtable := \jm_createFakeRTSLayerHashtable_1__hO\(\RTSLayerUtil__s_getInstance_0\, l_baseRaceTrackGeographicMap);
+    l_hashtable := \jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap\(\RTSLayerUtil__s_getInstance_0\, l_baseRaceTrackGeographicMap);
     if (jexc /= 0) then
         return 0;
     end if;

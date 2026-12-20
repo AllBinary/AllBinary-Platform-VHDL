@@ -58,7 +58,7 @@ impure function \DatabaseEncoder__s_encode_1__pA\(p_value : jl) return jl is
     variable l_array : jl;
     variable l_stringBuffer : jl;
     variable l_index : jl;
-    variable jfirst_N67942 : boolean;
+    variable jfirst_N69125 : boolean;
     variable l_e : jl;
     variable l_commonStrings : jl;
 begin
@@ -71,12 +71,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N67942 := true;
+        jfirst_N69125 := true;
         loop
-            if (not jfirst_N67942) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N69125) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N67942 := false;
+            jfirst_N69125 := false;
             if (not (l_index < jr_alen(l_array))) then
                 exit;
             end if;
@@ -124,7 +124,7 @@ impure function \DatabaseEncoder__s_decode_1__pS\(p_value : jl) return jl is
     variable l_decode : jl;
     variable l_byteOfData : jl;
     variable l_index : jl;
-    variable jfirst_N68725 : boolean;
+    variable jfirst_N69908 : boolean;
     variable l_e : jl;
     variable l_commonStrings : jl;
 begin
@@ -135,7 +135,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_vector := \jm_getTokensFromString_2__hSO\(l_tokenizer, l_value, \BasicArrayListD__new_0\);
+        l_vector := \jm_getTokensFromString_2__hSO__xString_BasicArrayListD\(l_tokenizer, l_value, \BasicArrayListD__new_0\);
         if (jexc /= 0) then
             exit;
         end if;
@@ -149,12 +149,12 @@ begin
         end if;
         l_byteOfData := 0;
         l_index := 0;
-        jfirst_N68725 := true;
+        jfirst_N69908 := true;
         loop
-            if (not jfirst_N68725) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N69908) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N68725 := false;
+            jfirst_N69908 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;

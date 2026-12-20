@@ -58,13 +58,13 @@ begin
     end if;
     return this;
 end function;
-impure function \GLHolder__m_runOnSurfaceCreated_1__pO\(this : jl; p_renderer : jl) return jl is
+impure function \GLHolder__m_runOnSurfaceCreated_1__pO__xAny\(this : jl; p_renderer : jl) return jl is
     variable l_renderer : jl;
 begin
     l_renderer := p_renderer;
     return 0;
 end function;
-impure function \GLHolder__m_runOnSurfaceChanged_3__pOII\(this : jl; p_renderer : jl; p_width : jl; p_height : jl) return jl is
+impure function \GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int\(this : jl; p_renderer : jl; p_width : jl; p_height : jl) return jl is
     variable l_renderer : jl;
     variable l_width : jl;
     variable l_height : jl;
@@ -74,7 +74,7 @@ begin
     l_height := p_height;
     return 0;
 end function;
-impure function \GLHolder__m_run_1__pO\(this : jl; p_renderer : jl) return jl is
+impure function \GLHolder__m_run_1__pO__xAny\(this : jl; p_renderer : jl) return jl is
     variable l_renderer : jl;
 begin
     l_renderer := p_renderer;

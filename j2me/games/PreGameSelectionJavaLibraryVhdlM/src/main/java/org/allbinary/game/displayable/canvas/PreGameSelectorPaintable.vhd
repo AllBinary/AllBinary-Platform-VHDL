@@ -82,7 +82,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \PreGameSelectorPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \PreGameSelectorPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -91,11 +91,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_3__hOSI\(\PreGameSelectorPaintable__uget_canvasDrawLineString\(this), l_graphics, \PreGameSelectorPaintable__uget_title\(this), 0);
+    jdisc := \jm_paint_3__hOSI__xGraphics_String_int\(\PreGameSelectorPaintable__uget_canvasDrawLineString\(this), l_graphics, \PreGameSelectorPaintable__uget_title\(this), 0);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(jm_getPreGameSelectionForm_0(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(jm_getPreGameSelectionForm_0(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

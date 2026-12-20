@@ -61,7 +61,7 @@ begin
     end if;
     return this;
 end function;
-impure function \LockablePaintable__m_paint_4__pOIII\(this : jl; p_graphics : jl; p_currentIndex : jl; p_x : jl; p_y : jl) return jl is
+impure function \LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int\(this : jl; p_graphics : jl; p_currentIndex : jl; p_x : jl; p_y : jl) return jl is
     variable l_graphics : jl;
     variable l_currentIndex : jl;
     variable l_x : jl;
@@ -73,7 +73,7 @@ begin
     l_x := p_x;
     l_y := p_y;
     if (jt(jm_isLocked_0(\LockedUtil__s_getInstance_0\)) and (l_currentIndex >= jm_getLockedIndex_0(this))) then
-        jdisc := \jm_paintXY_3__hOII\(jm_getAnimation_0(this), l_graphics, l_x, l_y);
+        jdisc := \jm_paintXY_3__hOII__xGraphics_int_int\(jm_getAnimation_0(this), l_graphics, l_x, l_y);
         if (jexc /= 0) then
             return 0;
         end if;

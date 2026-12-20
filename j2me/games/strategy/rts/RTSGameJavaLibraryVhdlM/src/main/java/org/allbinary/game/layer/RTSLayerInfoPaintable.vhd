@@ -67,18 +67,18 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerInfoPaintable__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \RTSLayerInfoPaintable__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\RTSLayerInfoPaintable__uget_initUpdatePaintable\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\RTSLayerInfoPaintable__uget_initUpdatePaintable\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO\(this : jl; p_hudPaintable : jl) return jl is
+impure function \RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable\(this : jl; p_hudPaintable : jl) return jl is
     variable l_hudPaintable : jl;
     variable jdisc : jl;
 begin
@@ -86,7 +86,7 @@ begin
     jdisc := \RTSLayerInfoPaintable__uset_initUpdatePaintable\(this, l_hudPaintable);
     return 0;
 end function;
-impure function \RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO\(this : jl; p_hudPaintable : jl) return jl is
+impure function \RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable\(this : jl; p_hudPaintable : jl) return jl is
     variable l_hudPaintable : jl;
     variable jdisc : jl;
 begin

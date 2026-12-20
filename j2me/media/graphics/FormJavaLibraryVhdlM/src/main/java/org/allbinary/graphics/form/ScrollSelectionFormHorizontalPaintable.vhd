@@ -56,7 +56,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
+impure function \ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int\(this : jl; p_graphics : jl; p_index : jl; p_item : jl; p_dx : jl; p_dy : jl) return jl is
     variable l_graphics : jl;
     variable l_index : jl;
     variable l_item : jl;
@@ -68,7 +68,7 @@ begin
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    return \jm_paintItemHorizontal_5__hOIOII\(\ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm\(this), l_graphics, l_index, l_item, l_dx, l_dy);
+    return \jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int\(\ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm\(this), l_graphics, l_index, l_item, l_dx, l_dy);
     return 0;
 end function;
 

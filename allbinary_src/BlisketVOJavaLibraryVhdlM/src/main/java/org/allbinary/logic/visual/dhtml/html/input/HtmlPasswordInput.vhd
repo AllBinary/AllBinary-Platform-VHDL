@@ -46,11 +46,11 @@ begin
         return 0;
     end if;
     jdisc := \HtmlPasswordInput__initFields\(this);
-    jdisc := \HtmlPasswordInput__u_setSize_1__hO\(this, \Integer__new_1\(32));
+    jdisc := \HtmlPasswordInput__u_setSize_1__hO__xInteger\(this, \Integer__new_1\(32));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \HtmlPasswordInput__u_setMaxLength_1__hO\(this, \Integer__new_1\(128));
+    jdisc := \HtmlPasswordInput__u_setMaxLength_1__hO__xInteger\(this, \Integer__new_1\(128));
     if (jexc /= 0) then
         return 0;
     end if;

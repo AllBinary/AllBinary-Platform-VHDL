@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoBasicConstantVelocityMovement__m_process_1__pO\(this : jl; p_layer : jl) return jl is
+impure function \NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer\(this : jl; p_layer : jl) return jl is
     variable l_layer : jl;
 begin
     l_layer := p_layer;

@@ -85,7 +85,7 @@ begin
     return \WaypointBase__uget_sound\(this);
     return 0;
 end function;
-impure function \WaypointBase__m_setAllBinaryGameLayerManager_1__pO\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
+impure function \WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager\(this : jl; p_allBinaryGameLayerManager : jl) return jl is
     variable l_allBinaryGameLayerManager : jl;
     variable jdisc : jl;
 begin
@@ -98,7 +98,7 @@ begin
     return \WaypointBase__uget_connectedWaypointList\(this);
     return 0;
 end function;
-impure function \WaypointBase__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -109,7 +109,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBase__m_getPathFindingInfo_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -120,7 +120,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBase__m_getPathsList_3__pOOO\(this : jl; p_geographicMapCellPosition : jl; p_pathFindingInfo : jl; p_multipassState : jl) return jl is
+impure function \WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState\(this : jl; p_geographicMapCellPosition : jl; p_pathFindingInfo : jl; p_multipassState : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable l_pathFindingInfo : jl;
     variable l_multipassState : jl;
@@ -135,7 +135,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBase__m_getPathsListRunnable_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -146,7 +146,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBase__m_getPathsListFromCacheOnly_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -157,7 +157,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \WaypointBase__m_visit_1__pO\(this : jl; p_unitLayer : jl) return jl is
+impure function \WaypointBase__m_visit_1__pO__xPathFindingLayerInterface\(this : jl; p_unitLayer : jl) return jl is
     variable l_unitLayer : jl;
 begin
     l_unitLayer := p_unitLayer;

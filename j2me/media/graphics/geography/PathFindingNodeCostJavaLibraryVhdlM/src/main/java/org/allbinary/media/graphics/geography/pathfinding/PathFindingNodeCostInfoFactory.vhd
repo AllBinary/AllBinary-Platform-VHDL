@@ -59,7 +59,7 @@ begin
     end if;
     return this;
 end function;
-impure function \PathFindingNodeCostInfoFactory__m_create_5__pOOOLL\(this : jl; p_geographicMapInterface : jl; p_goingToGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl; p_costFromStart : jl; p_costToEnd : jl) return jl is
+impure function \PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long\(this : jl; p_geographicMapInterface : jl; p_goingToGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl; p_costFromStart : jl; p_costToEnd : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_goingToGeographicMapCellPosition : jl;
     variable l_geographicMapCellPosition : jl;
@@ -72,13 +72,13 @@ begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     l_costFromStart := p_costFromStart;
     l_costToEnd := p_costToEnd;
-    jdisc := \jm_getInstance_4__hOOLL\(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd);
+    jdisc := \jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long\(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL\(this : jl; p_goingToGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl; p_costFromStart : jl; p_costToEnd : jl) return jl is
+impure function \PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long\(this : jl; p_goingToGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl; p_costFromStart : jl; p_costToEnd : jl) return jl is
     variable l_goingToGeographicMapCellPosition : jl;
     variable l_geographicMapCellPosition : jl;
     variable l_costFromStart : jl;
@@ -90,7 +90,7 @@ begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     l_costFromStart := p_costFromStart;
     l_costToEnd := p_costToEnd;
-    l_pathFindingNodeCostInfo := \jm_getInstance_2__hOO\(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition);
+    l_pathFindingNodeCostInfo := \jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -124,7 +124,7 @@ begin
     return l_pathFindingNodeCostInfo;
     return 0;
 end function;
-impure function \PathFindingNodeCostInfoFactory__m_getInstance_2__pOO\(this : jl; p_goingToFromGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_goingToFromGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_goingToFromGeographicMapCellPosition : jl;
     variable l_geographicMapCellPosition : jl;
 begin
@@ -133,7 +133,7 @@ begin
     return jr_aget(jr_aget(\PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList\(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToFromGeographicMapCellPosition));
     return 0;
 end function;
-impure function \PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO\(this : jl; p_geographicMapInterface : jl; p_comingFromGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_geographicMapInterface : jl; p_comingFromGeographicMapCellPosition : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapInterface : jl;
     variable l_comingFromGeographicMapCellPosition : jl;
     variable l_geographicMapCellPosition : jl;
@@ -141,7 +141,7 @@ begin
     l_geographicMapInterface := p_geographicMapInterface;
     l_comingFromGeographicMapCellPosition := p_comingFromGeographicMapCellPosition;
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    return jgetf_totalCostP(\jm_getInstance_2__hOO\(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition));
+    return jgetf_totalCostP(\jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition));
     return 0;
 end function;
 

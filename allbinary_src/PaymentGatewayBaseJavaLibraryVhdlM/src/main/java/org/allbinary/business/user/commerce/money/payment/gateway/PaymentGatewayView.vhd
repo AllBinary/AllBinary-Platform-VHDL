@@ -80,7 +80,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \PaymentGatewayView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \PaymentGatewayView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable jdisc : jl;
     variable l_hashMap : jl;
@@ -103,7 +103,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_paymentGatewayNode := \ModDomHelper__s_createNodeWithValueNodes_3__hOSO\(l_document, jm_toString_0(\PaymentGatewayData__sget_NAME\), l_hashMap);
+        l_paymentGatewayNode := \ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, jm_toString_0(\PaymentGatewayData__sget_NAME\), l_hashMap);
         if (jexc /= 0) then
             exit;
         end if;

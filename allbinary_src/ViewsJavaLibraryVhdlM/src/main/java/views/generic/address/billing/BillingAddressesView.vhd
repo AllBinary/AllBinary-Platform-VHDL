@@ -74,19 +74,19 @@ begin
     return \BillingAddressesView__uget_request\(this);
     return 0;
 end function;
-impure function \BillingAddressesView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \BillingAddressesView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_billingAddressesNode : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N71372 : boolean;
+    variable jfirst_N72500 : boolean;
     variable l_streetAddress : jl;
     variable jdisc : jl;
     variable l_e : jl;
 begin
     l_document := p_document;
     loop
-        l_billingAddressesNode := \jm_createElement_1__hS\(l_document, \BillingAddressData__sget_MULTIPLE\);
+        l_billingAddressesNode := \jm_createElement_1__hU\(l_document, \BillingAddressData__sget_MULTIPLE\);
         if (jexc /= 0) then
             exit;
         end if;
@@ -95,12 +95,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N71372 := true;
+        jfirst_N72500 := true;
         loop
-            if (not jfirst_N71372) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N72500) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N71372 := false;
+            jfirst_N72500 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -108,7 +108,7 @@ begin
             if (jexc /= 0) then
                 exit;
             end if;
-            jdisc := \jm_appendChild_1__hU\(l_billingAddressesNode, \jm_toXmlNode_1__hO\(l_streetAddress, l_document));
+            jdisc := \jm_appendChild_1__hU\(l_billingAddressesNode, \jm_toXmlNode_1__hO__xDocument\(l_streetAddress, l_document));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -116,7 +116,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_billingAddressesNode, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \StreetAddressData__sget_NUMBEROFADDRESSES\, jm_toString_0(\Integer__new_1\(jm_size_0(\BillingAddressesView__uget_streetAddresses\(this))))));
+        jdisc := \jm_appendChild_1__hU\(l_billingAddressesNode, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \StreetAddressData__sget_NUMBEROFADDRESSES\, jm_toString_0(\Integer__new_1\(jm_size_0(\BillingAddressesView__uget_streetAddresses\(this))))));
         if (jexc /= 0) then
             exit;
         end if;
@@ -142,7 +142,7 @@ end function;
 impure function \BillingAddressesView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

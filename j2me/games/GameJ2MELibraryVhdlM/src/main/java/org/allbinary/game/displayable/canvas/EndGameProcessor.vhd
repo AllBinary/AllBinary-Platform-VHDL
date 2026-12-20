@@ -83,7 +83,7 @@ begin
                     if (jexc /= 0) then
                         return 0;
                     end if;
-                    jdisc := \jm_setHighScores_1__hO\(jm_getRealHighScoresPaintable_0(\EndGameProcessor__uget_gameCanvas\(this)), l_highScores);
+                    jdisc := \jm_setHighScores_1__hO__xHighScores\(jm_getRealHighScoresPaintable_0(\EndGameProcessor__uget_gameCanvas\(this)), l_highScores);
                     if (jexc /= 0) then
                         return 0;
                     end if;

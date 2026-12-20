@@ -38,7 +38,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GenericInputAutomationWorker__uset_lastFrame\(this, \Long__new_1\(((-1))));
+    jdisc := \GenericInputAutomationWorker__uset_lastFrame\(this, \Long__new_1\((-1)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -53,7 +53,7 @@ impure function \GenericInputAutomationWorker__init_4\(this : jl; p_inputAutomat
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70828 : boolean;
+    variable jfirst_N70930 : boolean;
     variable l_genericProfileDataWorkerType : jl;
 begin
     l_inputAutomationActionInterface := p_inputAutomationActionInterface;
@@ -69,23 +69,23 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setCaptureWorker_1__hU\(this, \GenericProfileCaptureWorkerFactory__s_getInstance_1__hO\(l_genericProfile));
+    jdisc := \jm_setCaptureWorker_1__hU\(this, \GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile\(l_genericProfile));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setInputAutomationActionInterface_1__hO\(this, l_inputAutomationActionInterface);
+    jdisc := \jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface\(this, l_inputAutomationActionInterface);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setImageComparisonWorker_1__hO\(this, \ImageComparisonWorker__new_1\(l_imageComparatorConstraintsInterface));
+    jdisc := \jm_setImageComparisonWorker_1__hO__xImageComparisonWorker\(this, \ImageComparisonWorker__new_1\(l_imageComparatorConstraintsInterface));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMotionRectanglesWorker_1__hO\(this, \MotionRectanglesWorker__new_1\(l_motionRectangleConstraintsInterface));
+    jdisc := \jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker\(this, \MotionRectanglesWorker__new_1\(l_motionRectangleConstraintsInterface));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setGenericProfile_1__hO\(this, l_genericProfile);
+    jdisc := \jm_setGenericProfile_1__hO__xGenericProfile\(this, l_genericProfile);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -98,12 +98,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70828 := true;
+    jfirst_N70930 := true;
     loop
-        if (not jfirst_N70828) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70930) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70828 := false;
+        jfirst_N70930 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -153,7 +153,7 @@ impure function \GenericInputAutomationWorker__m_processDataWorkerResults_0\(thi
     variable l_actionNameArray : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N72095 : boolean;
+    variable jfirst_N72197 : boolean;
     variable l_actionNameString : jl;
     variable l_genericProfileAction : jl;
     variable l_genericProfileActionScript : jl;
@@ -180,7 +180,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_setFrame_1__hO\(this, jr_aget(l_keyArray, ji((jr_alen(l_keyArray) - 1))));
+        jdisc := \jm_setFrame_1__hO__xLong\(this, jr_aget(l_keyArray, ji((jr_alen(l_keyArray) - 1))));
         if (jexc /= 0) then
             return 0;
         end if;
@@ -207,12 +207,12 @@ begin
             end if;
             l_size := jr_alen(l_actionNameArray);
             l_index := 0;
-            jfirst_N72095 := true;
+            jfirst_N72197 := true;
             loop
-                if (not jfirst_N72095) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N72197) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N72095 := false;
+                jfirst_N72197 := false;
                 if (not (l_index < l_size)) then
                     exit;
                 end if;
@@ -279,7 +279,7 @@ begin
     return \GenericInputAutomationWorker__uget_genericProfile\(this);
     return 0;
 end function;
-impure function \GenericInputAutomationWorker__m_setGenericProfile_1__pO\(this : jl; p_genericProfile : jl) return jl is
+impure function \GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile\(this : jl; p_genericProfile : jl) return jl is
     variable l_genericProfile : jl;
     variable jdisc : jl;
 begin
@@ -292,7 +292,7 @@ begin
     return \GenericInputAutomationWorker__uget_frame\(this);
     return 0;
 end function;
-impure function \GenericInputAutomationWorker__m_setFrame_1__pO\(this : jl; p_frame : jl) return jl is
+impure function \GenericInputAutomationWorker__m_setFrame_1__pO__xLong\(this : jl; p_frame : jl) return jl is
     variable l_frame : jl;
     variable jdisc : jl;
 begin

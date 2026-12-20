@@ -125,7 +125,7 @@ begin
     return \LicenseInitInfo__uget_serverVector\(this);
     return 0;
 end function;
-impure function \LicenseInitInfo__m_setServerList_1__pO\(this : jl; p_servers : jl) return jl is
+impure function \LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList\(this : jl; p_servers : jl) return jl is
     variable l_servers : jl;
     variable jdisc : jl;
 begin

@@ -87,7 +87,7 @@ begin
     return \RTSLayerUtil__sget_instance\;
     return 0;
 end function;
-impure function \RTSLayerUtil__m_createWeaponProperties_3__pOII\(this : jl; p_weaponProperties : jl; p_currentLevel : jl; p_lastLevel : jl) return jl is
+impure function \RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int\(this : jl; p_weaponProperties : jl; p_currentLevel : jl; p_lastLevel : jl) return jl is
     variable l_weaponProperties : jl;
     variable l_currentLevel : jl;
     variable l_lastLevel : jl;
@@ -113,14 +113,14 @@ begin
     return l_newWeaponProperties;
     return 0;
 end function;
-impure function \RTSLayerUtil__m_downgrade_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerUtil__m_downgrade_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
     variable l_partInterfaceArray : jl;
     variable l_size : jl;
     variable l_partInterface : jl;
     variable l_index : jl;
-    variable jfirst_N80758 : boolean;
+    variable jfirst_N80816 : boolean;
 begin
     l_rtsLayer := p_rtsLayer;
     jdisc := \jm_setLevel_1__hI\(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) - 1)));
@@ -134,9 +134,9 @@ begin
     l_size := jr_alen(l_partInterfaceArray);
     l_partInterface := 0;
     l_index := l_size;
-    jfirst_N80758 := true;
+    jfirst_N80816 := true;
     loop
-        jfirst_N80758 := false;
+        jfirst_N80816 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -159,14 +159,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerUtil__m_upgrade_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerUtil__m_upgrade_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable jdisc : jl;
     variable l_partInterfaceArray : jl;
     variable l_size : jl;
     variable l_partInterface : jl;
     variable l_index : jl;
-    variable jfirst_N81212 : boolean;
+    variable jfirst_N81270 : boolean;
 begin
     l_rtsLayer := p_rtsLayer;
     jdisc := \jm_setLevel_1__hI\(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) + 1)));
@@ -180,9 +180,9 @@ begin
     l_size := jr_alen(l_partInterfaceArray);
     l_partInterface := 0;
     l_index := l_size;
-    jfirst_N81212 := true;
+    jfirst_N81270 := true;
     loop
-        jfirst_N81212 := false;
+        jfirst_N81270 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -212,7 +212,7 @@ begin
     return (jldiv((jlmul(jlmul(l_cost, l_cost), l_cost)), (jlmul(l_cost, 1000))));
     return 0;
 end function;
-impure function \RTSLayerUtil__m_getWeaponPropertiesCost_1__pO\(this : jl; p_weaponProperties : jl) return jl is
+impure function \RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties\(this : jl; p_weaponProperties : jl) return jl is
     variable l_weaponProperties : jl;
     variable l_cost : jl;
 begin
@@ -228,7 +228,7 @@ begin
     return ji(l_cost);
     return 0;
 end function;
-impure function \RTSLayerUtil__m_getCost_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerUtil__m_getCost_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable l_total : jl;
     variable l_partInterfaceArray : jl;
@@ -236,7 +236,7 @@ impure function \RTSLayerUtil__m_getCost_1__pO\(this : jl; p_rtsLayer : jl) retu
     variable l_partInterface : jl;
     variable l_weaponProperties : jl;
     variable l_index : jl;
-    variable jfirst_N82102 : boolean;
+    variable jfirst_N82160 : boolean;
 begin
     l_rtsLayer := p_rtsLayer;
     l_total := 0;
@@ -248,12 +248,12 @@ begin
     l_partInterface := 0;
     l_weaponProperties := 0;
     l_index := ji((l_size - 1));
-    jfirst_N82102 := true;
+    jfirst_N82160 := true;
     loop
-        if (not jfirst_N82102) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N82160) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N82102 := false;
+        jfirst_N82160 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -265,7 +265,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_total := ji((l_total + \jm_getWeaponPropertiesCost_1__hO\(this, l_weaponProperties)));
+        l_total := ji((l_total + \jm_getWeaponPropertiesCost_1__hO__xWeaponProperties\(this, l_weaponProperties)));
         if (jexc /= 0) then
             exit;
         end if;
@@ -276,7 +276,7 @@ begin
     return l_total;
     return 0;
 end function;
-impure function \RTSLayerUtil__m_getDowngradeCost_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable l_partInterfaceArray : jl;
     variable l_size : jl;
@@ -286,7 +286,7 @@ impure function \RTSLayerUtil__m_getDowngradeCost_1__pO\(this : jl; p_rtsLayer :
     variable l_downgradeWeaponCost : jl;
     variable l_currentWeaponCost : jl;
     variable l_index : jl;
-    variable jfirst_N82592 : boolean;
+    variable jfirst_N82650 : boolean;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
@@ -301,12 +301,12 @@ begin
     l_downgradeWeaponCost := 0;
     l_currentWeaponCost := 0;
     l_index := ji((l_size - 1));
-    jfirst_N82592 := true;
+    jfirst_N82650 := true;
     loop
-        if (not jfirst_N82592) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N82650) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N82592 := false;
+        jfirst_N82650 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -318,11 +318,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_downgradeWeaponCost := \jm_getWeaponPropertiesCost_1__hO\(this, \jm_createWeaponProperties_3__hOII\(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)));
+        l_downgradeWeaponCost := \jm_getWeaponPropertiesCost_1__hO\(this, \jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int\(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)));
         if (jexc /= 0) then
             exit;
         end if;
-        l_currentWeaponCost := \jm_getWeaponPropertiesCost_1__hO\(this, l_weaponProperties);
+        l_currentWeaponCost := \jm_getWeaponPropertiesCost_1__hO__xWeaponProperties\(this, l_weaponProperties);
         if (jexc /= 0) then
             exit;
         end if;
@@ -339,7 +339,7 @@ begin
     return l_downgradeCost;
     return 0;
 end function;
-impure function \RTSLayerUtil__m_getUpgradeCost_1__pO\(this : jl; p_rtsLayer : jl) return jl is
+impure function \RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer\(this : jl; p_rtsLayer : jl) return jl is
     variable l_rtsLayer : jl;
     variable l_upgradeCost : jl;
     variable l_partInterfaceArray : jl;
@@ -349,7 +349,7 @@ impure function \RTSLayerUtil__m_getUpgradeCost_1__pO\(this : jl; p_rtsLayer : j
     variable l_upgradedWeaponCost : jl;
     variable l_currentWeaponCost : jl;
     variable l_index : jl;
-    variable jfirst_N83355 : boolean;
+    variable jfirst_N83413 : boolean;
     variable jdisc : jl;
 begin
     l_rtsLayer := p_rtsLayer;
@@ -364,12 +364,12 @@ begin
     l_upgradedWeaponCost := 0;
     l_currentWeaponCost := 0;
     l_index := ji((l_size - 1));
-    jfirst_N83355 := true;
+    jfirst_N83413 := true;
     loop
-        if (not jfirst_N83355) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N83413) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N83355 := false;
+        jfirst_N83413 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -381,11 +381,11 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_upgradedWeaponCost := \jm_getWeaponPropertiesCost_1__hO\(this, \jm_createWeaponProperties_3__hOII\(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)));
+        l_upgradedWeaponCost := \jm_getWeaponPropertiesCost_1__hO\(this, \jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int\(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)));
         if (jexc /= 0) then
             exit;
         end if;
-        l_currentWeaponCost := \jm_getWeaponPropertiesCost_1__hO\(this, l_weaponProperties);
+        l_currentWeaponCost := \jm_getWeaponPropertiesCost_1__hO__xWeaponProperties\(this, l_weaponProperties);
         if (jexc /= 0) then
             exit;
         end if;
@@ -401,22 +401,22 @@ begin
     return l_upgradeCost;
     return 0;
 end function;
-impure function \RTSLayerUtil__m_destroyAndClear_1__pO\(this : jl; p_list : jl) return jl is
+impure function \RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList\(this : jl; p_list : jl) return jl is
     variable l_list : jl;
     variable l_rtsLayer : jl;
     variable l_index : jl;
-    variable jfirst_N83874 : boolean;
+    variable jfirst_N83932 : boolean;
     variable jdisc : jl;
 begin
     l_list := p_list;
     l_rtsLayer := 0;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N83874 := true;
+    jfirst_N83932 := true;
     loop
-        if (not jfirst_N83874) then
-            l_index := ji((l_index - 1));
+        if (not jfirst_N83932) then
+            l_index := ji(l_index - 1);
         end if;
-        jfirst_N83874 := false;
+        jfirst_N83932 := false;
         if (not (l_index >= 0)) then
             exit;
         end if;
@@ -438,7 +438,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO\(this : jl; p_baseRaceTrackGeographicMap : jl) return jl is
+impure function \RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap\(this : jl; p_baseRaceTrackGeographicMap : jl) return jl is
     variable l_baseRaceTrackGeographicMap : jl;
     variable l_hashtable : jl;
     variable l_layerManager : jl;
@@ -453,7 +453,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setGeographicMapInterface_1__hA\(l_layerManager, jr_arrayOf(jl_vec'(0 => l_baseRaceTrackGeographicMap)));
+    jdisc := \jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA\(l_layerManager, jr_arrayOf(jl_vec'(0 => l_baseRaceTrackGeographicMap)));
     if (jexc /= 0) then
         return 0;
     end if;

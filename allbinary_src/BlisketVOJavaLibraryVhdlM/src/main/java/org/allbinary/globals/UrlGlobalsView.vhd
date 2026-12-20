@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \UrlGlobalsView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \UrlGlobalsView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable l_hashMap : jl;
     variable jdisc : jl;
@@ -67,7 +67,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO\(l_document, \UrlGlobalsData__sget_NAME\, l_hashMap);
+    l_node := \ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap\(l_document, \UrlGlobalsData__sget_NAME\, l_hashMap);
     if (jexc /= 0) then
         return 0;
     end if;

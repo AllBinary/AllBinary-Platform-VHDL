@@ -98,7 +98,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MiniMapLayer__m_onEvent_1__pO\(this : jl; p_eventObject : jl) return jl is
+impure function \MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject\(this : jl; p_eventObject : jl) return jl is
     variable l_eventObject : jl;
     variable jdisc : jl;
 begin
@@ -109,7 +109,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO\(this : jl; p_geographicMapCellPositionEvent : jl) return jl is
+impure function \MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent\(this : jl; p_geographicMapCellPositionEvent : jl) return jl is
     variable l_geographicMapCellPositionEvent : jl;
     variable l_colorCompositeInterface : jl;
     variable l_index : jl;
@@ -120,7 +120,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_index := \jm_indexOf_1__hO\(\MiniMapLayer__uget_list\(this), l_colorCompositeInterface);
+    l_index := \jm_indexOf_1__hO__xColorCompositeInterface\(\MiniMapLayer__uget_list\(this), l_colorCompositeInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -140,14 +140,14 @@ begin
     end if;
     return 0;
 end function;
-impure function \MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO\(this : jl; p_geographicMapCellPositionEvent : jl) return jl is
+impure function \MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent\(this : jl; p_geographicMapCellPositionEvent : jl) return jl is
     variable l_geographicMapCellPositionEvent : jl;
     variable l_colorCompositeInterface : jl;
     variable l_layerIndex : jl;
     variable l_size : jl;
     variable l_nextColorCompositeInterface : jl;
     variable l_index : jl;
-    variable jfirst_N73839 : boolean;
+    variable jfirst_N73866 : boolean;
     variable l_geographicMapCellPosition : jl;
     variable l_point : jl;
     variable jdisc : jl;
@@ -158,19 +158,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_layerIndex := ((-1));
+    l_layerIndex := (-1);
     l_size := jm_size_0(\MiniMapLayer__uget_list\(this));
     if (jexc /= 0) then
         return 0;
     end if;
     l_nextColorCompositeInterface := 0;
     l_index := 0;
-    jfirst_N73839 := true;
+    jfirst_N73866 := true;
     loop
-        if (not jfirst_N73839) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N73866) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N73839 := false;
+        jfirst_N73866 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -194,8 +194,8 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (l_layerIndex = ((-1))) then
-        jdisc := \jm_add_1__hO\(\MiniMapLayer__uget_list\(this), l_colorCompositeInterface);
+    if (l_layerIndex = (-1)) then
+        jdisc := \jm_add_1__hO__xColorCompositeInterface\(\MiniMapLayer__uget_list\(this), l_colorCompositeInterface);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -203,11 +203,11 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\MiniMapLayer__uget_basicColorList\(this), l_basicColor);
+        jdisc := \jm_add_1__hO__xBasicColor\(\MiniMapLayer__uget_basicColorList\(this), l_basicColor);
         if (jexc /= 0) then
             return 0;
         end if;
-        jdisc := \jm_add_1__hO\(\MiniMapLayer__uget_positionList\(this), l_point);
+        jdisc := \jm_add_1__hO__xGPoint\(\MiniMapLayer__uget_positionList\(this), l_point);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -216,14 +216,14 @@ begin
             return 0;
         end if;
     else
-        jdisc := \jm_set_2__hIO\(\MiniMapLayer__uget_positionList\(this), l_layerIndex, l_point);
+        jdisc := \jm_set_2__hIO__xint_GPoint\(\MiniMapLayer__uget_positionList\(this), l_layerIndex, l_point);
         if (jexc /= 0) then
             return 0;
         end if;
     end if;
     return 0;
 end function;
-impure function \MiniMapLayer__m_paintDots_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MiniMapLayer__m_paintDots_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_localPositionList : jl;
     variable l_localBasicColorList : jl;
@@ -231,7 +231,7 @@ impure function \MiniMapLayer__m_paintDots_1__pO\(this : jl; p_graphics : jl) re
     variable l_point : jl;
     variable l_basicColor : jl;
     variable l_index : jl;
-    variable jfirst_N74695 : boolean;
+    variable jfirst_N74722 : boolean;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
@@ -244,9 +244,9 @@ begin
     l_point := 0;
     l_basicColor := 0;
     l_index := l_length;
-    jfirst_N74695 := true;
+    jfirst_N74722 := true;
     loop
-        jfirst_N74695 := false;
+        jfirst_N74722 := false;
         l_index := ji(l_index - 1);
         if (not (l_index >= 0)) then
             exit;
@@ -263,7 +263,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_setBasicColorP_1__hO\(\MiniMapLayer__uget_animationInterface\(this), l_basicColor);
+        jdisc := \jm_setBasicColorP_1__hO__xBasicColor\(\MiniMapLayer__uget_animationInterface\(this), l_basicColor);
         if (jexc /= 0) then
             exit;
         end if;
@@ -277,16 +277,16 @@ begin
     end if;
     return 0;
 end function;
-impure function \MiniMapLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MiniMapLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\MiniMapLayer__uget_allBinaryTiledLayer\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\MiniMapLayer__uget_allBinaryTiledLayer\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paintDots_1__hO\(this, l_graphics);
+    jdisc := \jm_paintDots_1__hO__xGraphics\(this, l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;

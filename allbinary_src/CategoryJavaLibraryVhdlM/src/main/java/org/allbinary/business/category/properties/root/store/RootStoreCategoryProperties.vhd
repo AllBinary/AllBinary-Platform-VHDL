@@ -143,7 +143,7 @@ begin
     end if;
     jdisc := \RootStoreCategoryProperties__initFields\(this);
     jdisc := \RootStoreCategoryProperties__uset_transformInfoInterface\(this, l_transformInfoInterface);
-    l_categoryPath := \CategoryUtil__s_getNameFromNode_1__hO\(l_node);
+    l_categoryPath := \CategoryUtil__s_getNameFromNode_1__hO__xNode\(l_node);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -263,7 +263,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setRootFilePath_1__hO\(this, \AbPath__new_2\(jr_concat(\URLGLOBALS__s_getMainPath_0\, l_postPath), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)));
+    jdisc := \jm_setRootFilePath_1__hO__xAbPath\(this, \AbPath__new_2\(jr_concat(\URLGLOBALS__s_getMainPath_0\, l_postPath), jgetf_EMPTY_STRING(\StringUtil__s_getInstance_0\)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -284,7 +284,7 @@ begin
     return jm_getValue_0(this);
     return 0;
 end function;
-impure function \RootStoreCategoryProperties__m_setPath_1__pO\(this : jl; p_path : jl) return jl is
+impure function \RootStoreCategoryProperties__m_setPath_1__pO__xAbPath\(this : jl; p_path : jl) return jl is
     variable l_path : jl;
     variable jdisc : jl;
 begin
@@ -292,7 +292,7 @@ begin
     jdisc := \RootStoreCategoryProperties__uset_abPath\(this, l_path);
     return 0;
 end function;
-impure function \RootStoreCategoryProperties__m_setRootFilePath_1__pO\(this : jl; p_value : jl) return jl is
+impure function \RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath\(this : jl; p_value : jl) return jl is
     variable l_value : jl;
     variable jdisc : jl;
 begin
@@ -315,7 +315,7 @@ begin
     return \RootStoreCategoryProperties__uget_webAppAbPath\(this);
     return 0;
 end function;
-impure function \RootStoreCategoryProperties__m_getPath_1__pO\(this : jl; p_categoryHierarchyInterface : jl) return jl is
+impure function \RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface\(this : jl; p_categoryHierarchyInterface : jl) return jl is
     variable l_categoryHierarchyInterface : jl;
 begin
     l_categoryHierarchyInterface := p_categoryHierarchyInterface;
@@ -375,7 +375,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \RootStoreCategoryProperties__m_toValidationInfoNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
 begin
     l_document := p_document;

@@ -96,7 +96,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := jr_aset(l_bufferedImageArray, l_index, \jm_createScreenCapture_1__hO\(l_inputRobotInterface, l_rectScreenSize));
+    jdisc := jr_aset(l_bufferedImageArray, l_index, \jm_createScreenCapture_1__hO__xRectangle\(l_inputRobotInterface, l_rectScreenSize));
     if (jexc /= 0) then
         return 0;
     end if;

@@ -84,7 +84,7 @@ begin
     jfirst_N66843 := true;
     loop
         if (not jfirst_N66843) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66843 := false;
         if (not (l_index < jr_alen(l_constructor))) then
@@ -135,7 +135,7 @@ begin
         jfirst_N67322 := true;
         loop
             if (not jfirst_N67322) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N67322 := false;
             if (not (l_index < jr_alen(l_classes))) then

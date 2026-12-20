@@ -88,7 +88,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
     variable l_fromGeographicMapCellPosition : jl;
     variable l_toGeographicMapCellPosition : jl;
     variable l_fromColumn : jl;
@@ -139,7 +139,7 @@ begin
     return jgetf_NOT_BORDERED_WITH(l_directionFactory);
     return 0;
 end function;
-impure function \GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
     variable l_fromGeographicMapCellPosition : jl;
     variable l_toGeographicMapCellPosition : jl;
     variable l_fromColumn : jl;
@@ -206,7 +206,7 @@ begin
     return jgetf_NOT_BORDERED_WITH(l_directionFactory);
     return 0;
 end function;
-impure function \GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
     variable l_fromGeographicMapCellPosition : jl;
     variable l_toGeographicMapCellPosition : jl;
     variable l_fromColumn : jl;
@@ -253,7 +253,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_string := jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, \CellPosition__s_toStringCellPosition_1__hO\(l_fromGeographicMapCellPosition)), jr_str(" == ")), \CellPosition__s_toStringCellPosition_1__hO\(l_toGeographicMapCellPosition)));
+    l_string := jm_toString_0(\jm_append_1__hS\(\jm_append_1__hS\(\jm_append_1__hS\(l_stringMaker, \CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition\(l_fromGeographicMapCellPosition)), jr_str(" == ")), \CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition\(l_toGeographicMapCellPosition)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -267,7 +267,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition\(this : jl; p_fromGeographicMapCellPosition : jl; p_toGeographicMapCellPosition : jl) return jl is
     variable l_fromGeographicMapCellPosition : jl;
     variable l_toGeographicMapCellPosition : jl;
     variable l_fromColumn : jl;
@@ -333,7 +333,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \CellPosition__s_toStringCellPosition_1__hO\(l_fromGeographicMapCellPosition));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition\(l_fromGeographicMapCellPosition));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -341,7 +341,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_append_1__hS\(l_stringBuffer, \CellPosition__s_toStringCellPosition_1__hO\(l_toGeographicMapCellPosition));
+    jdisc := \jm_append_1__hS\(l_stringBuffer, \CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition\(l_toGeographicMapCellPosition));
     if (jexc /= 0) then
         return 0;
     end if;

@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \ItemFactoryUnused__s_getInstance_1__pO\(p_hashMap : jl) return jl is
+impure function \ItemFactoryUnused__s_getInstance_1__pO__xHashMap\(p_hashMap : jl) return jl is
     variable jdisc : jl;
     variable l_hashMap : jl;
 begin
@@ -61,7 +61,7 @@ begin
     return \Item__new_1\(l_hashMap);
     return 0;
 end function;
-impure function \ItemFactoryUnused__s_getInstance_1__pO\(p_request : jl) return jl is
+impure function \ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest\(p_request : jl) return jl is
     variable jdisc : jl;
     variable l_request : jl;
 begin

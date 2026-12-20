@@ -57,7 +57,7 @@ impure function \ConsolidateMotionRectangles__init_1\(this : jl; p_motionRectang
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69119 : boolean;
+    variable jfirst_N69146 : boolean;
     variable l_motionRectangle : jl;
 begin
     l_motionRectangles := p_motionRectangles;
@@ -75,12 +75,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69119 := true;
+    jfirst_N69146 := true;
     loop
-        if (not jfirst_N69119) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69146) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69119 := false;
+        jfirst_N69146 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -120,10 +120,10 @@ impure function \ConsolidateMotionRectangles__m_consolidateMotionRectangles_0\(t
     variable l_removeVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69561 : boolean;
+    variable jfirst_N69588 : boolean;
     variable l_motionRectangle : jl;
     variable l_i : jl;
-    variable jfirst_N69635 : boolean;
+    variable jfirst_N69662 : boolean;
     variable l_motionRectangle2 : jl;
     variable l_rectangle : jl;
     variable l_rectangle2 : jl;
@@ -149,12 +149,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69561 := true;
+    jfirst_N69588 := true;
     loop
-        if (not jfirst_N69561) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69588) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69561 := false;
+        jfirst_N69588 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -163,12 +163,12 @@ begin
             exit;
         end if;
         l_i := ji((l_index + 1));
-        jfirst_N69635 := true;
+        jfirst_N69662 := true;
         loop
-            if (not jfirst_N69635) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N69662) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N69635 := false;
+            jfirst_N69662 := false;
             if (not (l_i < jm_size_0(l_vector))) then
                 exit;
             end if;
@@ -189,7 +189,7 @@ begin
             l_rightX := ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2)));
             l_bottomY := ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2)));
             if ((((jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2)) and (jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2))) and (l_x2 >= l_rightX)) and (l_y2 >= l_bottomY)) then
-                jdisc := \jm_add_1__hO\(l_removeVector, l_motionRectangle2);
+                jdisc := \jm_add_1__hO__xMotionRectangle\(l_removeVector, l_motionRectangle2);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -202,18 +202,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_remove_1__hO\(this, l_removeVector);
+    jdisc := \jm_remove_1__hO__xBasicArrayList\(this, l_removeVector);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \ConsolidateMotionRectangles__m_remove_1__pO\(this : jl; p_removeVector : jl) return jl is
+impure function \ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList\(this : jl; p_removeVector : jl) return jl is
     variable l_removeVector : jl;
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70515 : boolean;
+    variable jfirst_N70542 : boolean;
     variable jdisc : jl;
 begin
     l_removeVector := p_removeVector;
@@ -226,12 +226,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70515 := true;
+    jfirst_N70542 := true;
     loop
-        if (not jfirst_N70515) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70542) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70515 := false;
+        jfirst_N70542 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

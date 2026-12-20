@@ -110,7 +110,7 @@ begin
         return 0;
     end if;
     jdisc := \InitSql__initFields\(this);
-    jdisc := \jm_setDatabaseConnectionInfoInterface_1__hO\(this, l_databaseConnectionInfoInterface);
+    jdisc := \jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo\(this, l_databaseConnectionInfoInterface);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -136,7 +136,7 @@ begin
     jdisc := \InitSql__uset_tableName\(this, l_tableName);
     return 0;
 end function;
-impure function \InitSql__m_setDatabaseConnectionInfoInterface_1__pO\(this : jl; p_databaseConnectionInfoInterface : jl) return jl is
+impure function \InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo\(this : jl; p_databaseConnectionInfoInterface : jl) return jl is
     variable l_databaseConnectionInfoInterface : jl;
     variable jdisc : jl;
 begin
@@ -221,7 +221,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InitSql__m_getRow_1__pO\(this : jl; p_keysAndValues : jl) return jl is
+impure function \InitSql__m_getRow_1__pO__xHashMap\(this : jl; p_keysAndValues : jl) return jl is
     variable l_keysAndValues : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
@@ -230,7 +230,7 @@ impure function \InitSql__m_getRow_1__pO\(this : jl; p_keysAndValues : jl) retur
     variable l_keyArray : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N76551 : boolean;
+    variable jfirst_N76585 : boolean;
     variable l_key : jl;
     variable l_value : jl;
     variable l_sqlStatement : jl;
@@ -238,7 +238,7 @@ impure function \InitSql__m_getRow_1__pO\(this : jl; p_keysAndValues : jl) retur
     variable l_resultSetMetaData : jl;
     variable l_columnCount : jl;
     variable l_index : jl;
-    variable jfirst_N77366 : boolean;
+    variable jfirst_N77400 : boolean;
     variable l_columnName : jl;
     variable l_field : jl;
     variable l_e : jl;
@@ -272,12 +272,12 @@ begin
         end if;
         l_size := jr_alen(l_keyArray);
         l_i := 0;
-        jfirst_N76551 := true;
+        jfirst_N76585 := true;
         loop
-            if (not jfirst_N76551) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N76585) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N76551 := false;
+            jfirst_N76585 := false;
             if (not (l_i < l_size)) then
                 exit;
             end if;
@@ -343,12 +343,12 @@ begin
                 exit;
             end if;
             l_index := 1;
-            jfirst_N77366 := true;
+            jfirst_N77400 := true;
             loop
-                if (not jfirst_N77366) then
-                    l_index := ji((l_index + 1));
+                if (not jfirst_N77400) then
+                    l_index := ji(l_index + 1);
                 end if;
-                jfirst_N77366 := false;
+                jfirst_N77400 := false;
                 if (not (l_index <= l_columnCount)) then
                     exit;
                 end if;
@@ -404,7 +404,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \InitSql__m_updateWhere_3__pSSO\(this : jl; p_key : jl; p_value : jl; p_updatedKeyValuePairs : jl) return jl is
+impure function \InitSql__m_updateWhere_3__pSSO__xString_String_HashMap\(this : jl; p_key : jl; p_value : jl; p_updatedKeyValuePairs : jl) return jl is
     variable l_key : jl;
     variable l_value : jl;
     variable l_updatedKeyValuePairs : jl;
@@ -413,7 +413,7 @@ impure function \InitSql__m_updateWhere_3__pSSO\(this : jl; p_key : jl; p_value 
     variable l_columnArray : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N78372 : boolean;
+    variable jfirst_N78406 : boolean;
     variable l_columnName : jl;
     variable l_columnValue : jl;
     variable l_sqlStatement : jl;
@@ -445,12 +445,12 @@ begin
         end if;
         l_size := jr_alen(l_columnArray);
         l_i := 0;
-        jfirst_N78372 := true;
+        jfirst_N78406 := true;
         loop
-            if (not jfirst_N78372) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N78406) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N78372 := false;
+            jfirst_N78406 := false;
             if (not (l_i < l_size)) then
                 exit;
             end if;
@@ -547,13 +547,13 @@ begin
     end if;
     return 0;
 end function;
-impure function \InitSql__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \InitSql__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
     variable l_size : jl;
     variable l_i : jl;
-    variable jfirst_N79780 : boolean;
+    variable jfirst_N79814 : boolean;
     variable l_value : jl;
     variable l_sqlStatement : jl;
     variable l_e : jl;
@@ -581,16 +581,16 @@ begin
             exit;
         end if;
         l_i := 0;
-        jfirst_N79780 := true;
+        jfirst_N79814 := true;
         loop
-            if (not jfirst_N79780) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N79814) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N79780 := false;
+            jfirst_N79814 := false;
             if (not (l_i < ji((l_size - 1)))) then
                 exit;
             end if;
-            l_value := \jm_getValue_1__hO\(this, \jm_get_1__hI\(l_values, l_i));
+            l_value := \jm_getValue_1__hO__xString\(this, \jm_get_1__hI\(l_values, l_i));
             if (jexc /= 0) then
                 exit;
             end if;
@@ -606,7 +606,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        l_value := \jm_getValue_1__hO\(this, \jm_get_1__hI\(l_values, ji((jm_size_0(l_values) - 1))));
+        l_value := \jm_getValue_1__hO__xString\(this, \jm_get_1__hI\(l_values, ji((jm_size_0(l_values) - 1))));
         if (jexc /= 0) then
             exit;
         end if;

@@ -39,7 +39,7 @@ impure function \AbeClientLicense__init_1\(this : jl; p_hashtable : jl) return j
     variable l_vector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N69126 : boolean;
+    variable jfirst_N69169 : boolean;
     variable l_stringUtil : jl;
     variable l_licenseTypeString : jl;
 begin
@@ -63,7 +63,7 @@ begin
     end if;
     if (l_keyValue /= 0) then
         if jisa(jclass(l_keyValue), jcid_String) then
-            jdisc := \jm_put_2__hSO\(\AbeClientLicense__uget_hashtable\(this), jgetf_KEY(l_abeClientInformationData), l_keyValue);
+            jdisc := \jm_put_2__hSO__xString_Any\(\AbeClientLicense__uget_hashtable\(this), jgetf_KEY(l_abeClientInformationData), l_keyValue);
             if (jexc /= 0) then
                 return 0;
             end if;
@@ -86,12 +86,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N69126 := true;
+    jfirst_N69169 := true;
     loop
-        if (not jfirst_N69126) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N69169) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N69126 := false;
+        jfirst_N69169 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;
@@ -107,11 +107,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setSpecial_1__hS\(this, \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData))));
+    jdisc := \jm_setSpecial_1__hS\(this, \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData))));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_licenseTypeString := \jm_getNonNull_1__hO\(l_stringUtil, \jm_get_1__hS\(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)));
+    l_licenseTypeString := \jm_getNonNull_1__hO__xString\(l_stringUtil, \jm_get_1__hS\(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -193,7 +193,7 @@ impure function \AbeClientLicense__m_toString_0\(this : jl) return jl is
     variable l_serverVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N70742 : boolean;
+    variable jfirst_N70785 : boolean;
     variable l_nextServerString : jl;
 begin
     l_stringBuffer := \StringMaker__new_0\;
@@ -246,12 +246,12 @@ begin
         return 0;
     end if;
     l_index := 0;
-    jfirst_N70742 := true;
+    jfirst_N70785 := true;
     loop
-        if (not jfirst_N70742) then
-            l_index := ji((l_index + 1));
+        if (not jfirst_N70785) then
+            l_index := ji(l_index + 1);
         end if;
-        jfirst_N70742 := false;
+        jfirst_N70785 := false;
         if (not (l_index < l_size)) then
             exit;
         end if;

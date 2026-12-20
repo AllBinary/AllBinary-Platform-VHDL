@@ -135,7 +135,7 @@ begin
         return 0;
     end if;
     if (l_commandListener /= 0) then
-        jdisc := \jm_initCommands_1__hO\(this, l_commandListener);
+        jdisc := \jm_initCommands_1__hO__xCommandListener\(this, l_commandListener);
         if (jexc /= 0) then
             return 0;
         end if;
@@ -159,7 +159,7 @@ begin
     end if;
     return this;
 end function;
-impure function \RunnableCanvas__m_initCommands_1__pO\(this : jl; p_cmdListener : jl) return jl is
+impure function \RunnableCanvas__m_initCommands_1__pO__xCommandListener\(this : jl; p_cmdListener : jl) return jl is
     variable l_cmdListener : jl;
     variable jdisc : jl;
 begin
@@ -179,7 +179,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \RunnableCanvas__m_setThread_1__pO\(this : jl; p_thread : jl) return jl is
+impure function \RunnableCanvas__m_setThread_1__pO__xThread\(this : jl; p_thread : jl) return jl is
     variable l_thread : jl;
     variable jdisc : jl;
 begin
@@ -452,7 +452,7 @@ begin
 end function;
 impure function \RunnableCanvas__m_getType_0\(this : jl) return jl is
 begin
-    return ((-1));
+    return (-1);
     return 0;
 end function;
 

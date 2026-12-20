@@ -131,7 +131,7 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericStoreTransformInfoObjectConfig__m_generate_1__pO\(this : jl; p_objectConfigDocument : jl) return jl is
+impure function \GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument\(this : jl; p_objectConfigDocument : jl) return jl is
     variable l_objectConfigDocument : jl;
     variable l_stringBuffer : jl;
     variable jdisc : jl;
@@ -169,18 +169,18 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_objectConfigDocumentString := \XmlDocumentHelper__s_toString_1__hO\(l_objectConfigDocument);
+    l_objectConfigDocumentString := \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_objectConfigDocument);
     if (jexc /= 0) then
         return 0;
     end if;
-    l_replaceHashMap := \jm_createReplaceHashMap_2__hOS\(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString);
+    l_replaceHashMap := \jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String\(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString);
     if (jexc /= 0) then
         return 0;
     end if;
-    return \jm_generate_2__hSO\(this, l_objectConfigDocumentString, l_replaceHashMap);
+    return \jm_generate_2__hSO__xString_HashMap\(this, l_objectConfigDocumentString, l_replaceHashMap);
     return 0;
 end function;
-impure function \GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS\(this : jl; p_transformInfoHttpStoreInterface : jl; p_objectConfigDocumentString : jl) return jl is
+impure function \GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String\(this : jl; p_transformInfoHttpStoreInterface : jl; p_objectConfigDocumentString : jl) return jl is
     variable l_transformInfoHttpStoreInterface : jl;
     variable l_objectConfigDocumentString : jl;
     variable l_storeName : jl;
@@ -195,7 +195,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_hashMap := \jm_createHashMap_2__hOS\(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString);
+    l_hashMap := \jm_createHashMap_2__hOS__xTransformInfoHttp_String\(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -218,7 +218,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS\(this : jl; p_transformInfoHttpStoreInterface : jl; p_objectConfigDocumentString : jl) return jl is
+impure function \GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String\(this : jl; p_transformInfoHttpStoreInterface : jl; p_objectConfigDocumentString : jl) return jl is
     variable l_transformInfoHttpStoreInterface : jl;
     variable l_objectConfigDocumentString : jl;
     variable l_hashMap : jl;
@@ -245,7 +245,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_templateNameOverride := \jm_getNonNull_1__hO\(\StringUtil__s_getInstance_0\, \jm_get_1__hS\(l_propertiesHashMap, jgetf_PARTIAL(\TransformInfoData__s_getInstance_0\)));
+    l_templateNameOverride := \jm_getNonNull_1__hO__xString\(\StringUtil__s_getInstance_0\, \jm_get_1__hS\(l_propertiesHashMap, jgetf_PARTIAL(\TransformInfoData__s_getInstance_0\)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -279,7 +279,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    if (\jm_indexOf_1__hS\(l_objectConfigDocumentString, l_templateNameKey) /= ((-1))) then
+    if (\jm_indexOf_1__hS\(l_objectConfigDocumentString, l_templateNameKey) /= (-1)) then
         l_templateInterface := \jm_getInstance_4__hOSUU\(\TransformTemplateFactory__s_getInstance_0\, \GenericStoreTransformInfoObjectConfig__uget_abeClientInformation\(this), jm_toString_0(l_templateNameStringBuffer), jm_getPropertiesHashMap_0(l_transformInfoHttpStoreInterface), jm_getPageContext_0(l_transformInfoHttpStoreInterface));
         if (jexc /= 0) then
             return 0;
@@ -296,7 +296,7 @@ begin
     return l_hashMap;
     return 0;
 end function;
-impure function \GenericStoreTransformInfoObjectConfig__m_generate_2__pSO\(this : jl; p_objectConfigDocumentString : jl; p_hashMap : jl) return jl is
+impure function \GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap\(this : jl; p_objectConfigDocumentString : jl; p_hashMap : jl) return jl is
     variable l_objectConfigDocumentString : jl;
     variable l_hashMap : jl;
     variable l_replace : jl;
@@ -314,7 +314,7 @@ begin
         return 0;
     end if;
     if jt(\jm_contains_1__hU\(\LogConfigTypes__sget_LOGGING\, jgetf_VIEW(\LogConfigTypeFactory__s_getInstance_0\))) then
-        jdisc := \jm_putF_3__hSOS\(\GenericStoreTransformInfoObjectConfig__uget_logUtil\(this), jr_concat(jr_str("Final ObjectConfig: "), \XmlDocumentHelper__s_toString_1__hO\(l_newObjectConfigDocument)), this, jr_str("generate()"));
+        jdisc := \jm_putF_3__hSOS\(\GenericStoreTransformInfoObjectConfig__uget_logUtil\(this), jr_concat(jr_str("Final ObjectConfig: "), \XmlDocumentHelper__s_toString_1__hO__xDocument\(l_newObjectConfigDocument)), this, jr_str("generate()"));
         if (jexc /= 0) then
             return 0;
         end if;

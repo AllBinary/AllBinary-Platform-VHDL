@@ -117,7 +117,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicDecimal__m_set_1__pO\(this : jl; p_bigDecimal : jl) return jl is
+impure function \BasicDecimal__m_set_1__pO__xBasicDecimal\(this : jl; p_bigDecimal : jl) return jl is
     variable l_bigDecimal : jl;
     variable jdisc : jl;
 begin
@@ -156,7 +156,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicDecimal__m_add_1__pO\(this : jl; p_bigDecimal : jl) return jl is
+impure function \BasicDecimal__m_add_1__pO__xBasicDecimal\(this : jl; p_bigDecimal : jl) return jl is
     variable l_bigDecimal : jl;
     variable jdisc : jl;
 begin
@@ -195,7 +195,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicDecimal__m_subtract_1__pO\(this : jl; p_bigDecimal : jl) return jl is
+impure function \BasicDecimal__m_subtract_1__pO__xBasicDecimal\(this : jl; p_bigDecimal : jl) return jl is
     variable l_bigDecimal : jl;
     variable jdisc : jl;
 begin
@@ -234,7 +234,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicDecimal__m_multiply_1__pO\(this : jl; p_bigDecimal : jl) return jl is
+impure function \BasicDecimal__m_multiply_1__pO__xBasicDecimal\(this : jl; p_bigDecimal : jl) return jl is
     variable l_bigDecimal : jl;
     variable jdisc : jl;
 begin
@@ -273,7 +273,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \BasicDecimal__m_divide_1__pO\(this : jl; p_bigDecimal : jl) return jl is
+impure function \BasicDecimal__m_divide_1__pO__xBasicDecimal\(this : jl; p_bigDecimal : jl) return jl is
     variable l_bigDecimal : jl;
     variable jdisc : jl;
 begin

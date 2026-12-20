@@ -78,7 +78,7 @@ begin
     return \GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition\(this);
     return 0;
 end function;
-impure function \GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO\(this : jl; p_previousGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_previousGeographicMapCellPosition : jl) return jl is
     variable l_previousGeographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -91,7 +91,7 @@ begin
     return \GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition\(this);
     return 0;
 end function;
-impure function \GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO\(this : jl; p_previousOnPathGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_previousOnPathGeographicMapCellPosition : jl) return jl is
     variable l_previousOnPathGeographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -104,7 +104,7 @@ begin
     return \GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition\(this);
     return 0;
 end function;
-impure function \GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO\(this : jl; p_nextUnvisitedOnPathGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_nextUnvisitedOnPathGeographicMapCellPosition : jl) return jl is
     variable l_nextUnvisitedOnPathGeographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -117,7 +117,7 @@ begin
     return \GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition\(this);
     return 0;
 end function;
-impure function \GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO\(this : jl; p_nextOnPathGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_nextOnPathGeographicMapCellPosition : jl) return jl is
     variable l_nextOnPathGeographicMapCellPosition : jl;
     variable jdisc : jl;
 begin
@@ -130,7 +130,7 @@ begin
     return \GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition\(this);
     return 0;
 end function;
-impure function \GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO\(this : jl; p_nextChosenOnPathGeographicMapCellPosition : jl) return jl is
+impure function \GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition\(this : jl; p_nextChosenOnPathGeographicMapCellPosition : jl) return jl is
     variable l_nextChosenOnPathGeographicMapCellPosition : jl;
     variable jdisc : jl;
 begin

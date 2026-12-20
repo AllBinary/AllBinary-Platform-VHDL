@@ -83,7 +83,7 @@ begin
     end if;
     return this;
 end function;
-impure function \DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO\(this : jl; p_file : jl) return jl is
+impure function \DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile\(this : jl; p_file : jl) return jl is
     variable l_file : jl;
 begin
     l_file := p_file;
@@ -91,7 +91,7 @@ begin
         return 1;
     end if;
     if ((\DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString\(this) = 0) or (\jm_indexOf_1__hS\(jm_getAbsolutePath_0(l_file), \DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString\(this)) >= 0)) then
-        return \IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO\(this, l_file);
+        return \IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile\(this, l_file);
     else
         return 0;
     end if;

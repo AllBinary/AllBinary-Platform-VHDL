@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \OrderedObjectArrayPermutationUtil__m_getNext_1__pA\(this : jl; p_data : jl) return jl is
+impure function \OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA\(this : jl; p_data : jl) return jl is
     variable l_data : jl;
     variable l_length : jl;
     variable l_i : jl;
@@ -112,26 +112,26 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_swap_3__hAII\(this, l_data, ji((l_i - 1)), ji((l_j - 1)));
+    jdisc := \jm_swap_3__hAII__xAnyA_int_int\(this, l_data, ji((l_i - 1)), ji((l_j - 1)));
     if (jexc /= 0) then
         return 0;
     end if;
-    l_i := ji((l_i + 1));
+    l_i := ji(l_i + 1);
     l_j := l_length;
     while (l_i < l_j) loop
-        jdisc := \jm_swap_3__hAII\(this, l_data, ji((l_i - 1)), ji((l_j - 1)));
+        jdisc := \jm_swap_3__hAII__xAnyA_int_int\(this, l_data, ji((l_i - 1)), ji((l_j - 1)));
         if (jexc /= 0) then
             exit;
         end if;
-        l_i := ji((l_i + 1));
-        l_j := ji((l_j - 1));
+        l_i := ji(l_i + 1);
+        l_j := ji(l_j - 1);
     end loop;
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \OrderedObjectArrayPermutationUtil__m_swap_3__pAII\(this : jl; p_data : jl; p_a : jl; p_b : jl) return jl is
+impure function \OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int\(this : jl; p_data : jl; p_a : jl; p_b : jl) return jl is
     variable l_data : jl;
     variable l_a : jl;
     variable l_b : jl;
@@ -159,18 +159,18 @@ impure function \OrderedObjectArrayPermutationUtil__m_factorial_1__pI\(this : jl
     variable l_dataLength : jl;
     variable l_temp : jl;
     variable l_i : jl;
-    variable jfirst_N68042 : boolean;
+    variable jfirst_N68028 : boolean;
 begin
     l_dataLength := p_dataLength;
     l_temp := 1;
     if (l_dataLength > 1) then
         l_i := 1;
-        jfirst_N68042 := true;
+        jfirst_N68028 := true;
         loop
-            if (not jfirst_N68042) then
-                l_i := ji((l_i + 1));
+            if (not jfirst_N68028) then
+                l_i := ji(l_i + 1);
             end if;
-            jfirst_N68042 := false;
+            jfirst_N68028 := false;
             if (not (l_i <= l_dataLength)) then
                 exit;
             end if;
@@ -180,13 +180,13 @@ begin
     return l_temp;
     return 0;
 end function;
-impure function \OrderedObjectArrayPermutationUtil__m_generate_2__pAO\(this : jl; p_data : jl; p_visitor : jl) return jl is
+impure function \OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor\(this : jl; p_data : jl; p_visitor : jl) return jl is
     variable l_data : jl;
     variable l_visitor : jl;
     variable l_iterations : jl;
     variable jdisc : jl;
     variable l_count : jl;
-    variable jfirst_N68332 : boolean;
+    variable jfirst_N68318 : boolean;
 begin
     l_data := p_data;
     l_visitor := p_visitor;
@@ -203,16 +203,16 @@ begin
         return 0;
     end if;
     l_count := 0;
-    jfirst_N68332 := true;
+    jfirst_N68318 := true;
     loop
-        if (not jfirst_N68332) then
+        if (not jfirst_N68318) then
             l_count := jladd(l_count, 1);
         end if;
-        jfirst_N68332 := false;
+        jfirst_N68318 := false;
         if (not (l_count < jlsub(l_iterations, 1))) then
             exit;
         end if;
-        jdisc := \jm_getNext_1__hA\(this, l_data);
+        jdisc := \jm_getNext_1__hA__xAnyA\(this, l_data);
         if (jexc /= 0) then
             exit;
         end if;
@@ -236,7 +236,7 @@ impure function \OrderedObjectArrayPermutationUtil__s_main_1__pA\(p_args : jl) r
     variable l_TOTAL : jl;
     variable l_data : jl;
     variable l_i : jl;
-    variable jfirst_N68684 : boolean;
+    variable jfirst_N68670 : boolean;
     variable l_permutationVisitor : jl;
     variable l_ORIGINAL_DATA_LABEL : jl;
 begin
@@ -248,12 +248,12 @@ begin
         return 0;
     end if;
     l_i := 0;
-    jfirst_N68684 := true;
+    jfirst_N68670 := true;
     loop
-        if (not jfirst_N68684) then
-            l_i := ji((l_i + 1));
+        if (not jfirst_N68670) then
+            l_i := ji(l_i + 1);
         end if;
-        jfirst_N68684 := false;
+        jfirst_N68670 := false;
         if (not (l_i < l_TOTAL)) then
             exit;
         end if;
@@ -278,11 +278,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_visit_1__hA\(l_permutationVisitor, l_data);
+    jdisc := \jm_visit_1__hA__xAnyA\(l_permutationVisitor, l_data);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_generate_2__hAO\(\OrderedObjectArrayPermutationUtil__s_getInstance_0\, l_data, l_permutationVisitor);
+    jdisc := \jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor\(\OrderedObjectArrayPermutationUtil__s_getInstance_0\, l_data, l_permutationVisitor);
     if (jexc /= 0) then
         return 0;
     end if;

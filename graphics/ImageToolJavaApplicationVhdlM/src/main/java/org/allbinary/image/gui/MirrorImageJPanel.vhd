@@ -141,7 +141,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MirrorImageJPanel__uget_jPanel1\(this), l_jPanel1Layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\MirrorImageJPanel__uget_jPanel1\(this), l_jPanel1Layout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -177,7 +177,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MirrorImageJPanel__uget_generateJButton\(this), \MirrorImageJPanel_3__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MirrorImageJPanel__uget_generateJButton\(this), \MirrorImageJPanel_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -185,7 +185,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\MirrorImageJPanel__uget_renameJRadioButton\(this), \MirrorImageJPanel_4__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\MirrorImageJPanel__uget_renameJRadioButton\(this), \MirrorImageJPanel_4__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -197,15 +197,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MirrorImageJPanel__uget_jPanel2\(this), l_jPanel2Layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\MirrorImageJPanel__uget_jPanel2\(this), l_jPanel2Layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_jPanel2Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_3__hIII\(\jm_add_1__hO\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO\(\jm_addContainerGap_2__hUI\(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \Short__sget_MAX_VALUE\), \MirrorImageJPanel__uget_verticleJCheckBox\(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_horizontalJCheckBox\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_writeOverOriginalJRadioButton\(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_renameJRadioButton\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_generateJButton\(this)), 37, 37, 37)));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_jPanel2Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_add_3__hIII\(\jm_add_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJRadioButton\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJRadioButton\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJCheckBox\(\jm_addPreferredGap_1__hU\(\jm_add_1__hO__xJCheckBox\(\jm_addContainerGap_2__hUI\(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\))), \Short__sget_MAX_VALUE\), \MirrorImageJPanel__uget_verticleJCheckBox\(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_horizontalJCheckBox\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_writeOverOriginalJRadioButton\(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_renameJRadioButton\(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_generateJButton\(this)), 37, 37, 37)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_jPanel2Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jm_addContainerGap_0(\jm_add_1__hU\(jm_createSequentialGroup_0(l_jPanel2Layout), \jm_add_1__hO\(\jm_add_1__hO\(\jm_add_1__hO\(\jm_add_1__hO\(\jm_add_1__hO\(\jm_createParallelGroup_1__hI\(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_horizontalJCheckBox\(this)), \MirrorImageJPanel__uget_verticleJCheckBox\(this)), \MirrorImageJPanel__uget_writeOverOriginalJRadioButton\(this)), \MirrorImageJPanel__uget_renameJRadioButton\(this)), \MirrorImageJPanel__uget_generateJButton\(this))))));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_jPanel2Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), jm_addContainerGap_0(\jm_add_1__hU\(jm_createSequentialGroup_0(l_jPanel2Layout), \jm_add_1__hO__xJButton\(\jm_add_1__hO__xJRadioButton\(\jm_add_1__hO__xJRadioButton\(\jm_add_1__hO__xJCheckBox\(\jm_add_1__hO__xJCheckBox\(\jm_createParallelGroup_1__hI\(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_horizontalJCheckBox\(this)), \MirrorImageJPanel__uget_verticleJCheckBox\(this)), \MirrorImageJPanel__uget_writeOverOriginalJRadioButton\(this)), \MirrorImageJPanel__uget_renameJRadioButton\(this)), \MirrorImageJPanel__uget_generateJButton\(this))))));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -217,15 +217,15 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\MirrorImageJPanel__uget_jPanel3\(this), l_jPanel3Layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\MirrorImageJPanel__uget_jPanel3\(this), l_jPanel3Layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_jPanel3Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_addContainerGap_2__hII\(\jm_add_1__hO\(jm_createSequentialGroup_0(l_jPanel3Layout), \MirrorImageJPanel__uget_jLabel2\(this)), 433, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_jPanel3Layout, \jm_add_1__hU\(\jm_createParallelGroup_1__hU\(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \jm_addContainerGap_2__hII\(\jm_add_1__hO__xJLabel\(jm_createSequentialGroup_0(l_jPanel3Layout), \MirrorImageJPanel__uget_jLabel2\(this)), 433, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_jPanel3Layout, \jm_add_1__hO\(\jm_createParallelGroup_1__hU\(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_jLabel2\(this)));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_jPanel3Layout, \jm_add_1__hO__xJLabel\(\jm_createParallelGroup_1__hU\(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(\org__sget_jdesktop\)))), \MirrorImageJPanel__uget_jLabel2\(this)));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -233,7 +233,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -247,7 +247,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -258,7 +258,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
 begin
     l_evt := p_evt;
@@ -269,7 +269,7 @@ begin
     return \MirrorImageJPanel__uget_imageProcessorInput\(this);
     return 0;
 end function;
-impure function \MirrorImageJPanel__m_setImageProcessorInput_1__pO\(this : jl; p_imageProcessorInput : jl) return jl is
+impure function \MirrorImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput\(this : jl; p_imageProcessorInput : jl) return jl is
     variable l_imageProcessorInput : jl;
     variable jdisc : jl;
 begin
@@ -334,7 +334,7 @@ begin
         jfirst_N71588 := true;
         loop
             if (not jfirst_N71588) then
-                l_index := ji((l_index + 1));
+                l_index := ji(l_index + 1);
             end if;
             jfirst_N71588 := false;
             if (not (l_index < jr_alen(l_bufferedImageArray))) then
@@ -371,7 +371,7 @@ begin
                     exit;
                 end if;
             end if;
-            l_isWritten := \ImageIO__s_write_3__hOSO\(\MirrorImageJPanel_1__uget_result\(this), jgetf_PNG(\MirrorImageJPanel_1__uget_imageStrings\(this)), l_file);
+            l_isWritten := \ImageIO__s_write_3__hOSO__xRenderedImage_String_File\(\MirrorImageJPanel_1__uget_result\(this), jgetf_PNG(\MirrorImageJPanel_1__uget_imageStrings\(this)), l_file);
             if (jexc /= 0) then
                 exit;
             end if;
@@ -429,7 +429,7 @@ begin
     end if;
     return this;
 end function;
-impure function \MirrorImageJPanel_2__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \MirrorImageJPanel_2__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
@@ -469,12 +469,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MirrorImageJPanel_3__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MirrorImageJPanel_3__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -507,12 +507,12 @@ begin
     end if;
     return this;
 end function;
-impure function \MirrorImageJPanel_4__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \MirrorImageJPanel_4__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

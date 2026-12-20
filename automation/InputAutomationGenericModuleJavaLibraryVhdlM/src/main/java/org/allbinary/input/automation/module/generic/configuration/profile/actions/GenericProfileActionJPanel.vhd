@@ -75,11 +75,11 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_set_1__hO\(\JTreeInterfaceFactory__s_getInstance_0\, l_genericProfileActionScriptJPanel);
+    jdisc := \jm_set_1__hO__xGenericProfileActionScriptJPanel\(\JTreeInterfaceFactory__s_getInstance_0\, l_genericProfileActionScriptJPanel);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setGenericProfileActionScriptJPanel_1__hO\(this, l_genericProfileActionScriptJPanel);
+    jdisc := \jm_setGenericProfileActionScriptJPanel_1__hO__xGenericProfileActionScriptJPanel\(this, l_genericProfileActionScriptJPanel);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -114,7 +114,7 @@ begin
     return \GenericProfileActionJPanel__uget_genericProfileAction\(this);
     return 0;
 end function;
-impure function \GenericProfileActionJPanel__m_setGenericProfileAction_1__pO\(this : jl; p_genericProfileAction : jl) return jl is
+impure function \GenericProfileActionJPanel__m_setGenericProfileAction_1__pO__xGenericProfileAction\(this : jl; p_genericProfileAction : jl) return jl is
     variable l_genericProfileAction : jl;
     variable jdisc : jl;
 begin
@@ -127,7 +127,7 @@ begin
     return \GenericProfileActionJPanel__uget_genericProfileActionScriptJPanel\(this);
     return 0;
 end function;
-impure function \GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO\(this : jl; p_genericProfileActionScriptJPanel : jl) return jl is
+impure function \GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO__xGenericProfileActionScriptJPanel\(this : jl; p_genericProfileActionScriptJPanel : jl) return jl is
     variable l_genericProfileActionScriptJPanel : jl;
     variable jdisc : jl;
 begin
@@ -164,19 +164,19 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GenericProfileActionJPanel__u_setMinimumSize_1__hO\(this, \Dimension__new_2\(440, 275));
+    jdisc := \GenericProfileActionJPanel__u_setMinimumSize_1__hO__xDimension\(this, \Dimension__new_2\(440, 275));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \GenericProfileActionJPanel__u_setPreferredSize_1__hO\(this, \Dimension__new_2\(440, 275));
+    jdisc := \GenericProfileActionJPanel__u_setPreferredSize_1__hO__xDimension\(this, \Dimension__new_2\(440, 275));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setPreferredSize_1__hO\(\GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane\(this), \Dimension__new_2\(474, 270));
+    jdisc := \jm_setPreferredSize_1__hO__xDimension\(\GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane\(this), \Dimension__new_2\(474, 270));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setMinimumSize_1__hO\(\GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel\(this), \Dimension__new_2\(400, 200));
+    jdisc := \jm_setMinimumSize_1__hO__xDimension\(\GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel\(this), \Dimension__new_2\(400, 200));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -184,7 +184,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(\GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel\(this), l_blankProfileActionScriptJPanelLayout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(\GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel\(this), l_blankProfileActionScriptJPanelLayout);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -208,7 +208,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\GenericProfileActionJPanel__uget_newColorAtJButton\(this), \GenericProfileActionJPanel_1__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\GenericProfileActionJPanel__uget_newColorAtJButton\(this), \GenericProfileActionJPanel_1__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -216,7 +216,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\GenericProfileActionJPanel__uget_newTimeIntervalJButton\(this), \GenericProfileActionJPanel_2__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\GenericProfileActionJPanel__uget_newTimeIntervalJButton\(this), \GenericProfileActionJPanel_2__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -224,7 +224,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addActionListener_1__hO\(\GenericProfileActionJPanel__uget_newAlwaysJButton\(this), \GenericProfileActionJPanel_3__new_1\(this));
+    jdisc := \jm_addActionListener_1__hO__xActionListener\(\GenericProfileActionJPanel__uget_newAlwaysJButton\(this), \GenericProfileActionJPanel_3__new_1\(this));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -232,21 +232,21 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setLayout_1__hO\(this, l_layout);
+    jdisc := \jm_setLayout_1__hO__xGroupLayout\(this, l_layout);
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addComponent_4__hOUII\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO\(jm_createSequentialGroup_0(l_layout), \GenericProfileActionJPanel__uget_ifJLabel\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionJPanel__uget_newColorAtJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionJPanel__uget_newTimeIntervalJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionJPanel__uget_newAlwaysJButton\(this)), 61, \Short__sget_MAX_VALUE\)), \GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane\(this), \GroupLayout__sget_DEFAULT_SIZE\, 440, \Short__sget_MAX_VALUE\));
+    jdisc := \jm_setHorizontalGroup_1__hU\(l_layout, \jm_addComponent_4__hOUII\(\jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addContainerGap_2__hII\(\jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJButton\(\jm_addPreferredGap_1__hU\(\jm_addComponent_1__hO__xJLabel\(jm_createSequentialGroup_0(l_layout), \GenericProfileActionJPanel__uget_ifJLabel\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionJPanel__uget_newColorAtJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionJPanel__uget_newTimeIntervalJButton\(this)), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionJPanel__uget_newAlwaysJButton\(this)), 61, \Short__sget_MAX_VALUE\)), \GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane\(this), \GroupLayout__sget_DEFAULT_SIZE\, 440, \Short__sget_MAX_VALUE\));
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_4__hOUII\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_layout), \jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_addComponent_1__hO\(\jm_addComponent_4__hOUIU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \GenericProfileActionJPanel__uget_ifJLabel\(this), \GroupLayout__sget_PREFERRED_SIZE\, 14, \GroupLayout__sget_PREFERRED_SIZE\), \GenericProfileActionJPanel__uget_newColorAtJButton\(this)), \GenericProfileActionJPanel__uget_newTimeIntervalJButton\(this)), \GenericProfileActionJPanel__uget_newAlwaysJButton\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane\(this), \GroupLayout__sget_DEFAULT_SIZE\, 246, \Short__sget_MAX_VALUE\)));
+    jdisc := \jm_setVerticalGroup_1__hU\(l_layout, \jm_addGroup_1__hU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_LEADING(\GroupLayout__sget_Alignment\)), \jm_addComponent_4__hOUII\(\jm_addPreferredGap_1__hU\(\jm_addGroup_1__hU\(jm_createSequentialGroup_0(l_layout), \jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJButton\(\jm_addComponent_1__hO__xJButton\(\jm_addComponent_4__hOUIU\(\jm_createParallelGroup_1__hU\(l_layout, jgetf_BASELINE(\GroupLayout__sget_Alignment\)), \GenericProfileActionJPanel__uget_ifJLabel\(this), \GroupLayout__sget_PREFERRED_SIZE\, 14, \GroupLayout__sget_PREFERRED_SIZE\), \GenericProfileActionJPanel__uget_newColorAtJButton\(this)), \GenericProfileActionJPanel__uget_newTimeIntervalJButton\(this)), \GenericProfileActionJPanel__uget_newAlwaysJButton\(this))), jgetf_RELATED(\LayoutStyle__sget_ComponentPlacement\)), \GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane\(this), \GroupLayout__sget_DEFAULT_SIZE\, 246, \Short__sget_MAX_VALUE\)));
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -255,7 +255,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addCondition_1__hO\(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), \TimeIntervalActionScriptCondition__new_0\);
+    jdisc := \jm_addCondition_1__hO__xProfileActionScriptConditionInterface\(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), \TimeIntervalActionScriptCondition__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -265,7 +265,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -274,7 +274,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addCondition_1__hO\(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), \AlwaysActionScriptCondition__new_0\);
+    jdisc := \jm_addCondition_1__hO__xProfileActionScriptConditionInterface\(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), \AlwaysActionScriptCondition__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -284,7 +284,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
@@ -293,7 +293,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_addCondition_1__hO\(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), \ColorAtActionScriptCondition__new_0\);
+    jdisc := \jm_addCondition_1__hO__xProfileActionScriptConditionInterface\(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), \ColorAtActionScriptCondition__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -330,12 +330,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionJPanel_1__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionJPanel_1__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -368,12 +368,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionJPanel_2__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionJPanel_2__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -406,12 +406,12 @@ begin
     end if;
     return this;
 end function;
-impure function \GenericProfileActionJPanel_3__m_actionPerformed_1__pO\(this : jl; p_evt : jl) return jl is
+impure function \GenericProfileActionJPanel_3__m_actionPerformed_1__pO__xActionEvent\(this : jl; p_evt : jl) return jl is
     variable l_evt : jl;
     variable jdisc : jl;
 begin
     l_evt := p_evt;
-    jdisc := \GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hU\(this, l_evt);
+    jdisc := \GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hU__xActionEvent\(this, l_evt);
     if (jexc /= 0) then
         return 0;
     end if;

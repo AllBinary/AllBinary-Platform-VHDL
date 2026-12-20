@@ -65,7 +65,7 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII\(this : jl; p_g : jl; p_x : jl; p_y : jl) return jl is
+impure function \AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int\(this : jl; p_g : jl; p_x : jl; p_y : jl) return jl is
     variable l_g : jl;
     variable l_x : jl;
     variable l_y : jl;
@@ -78,7 +78,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_paint_1__hO\(this, l_g);
+    jdisc := \jm_paint_1__hO__xGraphics\(this, l_g);
     if (jexc /= 0) then
         return 0;
     end if;

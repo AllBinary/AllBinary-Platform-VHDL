@@ -60,7 +60,7 @@ begin
     end if;
     return this;
 end function;
-impure function \InventoryView__m_toXmlNode_1__pO\(this : jl; p_document : jl) return jl is
+impure function \InventoryView__m_toXmlNode_1__pO__xDocument\(this : jl; p_document : jl) return jl is
     variable l_document : jl;
     variable jdisc : jl;
     variable l_inventoryEntityInterface : jl;
@@ -68,7 +68,7 @@ impure function \InventoryView__m_toXmlNode_1__pO\(this : jl; p_document : jl) r
     variable l_itemVector : jl;
     variable l_size : jl;
     variable l_index : jl;
-    variable jfirst_N75994 : boolean;
+    variable jfirst_N77122 : boolean;
     variable l_itemInterface : jl;
     variable l_node : jl;
     variable l_e : jl;
@@ -93,7 +93,7 @@ begin
         if (jexc /= 0) then
             exit;
         end if;
-        jdisc := \jm_appendChild_1__hU\(l_inventoryNode, \ModDomHelper__s_createNameValueNodes_3__hOSS\(l_document, \SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE\, jm_toString_0(\Integer__new_1\(jm_size_0(l_itemVector)))));
+        jdisc := \jm_appendChild_1__hU\(l_inventoryNode, \ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String\(l_document, \SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE\, jm_toString_0(\Integer__new_1\(jm_size_0(l_itemVector)))));
         if (jexc /= 0) then
             exit;
         end if;
@@ -102,12 +102,12 @@ begin
             exit;
         end if;
         l_index := 0;
-        jfirst_N75994 := true;
+        jfirst_N77122 := true;
         loop
-            if (not jfirst_N75994) then
-                l_index := ji((l_index + 1));
+            if (not jfirst_N77122) then
+                l_index := ji(l_index + 1);
             end if;
-            jfirst_N75994 := false;
+            jfirst_N77122 := false;
             if (not (l_index < l_size)) then
                 exit;
             end if;
@@ -116,11 +116,11 @@ begin
                 exit;
             end if;
             if (l_itemInterface /= 0) then
-                l_node := \jm_toXmlNode_1__hO\(\BasicItemView__new_2\(l_itemInterface, \BasicArrayListD__new_0\), l_document);
+                l_node := \jm_toXmlNode_1__hO__xDocument\(\BasicItemView__new_2\(l_itemInterface, \BasicArrayListD__new_0\), l_document);
                 if (jexc /= 0) then
                     exit;
                 end if;
-                jdisc := \jm_appendChild_1__hO\(l_inventoryNode, l_node);
+                jdisc := \jm_appendChild_1__hO__xNode\(l_inventoryNode, l_node);
                 if (jexc /= 0) then
                     exit;
                 end if;
@@ -159,7 +159,7 @@ end function;
 impure function \InventoryView__m_addDomNodeInterfaces_0\(this : jl) return jl is
     variable jdisc : jl;
 begin
-    jdisc := \jm_addDomNodeInterface_1__hO\(this, this);
+    jdisc := \jm_addDomNodeInterface_1__hO__xDomNodeInterface\(this, this);
     if (jexc /= 0) then
         return 0;
     end if;

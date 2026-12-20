@@ -70,7 +70,7 @@ begin
     return \AbTransformer__uget_transformInfoInterface\(this);
     return 0;
 end function;
-impure function \AbTransformer__m_setInputStream_1__pO\(this : jl; p_inputStream : jl) return jl is
+impure function \AbTransformer__m_setInputStream_1__pO__xInputStream\(this : jl; p_inputStream : jl) return jl is
     variable l_inputStream : jl;
     variable jdisc : jl;
 begin
@@ -78,7 +78,7 @@ begin
     jdisc := \AbTransformer__uset_inputStream\(this, l_inputStream);
     return 0;
 end function;
-impure function \AbTransformer__m_setURIResolver_1__pO\(this : jl; p_uriResolver : jl) return jl is
+impure function \AbTransformer__m_setURIResolver_1__pO__xURIResolver\(this : jl; p_uriResolver : jl) return jl is
     variable l_uriResolver : jl;
     variable jdisc : jl;
 begin

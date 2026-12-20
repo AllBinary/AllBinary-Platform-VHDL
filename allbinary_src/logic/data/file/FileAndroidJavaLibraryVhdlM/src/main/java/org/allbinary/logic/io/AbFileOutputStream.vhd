@@ -37,7 +37,7 @@ impure function \AbFileOutputStream__s_createFromAbFile_1__pO\(p_file : jl) retu
 begin
     jdisc := \AbFileOutputStream__clinit\;
     l_file := p_file;
-    return \AbFileOutputStream__new_1\(\FileOutputStream__new_1\(\AbFileNativeUtil__s_get_1__hO\(l_file)));
+    return \AbFileOutputStream__new_1\(\FileOutputStream__new_1\(\AbFileNativeUtil__s_get_1__hO__xAbFile\(l_file)));
     return 0;
 end function;
 impure function \AbFileOutputStream__s_createFromAbFileAppend_2__pOZ\(p_file : jl; p_append : jl) return jl is
@@ -110,18 +110,18 @@ begin
     return jm_getChannel_0(\AbFileOutputStream__uget_fileOutputStream\(this));
     return 0;
 end function;
-impure function \AbFileOutputStream__m_write_1__pA\(this : jl; p_buffer : jl) return jl is
+impure function \AbFileOutputStream__m_write_1__pA__xbyteA\(this : jl; p_buffer : jl) return jl is
     variable l_buffer : jl;
     variable jdisc : jl;
 begin
     l_buffer := p_buffer;
-    jdisc := \jm_write_1__hA\(\AbFileOutputStream__uget_fileOutputStream\(this), l_buffer);
+    jdisc := \jm_write_1__hA__xbyteA\(\AbFileOutputStream__uget_fileOutputStream\(this), l_buffer);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AbFileOutputStream__m_write_3__pAII\(this : jl; p_buffer : jl; p_offset : jl; p_count : jl) return jl is
+impure function \AbFileOutputStream__m_write_3__pAII__xbyteA_int_int\(this : jl; p_buffer : jl; p_offset : jl; p_count : jl) return jl is
     variable l_buffer : jl;
     variable l_offset : jl;
     variable l_count : jl;
@@ -130,7 +130,7 @@ begin
     l_buffer := p_buffer;
     l_offset := p_offset;
     l_count := p_count;
-    jdisc := \jm_write_3__hAII\(\AbFileOutputStream__uget_fileOutputStream\(this), l_buffer, l_offset, l_count);
+    jdisc := \jm_write_3__hAII__xbyteA_int_int\(\AbFileOutputStream__uget_fileOutputStream\(this), l_buffer, l_offset, l_count);
     if (jexc /= 0) then
         return 0;
     end if;

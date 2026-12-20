@@ -75,7 +75,7 @@ begin
     return 0;
     return 0;
 end function;
-impure function \CategoryComponent__m_setTransformDocumentInterface_1__pO\(this : jl; p_viewDocumentInterface : jl) return jl is
+impure function \CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface\(this : jl; p_viewDocumentInterface : jl) return jl is
     variable l_viewDocumentInterface : jl;
 begin
     l_viewDocumentInterface := p_viewDocumentInterface;
@@ -89,7 +89,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_appendChild_1__hU\(l_document, \jm_toXmlNode_1__hO\(\CategoryView__new_1\(jm_getCategoryInterface_0(this)), l_document));
+    jdisc := \jm_appendChild_1__hU\(l_document, \jm_toXmlNode_1__hO__xDocument\(\CategoryView__new_1\(jm_getCategoryInterface_0(this)), l_document));
     if (jexc /= 0) then
         return 0;
     end if;

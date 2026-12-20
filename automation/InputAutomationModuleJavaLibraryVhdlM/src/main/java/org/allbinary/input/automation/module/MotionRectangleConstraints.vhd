@@ -63,7 +63,7 @@ begin
     return \MotionRectangleConstraints__uget_maxDimension\(this);
     return 0;
 end function;
-impure function \MotionRectangleConstraints__m_isTooSmall_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
 begin
     l_rectangle := p_rectangle;
@@ -74,7 +74,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MotionRectangleConstraints__m_isAreaTooSmall_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
 begin
     l_rectangle := p_rectangle;
@@ -85,7 +85,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MotionRectangleConstraints__m_isTooBig_1__pO\(this : jl; p_rectangle : jl) return jl is
+impure function \MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle\(this : jl; p_rectangle : jl) return jl is
     variable l_rectangle : jl;
 begin
     l_rectangle := p_rectangle;
@@ -96,7 +96,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MotionRectangleConstraints__m_isValid_3__pOOO\(this : jl; p_frame : jl; p_bufferedImage : jl; p_rectangle : jl) return jl is
+impure function \MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle\(this : jl; p_frame : jl; p_bufferedImage : jl; p_rectangle : jl) return jl is
     variable l_frame : jl;
     variable l_bufferedImage : jl;
     variable l_rectangle : jl;
@@ -111,7 +111,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \MotionRectangleConstraints__m_setMinDimension_1__pO\(this : jl; p_minDimension : jl) return jl is
+impure function \MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension\(this : jl; p_minDimension : jl) return jl is
     variable l_minDimension : jl;
     variable jdisc : jl;
 begin
@@ -119,7 +119,7 @@ begin
     jdisc := \MotionRectangleConstraints__uset_minDimension\(this, l_minDimension);
     return 0;
 end function;
-impure function \MotionRectangleConstraints__m_setMaxDimension_1__pO\(this : jl; p_maxDimension : jl) return jl is
+impure function \MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension\(this : jl; p_maxDimension : jl) return jl is
     variable l_maxDimension : jl;
     variable jdisc : jl;
 begin

@@ -51,7 +51,7 @@ begin
     end if;
     return this;
 end function;
-impure function \HealthBarFactory__m_getInstance_4__pOOII\(this : jl; p_layerInterface : jl; p_healthInterface : jl; p_location : jl; p_direction : jl) return jl is
+impure function \HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int\(this : jl; p_layerInterface : jl; p_healthInterface : jl; p_location : jl; p_direction : jl) return jl is
     variable l_layerInterface : jl;
     variable l_healthInterface : jl;
     variable l_location : jl;
@@ -72,7 +72,7 @@ begin
         if (jexc /= 0) then
             return 0;
         end if;
-        return \HealthBar__new_4\(l_layerInterface, l_healthInterface, \jm_getInstanceByLocation_2__hOI\(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction);
+        return \HealthBar__new_4\(l_layerInterface, l_healthInterface, \jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int\(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction);
     else
         return \HealthBar__new_4\(l_layerInterface, l_healthInterface, \HealthBarTwodAnimation__new_2\(l_layerInterface, l_location), l_direction);
     end if;

@@ -52,7 +52,7 @@ begin
     end if;
     return this;
 end function;
-impure function \IntArrayUtil__s_toString_1__pA\(p_array : jl) return jl is
+impure function \IntArrayUtil__s_toString_1__pA__xintA\(p_array : jl) return jl is
     variable jdisc : jl;
     variable l_array : jl;
     variable l_stringBuffer : jl;
@@ -69,7 +69,7 @@ begin
     jfirst_N66099 := true;
     loop
         if (not jfirst_N66099) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66099 := false;
         if (not (l_index < jr_alen(l_array))) then
@@ -92,7 +92,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \IntArrayUtil__s_toString_1__pA\(p_array : jl) return jl is
+impure function \IntArrayUtil__s_toString_1__pA__xintAA\(p_array : jl) return jl is
     variable jdisc : jl;
     variable l_array : jl;
     variable l_stringBuffer : jl;
@@ -111,7 +111,7 @@ begin
     jfirst_N66405 := true;
     loop
         if (not jfirst_N66405) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66405 := false;
         if (not (l_index < jr_alen(l_array))) then
@@ -125,7 +125,7 @@ begin
         jfirst_N66440 := true;
         loop
             if (not jfirst_N66440) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N66440 := false;
             if (not (l_index2 < jr_alen(jr_aget(l_array, l_index)))) then
@@ -162,7 +162,7 @@ begin
     return jm_toString_0(l_stringBuffer);
     return 0;
 end function;
-impure function \IntArrayUtil__s_toString_1__pA\(p_array : jl) return jl is
+impure function \IntArrayUtil__s_toString_1__pA__xintAAA\(p_array : jl) return jl is
     variable jdisc : jl;
     variable l_array : jl;
     variable l_stringBuffer : jl;
@@ -183,7 +183,7 @@ begin
     jfirst_N66973 := true;
     loop
         if (not jfirst_N66973) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N66973 := false;
         if (not (l_index < jr_alen(l_array))) then
@@ -197,7 +197,7 @@ begin
         jfirst_N67008 := true;
         loop
             if (not jfirst_N67008) then
-                l_index2 := ji((l_index2 + 1));
+                l_index2 := ji(l_index2 + 1);
             end if;
             jfirst_N67008 := false;
             if (not (l_index2 < jr_alen(jr_aget(l_array, l_index)))) then
@@ -211,7 +211,7 @@ begin
             jfirst_N67043 := true;
             loop
                 if (not jfirst_N67043) then
-                    l_index3 := ji((l_index3 + 1));
+                    l_index3 := ji(l_index3 + 1);
                 end if;
                 jfirst_N67043 := false;
                 if (not (l_index3 < jr_alen(jr_aget(jr_aget(l_array, l_index), l_index2)))) then

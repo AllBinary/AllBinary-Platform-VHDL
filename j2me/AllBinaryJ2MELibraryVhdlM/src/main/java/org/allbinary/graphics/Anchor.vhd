@@ -38,7 +38,7 @@ begin
     end if;
     \Anchor__sinit\ := 1;
     jdisc := \Object__clinit\;
-    \Anchor__sv_TOP_LEFT\ := (jr_band(\Graphics__sget_TOP\, \Graphics__sget_LEFT\));
+    \Anchor__sv_TOP_LEFT\ := jr_band(\Graphics__sget_TOP\, \Graphics__sget_LEFT\);
     return 0;
 end function;
 impure function \Anchor__initFields\(this : jl) return jl is

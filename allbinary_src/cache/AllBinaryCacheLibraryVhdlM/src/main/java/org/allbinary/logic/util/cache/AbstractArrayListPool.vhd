@@ -74,7 +74,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbstractArrayListPool__m_remove_1__pO\(this : jl; p_key : jl) return jl is
+impure function \AbstractArrayListPool__m_remove_1__pO__xAny\(this : jl; p_key : jl) return jl is
     variable l_key : jl;
     variable jdisc : jl;
 begin
@@ -85,18 +85,18 @@ begin
     end if;
     return 0;
 end function;
-impure function \AbstractArrayListPool__m_add_1__pO\(this : jl; p_cacheableInterface : jl) return jl is
+impure function \AbstractArrayListPool__m_add_1__pO__xCacheableInterface\(this : jl; p_cacheableInterface : jl) return jl is
     variable l_cacheableInterface : jl;
     variable jdisc : jl;
 begin
     l_cacheableInterface := p_cacheableInterface;
-    jdisc := \jm_add_1__hO\(\AbstractArrayListPool__uget_buffers\(this), l_cacheableInterface);
+    jdisc := \jm_add_1__hO__xCacheableInterface\(\AbstractArrayListPool__uget_buffers\(this), l_cacheableInterface);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AbstractArrayListPool__m_addArray_1__pA\(this : jl; p_cacheableInterfaces : jl) return jl is
+impure function \AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA\(this : jl; p_cacheableInterfaces : jl) return jl is
     variable l_cacheableInterfaces : jl;
     variable l_index : jl;
     variable jfirst_N67341 : boolean;
@@ -107,7 +107,7 @@ begin
     jfirst_N67341 := true;
     loop
         if (not jfirst_N67341) then
-            l_index := ji((l_index + 1));
+            l_index := ji(l_index + 1);
         end if;
         jfirst_N67341 := false;
         if (not (l_index < jr_alen(l_cacheableInterfaces))) then

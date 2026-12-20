@@ -36,7 +36,7 @@ impure function \HighScoresCanvasInputProcessor__init_1\(this : jl; p_highScores
     variable jdisc : jl;
 begin
     l_highScoresCanvas := p_highScoresCanvas;
-    jdisc := \PlayerGameInput__init_3\(this, \BasicArrayListD__new_0\, \BasicArrayListD__new_0\, ((-1)));
+    jdisc := \PlayerGameInput__init_3\(this, \BasicArrayListD__new_0\, \BasicArrayListD__new_0\, (-1));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -64,12 +64,12 @@ impure function \HighScoresCanvasInputProcessor__m_close_0\(this : jl) return jl
 begin
     return 0;
 end function;
-impure function \HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \PlayerGameInput__m_onPressGameKeyEvent_1__hO\(this, l_gameKeyEvent);
+    jdisc := \PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -79,12 +79,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \PlayerGameInput__m_onDownGameKeyEvent_1__hO\(this, l_gameKeyEvent);
+    jdisc := \PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -94,12 +94,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO\(this : jl; p_gameKeyEvent : jl) return jl is
+impure function \HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent\(this : jl; p_gameKeyEvent : jl) return jl is
     variable l_gameKeyEvent : jl;
     variable jdisc : jl;
 begin
     l_gameKeyEvent := p_gameKeyEvent;
-    jdisc := \PlayerGameInput__m_onUpGameKeyEvent_1__hO\(this, l_gameKeyEvent);
+    jdisc := \PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent\(this, l_gameKeyEvent);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -109,7 +109,7 @@ begin
     end if;
     return 0;
 end function;
-impure function \HighScoresCanvasInputProcessor__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
 begin
     l_graphics := p_graphics;

@@ -118,7 +118,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    l_copyOfScaledImage := \jm_createImage_1__hO\(\ImageCopyUtil__s_getInstance_0\, l_scaledImage);
+    l_copyOfScaledImage := \jm_createImage_1__hO__xImage\(\ImageCopyUtil__s_getInstance_0\, l_scaledImage);
     if (jexc /= 0) then
         return 0;
     end if;

@@ -100,12 +100,12 @@ begin
     end if;
     return 0;
 end function;
-impure function \LogTableEntity__m_insert_1__pO\(this : jl; p_values : jl) return jl is
+impure function \LogTableEntity__m_insert_1__pO__xBasicArrayList\(this : jl; p_values : jl) return jl is
     variable l_values : jl;
     variable jdisc : jl;
 begin
     l_values := p_values;
-    jdisc := \AbSqlBean__m_insert_1__hO\(this, l_values);
+    jdisc := \AbSqlBean__m_insert_1__hO__xBasicArrayList\(this, l_values);
     if (jexc /= 0) then
         return 0;
     end if;

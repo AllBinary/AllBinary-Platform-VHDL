@@ -74,11 +74,11 @@ begin
     end if;
     return this;
 end function;
-impure function \RTSGameLayerPositionFinder__m_getLayerInterface_1__pO\(this : jl; p_geographicMapCellPosition : jl) return jl is
+impure function \RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition\(this : jl; p_geographicMapCellPosition : jl) return jl is
     variable l_geographicMapCellPosition : jl;
 begin
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    return \jm_getLayerInterface_1__hO\(\DropCellPositionHistory__s_getInstance_0\, l_geographicMapCellPosition);
+    return \jm_getLayerInterface_1__hO__xGeographicMapCellPosition\(\DropCellPositionHistory__s_getInstance_0\, l_geographicMapCellPosition);
     return 0;
 end function;
 

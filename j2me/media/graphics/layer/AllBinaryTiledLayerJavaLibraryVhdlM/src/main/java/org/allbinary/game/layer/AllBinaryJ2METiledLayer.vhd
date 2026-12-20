@@ -54,7 +54,7 @@ begin
     jdisc := \AllBinaryJ2METiledLayer__initFields\(this);
     jdisc := \AllBinaryJ2METiledLayer__uset_tiledLayerP\(this, l_tiledLayer);
     jdisc := \AllBinaryJ2METiledLayer__uset_debugColor\(this, l_debugColor);
-    jdisc := \jm_setCells_1__hA\(this, l_mapTwoDArray);
+    jdisc := \jm_setCells_1__hA__xintAA\(this, l_mapTwoDArray);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -72,18 +72,18 @@ begin
     end if;
     return this;
 end function;
-impure function \AllBinaryJ2METiledLayer__m_paint_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable jdisc : jl;
 begin
     l_graphics := p_graphics;
-    jdisc := \jm_paint_1__hO\(\AllBinaryJ2METiledLayer__uget_tiledLayerP\(this), l_graphics);
+    jdisc := \jm_paint_1__hO__xGraphics\(\AllBinaryJ2METiledLayer__uget_tiledLayerP\(this), l_graphics);
     if (jexc /= 0) then
         return 0;
     end if;
     return 0;
 end function;
-impure function \AllBinaryJ2METiledLayer__m_paintDebug_1__pO\(this : jl; p_graphics : jl) return jl is
+impure function \AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics\(this : jl; p_graphics : jl) return jl is
     variable l_graphics : jl;
     variable l_font : jl;
     variable jdisc : jl;
@@ -157,7 +157,7 @@ begin
     jfirst_N70553 := true;
     loop
         if (not jfirst_N70553) then
-            l_rowIndex := ji((l_rowIndex + 1));
+            l_rowIndex := ji(l_rowIndex + 1);
             l_y := ji((l_y + l_tileHeight));
         end if;
         jfirst_N70553 := false;
@@ -169,7 +169,7 @@ begin
         jfirst_N70586 := true;
         loop
             if (not jfirst_N70586) then
-                l_columnIndex := ji((l_columnIndex + 1));
+                l_columnIndex := ji(l_columnIndex + 1);
                 l_x := ji((l_x + l_tileWidth));
             end if;
             jfirst_N70586 := false;
@@ -189,7 +189,7 @@ begin
             if (l_tile = 0) then
                 next;
             end if;
-            l_tile := ji((l_tile - 1));
+            l_tile := ji(l_tile - 1);
             jdisc := \jm_delete_2__hII\(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if (jexc /= 0) then
                 exit;
@@ -206,7 +206,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setFont_1__hO\(l_graphics, l_font);
+    jdisc := \jm_setFont_1__hO__xFont\(l_graphics, l_font);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -223,7 +223,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AllBinaryTiledLayer__m_moveDXY_2__hII\(this, ji((0 - l_dx)), ji((0 - l_dy)));
+    jdisc := \AllBinaryTiledLayer__m_moveDXY_2__hII\(this, ji(0 - l_dx), ji(0 - l_dy));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -242,7 +242,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \AllBinaryTiledLayer__m_setPosition_3__hIII\(this, ji((0 - l_x)), ji((0 - l_y)), l_z);
+    jdisc := \AllBinaryTiledLayer__m_setPosition_3__hIII\(this, ji(0 - l_x), ji(0 - l_y), l_z);
     if (jexc /= 0) then
         return 0;
     end if;

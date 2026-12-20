@@ -52,7 +52,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setEmailServerConfigurationInterface_1__hO\(this, \EmailServerConfiguration__new_0\);
+    jdisc := \jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface\(this, \EmailServerConfiguration__new_0\);
     if (jexc /= 0) then
         return 0;
     end if;
@@ -84,7 +84,7 @@ begin
     if (jexc /= 0) then
         return 0;
     end if;
-    jdisc := \jm_setEmailServerConfigurationInterface_1__hO\(this, \EmailServerConfiguration__new_1\(l_hashMap));
+    jdisc := \jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface\(this, \EmailServerConfiguration__new_1\(l_hashMap));
     if (jexc /= 0) then
         return 0;
     end if;
@@ -107,7 +107,7 @@ begin
     return \ContextConfiguration__uget_emailServerConfigurationInterface\(this);
     return 0;
 end function;
-impure function \ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO\(this : jl; p_emailServerConfigurationInterface : jl) return jl is
+impure function \ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface\(this : jl; p_emailServerConfigurationInterface : jl) return jl is
     variable l_emailServerConfigurationInterface : jl;
     variable jdisc : jl;
 begin

@@ -84,7 +84,7 @@ begin
     end if;
     return this;
 end function;
-impure function \NoHighScoresFactory__m_fetchHighScores_2__pOO\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl) return jl is
+impure function \NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener\(this : jl; p_gameInfo : jl; p_highScoresResultsListener : jl) return jl is
     variable l_gameInfo : jl;
     variable l_highScoresResultsListener : jl;
     variable jdisc : jl;
